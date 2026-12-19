@@ -9,7 +9,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Study Notes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#2f4fa0">
+<meta name="theme-color" content="#f1e8d2" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#262b35" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -22,16 +22,15 @@ html{-webkit-text-size-adjust:100%;background:var(--bg)}
 body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);font-size:var(--fs);line-height:1.6;padding-bottom:calc(env(safe-area-inset-bottom) + 76px)}
 a{color:var(--at)}
 .sans,button,input,summary,nav,.crumb,.pill,.bar{font-family:-apple-system,system-ui,'Segoe UI',Roboto,sans-serif}
-header{padding:calc(env(safe-area-inset-top) + 14px) 16px 12px;background:#4f6fc4;color:#fff}
-html[data-th=dark] header{background:#2c4585}
+header{padding:calc(env(safe-area-inset-top) + 14px) 16px 12px;background:var(--tint);color:var(--ink);border-bottom:1px solid var(--rule)}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.brand{color:#fff;text-decoration:none;min-width:0}
-.brand small{display:block;font:700 11px/1 -apple-system,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
+.brand{color:var(--ink);text-decoration:none;min-width:0}
+.brand small{display:block;font:700 11px/1 -apple-system,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--at)}
 .brand h1{font-size:21px;line-height:1.2;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tools{display:flex;gap:6px;flex:0 0 auto}
-.tools button{display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;width:42px;height:40px;border-radius:9px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.15);color:#fff;cursor:pointer}
+.tools button{display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;width:42px;height:40px;border-radius:9px;border:1px solid var(--rule);background:var(--card);color:var(--at);cursor:pointer}
 .search{margin-top:12px;position:relative}
-.search input{width:100%;font-size:16px;padding:11px 40px 11px 14px;border-radius:10px;border:0;background:rgba(255,255,255,.96);color:#151c26;-webkit-appearance:none}
+.search input{width:100%;font-size:16px;padding:11px 40px 11px 14px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);-webkit-appearance:none}
 .search input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
 .search button{position:absolute;right:4px;top:4px;width:36px;height:36px;border:0;background:none;font-size:20px;color:#667;cursor:pointer}
 main{padding:14px 14px 30px;max-width:720px;margin:0 auto}
