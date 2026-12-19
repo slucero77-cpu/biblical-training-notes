@@ -12,3 +12,4 @@ Study guides written from the free courses at [BiblicalTraining.org](https://www
 - [Biblical Hermeneutics](nt510-biblical-hermeneutics/README.md) (Dr. Robert Stein, 37 lessons)
 - [Old Testament Theology](ot590-old-testament-theology/README.md) (Dr. Paul House, 20 lessons)
 - [Survey of Biblical Theology](bt504-biblical-theology/README.md) (Dr. Thomas Schreiner, 26 lessons)
+- [Systematic Theology I](th503-systematic-theology-i/README.md) (Dr. Bruce Ware, 27 lessons)
