@@ -27,3 +27,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Listen to the Land (Biblical Geography)](bs600-listen-to-the-land/README.md) (Dr. Cyndi Parker, 21 lessons)
 - [Genesis](ot600-genesis/README.md) (Dr. John N. Oswalt, 20 lessons)
 - [Exodus](ot605-exodus/README.md) (Dr. Carmen Joy Imes, 31 lessons)
+- [Deuteronomy](ot608-deuteronomy/README.md) (Dr. Daniel I. Block, 35 lessons)
