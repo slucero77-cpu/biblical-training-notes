@@ -1,0 +1,82 @@
+[← Lesson 17](17-the-jezreel-and-harod-valleys.md) · [Course home](../README.md) · [Lesson 19 →](19-the-huleh-basin.md)
+
+# Lesson 18: The Sea of Galilee
+
+[Lesson page](https://www.biblicaltraining.org/learn/institute/bs600-listen-to-the-land-biblical-geography/bs600-18-sea-of-galilee)
+
+**Big idea:** Around one small lake met three political regions and three worldviews, Jewish, Hellenistic and mixed, so Capernaum was an ideal base where Jesus could train his disciples for the whole Roman world, and he drew his teaching straight from the horizon around him.
+
+## Outline
+
+1. The lake and its names
+   - The Gospels call it the Sea of Galilee, the Sea of Tiberias and the Lake of Gennesaret; the Old Testament calls it Kinnereth (“harp,” from its shape). Any uncontrolled body of water was a “sea” (yam).
+   - Kinnereth, on the northwest shore, was where the international road met the lake before heading to Damascus, coming past the Horns of Hattin and through the Arbel cliffs onto the plain of Gennesaret.
+   - Josephus praised the lake (about 8 miles wide and 13 long), its sweet water, unique fish and the plain where walnuts, palms, figs and olives all grow together.
+2. A wide horizon
+   - From one spot you can see almost the whole shoreline. Unlike Jerusalem’s closed-in bowl, Galilee’s wide views and busy roads made people more curious and open to new ideas, which may help explain the eager crowds.
+   - Question: ancient urban and rural life were closer than today; everyone lived by subsistence and heavy Roman taxes.
+3. The Rosh Pinna sill and the Jordan
+   - A basalt plug in the Rift Valley north of the lake blocks the view and dams the Huleh basin, once swampy; the Jordan cut a channel past it into the lake and exits at the south end, “dividing” the lake as Josephus said.
+4. Old Testament and New Testament settings
+   - The Hebrew Bible says little here: Kinnereth, Hazor to the north, Geshur (home of David’s wife and Absalom’s refuge, 2 Samuel 3:3; 13:37–38), and Israel’s battle with Aram at Aphek (1 Kings 20:26–30).
+   - In the first century the shore is crowded: Tiberias, being built by Herod Antipas and named for the emperor; Capernaum; Bethsaida (a fishing village later a Greek city); Hippos (Susita), a Decapolis city on a hill; Magdala; Chorazin; and Kursi, perhaps where the pigs ran into the sea. By then the international road ran around the north shore.
+5. Capernaum
+   - Right on the water near the road: fishermen, basalt houses, and large basalt olive crushers and grain mills, probably made for export.
+   - Jesus’s warning about a heavy millstone (literally a donkey-turned millstone) would have pointed at objects they saw daily (Matthew 18:6).
+   - The white limestone synagogue (about the 4th century) stands on basalt foundations with first-century coins beneath, likely the synagogue where Jesus taught, which a centurion helped fund (Luke 7:5). A church built on stilts preserves what was likely Peter’s house.
+   - Capernaum sat at a border, so tax collectors were there, like Matthew (Matthew 9:9).
+6. Three worlds around one lake
+   - Judea was conservative, with the temple as the center of learning; “Ioudaioi” can mean “Jews” or “Judeans.” In John 7:1 it most likely means Judeans: Jesus walked freely in Jewish Galilee because the Judeans sought to kill him.
+   - Galilee and Perea were Jewish with a few Roman cities; Philip’s Golan was mixed and a seedbed of the Zealots; the Decapolis was fully Hellenistic.
+   - From Capernaum Jesus moved among all three, modeling for the disciples how to bring the gospel to Jews, Greeks and everyone else. “Crossing to the other side” usually meant hugging the north shore into another political zone, since sudden storms made the open lake risky.
+   - Moving from Nazareth (Zebulun) to Capernaum (Naphtali) fulfills the pattern of Isaiah 9 (Matthew 4:13–16).
+7. The disciples and “tell no one”
+   - Fishermen paying heavy taxes, Matthew the tax collector, Simon the Zealot, and perhaps a Judean in Judas: Jesus formed a community of people who should not have gotten along (Matthew 10:2–4).
+   - On the Jewish side he often said “tell no one,” because messianic hopes were political and he needed time to redefine them. In the Decapolis he told the healed demoniac to go home and tell everyone (Mark 5:19); later thousands came to hear Jesus there.
+8. Teaching from the horizon
+   - Magdala’s fish-salting industry and Hippos shining on its hill fit “you are the salt of the earth” and “a city set on a hill cannot be hidden” (Matthew 5:13–16).
+   - Antipas’s grand projects and his war with the Nabatean king, after he divorced the king’s daughter to marry his brother’s wife, fit Jesus’s sayings about counting the cost of building a tower and going to war (Luke 14:28–32).
+
+## Key terms
+
+- **Kinnereth / Gennesaret:** Old and New Testament names for the lake and the plain on its northwest shore.
+- **Yam:** Hebrew for “sea,” any large body of water beyond human control.
+- **Arbel cliffs:** The pass the road used to come down to the lake.
+- **Rosh Pinna sill:** A basalt plug in the Rift Valley north of the lake.
+- **Capernaum:** The lakeside town that became Jesus’s ministry base.
+- **Bethsaida:** A fishing village on the north shore, home of several disciples.
+- **Hippos (Susita):** A Decapolis city on a prominent hill east of the lake.
+- **Magdala:** A fishing town known for salting fish, home of Mary Magdalene.
+- **Tiberias:** The city Herod Antipas built and named for the emperor.
+- **Ioudaioi:** Greek for either “Jews” or “Judeans.”
+- **Zealots:** A movement that urged resistance to Rome and refusing taxes.
+
+## Scripture references
+
+2 Samuel 3:3 · 2 Samuel 13:37–38 · 1 Kings 20:26–30 · Isaiah 9:1–2 · Matthew 4:13–16 · Matthew 5:13–16 · Matthew 9:9 · Matthew 10:2–4 · Matthew 18:1–6 · Mark 5:1–20 · Luke 7:1–10 · Luke 14:28–32 · John 7:1
+
+## Review questions
+
+1. Why is a freshwater lake called a “sea”?
+2. How might Galilee’s wide horizons have shaped the people’s response to Jesus?
+3. What evidence suggests Capernaum’s basalt synagogue foundations date to Jesus’s time?
+4. Why was Capernaum a strategic base for Jesus’s ministry?
+5. Why did Jesus say “tell no one” in Galilee but “go tell everyone” in the Decapolis?
+6. How did Jesus use the local horizon in Matthew 5 and Luke 14?
+
+## So what for my faith?
+
+Jesus gathered fishermen, a tax collector and a Zealot and taught them to live together. I’m called to that same kind of community with people I’d never naturally choose. And Jesus pointed at real things, salt, a city, a tower, to say what my life should look like; I can let ordinary sights around me preach too.
+
+## Answer key
+
+1. To ancient Israelites “yam” meant any large body of water beyond human control, not only salt water.
+2. Living on busy roads with wide views made Galileans used to newcomers and change, so they were more curious and open than Jerusalem’s closed-in, conservative population.
+3. Under the floor of the later limestone synagogue, archaeologists found first-century coins above an older basalt foundation.
+4. It sat by the international road and the lake at the meeting of three political and cultural zones, letting Jesus reach Jews, Hellenists and mixed populations and train his disciples to do the same.
+5. Jewish hopes for a Messiah were political, so he needed time to reshape them; in the Gentile Decapolis no such expectation existed, so testimony could spread freely.
+6. Salt from Magdala’s fish industry and Hippos’s lights on its hill illustrated discipleship; Antipas’s unfinished projects and failed war illustrated counting the cost.
+
+---
+
+[← Lesson 17](17-the-jezreel-and-harod-valleys.md) · [Course home](../README.md) · [Lesson 19 →](19-the-huleh-basin.md)
