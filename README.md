@@ -21,4 +21,6 @@ The 10 required courses of the BiblicalTraining Institute, in the recommended or
 
 ## Elective courses
 
-Coming next: the Institute's elective courses will be listed here.
+Optional courses from the Institute's elective list, in the order BiblicalTraining lists them.
+
+- [Exploring the Old Testament](ot500-exploring-old-testament/README.md) (Dr. Douglas Stuart, 30 lessons)
