@@ -1,6 +1,6 @@
 # Systematic Theology II — Study Guide
 
-Dr. Bruce Ware · BiblicalTraining.org (TH504) · Dec 19, 2026
+Dr. Bruce Ware · BiblicalTraining.org (TH504) · Institute Core course · Dec 19, 2026
 
 This guide follows Dr. Bruce Ware’s 26 lectures on Systematic Theology II: the person and work of Christ, the person and work of the Holy Spirit, the doctrine of salvation, the church and its ordinances, and the last things. Lectures 15, 16 and 18 were given by guest lecturers. Ware writes as a Baptist, a Calvinist on election, a complementarian and a progressive dispensationalist, and he explains other views fairly before giving his own.
 

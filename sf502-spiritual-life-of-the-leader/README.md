@@ -1,6 +1,6 @@
 # Spiritual Life of the Leader — Study Guide
 
-Dr. Stephen Martyn · BiblicalTraining.org (SF502) · Dec 19, 2026
+Dr. Stephen Martyn · BiblicalTraining.org (SF502) · Institute Core course · Dec 19, 2026
 
 This guide follows Dr. Stephen Martyn’s 26 lectures on the spiritual life of the Christian leader. Martyn, a Wesleyan scholar of spiritual formation, draws on Scripture, John Cassian, Adrian van Kaam, Dallas Willard and John Wesley to show how leaders receive God’s grace before they serve, face the eight deadly sins and seasons of crisis, understand the whole human person, lead God’s people in worship, and make disciples.
 

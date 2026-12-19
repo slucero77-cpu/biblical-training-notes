@@ -1,6 +1,6 @@
 # Old Testament Theology — Study Guide
 
-Dr. Paul House · BiblicalTraining.org (OT590) · Dec 19, 2026
+Dr. Paul House · BiblicalTraining.org (OT590) · Institute Core course · Dec 19, 2026
 
 This guide follows Dr. Paul House’s 20 lectures on Old Testament theology: how to read the Old Testament as one canon (Law, Prophets and Writings), God as Creator, the purpose of the law and sacrifices, the God who rules history, the many-sided portrait of the Messiah, worship, suffering, and the new covenant. Each lesson has a big idea, an outline, key terms, Scripture references, review questions, a personal application and an answer key.
 

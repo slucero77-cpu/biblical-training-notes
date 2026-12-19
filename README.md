@@ -4,7 +4,9 @@ Study guides written from the free courses at [BiblicalTraining.org](https://www
 
 **On your phone?** Open the [phone version](app/). It works offline, keeps track of the lessons you've studied, and can be added to your home screen.
 
-## Courses
+## Core courses
+
+The 10 required courses of the BiblicalTraining Institute, in the recommended order.
 
 - [Survey of the Old Testament](ot501-old-testament/README.md) (Dr. Miles Van Pelt, 37 lessons)
 - [New Testament Survey: Gospels](nt501-gospels/README.md) (Dr. Robert Stein, 33 lessons)
@@ -16,3 +18,7 @@ Study guides written from the free courses at [BiblicalTraining.org](https://www
 - [Systematic Theology II](th504-systematic-theology-ii/README.md) (Dr. Bruce Ware, 26 lessons)
 - [Spiritual Life of the Leader](sf502-spiritual-life-of-the-leader/README.md) (Dr. Stephen Martyn, 26 lessons)
 - [Pastoral Care and Leadership](pc501-pastoral-care-and-leadership/README.md) (Dr. John Johnson, 23 lessons)
+
+## Elective courses
+
+Coming next: the Institute's elective courses will be listed here.

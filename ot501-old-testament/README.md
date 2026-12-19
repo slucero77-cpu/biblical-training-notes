@@ -1,6 +1,6 @@
 # Survey of the Old Testament — Study Guide
 
-Dr. Miles Van Pelt · BiblicalTraining.org (OT501) · Dec 19, 2026
+Dr. Miles Van Pelt · BiblicalTraining.org (OT501) · Institute Core course · Dec 19, 2026
 
 Dr. Van Pelt’s 37 lessons make two passes through the Old Testament: first a big-picture look at what kind of book it is and how it holds together (1–7), then a walk through every book in the order of the Hebrew Bible: the Law (8–15), the Prophets (16–25) and the Writings (26–37).
 

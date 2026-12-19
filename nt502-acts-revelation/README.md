@@ -1,6 +1,6 @@
 # New Testament Survey: Acts to Revelation — Study Guide
 
-Dr. Robert Stein · BiblicalTraining.org (NT502) · Dec 19, 2026
+Dr. Robert Stein · BiblicalTraining.org (NT502) · Institute Core course · Dec 19, 2026
 
 This guide follows Dr. Stein’s 59 lectures on Acts, Paul’s letters, the General Letters and Revelation, ending with how the New Testament canon came together. Each lesson has a big idea, an outline, key terms, Scripture references, review questions, a personal application and an answer key.
 

@@ -1,6 +1,6 @@
 # Systematic Theology I — Study Guide
 
-Dr. Bruce Ware · BiblicalTraining.org (TH503) · Dec 19, 2026
+Dr. Bruce Ware · BiblicalTraining.org (TH503) · Institute Core course · Dec 19, 2026
 
 This guide follows Dr. Bruce Ware’s 27 lectures on Systematic Theology I: how to do evangelical theology and the major theological systems, the doctrine of Scripture, the existence of God and the Trinity, God’s attributes and sovereignty, and the doctrines of humanity and sin. Ware writes as a Baptist and a modified Calvinist, and he explains other views fairly before giving his own.
 

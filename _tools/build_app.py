@@ -133,10 +133,16 @@ def parse_course(folder):
             'intro': inline(intro), 'units': units, 'lessons': lessons, 'gloss': gl}
 
 root = open(os.path.join(repo, 'README.md'), encoding='utf-8').read()
+cats, cat = {}, 'core'
+for ln in root.split('\n'):
+    m = re.match(r'^## (.*)$', ln)
+    if m: cat = 'elective' if 'elective' in m.group(1).lower() else 'core'; continue
+    for f in re.findall(r'\]\(([\w-]+)/README\.md\)', ln): cats.setdefault(f, cat)
 folders = re.findall(r'\]\(([\w-]+)/README\.md\)', root)
 courses = [parse_course(f) for f in folders]
+for c in courses: c['cat'] = cats.get(c['folder'], 'core')
 for c in courses:
-    print(c['id'], len(c['lessons']), 'lessons', len(c['gloss']), 'terms', len(c['units']), 'units',
+    print(c['id'], c['cat'], len(c['lessons']), 'lessons', len(c['gloss']), 'terms', len(c['units']), 'units',
           sum(1 for l in c['lessons'] if not l['big']), 'missing big idea')
 os.makedirs(os.path.join(repo, 'app'), exist_ok=True)
 with open(os.path.join(repo, 'app', 'data.js'), 'w', encoding='utf-8') as f:

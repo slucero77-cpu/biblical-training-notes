@@ -8,3 +8,9 @@ After changing the app, bump CACHE in app/sw.js.
 
 Steven prefers the ORIGINAL phone design (rolled back Dec 19, 2026). app/index.html is a copy of app_original.html;
 do not run build_page.py on it. To add a course, just run build_app.py and bump CACHE.
+
+Core vs Elective (Dec 19, 2026, Steven's request): the root README has "## Core courses" and "## Elective courses"
+sections; build_app.py tags each course by the section it is listed under, and the app groups and labels them.
+Course bylines say "Institute Core course" or "Institute Elective course": for electives, put
+["@Steven Lucero","Institute Elective course · <date>"] in the cfg "replace" list, and list the course under
+"## Elective courses" (replace the "Coming next" line with the first one).
