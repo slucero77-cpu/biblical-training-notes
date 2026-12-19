@@ -14,3 +14,4 @@ Study guides written from the free courses at [BiblicalTraining.org](https://www
 - [Survey of Biblical Theology](bt504-biblical-theology/README.md) (Dr. Thomas Schreiner, 26 lessons)
 - [Systematic Theology I](th503-systematic-theology-i/README.md) (Dr. Bruce Ware, 27 lessons)
 - [Systematic Theology II](th504-systematic-theology-ii/README.md) (Dr. Bruce Ware, 26 lessons)
+- [Spiritual Life of the Leader](sf502-spiritual-life-of-the-leader/README.md) (Dr. Stephen Martyn, 26 lessons)
