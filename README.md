@@ -30,3 +30,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Deuteronomy](ot608-deuteronomy/README.md) (Dr. Daniel I. Block, 35 lessons)
 - [1 and 2 Kings](ot630-1-2-kings/README.md) (Dr. John N. Oswalt, 20 lessons)
 - [The Book of Job](ot624-job/README.md) (Dr. Duane A. Garrett, 40 lessons)
+- [Psalms](ot561-psalms/README.md) (Dr. Bruce K. Waltke, 27 lessons)
