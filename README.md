@@ -28,3 +28,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Genesis](ot600-genesis/README.md) (Dr. John N. Oswalt, 20 lessons)
 - [Exodus](ot605-exodus/README.md) (Dr. Carmen Joy Imes, 31 lessons)
 - [Deuteronomy](ot608-deuteronomy/README.md) (Dr. Daniel I. Block, 35 lessons)
+- [1 and 2 Kings](ot630-1-2-kings/README.md) (Dr. John N. Oswalt, 20 lessons)
