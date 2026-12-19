@@ -1,0 +1,64 @@
+[← Lesson 27](27-romans-integrity-of-the-letter.md) · [Course home](../README.md) · [Lesson 29 →](29-romans-the-problem-1-16-3-20.md)
+
+# Lesson 28: Romans – Occasion
+
+[Lesson page](https://www.biblicaltraining.org/learn/institute/nt502-new-testament-survey-acts-revelation/nt502-28-romans-occasion)
+
+**Big idea:** Paul wrote Romans chiefly because he saw himself as the apostle to the Gentiles, responsible for a Gentile church no other apostle had founded. Since he had never taught there, Romans is his most carefully organized, epistle-like letter.
+
+## Outline
+
+1. Stein’s proposal: Paul’s unique view of his apostleship
+   - The Jerusalem pillars recognized “the grace given to me”: Paul to the Gentiles as Peter to the Jews (Gal 2:6–10).
+   - A Gentile church with no founding apostle therefore fell under Paul’s care.
+2. Support from the salutation (1:1–7)
+   - An unusually long opening establishes his credentials to strangers.
+   - Christ “declared Son of God in power… by his resurrection”: Paul’s apostleship came from the risen Christ.
+   - “Grace and apostleship to bring about the obedience of faith among all the Gentiles, including you.”
+3. Support from the thanksgiving (1:8–15)
+   - Constant prayer for them; a longing to impart a spiritual gift to strengthen them; a desire to reap a harvest among them as among other Gentiles; “I am under obligation… eager to preach the gospel to you.”
+4. Support from chapter 15
+   - “I have written boldly… because of the grace given me by God to be a minister of Christ Jesus to the Gentiles” (15:15–16).
+   - From Jerusalem to Illyricum he has fully preached the gospel; he does not build on another’s foundation (15:19–20).
+   - Plans: deliver the collection to Jerusalem, then visit Rome on the way to Spain and be helped on by them (15:22–29).
+5. Reasons for writing
+   - To enlist their help for the Spanish mission.
+   - Above all, to fulfill his responsibility as apostle to the Gentiles and establish them in the gospel.
+6. The result
+   - Without shared prior teaching to build on, Paul lays out the gospel carefully. Romans is the most systematic of his letters, though not a complete systematic theology (it says little, for example, about Christ’s preexistence).
+
+## Key terms
+
+- **Apostle to the Gentiles:** Paul’s God-given role and responsibility for the Gentile churches.
+- **Grace of apostleship:** Paul’s phrase for his calling (Rom 1:5; 15:15; Gal 2:9).
+- **Obedience of faith:** The response of trust and submission the gospel calls for.
+- **Illyricum:** Roman province on the eastern Adriatic coast, the limit of Paul’s eastern mission.
+- **Spanish mission:** Paul’s plan to evangelize Spain with Rome’s support.
+
+## Scripture references
+
+Rom 1:1–15 · Rom 15:14–29 · Gal 2:6–10 · Isa 52:15
+
+## Review questions
+
+1. What is Stein’s main explanation for why Paul wrote Romans?
+2. How does the salutation support this?
+3. Why does Paul mention the resurrection in his opening?
+4. What practical reason for the letter appears in chapter 15?
+5. Why is Romans more like an “epistle” than Paul’s other letters?
+
+## So what for my faith?
+
+Paul felt responsible before God for people he had never met. Spiritual leadership is a stewardship. And Romans, written to establish believers in the gospel, is meant to establish me too: the gospel is not only for beginners but the foundation for all of life.
+
+## Answer key
+
+1. As the apostle to the Gentiles, he was responsible for the Gentile church in Rome, which no other apostle had founded.
+2. Its long, unusual opening establishes his apostolic calling “among all the Gentiles, including you.”
+3. Because his apostleship came from the risen Christ.
+4. He wanted their support for his mission to Spain.
+5. He had not taught them before, so he explained the gospel carefully and systematically rather than relying on shared background.
+
+---
+
+[← Lesson 27](27-romans-integrity-of-the-letter.md) · [Course home](../README.md) · [Lesson 29 →](29-romans-the-problem-1-16-3-20.md)
