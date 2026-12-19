@@ -2,6 +2,8 @@
 
 Study guides written from the free courses at [BiblicalTraining.org](https://www.biblicaltraining.org).
 
+**On your phone?** Open the [phone version](app/). It works offline, keeps track of the lessons you've studied, and can be added to your home screen.
+
 ## Courses
 
 - [Survey of the Old Testament](ot501-old-testament/README.md) (Dr. Miles Van Pelt, 37 lessons)
