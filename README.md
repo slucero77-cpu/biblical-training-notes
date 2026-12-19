@@ -25,3 +25,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 
 - [Exploring the Old Testament](ot500-exploring-old-testament/README.md) (Dr. Douglas Stuart, 30 lessons)
 - [Listen to the Land (Biblical Geography)](bs600-listen-to-the-land/README.md) (Dr. Cyndi Parker, 21 lessons)
+- [Genesis](ot600-genesis/README.md) (Dr. John N. Oswalt, 20 lessons)
