@@ -9,3 +9,4 @@ Study guides written from the free courses at [BiblicalTraining.org](https://www
 - [Survey of the Old Testament](ot501-old-testament/README.md) (Dr. Miles Van Pelt, 37 lessons)
 - [New Testament Survey: Gospels](nt501-gospels/README.md) (Dr. Robert Stein, 33 lessons)
 - [New Testament Survey: Acts to Revelation](nt502-acts-revelation/README.md) (Dr. Robert Stein, 59 lessons)
+- [Biblical Hermeneutics](nt510-biblical-hermeneutics/README.md) (Dr. Robert Stein, 37 lessons)
