@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Study Notes</title>
+<meta name="description" content="Phone-friendly study guides from BiblicalTraining.org Institute courses">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study Notes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#2f4fa0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+/*SERMON_CSS*/
+/* study-notes additions */
+.gfilter{width:100%;font:16px -apple-system,system-ui,sans-serif;padding:11px 14px;border-radius:10px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);margin:4px 0 10px;-webkit-appearance:none}
+.letters{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+.letters button{font:700 13px -apple-system,system-ui,sans-serif;min-width:34px;height:36px;border-radius:8px;border:1px solid var(--rule);background:var(--btn);color:var(--at);cursor:pointer}
+.gl .vr{cursor:default}
+.gl .vr b::after{content:''}
+.gl .vr b{font-size:15px;letter-spacing:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.gl .vr span{font-style:normal}
+.lnk{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.lnk a{font:600 12px -apple-system,system-ui,sans-serif;padding:4px 10px;border-radius:12px;background:var(--tint);border:1px solid var(--rule);color:var(--at);text-decoration:none;cursor:pointer}
+.refs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.refs a{font:600 14px -apple-system,system-ui,sans-serif;padding:7px 12px;border-radius:16px;background:var(--tint);text-decoration:none;border:1px solid var(--rule);color:var(--at)}
+.body ol,.body ul{padding-left:22px;margin-bottom:10px}
+.body li{margin-bottom:7px}
+.body li>ul,.body li>ol{margin:6px 0 2px}
+.card .ck{color:var(--ok,#248a3d);font-weight:800}
+.card.dn{opacity:.82}
+.qa .ak{margin-top:6px}
+.qa .ak summary{font-weight:600}
+.qa .ak summary::after{content:"Show";font:600 12px -apple-system,system-ui,sans-serif;margin-left:auto;color:var(--at)}
+.qa .ak[open] summary::after{content:"Hide"}
+.qa{margin-bottom:12px}
+.qq{margin-bottom:2px}
+.prog{height:6px;border-radius:3px;background:color-mix(in srgb,var(--gc) 18%,transparent);margin:2px 2px 12px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--gc)}
+.howto h3{font:700 16px -apple-system,system-ui,sans-serif;margin:12px 6px 4px;color:var(--at)}
+.howto p{font:15px/1.45 -apple-system,system-ui,sans-serif;margin:0 6px 8px}
+</style>
+<script>try{var _d=document.documentElement,_g=localStorage;var _t=_g.getItem("th2")||"auto";_d.setAttribute("data-th",_t==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):_t);var _f=_g.getItem("fs");_d.style.setProperty("--fs",(_f||17)+"px");_d.style.setProperty("--qz","1");if(_g.getItem("rf")==="sans")_d.setAttribute("data-rf","sans");if(_g.getItem("rl")==="roomy")_d.setAttribute("data-rl","roomy");if(_g.getItem("hc")==="1")_d.setAttribute("data-hc","1")}catch(e){}</script>
+</head>
+<body>
+<div id="pb" aria-hidden="true"></div>
+<a class="skip" href="#main" id="skip">Skip to lesson content</a>
+<header>
+ <div class="hrow"><div><small>BiblicalTraining Institute</small><h1>Study Notes</h1></div>
+ <div class="fs"><button id="mnu" type="button" aria-haspopup="dialog" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span id="mnul"></span><span id="mnul2">Reading</span></button></div></div>
+ <div class="search" role="search"><input id="q" type="search" aria-label="Search all courses" placeholder="Search all courses…" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div>
+</header>
+<aside id="side" aria-label="All courses"></aside>
+<nav id="nav" style="display:none"><button id="nHome" type="button">‹ All</button><span id="nCur"></span><button id="nJump" type="button" aria-label="Sections"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span class="njl">Sections</span></button><button id="nPrev" type="button" aria-label="Previous lesson">←</button><button id="nNext" type="button" aria-label="Next lesson">→</button></nav>
+<div id="tabbar" hidden><span id="tbi" aria-hidden="true"></span><button id="tbN" type="button" aria-pressed="true">Notes</button><button id="tbQ" type="button" aria-pressed="false">Questions</button><button id="tbM" type="button" aria-pressed="false">My Notes</button></div>
+<div id="home"></div>
+<div id="sr" class="sr" role="status" aria-live="polite"></div>
+<div id="res"></div>
+<main id="main" tabindex="-1"></main>
+<footer>BiblicalTraining Institute · Study Notes</footer>
+<div id="mnud" role="dialog" aria-modal="true" aria-label="Menu" style="display:none"><div class="mc"><div class="mh"><b><span class="mp">Menu</span><span class="md">Reading</span></b><button type="button" class="mx" aria-label="Close">×</button></div>
+<div class="mr ph"><button type="button" class="mgo" data-go="how"><span class="tn">?</span><span>How to use this</span></button></div>
+<div class="mr ph"><button type="button" class="mgo" data-go="home"><span class="tn">⌂</span><span>All courses</span></button></div>
+<div class="mr ph"><div class="ml">Appearance</div><div class="mseg" role="group"><button type="button" data-th2="auto">Match phone</button><button type="button" data-th2="light">Light</button><button type="button" data-th2="dark">Dark</button></div></div>
+<div class="mr ph"><div class="ml">Text size</div><div class="msz"><b style="font-size:14px">A</b><input id="fsr" type="range" min="14" max="24" step="1" value="17" aria-label="Text size"><b style="font-size:22px">A</b></div></div>
+<div class="mr"><div class="ml">Font</div><div class="mseg" role="group"><button type="button" data-rd="rf:serif">Serif</button><button type="button" data-rd="rf:sans">Sans</button></div></div>
+<div class="mr"><div class="ml">Line spacing</div><div class="mseg" role="group"><button type="button" data-rd="rl:normal">Normal</button><button type="button" data-rd="rl:roomy">Roomy</button></div></div>
+<div class="mr lastd"><div class="ml">Contrast</div><div class="mseg" role="group"><button type="button" data-rd="hc:0">Standard</button><button type="button" data-rd="hc:1">High</button></div></div>
+</div></div>
+<div id="jmpd" role="dialog" aria-modal="true" aria-label="Sections" style="display:none"><div class="jc"><div class="jh"><b id="jmpt">Jump to a section</b><button type="button" class="jx" aria-label="Close">×</button></div><div class="jl" id="jmpl"></div></div></div>
+<script src="data.js"></script>
+<script>
+(function(){
+var C=window.COURSES||[];
+var COL={ot501:'#c07a3a',nt501:'#4f9a62',nt502:'#3d8fb5'},PAL=['#7a6bc4','#b5527a','#3fa89b','#c9a03a','#5b7bd5','#c25e00'];
+C.forEach(function(c,i){c.col=COL[c.id]||PAL[i%PAL.length];c.lessons.forEach(function(l){l.c=c;
+ c.units.forEach(function(u){if(u.ls.indexOf(l.n)>=0)l.unit=u.name.replace(/^Unit \d+:\s*/,'')});
+ var rq=null,ak=null;l.secs.forEach(function(s){var t=s.t.toLowerCase();if(t.indexOf('review')===0)rq=s;else if(t.indexOf('answer')===0)ak=s});
+ l.rq=rq;l.ak=ak;l.notes=l.secs.filter(function(s){return s!==rq&&s!==ak})})});
+var $=function(id){return document.getElementById(id)},R=document.documentElement,B=document.body;
+var HOME=$('home'),MAIN=$('main'),NAV=$('nav'),RES=$('res'),TB=$('tabbar'),Q=$('q'),SIDE=$('side'),PB=$('pb');
+var st={};try{st=JSON.parse(localStorage.getItem('sn_st')||'{}')}catch(e){}
+st.done=st.done||{};st.notes=st.notes||{};st.recent=st.recent||[];
+function save(){try{localStorage.setItem('sn_st',JSON.stringify(st))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function course(id){for(var i=0;i<C.length;i++)if(C[i].id===id)return C[i]}
+function lesson(c,n){for(var i=0;i<c.lessons.length;i++)if(c.lessons[i].n===n)return c.lessons[i]}
+function key(l){return l.c.id+':'+l.n}
+function doneCount(c){return c.lessons.filter(function(l){return st.done[key(l)]}).length}
+function plain(h){var d=document.createElement('div');d.innerHTML=String(h).replace(/<(li|p|ol|ul|h[1-6]|div|br)\b/g,' <$1');return d.textContent.replace(/\s+/g,' ').trim()}
+function href(l,tab){return '#/'+l.c.id+'/'+l.n+(tab?'/'+tab:'')}
+function short(c){return c.title.replace('New Testament Survey: ','NT: ').replace('Survey of the Old Testament','Old Testament Survey')}
+function lessonCard(l,cls){var d=st.done[key(l)];
+ return '<button class="card'+(cls?' '+cls:'')+(d?' dn':'')+'" type="button" data-go="'+href(l)+'" style="border-left-color:'+l.c.col+'"><b>'+esc(l.title)+'</b><span>'+l.one+'</span><em>Lesson '+l.n+(d?' · <span class="ck">✓ Studied</span>':'')+'</em></button>'}
+
+/* ---------- home ---------- */
+function home(){
+ var h='',last=st.recent[0]&&(function(r){var c=course(r.c);return c&&lesson(c,r.n)})(st.recent[0]),hero=last,lab='Continue where you left off',go='Keep reading ›';
+ if(!hero){hero=C[0].lessons[0];lab='Start here';go='Start reading ›'}
+ h+='<button class="card wk" type="button" data-go="'+href(hero)+'" style="border-left-color:'+hero.c.col+';--hc:'+hero.c.col+'"><em>'+lab+'</em><b>'+esc(hero.title)+'</b><span>'+esc(hero.c.title)+' · Lesson '+hero.n+'</span><u class="pass">'+esc(hero.c.teacher)+'</u><i class="go">'+go+'</i></button>';
+ h+='<button class="card wkq" type="button" data-go="'+href(hero,'q')+'">Review this lesson’s questions ›</button>';
+ var tot=0;C.forEach(function(c){tot+=c.lessons.length});
+ h+='<p class="hint"><b>'+C.length+' courses, '+tot+' lessons.</b> Your progress and notes stay on this phone.</p>';
+ if(!st.a2x)h+='<div class="a2"><button class="x" type="button" data-x="a2x" aria-label="Hide this tip">×</button><h3>📱 Add this to your phone’s Home Screen</h3><b class="pl">iPhone</b><ol><li>Open this page in <b>Safari</b>.</li><li>Tap the <b>Share</b> button (a square with an arrow pointing up).</li><li>Scroll down and tap <b>Add to Home Screen</b>, then tap <b>Add</b>.</li></ol><b class="pl">Android</b><ol><li>Open this page in <b>Chrome</b>.</li><li>Tap the <b>⋮</b> menu in the top corner.</li><li>Tap <b>Add to Home screen</b> (or <b>Install app</b>), then tap <b>Add</b>.</li></ol><p class="w">It works offline once you have opened it.</p></div>';
+ var rec=st.recent.slice(1,6).map(function(r){var c=course(r.c);return c&&lesson(c,r.n)}).filter(Boolean);
+ if(rec.length)h+='<div class="rhd">Recent</div><div class="rstrip">'+rec.map(function(l){return '<button class="card rcd" type="button" data-go="'+href(l)+'" style="border-left-color:'+l.c.col+'"><b>'+esc(l.title)+'</b><span>'+esc(short(l.c))+'</span><em>Lesson '+l.n+'</em></button>'}).join('')+'</div>';
+ C.forEach(function(c,ci){var d=doneCount(c),open=st.open?st.open[c.id]:(hero.c===c);
+  h+='<details class="grp" data-g="'+c.id+'" style="--gc:'+c.col+'"'+(open?' open':'')+'><summary class="sec"><span class="gnm">'+esc(c.title)+'</span><span class="gct">'+c.lessons.length+'</span></summary>';
+  h+='<div class="prog" aria-label="'+d+' of '+c.lessons.length+' studied"><i style="width:'+Math.round(100*d/c.lessons.length)+'%"></i></div>';
+  h+='<p class="hint" style="margin:0 4px 10px">'+esc(c.teacher)+' · '+d+' of '+c.lessons.length+' studied</p>';
+  h+='<button class="card" type="button" data-go="#/'+c.id+'/glossary" style="border-left-color:'+c.col+'"><b>Glossary</b><span>'+c.gloss.length+' key terms from the whole course</span></button>';
+  c.units.forEach(function(u,ui){var uo=st.open?st.open[c.id+'/'+ui]:(hero.c===c&&hero.unit&&u.name.indexOf(hero.unit)>=0);
+   h+='<details class="grp" data-g="'+c.id+'/'+ui+'" style="--gc:'+c.col+'"'+(uo?' open':'')+'><summary class="sec"><span class="gnm">'+esc(u.name)+'</span><span class="gct">'+u.ls.length+'</span></summary>';
+   u.ls.forEach(function(n){var l=lesson(c,n);if(l)h+=lessonCard(l)});h+='</details>'});
+  h+='</details>'});
+ h+='<div class="upd"><button id="updBtn" type="button">Check for updates</button><span id="updMsg" role="status" aria-live="polite"></span></div>';
+ HOME.innerHTML=h;
+ HOME.querySelectorAll('details.grp').forEach(function(d){d.addEventListener('toggle',function(){st.open=st.open||{};if(d.open)st.open[d.dataset.g]=1;else delete st.open[d.dataset.g];save()})});
+ $('updBtn').addEventListener('click',function(){var m=$('updMsg');m.textContent='Checking…';
+  if(navigator.serviceWorker&&navigator.serviceWorker.getRegistration)navigator.serviceWorker.getRegistration().then(function(r){if(r)return r.update()}).then(function(){m.textContent='Up to date. Reloading…';setTimeout(function(){location.reload()},600)}).catch(function(){location.reload()});else location.reload()});
+}
+
+/* ---------- side (computer) ---------- */
+function side(cur){var h='';C.forEach(function(c){h+='<h2>'+esc(c.title)+'</h2><button type="button" data-go="#/'+c.id+'/glossary" style="--c:'+c.col+'"'+(cur==='g:'+c.id?' class="on"':'')+'>Glossary</button>';
+ c.lessons.forEach(function(l){h+='<button type="button" data-go="'+href(l)+'" style="--c:'+c.col+'"'+(cur===key(l)?' class="on"':'')+'>'+(st.done[key(l)]?'✓ ':'')+l.n+'. '+esc(l.title)+'<small>'+esc(l.unit||'')+'</small></button>'})});
+ SIDE.innerHTML=h;var on=SIDE.querySelector('.on');if(on&&on.scrollIntoView&&window.innerWidth>=1000)on.scrollIntoView({block:'center'})}
+
+/* ---------- lesson ---------- */
+var CUR=null,MODE='n';
+function lessonView(l,tab){
+ CUR=l;var c=l.c,k=key(l),d=st.done[k];
+ st.recent=st.recent.filter(function(r){return !(r.c===c.id&&r.n===l.n)});st.recent.unshift({c:c.id,n:l.n});st.recent=st.recent.slice(0,8);save();
+ var h='<section class="sermon on" style="--a:'+c.col+'"><div class="sb"><div class="sbk"><span class="gn">'+esc(l.unit||c.title)+'</span></div><h2>'+esc(l.title)+'</h2><div class="sbm">'+esc(c.title)+' · '+esc(c.teacher)+'</div><span class="sbr">Lesson '+l.n+' of '+c.lessons.length+'</span></div>';
+ h+='<p class="favrow"><button type="button" class="favbtn'+(d?' on':'')+'" id="fav" aria-pressed="'+(d?'true':'false')+'">'+(d?'✓ Studied':'☆ Mark studied')+'</button>'+(l.url?'<a class="ytbtn" href="'+esc(l.url)+'" target="_blank" rel="noopener">▶ Watch lesson</a>':'')+'<button type="button" class="shbtn" id="shr">↗ Share</button></p>';
+ h+='<div class="big"><b>Big Idea</b>'+l.big+'</div>';
+ l.notes.forEach(function(s,i){h+='<details open id="sx'+i+'"><summary><span class="n">'+(i+1)+'</span>'+esc(s.t)+'</summary><div class="body">'+s.h+'</div></details>'});
+ h+='<p class="gref">'+esc(c.title)+' · Lesson '+l.n+'</p>';
+ h+='<div class="qsec"><button class="qgo" type="button" data-tab="q">Review questions ›</button><div class="sec">Review Questions<span class="tools"><button type="button" id="cpq">Copy questions</button></span></div>';
+ h+='<details open id="dq"><summary>Review questions</summary><div class="body">'+quiz(l)+'</div></details>';
+ h+='<div class="sec mn">My notes <span class="priv">only on this device</span></div><textarea class="mynotes" id="mynote" aria-label="My private notes for '+esc(l.title)+'" rows="4" placeholder="What stood out to you?\nWhat question do you still have?\nWhat is one thing you will do this week?">'+esc(st.notes[k]||'')+'</textarea><div class="nxrow"><button type="button" class="xpb" id="cpn">Copy my notes</button></div></div></section>';
+ MAIN.innerHTML=h;
+ $('nCur').textContent=l.n+'. '+l.title;
+ var i=c.lessons.indexOf(l);$('nPrev').disabled=!c.lessons[i-1];$('nNext').disabled=!c.lessons[i+1];
+ $('fav').addEventListener('click',function(){var on=!st.done[k];if(on)st.done[k]=1;else delete st.done[k];save();this.classList.toggle('on',on);this.classList.remove('bump');void this.offsetWidth;this.classList.add('bump');this.setAttribute('aria-pressed',on);this.textContent=on?'✓ Studied':'☆ Mark studied';side(k)});
+ $('shr').addEventListener('click',function(){var u=location.href,t=l.title+' (study notes)';if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});else copy(u,this,'Link copied')});
+ $('cpq').addEventListener('click',function(){copy(l.title+'\n\n'+[].map.call(MAIN.querySelectorAll('.qq'),function(e,i){return e.textContent}).join('\n'),this,'Copied')});
+ var ta=$('mynote');ta.addEventListener('input',function(){if(ta.value)st.notes[k]=ta.value;else delete st.notes[k];save()});
+ $('cpn').addEventListener('click',function(){copy(l.title+'\n\n'+ta.value,this,'Copied')});
+ MAIN.querySelector('.qgo').addEventListener('click',function(){setMode('q')});
+ setMode(tab==='q'?'q':tab==='m'?'m':'n',true);
+ side(k);document.title=l.n+'. '+l.title;
+}
+function quiz(l){
+ if(!l.rq)return '';var q=document.createElement('div');q.innerHTML=l.rq.h;var a=document.createElement('div');a.innerHTML=l.ak?l.ak.h:'';
+ var qs=q.querySelector('ol'),as=a.querySelector('ol');if(!qs)return l.rq.h+(l.ak?'<h4>Answer key</h4>'+l.ak.h:'');
+ var ql=[].filter.call(qs.children,function(e){return e.tagName==='LI'}),al=as?[].filter.call(as.children,function(e){return e.tagName==='LI'}):[];
+ return ql.map(function(li,i){return '<div class="qa"><div class="qq">'+(i+1)+'. '+li.innerHTML+'</div>'+(al[i]?'<details class="ak"><summary>Answer</summary><div class="body">'+al[i].innerHTML+'</div></details>':'')+'</div>'}).join('');
+}
+function copy(t,btn,msg){var done=function(){var o=btn.textContent;btn.textContent=msg;setTimeout(function(){btn.textContent=o},1400)};
+ if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,done);else done()}
+function setMode(m,quiet){MODE=m;B.classList.toggle('gm',m!=='n');B.classList.toggle('mn',m==='m');
+ [['tbN','n'],['tbQ','q'],['tbM','m']].forEach(function(x){var b=$(x[0]);b.classList.toggle('on2',x[1]===m);b.setAttribute('aria-pressed',x[1]===m)});
+ moveTbi();if(!quiet){window.scrollTo(0,0);if(CUR)history.replaceState(null,'',href(CUR,m==='n'?'':m))}}
+function moveTbi(){var b=TB.querySelector('.on2'),i=$('tbi');if(!b||TB.hidden)return;i.style.width=b.offsetWidth+'px';i.style.height=b.offsetHeight+'px';i.style.top=b.offsetTop+'px';i.style.transform='translateX('+b.offsetLeft+'px)';i.classList.add('on')}
+
+/* ---------- glossary ---------- */
+function glossView(c){
+ var h='<section class="sermon on" style="--a:'+c.col+'"><div class="sb"><div class="sbk"><span class="gn">'+esc(c.title)+'</span></div><h2>Glossary</h2><div class="sbm">'+c.gloss.length+' key terms · tap a lesson to open it</div></div>';
+ h+='<input class="gfilter" id="gq" type="search" placeholder="Filter terms…" aria-label="Filter terms" autocomplete="off"><div class="letters" id="lt"></div><div class="gl" id="gl"></div></section>';
+ MAIN.innerHTML=h;$('nCur').textContent='Glossary';$('nPrev').disabled=true;$('nNext').disabled=true;
+ var gl=$('gl'),lt=$('lt');
+ function letter(t){var s=plain(t).replace(/^(the|a|an)\s+/i,'').replace(/^[^A-Za-z0-9]+/,'');return (s[0]||'#').toUpperCase()}
+ function draw(f){f=(f||'').toLowerCase();var out='',seen={},ls='';
+  c.gloss.forEach(function(g){if(f&&plain(g[0]+' '+g[1]).toLowerCase().indexOf(f)<0)return;var L=letter(g[0]),id='';
+   if(!seen[L]){seen[L]=1;id=' id="g-'+L+'"';ls+='<button type="button" data-l="'+L+'">'+L+'</button>'}
+   out+='<div class="vr"'+id+'><b>'+g[0]+'</b><span>'+g[1]+'</span><div class="lnk">'+g[2].map(function(n){return '<a data-go="#/'+c.id+'/'+n+'">Lesson '+n+'</a>'}).join('')+'</div></div>'});
+  gl.innerHTML=out||'<p class="hint">No terms match.</p>';lt.innerHTML=f?'':ls}
+ draw('');$('gq').addEventListener('input',function(){draw(this.value.trim())});
+ lt.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var t=$('g-'+b.dataset.l);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-(NAV.offsetHeight+10),behavior:'smooth'})});
+ side('g:'+c.id);document.title='Glossary · '+c.title;
+}
+
+/* ---------- search ---------- */
+var IDX=null;
+function buildIdx(){IDX=[];C.forEach(function(c){
+ c.lessons.forEach(function(l){IDX.push({l:l,s:'Big idea',head:l.title,text:plain(l.big)});
+  l.secs.forEach(function(s){IDX.push({l:l,s:s.t,head:l.title,text:plain(s.h)})})});
+ c.gloss.forEach(function(g){IDX.push({c:c,g:g,s:'Glossary',head:plain(g[0]),text:plain(g[1])})})})}
+function snip(t,ws){var lo=t.toLowerCase(),i=-1,w='';ws.forEach(function(x){var j=lo.indexOf(x);if(j>=0&&(i<0||j<i)){i=j;w=x}});
+ var s=Math.max(0,i-50),e=Math.min(t.length,i+110),out=esc(t.slice(s,e));
+ ws.forEach(function(x){out=out.replace(new RegExp('('+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<em>$1</em>')});
+ return (s?'…':'')+out+(e<t.length?'…':'')}
+function search(q){
+ if(!IDX)buildIdx();var ws=q.toLowerCase().split(/\s+/).filter(Boolean),hits=[];
+ IDX.forEach(function(r){var hd=r.head.toLowerCase(),tx=r.text.toLowerCase(),sc=0;
+  for(var i=0;i<ws.length;i++){var a=hd.indexOf(ws[i])>=0,b=tx.indexOf(ws[i])>=0;if(!a&&!b)return;sc+=(a?4:0)+(b?1:0)}
+  if(r.g)sc+=2;if(r.s==='Big idea')sc+=1;hits.push([sc,r])});
+ hits.sort(function(a,b){return b[0]-a[0]});
+ var h='<p class="hint">'+hits.length+' result'+(hits.length===1?'':'s')+' for “'+esc(q)+'”</p>';
+ hits.slice(0,80).forEach(function(x){var r=x[1],c=r.g?r.c:r.l.c;
+  h+='<div class="r" role="button" tabindex="0" data-go="'+(r.g?'#/'+c.id+'/glossary':href(r.l))+'"><b style="color:'+c.col+'">'+esc(short(c))+' · '+(r.g?'Glossary':'Lesson '+r.l.n+': '+esc(r.head))+'</b><i>'+esc(r.g?r.head:r.s)+'</i><br>'+snip(r.text,ws)+'</div>'});
+ if(!hits.length)h+='<p class="hint">Nothing found. Try a shorter word.</p>';
+ RES.innerHTML=h;
+}
+
+/* ---------- router ---------- */
+function accent(c){if(c)R.style.setProperty('--a',c);else R.style.removeProperty('--a')}
+function show(view){HOME.style.display=view==='home'?'block':'none';RES.style.display=view==='res'?'block':'none';MAIN.style.display=(view==='lesson'||view==='gloss')?'block':'none';
+ NAV.style.display=(view==='lesson'||view==='gloss')?'flex':'none';TB.hidden=view!=='lesson';B.classList.toggle('hmv',view==='home');B.classList.toggle('hasTab',view==='lesson');
+ if(view!=='lesson'){B.classList.remove('gm','mn')}$('nJump').style.display=view==='lesson'?'':'none';$('nPrev').style.display=$('nNext').style.display=view==='gloss'?'none':'';PB.style.display=view==='lesson'?'block':'none';if(view==='lesson')requestAnimationFrame(moveTbi)}
+function route(){
+ var q=Q.value.trim();if(q){show('res');search(q);return}
+ var p=(location.hash||'#/').replace(/^#\/?/,'').split('/'),c=course(p[0]);
+ if(c&&p[1]==='glossary'){show('gloss');accent(c.col);glossView(c);window.scrollTo(0,0);return}
+ var l=c&&lesson(c,+p[1]);
+ if(l){accent(l.c.col);var same=CUR===l&&MAIN.style.display==='block';show('lesson');if(!same){lessonView(l,p[2]);window.scrollTo(0,0)}else setMode(p[2]==='q'?'q':p[2]==='m'?'m':'n',true);return}
+ CUR=null;accent('');show('home');home();side('');document.title='Study Notes';window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',function(){if(Q.value)Q.value='';route()});
+var tm;Q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(route,180)});
+Q.addEventListener('keydown',function(e){if(e.key==='Enter')Q.blur()});
+document.addEventListener('click',function(e){
+ var g=e.target.closest('[data-go]');if(g&&!g.classList.contains('mgo')){e.preventDefault();if(Q.value)Q.value='';if(location.hash===g.dataset.go)route();else location.hash=g.dataset.go;closeAll();return}
+ var x=e.target.closest('[data-x]');if(x){st[x.dataset.x]=1;save();x.parentNode.remove()}});
+$('nHome').addEventListener('click',function(){location.hash=CUR?'#/':'#/'});
+$('nPrev').addEventListener('click',function(){if(!CUR)return;var c=CUR.c,i=c.lessons.indexOf(CUR);if(c.lessons[i-1])location.hash=href(c.lessons[i-1],MODE==='n'?'':MODE)});
+$('nNext').addEventListener('click',function(){if(!CUR)return;var c=CUR.c,i=c.lessons.indexOf(CUR);if(c.lessons[i+1])location.hash=href(c.lessons[i+1],MODE==='n'?'':MODE)});
+$('tbN').addEventListener('click',function(){setMode('n')});$('tbQ').addEventListener('click',function(){setMode('q')});$('tbM').addEventListener('click',function(){setMode('m')});
+window.addEventListener('resize',moveTbi);
+
+/* swipe between Notes / Questions / My Notes */
+var sx=0,sy=0,sw=false;
+document.addEventListener('touchstart',function(e){if(!B.classList.contains('hasTab')||e.touches.length!==1)return;var t=e.target;if(t.closest('textarea,input,.rstrip,#mnud,#jmpd'))return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;sw=true},{passive:true});
+document.addEventListener('touchend',function(e){if(!sw)return;sw=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx)*.6)return;var order=['n','q','m'],i=order.indexOf(MODE)+(dx<0?1:-1);if(i>=0&&i<3)setMode(order[i])},{passive:true});
+
+/* reading progress bar */
+window.addEventListener('scroll',function(){if(PB.style.display!=='block')return;var h=document.documentElement.scrollHeight-innerHeight;PB.style.width=(h>0?Math.min(100,100*scrollY/h):0)+'%'},{passive:true});
+
+/* sections popup */
+function openJump(){if(!CUR)return;var h=CUR.notes.map(function(s,i){return '<button type="button" data-t="sx'+i+'"><span class="tn">'+(i+1)+'</span><span class="tt">'+esc(s.t)+'</span></button>'}).join('');
+ h+='<button type="button" data-t="q" class="jq"><span class="tn">?</span><span class="tt">Review questions</span></button><button type="button" data-t="m" class="jq"><span class="tn">✎</span><span class="tt">My notes</span></button>';
+ $('jmpt').textContent='Jump to a section';$('jmpl').innerHTML=h;$('jmpd').style.display='flex'}
+$('nJump').addEventListener('click',openJump);
+$('jmpl').addEventListener('click',function(e){var b=e.target.closest('button[data-t]');if(!b)return;var t=b.dataset.t;closeAll();
+ if(t==='q'||t==='m'){setMode(t);return}setMode('n');var el=$(t);if(el){el.open=true;window.scrollTo({top:el.getBoundingClientRect().top+scrollY-(NAV.offsetHeight+10),behavior:'smooth'})}});
+function closeAll(){$('jmpd').style.display='none';$('mnud').style.display='none'}
+$('jmpd').addEventListener('click',function(e){if(e.target===this||e.target.closest('.jx'))closeAll()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+
+/* menu */
+function syncMenu(){var th=localStorage.getItem('th2')||'auto';
+ $('mnud').querySelectorAll('[data-th2]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.th2===th)});
+ $('mnud').querySelectorAll('[data-rd]').forEach(function(b){var kv=b.dataset.rd.split(':'),cur=kv[0]==='rf'?(R.getAttribute('data-rf')||'serif'):kv[0]==='rl'?(R.getAttribute('data-rl')||'normal'):(R.getAttribute('data-hc')||'0');b.setAttribute('aria-pressed',cur===kv[1])});
+ $('fsr').value=parseInt(getComputedStyle(R).getPropertyValue('--fs'))||17}
+function applyTh(){var th=localStorage.getItem('th2')||'auto';R.setAttribute('data-th',th==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):th)}
+$('mnu').addEventListener('click',function(){syncMenu();$('mnud').style.display='flex'});
+$('mnud').addEventListener('click',function(e){var t=e.target;if(t===this||t.closest('.mx')){closeAll();return}
+ var b=t.closest('[data-th2]');if(b){try{localStorage.setItem('th2',b.dataset.th2)}catch(x){}applyTh();syncMenu();return}
+ b=t.closest('[data-rd]');if(b){var kv=b.dataset.rd.split(':'),def={rf:'serif',rl:'normal',hc:'0'};if(kv[1]===def[kv[0]]){R.removeAttribute('data-'+kv[0]);localStorage.removeItem(kv[0])}else{R.setAttribute('data-'+kv[0],kv[1]);localStorage.setItem(kv[0],kv[1])}syncMenu();moveTbi();return}
+ b=t.closest('.mgo');if(b){closeAll();if(b.dataset.go==='home'){location.hash='#/'}else howTo()}});
+$('fsr').addEventListener('input',function(){R.style.setProperty('--fs',this.value+'px');try{localStorage.setItem('fs',this.value)}catch(x){}moveTbi()});
+matchMedia('(prefers-color-scheme: dark)').addEventListener&&matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyTh);
+function howTo(){$('jmpt').textContent='How to use this';
+ $('jmpl').innerHTML='<div class="howto"><h3>Find a lesson</h3><p>Open a course on the home page, then a unit, then tap a lesson. Or type in the search box to search every course at once.</p><h3>Read a lesson</h3><p>Each lesson starts with its big idea. Tap a section title to fold it open or closed, or tap Sections to jump to one. Use ← and → to move between lessons.</p><h3>Questions and My Notes</h3><p>Tap Questions at the bottom (or swipe left) to quiz yourself. Tap Answer under a question to check it. My Notes is a private notepad for each lesson. It stays on this phone.</p><h3>Track your progress</h3><p>Tap Mark studied when you finish a lesson. The home page shows how far you are in each course and takes you back to where you left off.</p><h3>Reading settings</h3><p>Use the menu for dark mode, text size, font, line spacing and contrast.</p></div>';
+ $('jmpd').style.display='flex'}
+
+route();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+})();
+</script>
+</body>
+</html>
