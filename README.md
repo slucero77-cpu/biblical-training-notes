@@ -15,3 +15,4 @@ Study guides written from the free courses at [BiblicalTraining.org](https://www
 - [Systematic Theology I](th503-systematic-theology-i/README.md) (Dr. Bruce Ware, 27 lessons)
 - [Systematic Theology II](th504-systematic-theology-ii/README.md) (Dr. Bruce Ware, 26 lessons)
 - [Spiritual Life of the Leader](sf502-spiritual-life-of-the-leader/README.md) (Dr. Stephen Martyn, 26 lessons)
+- [Pastoral Care and Leadership](pc501-pastoral-care-and-leadership/README.md) (Dr. John Johnson, 23 lessons)
