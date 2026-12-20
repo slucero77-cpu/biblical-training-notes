@@ -52,17 +52,11 @@ Isaiah 53:7 · Mark 8:34 · Luke 13:18–21 · Luke 15:3–10 · Luke 1:11–38 
 
 ## Review questions
 
-1. Why can no translation ever be final?
-2. According to Stein, what exactly is inerrant?
-3. Contrast word-for-word and thought-for-thought translation, with an example of each.
-4. How did the NRSV obscure Luke’s intention in Luke 13 and 15?
-5. Why is Stein cautious about study Bibles and footnotes?
-6. Name two translation differences in Galatians 3:23–28.
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does belief in the inerrancy of the original writings relate to the translations we read today?
-2. Why can we trust our translations even though no translation is perfect?
+1. In describing inerrancy, Stein notes that the translation of the original language texts into English is not inerrant but what the Biblical authors meant by these words and the English to the extent that the English translation faithfully reproduces that, it is without error. Knowing this, the translators bear a burden in producing an English translation that correctly captures the authors words and intentions. How does this look different between word for word and thought for thought translations? How does translation approach effect the readers ability to decipher what the author meant?
+2. Stein expresses a concern about footnotes in bibles due to our tendency to assign scriptural authority to them because they are found in our bible. In your experience, how have you found footnotes helpful? Are you prone to assign too much authority to footnotes?
+3. Do you prefer to use a thought for thought or word for word translation? Why?
 
 ## So what for my faith?
 
@@ -70,12 +64,11 @@ My confidence rests on what God said through the biblical authors, not on one En
 
 ## Answer key
 
-1. Language keeps changing, so even a perfect translation would need updating for later readers.
-2. What the biblical authors meant by their words; a translation is without error to the extent it faithfully reproduces that meaning.
-3. Word-for-word seeks the closest English equivalent for each word (KJV, NASB, RSV); thought-for-thought seeks the best expression of the meaning (NIV, REB).
-4. It changed “a man” to “a person,” blurring Luke’s deliberate pairing of a man and a woman in back-to-back parables.
-5. Notes printed beside Scripture borrow its authority, so readers trust them more than they deserve.
-6. Any two: “before faith” vs. “before this faith”; law as jailer “until” Christ vs. tutor “to” Christ; “in Christ Jesus” as describing faith or sonship; “clothed” vs. “clothed yourselves”; “the promise” vs. “promise.”
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Word-for-word (formal) translations (KJV, ASV, RSV, NASB) seek the nearest English equivalent for each word, preserving structure but sometimes sounding awkward and leaving the reader to work out the meaning. Thought-for-thought (dynamic) translations (NIV, REB) seek the best English expression of the meaning, which reads clearly but builds in more of the translators’ interpretation (e.g. “brothers and sisters” for adelphoi). Either can faithfully convey the author’s meaning; they differ in method, not in their view of Scripture.
+2. (Personal reflection; no set answer. Dr. Stein warns that footnotes borrow the authority of the text around them and readers trust them more than they should.)
+3. (Personal reflection; no set answer.)
 
 ---
 

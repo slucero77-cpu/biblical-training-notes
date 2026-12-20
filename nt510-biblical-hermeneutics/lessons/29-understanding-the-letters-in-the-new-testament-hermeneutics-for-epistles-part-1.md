@@ -50,17 +50,13 @@ Romans 4 · Ephesians 2:8 · 1 Corinthians 15:1–5 · Romans 1:13 · James 2:2 
 
 ## Review questions
 
-1. What three clues help you decide which words to study closely?
-2. Why is a word’s root meaning usually irrelevant?
-3. What is the difference between diachronic and synchronic study?
-4. When is etymology useful, and why?
-5. How did ancient Greeks and Jews normally drink wine?
-6. What does Revelation 14:10 suggest about normal wine?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why is it important to read a letter as a whole and not just as a collection of separate verses?
-2. What does it mean that a letter was written to a real situation, and how do we apply it to ours?
+1. What language was most of the OT originally written in? What language was most of the NT written in?
+2. What is the difference between norms of language and norms of utterance? What resources do we use to find the norms of language of Hebrew words and Greek words? How do we find the norms of utterance?
+3. How is it sometime misleading to determine the meaning of a word by studying its etymology? What is an example? Why do we sometimes use this approach?
+4. What is an example of a word in English that is used with a different meaning now than it was when the King James Bible was translated in 1611? How does it affect the meaning of the passage where that word is used in the King James translation?
+5. What is the difference between how wine was made in ancient cultures and how it is made now? How does this affect your view of what scripture teaches about whether or not people should drink wine today? Why?
 
 ## So what for my faith?
 
@@ -68,12 +64,13 @@ Good Bible study takes patience: looking up how words were really used instead o
 
 ## Answer key
 
-1. Frequency, the word’s role in the sentence, and whether the author defines it.
-2. Speakers use words in their current sense, not their origin (“let,” “nice”).
-3. Diachronic traces meaning over time; synchronic looks at meaning at one point, the time of writing.
-4. Only when we have almost no other evidence, as with epiousios; it is a last resort.
-5. Mixed with water, often two or three parts water to one part wine; unmixed was barbaric.
-6. Wine was normally mixed; “unmixed” stresses the full strength of God’s wrath.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The OT was written mostly in Hebrew (with some Aramaic); the NT in Greek.
+2. Norms of language: the range of meanings a word can have at the time; found in dictionaries and lexicons (Hebrew and Greek lexicons; for the KJV a 17th-century English dictionary). Norms of utterance: the specific meaning the author gave the word in this context; found through context and grammar, with a concordance to see how the author uses the word.
+3. Etymology gives a word’s root or history, but we don’t use root meanings when we speak; meaning is what the word meant when the text was written (synchronic, not diachronic). Example: “nice” comes from a Latin word for “ignorant.” We sometimes use it because it seems deep, or as a last resort when evidence is scarce, like epiousios (“daily” bread).
+4. Examples: “let” once meant “hinder” (Rom 1:13 KJV, “but was let hitherto”), now the opposite; “gay clothing” (James 2:2) meant fine clothes; “charity” meant love. A modern reader misunderstands the verse unless the change is known.
+5. Ancient wine was stored strong and mixed with water before drinking (about 3:1 to 1:1 water to wine; unmixed was seen as barbaric; Passover wine about two parts water to one), so NT “wine” was weaker than modern wine (11–12%) and far from distilled liquor. People could still get drunk, and Paul forbids drunkenness (Eph 5:18). Dr. Stein chooses total abstinence in American drinking culture but does not make it a rule for all believers. (Your view is personal reflection.)
 
 ---
 

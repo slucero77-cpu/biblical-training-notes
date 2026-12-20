@@ -54,16 +54,11 @@ Acts 7:60
 
 ## Review questions
 
-1. What three groups shaped Anglo-Saxon, and what later added French to English?
-2. How did ordinary people learn the Bible before it was translated into their language?
-3. What was Wycliffe’s Bible translated from, and why?
-4. Name two ways Tyndale’s New Testament revealed his Lutheran sympathies.
-5. What two firsts belong to Miles Coverdale?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What do you hope to gain from studying how to interpret the Bible, and why does it matter for your walk with God?
-2. Why is it helpful to use precise terms (like meaning, significance, genre) when we talk about understanding Scripture?
+1. What do you hope to learn from this class? What questions about biblical interpretation do you hope this class will answer?
+2. What different genres of Biblical literature are you aware of? Why do you think it is important to be able to identify the genre of the text you are studying?
+3. Why do you think it is important to be precise and consistent in defining the terms we use in discussing biblical interpretation?
 
 ## So what for my faith?
 
@@ -71,11 +66,11 @@ People died so I could read the Bible in my own language, and I often leave it c
 
 ## Answer key
 
-1. The Angles, Saxons and Jutes; the Norman Conquest of 1066 brought in French.
-2. Through church art (stained glass, carved doors), preaching, and traveling singers who sang Bible stories.
-3. The Latin Vulgate, because he did not know Greek or Hebrew.
-4. Any two: “repentance” for “penance,” “congregation” for “church,” “elder” for “priest,” Luther’s order of the last four books, his preface on justification.
-5. He published the first complete printed English Bible, and he was the first to separate the Apocrypha from the Old Testament.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. (Which genres you know is personal.) Examples: narrative, poetry, proverbs, prophecy, parables, letters, apocalyptic, law. Each genre has its own rules of interpretation, just as a medical report is read differently from a love poem; misreading the genre leads to misreading the author’s meaning.
+3. Carefully defined terms, used the same way every time, keep discussion from running at cross purposes; if people mean different things by “meaning” or “application,” they talk past each other.
 
 ---
 

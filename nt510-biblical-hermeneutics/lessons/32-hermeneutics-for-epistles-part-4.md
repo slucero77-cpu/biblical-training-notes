@@ -48,17 +48,11 @@ Romans 13:1–7 · Mark 12:17 · Acts 15:23 · James 1:1 · Romans 1:1–15 · R
 
 ## Review questions
 
-1. What are the theological and practical grounds Paul gives for submitting to authorities?
-2. What does “he does not bear the sword in vain” mean?
-3. How might Christians apply Romans 13 under an evil government?
-4. List the usual parts of an ancient letter.
-5. Why is Romans 1:1–7 so long?
-6. What is significant about Galatians 1:6?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul skips his usual thanksgiving in Galatians. What does that tell us about his concern in Galatians 1:6–9?
-2. How should we apply Romans 13 on governing authorities wisely in our own setting?
+1. What are the parts of a typical ancient letter? How does Paul deviate from that pattern in Galatians 1:6-9? What was the point he was trying to make to the Galatians? How could that apply to you individually or your church? How should you live differently?
+2. How would you summarize the arguments that Paul presents in Romans 13:1-7? How do you think it applied to Christians living in Rome at that time? How do you think it applies to you? Is there something that the Spirit is leading you to change in your life as a result of this passage?
+3. What can we learn from an introduction of a letter? How does studying an introduction help us better understand a letter as a whole?
 
 ## So what for my faith?
 
@@ -66,12 +60,11 @@ God has given government for our good, so respect, taxes and honor are part of m
 
 ## Answer key
 
-1. Theological: authority comes from God, so resisting it resists God. Practical: rulers reward good and punish evil.
-2. The ruler holds God-given power to punish wrongdoers, even with death.
-3. Paul describes government that punishes evil; one that rewards evil and punishes good isn’t the government in view, and Christians have responded in various ways.
-4. Greeting (salutation), thanksgiving or prayer, body, exhortation and instruction, conclusion.
-5. Paul hadn’t founded the church, so he explains his authority and purpose: his apostleship to all nations.
-6. Paul omits the usual thanksgiving and goes straight to rebuke, showing a crisis in those churches.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Greeting (A to B, “grace and peace”); thanksgiving or prayer; body; exhortation and instruction; conclusion (greetings, holy kiss, autograph, benediction). In Galatians Paul skips the thanksgiving and goes straight to “I am astonished … let him be accursed” (1:6–9); since even troubled Corinth got a thanksgiving, the omission shows how serious the Galatians’ turning to another gospel was. (The application is personal reflection.)
+2. Be subject to the governing authorities, because all authority comes from God, so resisting it resists God and brings judgment; rulers reward good and punish evil, bearing the sword as God’s servants; so be subject both because of wrath and for conscience’ sake; that is why you pay taxes; pay to all what is owed: taxes, revenue, respect, honor (13:1–7). For Roman Christians it meant obeying Rome’s government; Paul describes a government that punishes evil and rewards good, not one that does the reverse. (The rest is personal reflection.)
+3. The introduction shows the author’s relationship to the readers and his concerns. In Romans the long opening (1:1–7) states Paul’s authority as apostle to the Gentiles to a church he had not founded, a theme he returns to in 1:9–15 and 15:14–24; in Galatians the missing thanksgiving signals serious trouble. So the introduction frames the purpose of the whole letter.
 
 ---
 

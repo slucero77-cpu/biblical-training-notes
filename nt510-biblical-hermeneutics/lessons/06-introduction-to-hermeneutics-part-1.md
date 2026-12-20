@@ -52,17 +52,12 @@ Luke 24:27 · Acts 14:12 · Galatians 3
 
 ## Review questions
 
-1. What are the three components of communication?
-2. Why does Stein say a text cannot “mean” anything by itself?
-3. What is the window-or-mirror question, and how does reader-response answer it?
-4. Give two everyday examples that show we assume author-centered meaning.
-5. What is the intentional fallacy, and how does Stein answer it?
-6. Why is radical historicism overstated?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Who determines what a text means: the author, the reader, or the text itself? Why does the answer matter so much?
-2. Have you ever heard someone say, "What this verse means to me is..."? How would you respond gently but clearly?
+1. Prior to this lecture, who or what would you say assigns meaning to a text?
+2. What are the implications of saying that the text itself assigns meaning? What are the implications of saying the reader assigns meaning?
+3. Why does Dr. Stein teach that the author assigns meaning to the text? How is this consistent and supported by the doctrine of inspiration of Scripture? How does this affect the way you read and study the Bible?
+4. Read Luke 24:45. When studying scripture we’re not only dealing with an inspired text, but we also have a God who is able to open our minds to understand. How then do prayer and bible study function hand in hand? Take time to ask God to open your mind to understand his words.
 
 ## So what for my faith?
 
@@ -70,12 +65,12 @@ If I read the Bible as a mirror, I will only ever hear myself. I want to read it
 
 ## Answer key
 
-1. An author, a text and a reader.
-2. Meaning is a product of thought, and texts are ink and paper; they can convey meaning but cannot think or mean.
-3. Whether a text lets us see another’s world (window) or reflects our own thoughts (mirror); reader-response treats it as a mirror.
-4. Any two: turning to Romans to understand Galatians; wanting a teacher’s words understood as he meant them; judging translations by faithfulness to the author; debates over the Constitution, art restoration or a composer’s score.
-5. The claim that we cannot know an author’s inner experience; Stein agrees we cannot relive it but says we seek what the author meant by his words, which his words reveal.
-6. Understanding another culture is hard but not impossible, and our shared humanity in God’s image gives common ground.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. If the text determines meaning (semantic autonomy), a text is treated as if it had no author, time or place; but ink and paper cannot think, so a text cannot mean anything by itself, only convey meaning. If the reader determines meaning (reader-response), a text can have many, even contradictory, meanings, and the reader supplies rather than discovers it; if it means everything, it means nothing.
+3. Meaning is a product of thought, so it belongs to the author: what Paul meant by Romans is its meaning. Common sense and communication assume this. It fits inspiration, because God’s meaning is what his inspired authors meant, and inspiration ensured they conveyed what they intended. So we study to discover the author’s meaning rather than create our own. (The last part is personal reflection.)
+4. (Personal reflection; no set answer. Luke 24:45: Jesus “opened their minds to understand the Scriptures.”)
 
 ---
 

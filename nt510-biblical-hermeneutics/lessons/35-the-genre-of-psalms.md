@@ -58,17 +58,14 @@ Ps 2 · Ps 13 · Ps 21 · Ps 32 · Ps 41:13 · Ps 48 · Ps 72:18–20 · Ps 84 �
 
 ## Review questions
 
-1. How is the book of Psalms organized, and how do we know where each book ends?
-2. Why does Stein think the editors who arranged the Psalms were also guided by God?
-3. How should a Christian read a royal psalm like Psalm 2?
-4. How does Stein explain the harsh request at the end of Psalm 137?
-5. Name the five parts of a lament psalm and find them in Psalm 13.
-6. Why does Stein urge pastors to teach the lament psalms?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Psalms are prayers and songs addressed to God. How should that shape the way we read and use them?
-2. Which psalm best expresses your current season, and how could you pray it this week?
+1. We typically think of Scripture as being God’s Word to us. However, the majority of the Psalms were written as songs to be sung to God. How does this change your approach to reading Psalms?
+2. As poems, what are some guidelines that are helpful to keep in mind in interpreting Psalms? Why would this book not be an ideal place to look for precise doctrinal positions?
+3. Dr. Stein reviewed a number of various types of Psalms. Why is it helpful to recognize these when reading Psalms? Why might it be helpful to have the various Psalms identified by type, beforehand?
+4. Why is a lament not an expression of despair? What are some circumstances that would warrant a corporate expression of a lament? How could a familiarity with lament help you personally?
+5. Are the Psalms a frequent part of your Scripture intake? Why or why not? How has this lesson affected your understanding and appreciation of this book?
+6. Choose one Psalm to read from each of the five sections. What does each one teach you about who God is and how he is working in your life right now?
 
 ## So what for my faith?
 
@@ -76,12 +73,14 @@ God gave me words for the times when he seems far away. I do not have to fake jo
 
 ## Answer key
 
-1. In five books (1–41, 42–72, 73–89, 90–106, 107–150), each ending with a doxology; Psalm 150 closes the whole collection.
-2. Where they placed each psalm shapes how it is read, so that arranging work is part of the inspired Scripture we have.
-3. First as a song about Israel’s anointed king; since what was true of him is more true of the King of kings, it points above all to Jesus.
-4. Ancient conquerors wiped out a ruling family to end a dynasty; the psalmist asks God to bring his justice on Babylon’s brutal rule, not for personal revenge.
-5. Address (13:1a), complaint (1–2), prayer for help (3–4), confession of confidence (5), vow of praise (6).
-6. About a third of the Psalms are laments; believers will face dark times and need to know they can bring that pain to God in hope.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. Read them as poetry: expect figurative language, parallelism, emotion and hyperbole; recognize the type of psalm (lament, hymn, royal, wisdom, imprecatory and so on) and its form; consider the editors’ placement within the five books. Because poetry expresses feeling and uses imagery and poetic license, it is not an ideal place to draw precise doctrinal statements; doctrine is better established from clear teaching passages.
+3. Each type has its own purpose and form (e.g. the lament’s address, complaint, prayer, confidence and praise; royal psalms that apply to David’s greatest Son; imprecatory psalms as prayers for God’s justice). Knowing the type beforehand helps us understand what the psalm is doing and how to read and pray it.
+4. The psalmists come in anguish but not despair: laments are addressed to God, ask for help and end with confidence and praise even before deliverance comes (e.g. Psalm 13). Corporate laments fit times of national or community disaster, tragedy or suffering. Knowing laments shows suffering believers that nothing is wrong with them and teaches them where to go when the dark valley comes. (The rest is personal reflection.)
+5. (Personal reflection; no set answer.)
+6. (Personal exercise; no set answer.)
 
 ---
 

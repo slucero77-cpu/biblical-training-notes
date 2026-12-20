@@ -49,16 +49,10 @@ Matthew 1:18–25 · Isaiah 53:7 · 1 John 5:6–8 · Revelation 22:18–19 · J
 
 ## Review questions
 
-1. Why is there no exact equivalence between words in different languages?
-2. How does Matthew 1:18–25 show the problem of translating across cultures?
-3. Why do modern translations differ from the KJV in some passages?
-4. Give two reasons 1 John 5:7 is not considered original.
-5. How should a pastor handle disputed passages with a congregation?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Have you ever compared two Bible translations and noticed a real difference? What did you learn from it?
-2. What are the strengths and weaknesses of a word-for-word translation compared with a thought-for-thought one?
+1. Does learning of the difficulty of translation increase or decrease your confidence in the text of your English bible? What questions does it raise for you?
+2. Go to a website like biblegateway.com and read a verse that is familiar to you using different translations. Include the Amplified Bible and the Message. Does it help you better understand the meaning of the verse? Why or why not? How does this illustrate the challenge of translating from one language to another?
 
 ## So what for my faith?
 
@@ -66,11 +60,10 @@ God’s word comes to me through careful, honest work on the manuscripts. I don�
 
 ## Answer key
 
-1. Language is part of culture, and no two cultures are the same; words overlap in meaning but never match completely.
-2. Joseph and Mary are betrothed yet called husband and wife and need a divorce to separate. Betrothal was a binding union with no exact English equivalent.
-3. Modern translations use thousands of older manuscripts found since 1611; the KJV used Erasmus’s text based on a few late manuscripts.
-4. Any two: it appears in only a few late manuscripts, mostly in margins; the one manuscript with it in the text is from the 16th century; early church fathers never quoted it in the Trinitarian debates.
-5. With humility and care: know the congregation, build trust before reaching those passages, and explain that the goal is to keep anything from being added to God’s word.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) Dr. Stein: there is no exact equivalence between words in different languages, so translation is difficult, but meaning can be explained and understood; don’t exaggerate the problem. Modern translations also rest on over 5,500 Greek manuscripts, many far older than those behind the KJV.
+2. (Personal exercise; no set answer.) Comparing versions shows that each word and phrase must be rendered by choices among overlapping English words, as with “betrothed,” “husband” and “divorce” in Matthew 1:18–25.
 
 ---
 

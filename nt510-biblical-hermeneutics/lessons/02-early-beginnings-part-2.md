@@ -58,17 +58,12 @@ Genesis 3:7 · Revelation 13:18 · Revelation 14:8 · Revelation 16:14
 
 ## Review questions
 
-1. Why did John Rogers publish under the name “Thomas Matthew”?
-2. What two changes made the Great Bible acceptable to church and crown?
-3. What firsts belong to the Geneva Bible, and why did bishops and kings dislike it?
-4. How was the King James translation organized?
-5. Why was the Douay-Rheims translated from the Vulgate?
-6. What concern does Stein raise about today’s many English translations?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does knowing the long, costly history of the English Bible change the way you value the Bible on your shelf?
-2. Many people gave their lives so others could read Scripture in their own language. What does that suggest about how often you should read it?
+1. In a time when only the religious elite had access to the Bible, what is the importance of translating the Bible into a language accessible to the masses?
+2. What Bible translation do you use? Why?
+3. By 1414 it became a capital offense to be found reading an English translation of the Bible, yet many continued to translate and read the Bible in English. What does this say about their affection for God’s word? How would you assess your affection for God’s word?
+4. Do you enjoy reading and studying the Bible? Why or why not? What do you think you could do that would cause you to enjoy it more?
 
 ## So what for my faith?
 
@@ -76,12 +71,12 @@ The Bible I read stands on a long line of faithful translators. I should be grat
 
 ## Answer key
 
-1. To hide his identity and avoid Tyndale’s fate (he was later found out and burned in 1555).
-2. It restored the traditional order of New Testament books, and it had no notes.
-3. It was the first English Bible with verse numbers and had extensive study notes; its notes were Calvinistic and attacked the papacy and rulers.
-4. Forty-seven scholars in six panels (three Old Testament, two New Testament, one Apocrypha), followed by a final committee drawn from the panels.
-5. The Council of Trent had made the Vulgate the authoritative text for the Catholic Church.
-6. Many versions are produced partly because they sell, while many languages still have no Bible at all.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The church’s Bible was the Latin Vulgate, which most people (and many priests) could not read; they learned Scripture only through art, song and others’ teaching. Translation let ordinary people read God’s word for themselves; readers then noticed the gap between Scripture and the lives of clergy and rulers.
+2. (Personal reflection; no set answer.)
+3. (Personal reflection; no set answer. Wycliffe’s followers spread handwritten portions, Tyndale was executed, and Rogers was burned, so costly was their love for God’s word.)
+4. (Personal reflection; no set answer.)
 
 ---
 

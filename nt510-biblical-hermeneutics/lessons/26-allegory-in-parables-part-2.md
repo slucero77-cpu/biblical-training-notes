@@ -46,17 +46,10 @@ Matthew 25:31–46 · Matthew 23:8 · Matthew 28:10 · Matthew 12:46–50 · Mat
 
 ## Review questions
 
-1. What question unlocks the meaning of the sheep and goats parable?
-2. How does Matthew use “brothers” figuratively?
-3. How does Matthew 10:40–42 parallel the sheep and goats parable?
-4. How does the Philippian jailer illustrate the parable’s point?
-5. How do we know Luke meant the rich man and Lazarus as a parable?
-6. What is the main point of the rich man and Lazarus?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does Matthew 25:31–46 shape the way you think about caring for "the least of these"?
-2. What safeguards help us interpret a parable's details the way Jesus intended?
+1. What is the central teaching of Matthew 25:31-46? What does it teach you about God and how you should live?
+2. What elements of Luke 16:19-31 indicate that it might be a narrative story? What might indicate that it’s a parable? Which do you think it is? Why? What does it teach you about God and how you should live?
 
 ## So what for my faith?
 
@@ -64,12 +57,10 @@ How I treat Christ’s people, especially those who carry his message, is how I 
 
 ## Answer key
 
-1. Who are “the least of these my brothers” (25:40)?
-2. For Jesus’ disciples: those who do the Father’s will (12:50; 23:8; 28:10).
-3. Both say that welcoming his disciples means welcoming him, even with a cup of water.
-4. His treatment of Paul changed from abuse to care once he believed, showing his heart toward Christ.
-5. It opens with “a certain rich man” (tis), Luke’s usual parable introduction, and takes liberties no real account would.
-6. Those who won’t heed Scripture won’t be convinced even by a resurrection.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. How people treat Christ’s messengers, “the least of these my brothers” (25:40), who in Matthew are his disciples (12:46–50; 23:8; 28:10; compare 10:40–42), shows how they treat Christ himself, revealing their hearts and leading to eternal life or punishment. (Caring for the world’s hungry is also important, but this parable’s point concerns Jesus’ disciples. The rest is personal reflection.)
+2. For a narrative: Lazarus is named, the only named character in any parable. For a parable: Luke opens it like his other parables with “a certain man” (16:19; compare 10:30; 14:16; 15:11; 16:1; 19:12), and it takes liberties no real account would, such as conversation across the chasm with Abraham. Dr. Stein treats it as a parable, so we should not build a detailed map of the afterlife from its details. Its point: those who won’t listen to Moses and the Prophets won’t be persuaded by a resurrection; Scripture is enough for a willing heart. (Your view and application are personal reflection.)
 
 ---
 

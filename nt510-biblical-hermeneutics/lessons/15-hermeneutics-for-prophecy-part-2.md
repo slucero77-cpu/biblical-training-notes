@@ -48,17 +48,14 @@ Isaiah 11:1–9 · Isaiah 35:1–2, 8–10 · Isaiah 65:25 · Revelation 21:1–
 
 ## Review questions
 
-1. What did the Reformers mean by the “literal sense”?
-2. Will there be lions in God’s paradise? How does Isaiah’s imagery answer that question?
-3. What do the thick walls and always-open gates of the new Jerusalem both teach?
-4. Why does Stein reject splitting Joel’s prophecy in Acts 2 into two fulfillments?
-5. What does “release to the captives” mean in Luke 4:18, and how do we know?
-6. How does Stein explain Matthew’s use of Hosea 11:1?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. When prophets describe the sun darkening or stars falling, what might this cosmic language be meant to convey?
-2. How do passages like Isaiah 65 and Revelation 21 give you hope for the future God has promised?
+1. What is Isaiah describing in chapter 65? How does he describe it? What is different about the descriptions? Why is Isaiah’s message consistent even though the descriptions are different? How does this example of the use of poetry give you a different perspective as you determine the message in other prophetic books?
+2. In the description of the wall in Revelation 21, what is John trying to teach about heaven and our relationship to God? How does he do it by using two aspects of the wall that seem to be contradictory?
+3. What is John trying to communicate when he says that the streets of heaven are made from gold? As you think about that, what does that tell you about who God is and the place he has made for us to be in his presence?
+4. In what way is Pentecost an example of the use of cosmic language in Joel showing that prophecies are often fulfilled multiple times in different contexts? How is that prophecy still actively being fulfilled today? How have you experienced it in your life?
+5. Since Luke 3:4-6 does not refer to actual changes in geography, what is it teaching? How does that help you understand what God has done for you? What difference does that make in how you treat others as you live your daily life?
+6. What is another example of figurative language used in a prophecy to teach us about God and his character? Why is figurative language sometimes more effective than literal language? In what way could you use figurative language in a conversation or a note to encourage someone?
 
 ## So what for my faith?
 
@@ -66,12 +63,14 @@ When life feels unsafe, Revelation gives me a picture to hold: walls no enemy ca
 
 ## Answer key
 
-1. The meaning the author intended, even when expressed figuratively.
-2. The question misses the point: whether lions are tamed or absent, each picture portrays the same peace and safety.
-3. Complete security and peace in God’s presence.
-4. Peter says Pentecost is what Joel spoke of; the cosmic signs describe God’s great act then and there.
-5. Forgiveness of sins; the same word means forgiveness throughout Luke and Acts.
-6. As an implication: just as God brought Israel his son out of Egypt, how much more would he bring back his only Son.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Isaiah 65 (like 11:6–9 and 35:8–10) describes the coming paradise of God’s new creation: the wolf and lamb feeding together. Isaiah 11 pictures wild animals tamed, while Isaiah 35 has no lions at all; the pictures differ but do not conflict, because each portrays the same reality of peace and safety in poetic images. This shows that prophetic poetry should be read for the reality it pictures rather than as literal detail.
+2. The wall is huge (about 144 cubits), saying God’s people are completely secure; yet its gates are never shut (21:25), which also says there is no danger. Both pictures teach perfect security and peace in God’s presence, like an impressionistic painting.
+3. Gold streets describe heaven’s preciousness in earthly terms: what we treasure most on earth is common there. It shows the infinite worth of God and the glory of the place he has prepared for us. (The rest is personal reflection.)
+4. Peter says Pentecost is what Joel spoke of (Acts 2:16–21), including the cosmic signs, which mark God’s mighty act in pouring out his Spirit; splitting the quote into “fulfilled now” and “fulfilled later” misses this. The outpouring of the Spirit continues as people repent and receive the Spirit. (Your experience is personal reflection.)
+5. It teaches a great reversal: the humble are exalted and the proud brought low (Luke 14:11; 18:14), preparing the way for the Lord. (The rest is personal reflection.)
+6. (Your example.) Dr. Stein’s examples include “release to the captives” meaning forgiveness and “sight to the blind” meaning spiritual light (Luke 4:18; 1:77–79; Acts 26:18). Figurative language stirs the heart in ways technical language cannot. (The last part is personal reflection.)
 
 ---
 

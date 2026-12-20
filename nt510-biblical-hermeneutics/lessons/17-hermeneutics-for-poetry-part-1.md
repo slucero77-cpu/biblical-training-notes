@@ -47,17 +47,12 @@ Judges 4–5 · Exodus 14–15 · Isaiah 55:12 · Colossians 1:15–20 · 1 Cori
 
 ## Review questions
 
-1. Why are Judges 4–5 and Exodus 14–15 so helpful for understanding poetry?
-2. What does “the stars fought from heaven” mean?
-3. What clues show that a passage is poetry?
-4. How can the Egyptians be “consumed like stubble” when they drowned?
-5. Why shouldn’t Colossians 1:20 or 1 Corinthians 15:22 be read as teaching universalism?
-6. Why does David call Saul and Jonathan “swifter than eagles”?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why do poets use images and "poetic license"? How should we read a poetic passage differently from a list of facts?
-2. Which psalm or poetic passage has spoken to you most deeply, and how did its imagery help?
+1. Define poetic license. How does understanding poetic license help with interpreting poetic passages?
+2. How can you identify poetry in your bible?
+3. Given then non-literal nature of poetry, how might you go about discovering implications of a poetic text?
+4. In order to understand the meaning of a poetic passage, why is it often helpful to understand the historical context of the author? How did Dr. Stein use the example of the song of Deborah and Barak to illustrate this? What is an example Dr. Stein used from the New Testament? How did it illustrate the importance of historical context to understand a poetic passage?
 
 ## So what for my faith?
 
@@ -65,12 +60,12 @@ The songs of Scripture invite me to celebrate, not just analyze. When God delive
 
 ## Answer key
 
-1. They tell the same event in prose and in poetry, showing how poetry describes events differently.
-2. God fought for his people from heaven.
-3. Translations set it in lines; in Hebrew, few particles and lines of similar length; and the text may say it is a song.
-4. “Consumed like stubble” is a picture of judgment, not a description of how they died.
-5. They are rhythmic, balanced statements (likely a hymn in Colossians); Paul’s plain teaching elsewhere shows salvation comes by faith.
-6. It is poetic praise for their speed and strength, the fitting language of a eulogy.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Poetic license is the freedom a poet or songwriter takes with word choice and imagery (for rhythm, rhyme or vividness) that would not be meant literally in prose. Recognizing it keeps us from reading poetic images as technical statements (e.g. “the stars fought from heaven,” Judg 5:20; a carol line about light and life to all is not universalism) and directs us to the reality the images express.
+2. Modern translations set poetry in indented verse lines (the KJV did not); in Hebrew, poetry has fewer particles, lines of similar length, parallelism, and labels such as “then they sang.”
+3. Ask what reality the images express (e.g. “God fought for his people,” “God judged Egypt”) and then draw implications that fit that pattern of meaning, rather than from the literal details of the imagery.
+4. The historical context shows what the poem is celebrating. Judges 4 tells in prose how Sisera was defeated; Judges 5 celebrates the same event in song, with the earth trembling and the stars fighting from heaven, meaning God fought for his people, not meteor showers as some older commentators guessed. From the NT, Colossians 1:15–20, likely a hymn Paul quotes, repeats “all things”; “reconcile all things” follows the hymn’s poetic pattern and is not a teaching of universalism.
 
 ---
 

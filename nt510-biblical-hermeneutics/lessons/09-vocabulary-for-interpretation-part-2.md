@@ -59,17 +59,14 @@ Judges 13–16 · 2 Corinthians 5:14 · John 2:19–21 · 1 Thessalonians · 2 T
 
 ## Review questions
 
-1. Who is master of significance, and what kind of act is it?
-2. How do you move from subject matter to meaning?
-3. How can two correct understandings lead to different interpretations?
-4. What did C. S. Lewis learn about reviewers’ reconstructions of his writing, and why does it matter for Bible study?
-5. What is the difference between norms of language and norms of utterance, and which tool helps with each?
-6. Why does Stein prefer “should have understood” to “would have understood”?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How can knowing the right vocabulary keep a Bible study group from talking past each other?
-2. Pick one term from this lesson and explain it in your own words to someone who has never studied hermeneutics.
+1. Which of the vocabulary from this lecture did you find most challenging?
+2. How do you distinguish between subject matter and meaning? Meaning and understanding? Understanding and interpretation? Why is it important to be able to distinguish between all of these terms?
+3. What was most helpful to you about this lecture? How will having these precise definitions impact your bible study?
+4. Given Klein, Blomberg, and Hubbard’s definition of meaning (“Our goal remains to hear the message of the Bible as the original audiences would have heard it or as the first readers would have understood it.”) why is it significant to change “would” to “should”? How does this help us determine meaning?
+5. How were Klein, Blomberg, and Hubbard’s definitions helpful to you? How might they have caused confusion given Stein’s definitions?
+6. For some passages, determining the original meaning of an author that lived in a culture in a different part of the world many years ago can be a challenge. How can resources like Bible dictionaries, study Bibles, commentaries and online Bible study software be helpful to you in this process?
 
 ## So what for my faith?
 
@@ -77,12 +74,14 @@ I can know what God’s word says and still say no to it. Significance is my par
 
 ## Answer key
 
-1. The reader; it is an act of the will (heart), deciding to obey or not.
-2. Ask why the author told you this: “I have told you this because...”
-3. Understanding is mental and the same when correct; interpretation puts it into words, which vary.
-4. Nearly all their guesses were wrong; if contemporaries fail, we cannot reconstruct ancient authors’ minds, so focus on the text.
-5. Norms of language are the possible meanings (dictionary); norms of utterance are the actual meaning in context (concordance).
-6. Original readers sometimes misunderstood, so the goal is what the author intended them to understand.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. Subject matter is what a text talks about (customs, history, battles); meaning is why the author told it (“I have told you this because …”). Meaning is the author’s pattern; understanding is a correct mental grasp of that meaning, so all correct understandings agree. Interpretation is the spoken or written expression of an understanding, which can vary. Distinguishing them keeps us from mistaking information for the point, and from treating differing expressions as differing meanings.
+3. (Personal reflection; no set answer.)
+4. The original audience did not always understand correctly (the Thessalonians misunderstood Paul’s first letter, needing 2 Thessalonians), so meaning is not what they actually heard but what they should have understood from the author’s shareable words; it keeps the author as the determiner of meaning.
+5. (Personal reflection; no set answer. Their terms can be translated into Stein’s vocabulary; confusion arises where their words for meaning, application or significance are used differently.)
+6. Bible dictionaries and lexicons show the range of meaning words can have (norms of language); concordances show how an author uses a word in context (norms of utterance); study Bibles, commentaries and software supply background, genre and historical context, helping us understand what the author meant. (Your use of them is personal.)
 
 ---
 

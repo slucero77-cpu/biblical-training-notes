@@ -47,17 +47,14 @@ Philippians 1:29 · Philippians 2:12–13 · Romans 15:18 · 2 Corinthians 12:12
 
 ## Review questions
 
-1. Arrange the sources in the “funnel” from least to most helpful.
-2. Why does Stein reverse the order in practice?
-3. How does Paul’s use of grace language change our reading of Philippians 1:29?
-4. What does “work out your salvation” mean, and how do we know?
-5. What kind of faith does James say cannot save?
-6. How do James’s “works” differ from the “works” Paul rejects?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does understanding what words could mean in that time differ from understanding what Paul meant in this sentence?
-2. Philippians 1:29 speaks of suffering as a gift. How does that change the way you view hardship?
+1. In Philippians 1:29, Dr. Stein says that our suffering for Christ is a grace from God, not something we should view as an ordeal to be borne by gritting our teeth. How does the approach of determining the norms of utterance of a word lead to this conclusion? What does that teach you about God and how you should live your life?
+2. How does the passage in Romans 4 about how Abraham is justified seem to contradict the passage in James 2? How does understanding the norms of utterance show that they agree? What does it teach you about God and how you should live?
+3. According to Dr. Stein, we need to progress from the “norms of language” to the “norms of utterance”. What does he mean by this statement and why is it especially true when interpreting the genre of letters.
+4. When identifying the “norms of utterance”, where and in what order should you look to help define a term?
+5. When reading a letter in the New Testament, how does a student identify important words on which to focus his/ her attention?
+6. In what ways is a concordance more helpful than attempting an etymological study of a word?
 
 ## So what for my faith?
 
@@ -65,12 +62,14 @@ Suffering for Christ is not just something to endure; it is a gift of grace. And
 
 ## Answer key
 
-1. Classical Greek, church fathers, Septuagint, other New Testament writers, the author’s other writings, the same book, chapter, paragraph, sentence.
-2. Time: the nearest context is most helpful, so start there and work outward as needed.
-3. Suffering for Christ is a gracious privilege God grants, not just a burden.
-4. Carry out or demonstrate your salvation; Paul uses the same verb for accomplishing and performing (Rom 15:18; 2 Cor 12:12), never for earning.
-5. Faith without works: bare belief that God is one, like that of demons.
-6. James’s works are acts of love that flow from faith; Paul rejects works done to earn merit (circumcision, law keeping).
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Rather than settling for the general range of “granted,” we look at how Paul himself uses the word: it is a verb from charis (grace), so “it has been granted to you … not only to believe in him but also to suffer for his sake” means suffering for Christ is a gracious privilege, not merely a duty to endure (early martyrs like Ignatius saw it this way). (The rest is personal reflection.)
+2. Romans 4 says Abraham was justified by faith, not works (also 3:28), while James 2:21, 24 says Abraham was justified by works and not by faith alone. But they use the words differently: James’s dead “faith” is mere belief without works, like demons’, and his “works” are acts of love (feeding the needy, Abraham offering Isaac, Rahab); Paul’s “works” are works of the law that earn boasting (circumcision, the law’s demands, religious calendars), and his “faith” is trust that works through love (Gal 5:6). So they agree. (The rest is personal reflection.)
+3. Norms of language are the range of possible meanings a word has; norms of utterance are the specific meaning the author gave it in this text. We move from the range to the author’s own use, especially in letters, where an author like Paul has several writings showing how he uses his terms, and the same word can mean different things in different authors (e.g. “faith” and “works”).
+4. Work from the closest to the farthest context: the same sentence, paragraph, chapter and book; the author’s other writings; other NT writers; the Septuagint; the early church fathers; and last, classical Greek writers. The closer the source, the more certain the meaning.
+5. Look for words that occur frequently (e.g. “reckon/credit” about 11 times in Romans 4), words on which the sentence hinges (e.g. “grace” in Eph 2:8), and words the author defines (e.g. “the gospel” in 1 Cor 15:1–5).
+6. A concordance shows how the author and his contemporaries actually used the word in context at that time (synchronic), the meaning we want. Etymology shows root meanings or history (diachronic), which speakers don’t use and which can mislead (e.g. “nice,” “let”).
 
 ---
 
