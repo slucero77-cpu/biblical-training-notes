@@ -86,17 +86,15 @@ Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2
 
 ### Review questions
 
-1. What does the word behind “ministry” tell us about the nature of pastoral work?
-2. Why does Johnson think “shepherd” remains the best metaphor for pastoral leadership?
-3. Name the five tasks of a shepherd.
-4. What three descriptions of the church should shape a pastor’s work?
-5. What are the four parts of the church’s mission?
-6. How can a pastor move a congregation from passivity to involvement?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Who are you called to serve, and how do your gifts fit that calling?
-2. What does it look like for a pastor, or any leader, to act as a shepherd rather than a manager?
+1. As a minister, who does Dr. Johnson say that you are called to serve? Based on your gifts, abilities, training and your congregation, what will your priorities be in order to serve according to God’s calling for you? What strategies will you use?
+2. Describe what it means as a pastor to fulfill the role of a shepherd. What will your priorities be to accomplish this? What strategies will you use?
+3. How does Dr. Johnson describe the four aspects of the mission of any church? What is your vision for fulfilling each of them in the church you are currently in? How will you communicate this to your board and congregation to determine with them the strategies to accomplish them?
+4. What are you doing in your ministry to encourage people in your congregation to see themselves as a community, not just a collection of independent individuals?
+5. How are members of your congregation currently growing closer in their relationships with God and with each other? What is something that is hindering this from happening? What are you doing to encourage people to grow closer to God and to each other? How will you know whether or not it’s happening?
+6. How would you describe a church that is functioning as a missional community? How would you describe the mission that God has called your church to? How are you leading your church to accomplish that mission? How will you know if you are accomplishing your mission?
+7. In what ways do you see people in your church exhibiting attitudes of passivity? What would it look like for people to live out a culture of involvement characterized by activity? How can you lead in a way that causes this to happen?
 
 ### So what for my faith?
 
@@ -104,12 +102,15 @@ If I am part of a church, I am not an audience member but a minister. This week 
 
 ### Answer key
 
-1. It comes from everyday words for waiting on tables, so ministry is humble service of God and people, modeled by Jesus.
-2. It combines leadership and care, God uses it for himself and his leaders throughout Scripture, and no modern substitute captures both.
-3. Protect, provide (feed), guide and lead, exercise authority, and extend care.
-4. A community of souls, a reconciled community, and a missional community.
-5. Pursuing truth, worship as a response to truth, loving one another, and sharing the faith to win the lost.
-6. Teach that every believer is a minister, help people discover their gifts, release them to serve, engage them actively in preaching, and practice the “one anothers” such as hospitality.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Ministry (diakonia) is service: you are called to serve God first and then people, with submission and humility, as Jesus came not to be served but to serve (Mark 10:45). (Your priorities and strategies are personal reflection.)
+2. A shepherd holds together leadership and care: he protects the flock (including by praying over them), provides (feeds them the Word), guides and leads (clarifying mission, vision, strategy and tactics), exercises authority (keeping peace, calling out sin), and extends care to the physically, emotionally and spiritually hurting. (Your priorities and strategies are personal reflection.)
+3. Pursue truth, respond to it in worship, love one another, and share the faith to win the lost. (Your vision and communication plan are personal reflection.)
+4. (Personal reflection.) From the lecture: Dr. Johnson describes the church as a community of souls, a family adopted together (Eph 1:5), so preaching should address the body, not just individuals.
+5. (Personal reflection.) From the lecture: The church is meant to be a reconciled community, where people get right with God and with each other.
+6. A missional community is intentional and purposeful, with members complementing one another with their gifts (Rom 12; 1 Cor 12) rather than sitting passively. (Your church’s mission and measures are personal reflection.)
+7. (Personal reflection.) From the lecture: Dr. Johnson’s path: clarify identity (all are ministers), help people discover their gifts, then release them; equip the saints (Eph 4:11–13); engage listeners in preaching; and practice the “one anothers.”
 
 ## Lesson 2: Pastoral Care and Caring for Yourself
 
@@ -155,17 +156,19 @@ Hebrews 10:25 · Proverbs 4:23 · 1 Timothy 4:16 · Acts 20:28 · 1 Timothy 3:4�
 
 ### Review questions
 
-1. Why must pastoral care begin with the pastor’s own soul?
-2. What does Paul’s charge in Acts 20:28 and 1 Timothy 4:16 require of leaders?
-3. Name three areas a pastor must manage and one practical safeguard for each.
-4. What practical boundaries help guard sexual and emotional purity in counseling?
-5. How do Scripture reading and solitude feed the pastor’s own soul?
-6. Why does reading widely matter for a pastor?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Which area of self-care (family, time, motives, purity, money, growth) do you most neglect?
-2. How can you keep feeding your own soul while caring for others?
+1. What evidence is there that people see your church as primarily serving individuals? What evidence do you see that people in your church act as a community? What can you do to encourage people in your church?
+2. In what ways is your personal life ordered and focused on listening and responding to God? In what areas do you need to improve? What are goals you can measure and what strategies will you use?
+3. “You can’t put straight in others what is warped in yourself.” What’s a situation you have recently preached on or counseled someone about recently that you struggle with yourself? What are you changing in your life as a result?
+4. What are your strengths? How are you working to improve them?
+5. What are your weaknesses? How are you getting people to come alongside and help you in these areas?
+6. In what ways are you planning your time so you are focusing on what’s important, not just responding to emergencies or what seems to be urgent? Describe a time when you responded to a situation that seemed to be an emergency but could have been postponed? What is one thing you can do to improve and be proactive in this area?
+7. What are ambitions that the Lord has called you to pursue? What steps are you taking to attain them? What are you doing to maintain humility in the process?
+8. What are you doing on a daily basis to keep your thoughts and actions pure? What people have you identified to help you with counseling that have the gift, training and spiritual insight necessary?
+9. What procedures do you have in place to spend and invest wisely? When is the last time you evaluated your personal financial situation with a professional? What are your strengths and weaknesses in handling your church finances? What people have you identified in your church that have the gift, training and character to help in this area?
+10. What are you doing regularly to grow spiritually? How do you read your Bible and reflect on it in a way that God speaks to you? What authors do you read that encourage your spiritual formation? Who do you meet with regularly that you talk to about what the Lord is teaching you?
+11. What book have you read recently that gave you insights into a current social or political topic? What publication or book have you read recently that articulated a point of view on a social or political issue that is different from the position you currently hold? How did it affect your thinking? How did it help you understand the perspective of people that have a different perspective than you do?
 
 ### So what for my faith?
 
@@ -173,12 +176,19 @@ Whoever I serve, at home, at work or at church, I can’t give what I haven’t 
 
 ### Answer key
 
-1. Leaders are disordered people too; you can’t put straight in others what is warped in yourself, and your inner life seeps into your ministry.
-2. To keep watch first over yourself and your doctrine, and then over the flock God bought with his own blood.
-3. Examples: family (a protected weekly night), time (guard peak hours; most emergencies aren’t), finances (avoid debt, get counsel, give generously).
-4. Limit counseling to a few sessions and refer, avoid situations that breed emotional intimacy, flee temptation, and invest in a strong marriage.
-5. Reading for your own soul (not sermon prep) and time alone let God speak first; prayer becomes a response, which refills what ministry drains.
-6. It stretches the mind, guards against echo chambers and shallow thinking, and helps the pastor understand the world his people live in.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. (Personal reflection.) From the lecture: Dr. Johnson stresses watching your own heart first (Prov 4:23; 1 Tim 4:16; Acts 20:28): reading Scripture for your own soul, solitude, fervent prayer, and stretching your mind.
+3. (Personal reflection; no set answer.)
+4. (Personal reflection.) From the lecture: Build on your strengths and watch for the convergence of gifts and role over a lifetime.
+5. (Personal reflection.) From the lecture: Staff around your weaknesses.
+6. (Personal reflection.) From the lecture: Redeem the time (Eph 5:16): guard your best hours for your most important work; most “emergencies” are not.
+7. (Personal reflection.) From the lecture: Watch for hunger for approval and ambition dressed up as humility.
+8. (Personal reflection.) From the lecture: Dr. Johnson’s counsel: flee temptation, limit one-on-one counseling to a few sessions and refer, beware emotional affairs, and keep a strong marriage.
+9. (Personal reflection.) From the lecture: Dr. Johnson’s counsel: live within your means, avoid debt, get wise counsel, and model generosity.
+10. (Personal reflection.) From the lecture: Read Scripture for your own soul, not just sermons; practice solitude where God speaks first; pray fervently.
+11. (Personal reflection.) From the lecture: Dr. Johnson urges reading widely across viewpoints and resisting shallow screen skimming.
 
 ## Lesson 3: Pastoral Care and Connecting with People
 
@@ -236,17 +246,16 @@ Hebrews 13:17 · Mark 1:35–38 · Luke 10:38–42 · John 5:1–9 · Acts 5:42 
 
 ### Review questions
 
-1. Why does Hebrews 13:17 make personal connection a requirement for pastors?
-2. How did Jesus model a “go to them” ministry rather than a “come to me” ministry?
-3. What did Richard Baxter’s practice show about visitation in a large church?
-4. List the five essentials for connecting.
-5. How does visitation enhance preaching?
-6. What are three risks of visitation, and why is it still worth it?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Jesus went to people where they lived and worked. Who in your church or neighborhood could you visit this month?
-2. What makes a home visit encouraging rather than awkward?
+1. What are the scriptural examples that Dr. Johnson refers to as the basis for visiting people in their homes? How do those examples give you a model for patterning your format and purposes for visiting people in their homes?
+2. Have you previously visited people in their homes as a pastor? If you have visited people in their homes in the past, what characterizes your good experiences? What characterizes your bad experiences? What does this tell you about what you should emphasize and what you should avoid?
+3. What procedure do you plan to use to visit everyone? How will you record what happened in each visit so you can refer to the information later?
+4. How much time do you plan to spend on each visit? How will you structure your conversation so you talk about subjects that are significant while you are there?
+5. What questions can you ask to prompt people to share about significant experiences and issues in their lives? How will you remind yourself to ask follow-up questions and observe body language to give people an opportunity and feel safe enough to share more deeply about what they are currently experiencing and feeling?
+6. How will you model prayer as you are praying with people in their home (e.g., praying a few times as items of praise and needs are mentioned, praying at the end, praying for spiritual growth and strength and not just comfort and ease, etc.)? How will you remember to continue to pray for them? What is your plan for communicating with them later that you are praying for them and asking for an update?
+7. When was the last time you included an emphasis in your sermon because you knew of people in your congregation who were experiencing and/or struggling with a certain issue? What difference did it make in individual lives and corporately? If it has been a while since something like this has happened, how do you plan to pray differently during your sermon preparation and interact with people so that this will happen more often?
+8. How will you structure your schedule to make time for visitation? How can your office staff help you with the administrative details so you can focus more of your time in face-to-face interaction?
 
 ### So what for my faith?
 
@@ -254,12 +263,16 @@ Texts and screens can’t replace being present. I can choose one person in my c
 
 ### Answer key
 
-1. Leaders must give an account for the souls in their care, which is impossible if they know names but not people.
-2. He went to homes, workplaces and outsiders, and left a crowd waiting at Peter’s house to go to other villages.
-3. Even with some 800 families he visited each one yearly with order and notes, proving it can be done systematically.
-4. Order, intentionality, listening, prayer and sharing a needed word.
-5. It keeps sermons grounded in real struggles, shows the pastor knows his people, and humbles him about his own illustrations.
-6. It interrupts other demands, can be unnerving, and can drift into wasted time; yet it authenticates ministry, deepens relationships and reveals real needs.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. God visited Abraham, Moses and Hannah; Jesus came into our neighborhood and went to homes, workplaces and the marketplace (Mark 1; Luke 10; John 5); the apostles went house to house (Acts 5:42; 15:36; 20:20); true religion visits the needy (Jas 1:27). These show a “go to them” ministry rather than “come to me.” (Your format is personal reflection.)
+2. (Personal reflection; no set answer.)
+3. (Personal reflection.) From the lecture: Dr. Johnson urges order: plan through the church directory and keep notes and a log so no one is neglected (Richard Baxter kept careful notes on some 800 families).
+4. (Personal reflection.) From the lecture: Be intentional: keep visits the right length (short enough that people want more) and move beyond small talk to matters of faith.
+5. (Personal reflection.) From the lecture: Listen and let people tell their story; ask good questions.
+6. (Personal reflection.) From the lecture: Offer to pray and to bless the home.
+7. (Personal reflection.) From the lecture: Connecting enhances preaching and keeps it in touch with real life.
+8. (Personal reflection.) From the lecture: It takes real time; the pastor models visitation and trains lay teams but does not simply delegate it.
 
 ## Lesson 4: Pastoral Care to the Sick
 
@@ -311,17 +324,14 @@ Mark 1:29–38 · John 5:1–9 · John 14:12 · 1 Peter 2:24 · Ephesians 3:20�
 
 ### Review questions
 
-1. Describe the three main theological positions on healing.
-2. Why is teaching that healing depends on “enough faith” pastorally harmful?
-3. What does James 5:13–16 add beyond praying for physical healing?
-4. What three directions can a pastor’s prayer for the sick take?
-5. Give three practical guidelines for a hospital visit.
-6. Why should a senior pastor still visit the sick even with a care pastor on staff?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How do you pray for the sick when you believe God can heal but healing is not guaranteed?
-2. How can you be present with someone who is ill without offering easy answers?
+1. What is your view about God performing physical healing today? If you don’t believe he does, how do you talk to and pray for people when they are sick? If you do believe he does, how do you talk to and pray for people? What is your role in the process?
+2. How does Dr. Johnson describe the difference between using technology to extend life and using technology to extend death? What language do you use to have a conversation with people in this area?
+3. According to Dr. Johnson, when the elders pray for a person, what might also be involved besides physical healing? What questions should you be asking besides the nature of the physical problems of the person you are praying for?
+4. What does Dr. Johnson recommend that your attitude be as you are going to visit people in the hospital? What unexpected encouraging experiences have you had when visiting someone in the hospital? What is a time that you have been encouraged by the person you were visiting?
+5. How do you manage your schedule to include time for visiting the sick? Do you have a staff person, elder or volunteer helping you in this area? How do you find out about people who are sick? How do you determine who needs to be visited and how often?
+6. How have times when you have been sick helped you empathize with others?
 
 ### So what for my faith?
 
@@ -329,12 +339,14 @@ When I or someone I love is sick, I can pray boldly for healing without treating
 
 ### Answer key
 
-1. Cessationist (healing is not normative today); birthright (every believer should be healed); middle view (God heals as it serves his purposes, sometimes physically, always in some way).
-2. It raises false hope and, when healing doesn’t come, loads the sick with guilt for supposedly weak faith.
-3. It calls the elders to anoint and pray, invites confession of sin, and points to a healing that can be spiritual as well as physical.
-4. That God would expose any sinful choices, remove any work of the adversary, and physically heal if it is his will.
-5. Be there before surgery; avoid right after surgery and mornings; keep it 10–15 minutes; watch your words; touch and pray.
-6. It keeps him grounded, shows real care, builds trust people remember, and some people truly need their pastor.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson describes three views: cessationist (healing as a sign gift is not normative today); health as birthright (every believer should expect healing, which blames the sufferer when it fails); and a middle view (God always heals in some way and physically heals when it serves his purposes).
+2. Using medical technology wisely can extend life; at some point treatment only extends dying. (Your language is personal reflection.)
+3. Besides physical healing, elders’ prayer (Jas 5:13–16) may involve anointing, honest confession of sin, and healing beyond the physical; pray for exposure of sinful patterns (Gal 6:7–9), against any work of the adversary (Luke 13:10–16), and for healing if God wills. Ask about the person’s spiritual and emotional condition, not just the illness.
+4. Go expectant that God may act, since you come as the church; watch your words (don’t be like Job’s friends), be timely and brief (10–15 minutes), and don’t be afraid to touch. (Your experiences are personal reflection.)
+5. (Personal reflection.) From the lecture: Dr. Johnson: prioritize life-threatening cases, work with a care pastor, but still go yourself, and tell the church you need to be informed.
+6. (Personal reflection.) From the lecture: Your own illnesses deepen your empathy.
 
 ## Lesson 5: Pastoral Care and Death (Part 1)
 
@@ -385,17 +397,27 @@ Psalm 90:12 · Hebrews 9:27 · Job 1:21 · Luke 23:43 · 1 Corinthians 15:20 · 
 
 ### Review questions
 
-1. Name four theological truths about death a pastor must hold.
-2. How does the “transit hotel” picture describe the intermediate state?
-3. What losses do dying people experience, and what three truths about God offer perspective?
-4. Why should pastors urge people to prepare advance directives and memorial instructions?
-5. How should a pastor speak at the service of someone whose faith is uncertain?
-6. Why is follow-up after the service so important?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does a biblical view of death and resurrection shape the way you comfort the grieving?
-2. What have you found most helpful, or least helpful, when you were grieving?
+1. What is a loss, other than death, that you have experienced in your life? What did you do to process it? How did it change the way you have handled other situations in your life?
+2. If you are living in relationship with Jesus, what does Scripture teach about what you gain when you die? How would you express this to someone who is likely nearing the end of their physical life?
+3. When you think about what you leave behind when you die, how does that affect the way you determine your priorities? What do you spend your time, money and energy on right now that you want to keep the same? What do you want to change? What will you do to make those changes? How will this perspective affect the way you have conversations with others, especially those for whom death seems more immanent?
+4. What happens when we die? How is that an encouragement to you? What verses and imagery do you use to inform and encourage people about this subject?
+5. How do people feel emotionally when they begin having health difficulties, resulting in changes in their daily routine, frequent medical tests and appointments with medical professionals and limited physical mobility often accompanied with pain? How can you as a pastor be an encouragement to them?
+6. Why do people often struggle with their identity as they get older and approach death? What is our core identity? How do you encourage someone to see what their core identity is and embrace it?
+7. What is an advanced medical directive? Do you have one filled out? As a pastor, how do you encourage others to complete this process and update it as necessary?
+8. How do you describe the difference between extending life and extending death? What descriptions, metaphors and Scriptures do you use when you talk to someone else and their family members?
+9. Why is it important for someone to write out ahead of time what they want to be said about them at their memorial service? Have you written out that information for yourself? What do you say to others to encourage them to complete this process? (See a suggested form under the Downloads heading on the class page.)
+10. Why should the details of the memorial service be decided by the people who are still living? What descriptions, metaphors and scriptures do you use to have that conversation with a person who is dying and their family and friends?
+11. How do you inform and advise people regarding the steps to take when a person dies in the areas of finances, legal issues and care of the body? Do you have instructions written out for your survivors so they will know what to do when you die? Do you have a checklist to guide someone else to go through this process ahead of time? Do you have suggestions written out for survivors to give them directions for the next steps to take when a loved one dies? As a pastor, how do you comfort and encourage people emotionally when a loved one has died?
+12. What questions do you ask to help loved ones plan the memorial service to help the process go smoothly and to be a spiritual and emotional encouragement? Why is it important to be prepared ahead of time?
+13. What are the different venues that memorial services are held in? What is unique about each one that affects your role as the pastor in planning and conducting the service? When you are planning the service, how do you frame your conversation with the family differently depending on the venue that will be used?
+14. As you focus on helping people get a sense of a person’s life, what do you do in preparation? How do you structure the elements of the service?
+15. Why is it important to provide a setting that allows people to go through the grief process? What does Dr. Johnson mean when he says that in the case of a believer, that grief is important but that there is no room for despair? What descriptions, metaphors and Scriptures do you use to communicate this in a memorial service and as you interact with others individually?
+16. What do you say in a service for someone for whom their assurance of relationship with God is in doubt? What passages of scripture can be helpful?
+17. In a funeral service, when you emphasize God’s character, how do you do it in a way that encourages believers and reminds unbelievers of who God is, so it encourages them to think about their own life?
+18. How does Dr. Johnson describe the elements that are important to emphasize in a memorial service? How do you include these as you have conversations with the family in planning the service? How do you implement them as you conduct the service?
+19. In what ways is it important to follow up with family and friends after the service? What procedures do you have in place to remind you? Who is someone in your congregation that could use a visit from you this week regarding a loved one that has died?
 
 ### So what for my faith?
 
@@ -403,12 +425,27 @@ Because death is real and appointed, I can number my days and let it sort out wh
 
 ### Answer key
 
-1. Death is real; eternity is real; death is a fixed, appointed moment; believers enter an intermediate state awaiting resurrection.
-2. It is a temporary stop between death and resurrection, not a final home, and not a purgatory where people work their way up.
-3. Interruptions, uncertainty, loneliness, uselessness and loss of identity; God is good, wise and all-powerful.
-4. So families don’t have to guess or fight, and so the service honors what the person truly valued.
-5. Avoid false assurance or condemnation; focus on God’s character as both merciful and just, using Scripture such as Psalm 23.
-6. Grief often deepens after everyone leaves, and the bereaved need personal visits at intervals and attention to anniversaries.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. For a believer, death is gain: to be with Christ (Phil 1:21–23), in paradise (Luke 23:43), awaiting the bodily resurrection (1 Cor 15:20). (How you would express it is personal reflection.)
+3. (Personal reflection.) From the lecture: Facing death sifts out the trivial and reorders priorities; we must number our days (Ps 90:12).
+4. At death the righteous go to paradise and the unrighteous to punishment, an intermediate state (not purgatory) until the bodily resurrection (Luke 23:43; 1 Cor 15:20); death is a fixed, appointed moment under God’s sovereignty (Heb 9:27). (Your verses and imagery are personal reflection.)
+5. They face constant interruptions, uncertainty, strain on family, loneliness, self-pity and loss of identity. A pastor offers empathy and above all perspective: God is not asleep; he is good, wise and powerful (Ps 115:3).
+6. Aging and illness strip away roles, abilities and independence that people built their identity on. Our core identity is in Christ, as God’s children. (How you encourage this is personal reflection.)
+7. An advance medical directive is a written statement of a person’s wishes for medical care if they cannot decide for themselves; Dr. Johnson urges directives, wills and trusts so families aren’t left to guess or fight. (The rest is personal reflection.)
+8. Extending life is using treatment to restore or prolong meaningful life; extending death is treatment that only prolongs dying. (Your descriptions are personal reflection.)
+9. “Memorial instructions” let a person say what they want to be remembered for, so the service reflects them and the family is spared guessing. (The rest is personal reflection.)
+10. The service is for the living, so survivors decide whether to hold one and its details. (Your language is personal reflection.)
+11. (Personal reflection.) From the lecture: Dr. Johnson urges wills, trusts and advance directives, and being present quickly to help with decisions.
+12. (Personal reflection.) From the lecture: Dr. Johnson gathers the person’s story with prepared questions and backs up family members who plan to speak; preparation avoids surprises and serves the grieving.
+13. Funeral home (focus on death, time limits), church memorial service (focus on life, more freedom), graveside (brief and personal). Know every detail so no one is surprised. (Your framing is personal reflection.)
+14. Prepare by gathering the person’s story. Structure: tell the life story, allow limited time for sharing (keeping control of the microphone), focus on God’s character and Scripture (e.g. Ps 23; Ps 39), use gentle humor, pray thoughtfully, and choose fitting music.
+15. Grief is a needed process; for a believer there is grief but no room for despair, because of the hope of the resurrection (compare 1 Thess 4:13). (Your descriptions are personal reflection.)
+16. Avoid false assurance about the person; focus on God’s character and Scripture and place the gospel in context. (Passages are your choice; e.g. Ps 23; Ps 39; Ps 90.)
+17. (Personal reflection.) From the lecture: Dr. Johnson: don’t hijack the service for an evangelistic sermon, but do place the gospel in context.
+18. Tell the person’s life story, allow limited sharing, welcome grief but not despair, avoid false assurance, focus on God’s character and Scripture, use gentle humor, pray thoughtfully, and choose fitting music. (Implementation is personal reflection.)
+19. Grief often hits hardest after everyone goes home. Log the date of death, watch anniversaries, and visit again at about three and six months; a note alone is not enough. (The rest is personal reflection.)
 
 ## Lesson 6: Pastoral Care and Death (Part 2)
 
@@ -457,12 +494,19 @@ Matthew 13:24–30 · Hebrews 4:15 · Philippians 3:12 · 2 Timothy 4:7 · Eccle
 
 ### Review questions
 
-1. What is the pastoral counsel on cremation versus burial?
-2. Why should memorial gifts to the church usually be undesignated?
-3. How should a pastor speak at the service of someone who died by suicide?
-4. How can the parable of the weeds help a family after a murder?
-5. What practices help a pastor stay prepared for funerals?
-6. How can believers hold grief and celebration together?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. What guidelines do you have for appropriate ways for family members to be involved in the memorial service? (e.g., comments written out or videoed ahead of time, how many people, how long for each one, etc.) What questions do you have written out that you want to ask people to determine what they want included in the service? What do you think are important elements that should be included in the service?
+2. When discussing the choice between burial and cremation, what pro’s and con’s would you suggest about each option?
+3. When people give a memorial gift to the church that is designated, what is the risk involved? How can you encourage people that want to give a memorial gift to give it to the general fund of the church?
+4. What are the pro’s and con’s of having an open or closed casket at the memorial service? How will you present these options to the family?
+5. Why is it important to have a service for an infant who died? How can you encourage the parents about the child’s eternal state?
+6. What are wills and living trusts? How can you communicate the importance of writing these out ahead of time and updating them? Do you have attorneys or estate planners that you can recommend?
+7. What remarks would you give at a memorial service for a person who committed suicide to give comfort to people and also communicate that it is a self-centered act that can cause unnecessary grief and harm to others?
+8. In a memorial service for a murder victim, what do you say to acknowledge the tragedy of the situation and maintain God’s sovereignty without making God responsible? How could the parable of the wheat and tares (weeds) in Matthew 13 help you in this situation?
+9. What record do you have of memorial services you have conducted? How can you create a file that is more complete and organized that will give you a place to remember what you have done before and to collect ideas that you can use in the future?
+10. What’s the difference in Paul’s attitude toward death in Philippians 3 and 2 Timothy 4? What kinds of things do you say to people as they are going through that change in perspective?
+11. As your church grows, how do you maintain your role of pastoral care for individuals without being overwhelmed by the responsibilities of being a manager of an organization? What are you doing in your personal spiritual life to be sensitive to the leading of the spirit in your current situation so that as your circumstances change, you can be confident that you are responding to the leading of the Spirit each day, even when your circumstances are changing?
 
 ### From the course handouts
 
@@ -476,23 +520,25 @@ Dr. Johnson provides a simple "Memorial Instructions" form that people can fill 
 
 Filling it out is itself a spiritual exercise: it makes you think about how your life points to Christ, and it lifts a heavy burden from those you leave behind.
 
-### For discussion
-
-1. What would you want said at your own memorial service, and what Scripture would you choose?
-2. How can a church family carry the grieving long after the funeral is over?
-
 ### So what for my faith?
 
 I don’t have to fear these hard questions. God is both merciful and just, and one day everything will be made right. I can prepare now so my family won’t have to guess, and I can learn to sit with others in grief without rushing to clichés.
 
 ### Answer key
 
-1. Burial is the biblical pattern, but cremation isn’t forbidden; present pros and cons and protect families from costly pressure.
-2. Designated gifts can override decisions the church’s leaders have made; undesignated gifts let the community use them wisely.
-3. Bring comfort and say it is not unforgivable, but make clear it is a tragedy with no glory, causing lasting harm.
-4. It names an enemy who sows evil, shows that rushing to make things right can cause more damage, and promises a harvest when God sets all right.
-5. Keep a file on each service, know good funeral homes, learn the stages of grief, and help people prepare directives in advance.
-6. Allow real mourning first (the house of mourning teaches us), and celebrate hope without bypassing grief, perhaps at a later time.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson: invite family participation but never force it, and give speakers time limits.
+2. Burial is the biblical pattern, but Scripture does not forbid cremation, and the resurrection does not depend on the state of the body; guard families from being pressured into lavish spending. (How you present them is personal.)
+3. A designated memorial gift can sidestep the church board’s decisions and priorities (and tie the church to a project it did not choose). Encouraging undesignated gifts to the general fund lets the church use them where most needed. (The rest is personal reflection.)
+4. An open casket can bring closure; a closed casket preserves memories of the person in life. Present the pros and cons and let the family decide.
+5. It treats the child’s life with dignity and cares for the grieving family, including a proper burial. (What you say about the child’s eternal state is your own judgment from Scripture.)
+6. A will directs how a person’s estate is distributed after death; a living trust holds assets during life and passes them without probate. Get legal advice and know local law. (The rest is personal reflection.)
+7. (Personal reflection.) From the lecture: Dr. Johnson: suicide is not the unpardonable sin, but it is a deeply self-centered tragedy; never let a service glamorize it.
+8. (Personal reflection.) From the lecture: Avoid clichés like “God needed him in heaven.” The parable of the weeds (Matt 13:24–30) shows that “an enemy has done this,” so evil is not God’s doing, and that a harvest is coming when all will be made right.
+9. (Personal reflection.) From the lecture: Dr. Johnson keeps a file on every funeral, with notes, articles and poems.
+10. In Philippians 3 Paul is still “pressing on” toward the goal (3:12–14); in 2 Timothy 4 he says “I have finished the race, I have kept the faith” (4:7), ready to depart. Dying well moves from pressing on to finishing: settling relationships and resting in assurance. (What you say is personal reflection.)
+11. (Personal reflection.) From the lecture: Dr. Johnson: small groups are the first line of care, but a pastor in a large church must still find ways to shepherd individuals.
 
 ## Lesson 7: Pastoral Care and Communion
 
@@ -544,17 +590,17 @@ Acts 2:42 · Acts 20:7 · 1 Corinthians 10:16 · 1 Corinthians 11:17–34 · Jer
 
 ### Review questions
 
-1. Why is the Lord’s Supper a core pastoral act rather than an add-on?
-2. What Old Testament roots give the Supper its meaning?
-3. What are the three directions the Supper looks?
-4. Compare the four historical views of the Lord’s Supper.
-5. What was Paul’s main concern in 1 Corinthians 11 about unworthy participation?
-6. Name four principles for leading communion well.
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does the Lord's Supper look back, look inward, and look forward?
-2. How could you prepare your heart more deliberately before the next communion service?
+1. Do you use the term sacraments or ordinances? For you and your congregation, what is the significance of using one or the other?
+2. How was the Lord’s supper started? Why was it important in the early church? What are Bible passages that teach us about the Lord’s supper? How do these passages confirm what you are presently doing to celebrate the Lord’s supper? What do you think you should change?
+3. How does the Lord’s supper remind us of how God broke into history at the first Passover? The incarnation of Jesus? How does it remind us to look forward to how God will break into history when he comes again?
+4. What is the new covenant? How does it affect the way you relate to God and others? How does it make a difference in your mission, vision and strategies?
+5. What does the Bible mean when it reads that as a follower of Jesus, you are, “crucified with Christ?” How does it make a difference in what you do to love God and others? How does it change the mission, vision and strategies of your church?
+6. What did Jesus mean when he said that the bread is, “his body that is broken for you,” and the wine is, “his blood that was shed for you?” How do you communicate that when you celebrate the Lord’s Supper? How does it make a difference in your mission, vision and strategies?
+7. How does celebrating the Lord’s Supper help you focus on what God did in the past, what he is doing in the present and what he will do in the future? How does it change the way that you love God and others? How does it affect the mission, vision and strategies of your church?
+8. How often do you currently celebrate the Lord’s Supper in your church? Are there passages in Scripture that would cause you to consider celebrating it more often? If yes, what are they and why?
+9. How does Dr. Johnson explain the significance of the Lord’s Supper as an act of participation which is more than a symbolic act of remembrance? Do you agree? If not, why not? If so, how will that make a difference in how you celebrate the Lord’s Supper in your church?
 
 ### So what for my faith?
 
@@ -562,12 +608,17 @@ Communion is not just a ritual to get through. Next time I take it, I can slow d
 
 ### Answer key
 
-1. Jesus instituted it, the early church practiced it whenever they gathered, and it proclaims the gospel and brings us into communion with Christ.
-2. The meal as fellowship, the Passover’s redemption, and the new covenant sealed in blood.
-3. Back to the cross and Passover, inward to our present hearts and community, and forward to the heavenly banquet.
-4. Transubstantiation (elements become Christ), consubstantiation (Christ in the elements), memorial (pure symbol), spiritual presence (Christ present in the act by the Spirit).
-5. The Corinthians were violating the unity of the body; the sin was mainly communal.
-6. Reverence, joy rather than morbidity, community, gratitude, explaining the table, self-examination, and creative order.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. “Sacrament” (from Latin for setting apart, echoing the Greek mysterion) suggests something sacred and mysterious happens beyond what is seen; “ordinance” stresses a rite Christ commanded. (Your term and its significance for your church are personal reflection.)
+2. Jesus instituted it at the Last Supper, set in a Passover meal, sealing the new covenant (Jer 31:31–34). It was essential to the early church’s gatherings (Acts 2:42; 20:7; 1 Cor 10–11). Other passages: John 6 (the Bread of Life); Rom 6 (we died with Christ). (The rest is personal reflection.)
+3. It is rooted in Passover, when God broke in to redeem Israel; the bread and cup point to Christ’s body and blood, God come in the flesh and crucified; and it looks forward to the end-time banquet when he comes again (“until he comes,” 1 Cor 11:26).
+4. The new covenant (Jer 31:31–34), sealed in Christ’s blood, is God’s promise to write his law on our hearts, to be our God, and to forgive our sins. (The effect on your relationships and church is personal reflection.)
+5. The table preaches that we died with Christ and now live by his life (Rom 6; Gal 2:20). (The rest is personal reflection.)
+6. The bread pictures his body given in death and the cup his blood shed to seal the new covenant for our forgiveness; Jesus is the Bread of Life (John 6), so we partake of him. Dr. Johnson urges explaining the table every time: the broken bread and the crushed grapes. (The rest is personal reflection.)
+7. It looks back to the cross, at our present hearts (self-examination, 1 Cor 11:28), and forward to the end-time banquet. (The rest is personal reflection.)
+8. (Personal reflection.) From the lecture: Scripture suggests communion was part of the church’s regular gatherings (Acts 2:42; 20:7; 1 Cor 11).
+9. Following Calvin’s spiritual-presence view, Dr. Johnson says Christ is present not in the elements but in the act, by the Spirit: the Supper is a participation, a koinonia, in the body and blood of Christ (1 Cor 10:16), which gives empowering grace, more than a memorial. (Whether you agree is your reflection.)
 
 ## Lesson 8: Pastoral Care and Questions about Communion
 
@@ -612,17 +663,14 @@ Acts 2:42 · Acts 20:7 · 1 Corinthians 11:17–34 · 1 Corinthians 11:29–30
 
 ### Review questions
 
-1. What biblical evidence suggests communion should be frequent?
-2. Describe the range of positions on “fencing the table.”
-3. Why does the lecturer question using 1 Corinthians 11 to bar unbelievers?
-4. Why does he discourage communion at weddings?
-5. How should someone struggling with sin approach the table?
-6. How might a pastor address corporate division through communion?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Where Scripture is silent on communion practice, how can believers hold their views with charity?
-2. Why should the table stay central in the life of the church?
+1. What does Dr. Johnson think the Biblical model is for how often we should celebrate communion? Do you agree? If not, why not. If so, why? Will you change how often you celebrate communion at your church? If so, how will you work with your leadership and congregation to make that change?
+2. Who can currently participate in communion at your church? Do you think you should change your policy? If not, why not? If so, why, and how will you work with your leadership and congregation to make that change?
+3. What are the pro’s and con’s of celebrating the Lord’s Supper as part of a wedding ceremony.
+4. What are the pro’s and con’s of serving wine and/or grape juice in the Lord’s Supper? Do you think your church should change what they are currently doing?
+5. What are some creative ways you could celebrate communion in your church that would encourage people deepen their participation in community? How will you include the staff, leadership and congregation in adding this variation?
+6. What can you do as a pastor to preach about the Lord’s Supper and write out your position? How will you integrate this so people at different entry points for your church will understand the importance and significance of the Lord’s Supper?
 
 ### So what for my faith?
 
@@ -630,12 +678,14 @@ The table is not for the perfect but for the forgiven. Instead of staying away w
 
 ### Answer key
 
-1. Acts 2:42, Acts 20:7 and 1 Corinthians 11 show it as part of the church’s regular gatherings.
-2. Members only; believers walking with God; any believer; or everyone present.
-3. The passage addresses the church’s own conduct, especially its divisions, not outsiders.
-4. Communion should be shared by all present, and a wedding with mixed guests watching a couple partake treats it as something it is not.
-5. Not by abstaining, but by using the moment to confess, repent and then celebrate forgiveness.
-6. With humility and grounded in 1 Corinthians 11, he might pause corporate communion until people work at reconciliation.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Dr. Johnson sees communion as part of the church’s regular gatherings (Acts 2:42; 20:7; 1 Cor 11): we sing and preach every week, so why not take communion? Less frequent practice isn’t wrong, but “keeping it special” is a weak argument. (Your view is personal reflection.)
+2. (Personal reflection.) From the lecture: Options range from members only, to believers walking with God, to all believers, to everyone present; the warning in 1 Cor 11 is addressed to the church, not visitors. Dr. Johnson welcomes all, while respecting those who invite only believers.
+3. Pro: couples desire a meaningful spiritual symbol of their new union. Con: communion belongs to the whole gathered body, and at a wedding the congregation watches rather than partakes, so Dr. Johnson discourages it.
+4. Wine: used by the early church; its bitter-sweet taste can deepen reflection. Grape juice: protects those who struggle with alcohol. Offering both is a simple solution. (Your church’s practice is personal reflection.)
+5. (Personal reflection.) From the lecture: Suggestions: small groups sharing bread and cup at the end of a meal, serving each other, kneeling, coming forward, the table at the center, larger bread and cups.
+6. (Personal reflection; no set answer.)
 
 ## Lesson 9: Pastoral Care and Baptism
 
@@ -687,17 +737,17 @@ Matthew 28:19 · Titus 3:5 · Acts 22:16 · Romans 6:3–4 · 1 Corinthians 12:1
 
 ### Review questions
 
-1. What three truths does baptism picture?
-2. What are the three main historical debates about baptism?
-3. What four elements make up a clear baptism testimony?
-4. Why should baptism be public rather than private?
-5. What guideline helps decide when a child is ready?
-6. What are the arguments for immediate baptism versus a season of discipleship first?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What does baptism picture about cleansing, union with Christ, and joining His body?
-2. How can a church make a baptism a meaningful moment for the whole congregation?
+1. What are the Biblical arguments for and against infant baptism? What are the Biblical arguments for and against baptism for someone who has confessed faith in Jesus?
+2. What is your church’s policy on baptism? Do you agree with it? If so why and how will you encourage people to participate? If not, why not, and how will you encourage your staff, leaders and congregation to change their position?
+3. Do you agree with Dr. Johnson that baptism is a means of grace that sanctifies but does not justify? If so, why? If not, why not?
+4. How do you explain the purpose for baptism to candidates? How do you check to determine what they understand?
+5. What are the elements that you recommend that people include in their testimony? What is your procedure for having them write it out and having someone go over it with them? What are the advantages that Dr. Johnson gives for recording someone’s testimony and presenting it as a video at the baptismal service? What process would you set up to make this happen?
+6. Why is it appropriate to create an atmosphere of enthusiasm, intensity and excitement, as well as dignity and reverence, at a public baptism? How will you structure the components of the service to promote these elements?
+7. What Biblical reasons does Dr. Johnson give for baptism being a requirement for church membership? Is baptism a requirement for membership in your church? How do you handle situations where people have been baptized in other denominations and/or using various modes?
+8. What are some of the risks involved in baptizing children? What criteria do you have for having a conversation with a child and their parents regarding the baptism of the child?
+9. How does Dr. Johnson explain the tension between someone getting baptized immediately when they come to faith, or waiting a while to confirm that their faith is real? What criteria do you have in place to have a conversation with someone about when they should be baptized?
 
 ### So what for my faith?
 
@@ -705,12 +755,17 @@ My baptism declared that my old life died and I rose with Christ into his family
 
 ### Answer key
 
-1. Cleansing, identification with Christ, and initiation into his body.
-2. Who should be baptized (infants or believers), the mode (immersion, sprinkling, pouring), and whether it saves or is a means of sanctifying grace.
-3. Life before Christ, realizing your need for a Savior, how you came to Christ, and how your life has changed.
-4. It is a public declaration and a corporate act of the church; private baptisms can also rob families of the moment.
-5. When the child can articulate a faith they own, not just a desire to please parents.
-6. Immediate baptism follows Acts 8 and announces conversion boldly; waiting allows discipleship and visible life change.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Your study.) For infant baptism: covenant continuity with circumcision and household baptisms (e.g. Acts 16:15, 33). Against: NT baptism follows repentance and faith (Acts 2:38), and infants cannot confess. For believer’s baptism: the NT pattern of repentance, faith, then baptism, and its meaning as identification with Christ’s death and resurrection (Rom 6:3–4). Dr. Johnson holds believer’s baptism.
+2. (Personal reflection; no set answer.)
+3. Dr. Johnson sees baptism as a means of grace that sanctifies but does not justify, because salvation is by grace, not works: baptism does not produce change; it announces it. (Whether you agree is your reflection.)
+4. (Personal reflection.) From the lecture: Teach its meaning: cleansing, identification with Christ’s death, burial and resurrection, and initiation into the visible people of God.
+5. Elements: life before Christ, the need for a Savior, how you came to Christ, and how life has changed, written as if for unbelievers. Recording testimonies on video lets people see them on the larger screen and allows coaching and adjustment beforehand. (Your process is personal reflection.)
+6. Baptism is a public “coming out” as Christ’s follower done in God’s name, so it calls for both passion and holiness, not indifference or casual hilarity. (Your service structure is personal reflection.)
+7. Baptism signals incorporation into the body of Christ (1 Cor 12:13), so it fits as a membership requirement; many churches now honor sprinkling or pouring if done after conversion. (Your church’s practice is personal reflection.)
+8. Children may be baptized to please parents rather than from a faith they own. Wait until they can articulate their own faith. (Your criteria are personal reflection.)
+9. Immediate baptism (as in Acts 8) announces conversion at once; a short season of discipleship shows real change. Both have wisdom. (Your criteria are personal reflection.)
 
 ## Lesson 10: Pastoral Care and Weddings
 
@@ -762,17 +817,20 @@ My baptism declared that my old life died and I rose with Christ into his family
 
 ### Review questions
 
-1. Why should a pastor never commit to a wedding date before premarital counseling?
-2. What reasons does the lecturer give for not marrying a believer to an unbeliever?
-3. Why ask cohabiting couples to separate before the wedding?
-4. What policies should a church settle before doing weddings?
-5. How can a chosen Scripture passage shape the ceremony and vows?
-6. List the main elements of the wedding ritual.
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why should a wedding be both joyful and serious?
-2. What kind of preparation would most help a couple you know before marriage?
+1. What is your policy for allowing non-members to use your church? How does your reasoning for this policy support your mission, vision and strategies of your church?
+2. What are your guidelines for which couples you will marry? What is your process and the resources you use for premarital counseling? What is your process for following up to encourage and mentor couples you have married?
+3. For people that are living together, what rationale would you use to encourage them to live separately for a period of time before the wedding?
+4. What are the legal guidelines for marriage in area? How do you incorporate these into your process for pre-marital counseling and the ceremony?
+5. What is the fee schedule for people using your church building and staff (e.g., sound, janitor, weeding coordinator, etc.) for a wedding? What are the guidelines for the kinds of music that can be played? What are the guidelines for flowers, candles, alcoholic beverages, smoking, etc. Is it allowed for a visiting pastor to conduct the ceremony?
+6. What are the five passages that Dr. Johnson recommends as options for using as the theme for a wedding ceremony? Are there any that you would add to this list?
+7. What details can you decide before the rehearsal that will make the rehearsal go smoother and be less stressful? Who will be making these decisions? (e.g., bride, groom, wedding coordinator, etc.)
+8. What are the advantages and disadvantages of having a wedding coordinator? Do you have people that you can recommend for being a wedding coordinator?
+9. What jokes or anecdotes do you know that you can use to provide appropriate humor to provide an atmosphere of levity to begin a wedding service? What verses and/ or ideas do you know that will help you provide an atmosphere of dignity and seriousness to a wedding ceremony?
+10. What are the advantages and disadvantages of having a video before or during the ceremony showing pictures of the couple? What guidelines would you give that would help make it enjoyable and appropriate for all the guests at the wedding ceremony?
+11. What does Dr. Johnson say is the value of the bride and groom not seeing each other prior to the start of the wedding ceremony? How would you advise a couple on this issue? How would you advise the couple to work with their photographer if they decide to do this?
+12. What elements of ritual do you think should be included in a wedding ceremony? What guidelines will you recommend to the couple as they plan the service?
 
 ### So what for my faith?
 
@@ -780,12 +838,20 @@ Marriage is a covenant, not a contract. Whether I’m married or supporting othe
 
 ### Answer key
 
-1. Counseling may reveal the couple shouldn’t marry, and a prior commitment makes it hard to say no.
-2. Scripture forbids it (2 Cor 6:14), and without a shared faith something essential is missing; such marriages often end badly.
-3. It makes a clean break, restores purity, and teaches that sex is the crowning of covenant commitment.
-4. Whether to marry nonbelievers, fees, coordinators, music, facilities, candles, alcohol, smoking and who may officiate.
-5. The pastor preaches from it and the couple can make its words their vows, so the whole service centers on that truth.
-6. Welcome and prayer, giving away, message, vows, rings, pronouncement, charge, prayer and presentation, recessional and signing.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson declined requests from outsiders, seeing them as seeking God’s trappings without God.
+2. Dr. Johnson’s guidelines: never commit to a date until premarital counseling gives confidence it is God’s will; don’t marry a believer to an unbeliever (2 Cor 6:14–18); marrying two unbelievers is generally unwise. He uses about four sessions and a diagnostic tool such as Prepare-Enrich. (Your process is personal reflection.)
+3. Separating marks a clean break and restores sex as the crowning of the covenant. (How you explain it is personal.)
+4. (Personal reflection.) From the lecture: Know the legal requirements for officiating where you serve.
+5. (Personal reflection.) From the lecture: Set church policies in advance: nonbelievers, fees, coordinator, music, facilities, flowers, candles, alcohol and visiting pastors.
+6. Colossians 3:12–14; 1 Corinthians 13:4–7; Philippians 2:1–4; Genesis 2:18–25; Ecclesiastes 4:9–12. (Additions are your choice.)
+7. Hold a pre-rehearsal with the couple and coordinator to settle details; defer to the bride’s wishes; clarify who leads the rehearsal; use a handout; walk through two or three times. (Who decides is personal.)
+8. Dr. Johnson always advises having a coordinator, who helps plan and run the rehearsal and the day so the pastor can focus on the ceremony; decide in advance who is in charge. (Recommendations are personal.)
+9. (Personal reflection.) From the lecture: Set a tone of both celebration and seriousness; humor can relax nervous people; proclaim marriage as a lifelong covenant picturing Christ and the church (Eph 5).
+10. Slideshows can be beautiful and enhancing, but they can run long or become silly. Keep them short and appropriate for all guests.
+11. It creates a moment of anticipation when everyone sees the bride for the first time. If the couple chooses this, tell the photographer they are there to serve the couple and the ceremony, not the other way around.
+12. The ritual: welcome and prayer, giving away, a short personal message (10–14 minutes) from a central text, vows spoken to each other, rings, pronouncement, charge, prayer, presentation, recessional and signing. (Your guidelines are personal.)
 
 ## Lesson 11: Pastoral Care and Accountability
 
@@ -838,17 +904,21 @@ Matthew 28:19–20 · Hebrews 10:25 · Ephesians 4:11–13 · 1 Corinthians 5 ·
 
 ### Review questions
 
-1. Why does accountability begin with discipleship?
-2. Describe Gordon MacDonald’s five kinds of people and where pastors should invest most.
-3. What four questions did Wesley’s band societies ask?
-4. How is church membership a two-way accountability?
-5. What are the first steps in church discipline, and why avoid triangulation?
-6. How can a church guard against accountability becoming abusive?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Who holds you accountable in your walk with Christ?
-2. How can accountability be loving rather than harsh or controlling?
+1. What was the result of Jesus focusing his time and energy on a few disciples rather than the crowds? How are you following the model of Jesus in the way that you spend your time and energy?
+2. What should be the criteria for the people you choose to disciple? Who are the people that you are discipling? Why did you choose them?
+3. What are the core outcomes that Dr. Johnson suggests? What are the core outcomes that you have set as your goals? What is your short-term and long-term plan for nurturing and cultivating those relationships in a way that focuses on your core outcomes?
+4. What are the five types of people that Gordon MacDonald describes? Who are people in your church that fit into each of those categories? Who are you currently spending time with? Who should you spend your time with? How will you structure that time?
+5. What were the four questions that the people in John Wesley’s small groups asked each other when they met? How would you answer these questions? What questions do you currently ask in your small groups to encourage people to talk about spiritual issues in their lives? How could you introduce and/or modify these questions to begin people to discuss their spiritual lives in a small group setting?
+6. When Dr. Johnson talks about Congregational discipleship, what passage of scripture does he use? One of the key words is the idea of “mending.” How does he apply that idea to accountability in the church body as a whole? Do you see that happening in your church? How do you know? How can you as the pastor encourage this to become a priority for the people in your church?
+7. What is a passage you preached on that called for corrective action from people in your congregation? How did you change as a result? What was the impact on your church?
+8. What is the process for people to become members in your church? How do you present the mission and vision of your church to potential members? After someone becomes a member in your church, what process do you have in place to encourage their involvement in the life and ministry of your church community as investors, not just consumers?
+9. What does it mean for you to provide security and protection to people in your congregation? What are you doing to accomplish this? What is a recent example?
+10. In what ways does Dr. Johnson suggest that members of the congregation should hold you accountable as a pastor? Who are people in your congregation that you trust to do this? In what ways do you provide time and opportunities for this to happen? When is the last time you received feedback from someone that helped you make a change that made a positive difference in your ministry?
+11. How do you pray for someone about sin in their life before you confront them about it? Have you encountered a situation where it was solved by prayer before you met with the person?
+12. Why is it important to meet one-on-one first with a person you are confronting about sin? At what point do you involve other people? How do you structure the conversations to show that you love the person and emphasize redemption and restoration?
+13. What are the eight commitments that Dr. Johnson recommends when you are confronting someone about sin in their life?
 
 ### So what for my faith?
 
@@ -856,12 +926,21 @@ I grow best when someone knows me well enough to ask hard questions. I can invit
 
 ### Answer key
 
-1. Jesus built the church by pouring into a few disciples; accountability flows from intentional relationships aimed at clear marks of maturity.
-2. Resourceful, important, trainable, nice and draining; invest most in the trainable who will become future leaders.
-3. What is the state of your soul? What sins have you committed since we last met? What temptations are you facing? How did you escape them?
-4. Members commit to the mission, attendance and giving; pastors commit to protect, nurture, teach faithfully and be present.
-5. Prayer, then private one-on-one confrontation; going through third parties prevents honest reconciliation.
-6. Make it mutual, always done in love, aimed at restoration, with leaders also watching over their own souls.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. By pouring himself into a few, Jesus produced disciples who carried on and multiplied his mission after him; he said to make disciples, not converts. (How you follow his model is personal reflection.)
+2. (Personal reflection.) From the lecture: Dr. Johnson (following Gordon MacDonald) urges investing most in the very trainable.
+3. Core outcomes: pursuing God, the Word, prayer, sharing faith, the Spirit’s filling, true worship, justice, sacrificial giving, devotion to community, using gifts, and mentoring others. (Your outcomes and plan are personal reflection.)
+4. Very resourceful people (VRPs), very important people (VIPs), very trainable people (VTPs), very nice people (VNPs) and very draining people (VDPs). Pastors drift toward the nice and the draining but should invest most in the trainable. (The rest is personal reflection.)
+5. The state of your soul; sins committed since the last meeting; present temptations; and how you escaped them. (The rest is personal reflection.)
+6. Ephesians 4:11–13: gifted leaders equip the saints for ministry; the Greek word for equipping pictures mending nets and setting bones, aiming at Christlike maturity of the whole body. (The rest is personal reflection.)
+7. (Personal reflection.) From the lecture: Dr. Johnson urges preaching hard texts in love, not as a hammer aimed at one person; preaching through books helps.
+8. (Personal reflection.) From the lecture: Dr. Johnson: membership should answer “Do I fit? Will anyone know me? What is required?” and call people to mission and commitment (a battleship, not a love boat).
+9. Membership is a two-way covenant: pastors owe members protection, care, faithful teaching and presence, since leaders will give an account (Heb 13:17). (Your examples are personal reflection.)
+10. Accountability should be mutual: pastors are accountable to their people, who expect protection, care, faithful teaching and presence (Heb 13:17). (The rest is personal reflection.)
+11. (Personal reflection.) From the lecture: Dr. Johnson: begin with prayer before any confrontation.
+12. Meeting one-on-one first follows Matthew 18:15–17 and avoids gossip and “triangular” relationships; involve one or two others only if the person will not listen, and then the church. Aim at reconciliation and restoration, in love. (Your structure is personal.)
+13. Understanding before judging; love; reconciliation, not vindication; early action; God’s glory; peacemaking; restoration; and closure.
 
 ## Lesson 12: Pastoral Leadership and Church Structure (Part 1)
 
@@ -910,17 +989,12 @@ Ephesians 4:11–13 · 1 Thessalonians 5:12 · Hebrews 13:17 · Romans 12:8 · 1
 
 ### Review questions
 
-1. What two misperceptions about administration does the lecturer warn against?
-2. Why can’t a pastor fully delegate administration?
-3. Describe the three historic models of church government.
-4. What forms can congregational government take?
-5. What does the APEST model propose, and what concerns does it raise?
-6. Where does any church leader’s authority ultimately come from?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Which areas of your life are organized and purposeful, and which need more order?
-2. Why is administration a spiritual task and not just a business one?
+1. What are areas in your life in which you are organized and purposeful? What areas in your life need to be more organized and purposeful? How does your ability to organize and be purposeful in your own life affect your leadership in the administration of your church? What can you continue to do that is effective? What can you do to improve?
+2. What areas in your church are organized and purposeful? What areas in your church need to be more organized and purposeful? How does better organization in your church help you to lead and care for your congregation better? What steps can you, your staff and your board take to improve in this area?
+3. What is the current leadership structure that is in place in your church? What is the Lord leading you to keep the same? What is the Lord leading you to change? How will you lead in a way that motivates people in your staff, board and congregation to embrace the changes you are proposing?
+4. In your church, upon whom does the ultimate leadership fall? Considering your church’s history, gifts and abilities of people in the current congregation and your gifts and abilities, what are three specific actions you can take to strengthen the way the leaders interact? What are three specific actions you can take to strengthen the way the leaders interact with the congregation?
 
 ### So what for my faith?
 
@@ -928,12 +1002,12 @@ Order isn’t the enemy of the Spirit; it serves love. Whatever role I hold, I c
 
 ### Answer key
 
-1. That administration doesn’t matter to ministry, and that ministry is mainly administration.
-2. The church needs a wise ordering of itself, the pastor must set direction and work with the board, and volunteers and staff can’t carry it all.
-3. Episcopalian (bishops), Presbyterian (elders in sessions and presbyteries), Congregational (autonomous local churches).
-4. A single elder with deacons; plural elders (elder-led or elder-ruled); or a congregation that decides major matters.
-5. That the five Ephesians 4 gifts share leadership; concerns include whether apostles and prophets continue and where final responsibility lies.
-6. From God’s Word, rightly interpreted and applied, not from the leader himself.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. (Personal reflection.) From the lecture: Dr. Johnson: good administration intensifies ministry and frees time for care; balance care and leadership.
+3. (Personal reflection.) From the lecture: Dr. Johnson describes three historic models: episcopalian (hierarchical), presbyterian (representative elders) and congregational (autonomous churches, single- or plural-elder or fully congregational); Scripture allows latitude, but every church must be led by effective leaders.
+4. (Personal reflection.) From the lecture: Dr. Johnson: someone must finally be responsible, and any leader’s authority must flow from rightly interpreted Scripture.
 
 ## Lesson 13: Pastoral Leadership and Church Structure (Part 2)
 
@@ -980,17 +1054,13 @@ Hebrews 13:17 · Ephesians 4:11–12 · Acts 6:1–7 · Philippians 1:1 · 1 Tim
 
 ### Review questions
 
-1. In what sense are all believers deacons, and how were formal deacons different?
-2. What qualifications should a church look for in elders beyond character?
-3. List four duties of elders.
-4. What is “ministry creep,” and how can it be remedied?
-5. Why does the lecturer favor a single board?
-6. What are Bolman and Deal’s four frames, and why does the symbolic frame matter?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why does Scripture put character first in its qualifications for church leaders?
-2. How can church structure serve the mission instead of becoming the mission?
+1. Are there any indications in your church where the organism might be serving the organization? Is there a specific event or decision you made recently that would indicate that you are bound by the constitution and policies and procedures to the point that those are becoming more important than the ministry itself? What is your next step to address this situation?
+2. What are three questions Dr. Johnson suggests to determine if someone is qualified to be an elder? Would you include additional questions?
+3. What are the responsibilities for elders that are described in the Bible? How do you describe each responsibility in a way that you can determine if someone is demonstrating that quality?
+4. What does Dr. Johnson mean when he refers to, “ministry creep?” What are structures in your church that need to be added, eliminated or changed?
+5. What are the three characteristics that Dr. Johnson describes that should be true of a person that would indicate that they have the gift of leadership? Do the members of your board exhibit these traits? Is there a way you can mentor people on your board to improve in areas in which they are weak? Are there others in your church that exhibit these characteristics that would be good candidates for being on your board?
 
 ### So what for my faith?
 
@@ -998,12 +1068,13 @@ Structures are meant to serve people, not the other way around. In my church or 
 
 ### Answer key
 
-1. All serve in ministry (Eph 4:12), but a designated group was set apart to meet practical needs (Acts 6; 1 Tim 3).
-2. A healthy aspiration, maturity, a leadership gift, and a track record of wisdom and judgment.
-3. Teaching, oversight and guarding, shepherding (including admonishing), and governance and stewardship of resources.
-4. The gradual addition of boards, committees and layers; restructure periodically and keep the organization lean.
-5. Multiple boards confuse authority and can compete or obstruct each other.
-6. Structural, human, political, symbolic; knowing the church’s story lets a leader call people forward in continuity with their history.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: When constitutions and policies matter more than ministry, the organization has started ruling the organism.
+2. Qualifications: aspiration to the office (1 Tim 3:1), but not desperation for power; maturity (not a recent convert, 1 Tim 3:6); godly character (1 Tim 3:1–7); a gift of leadership (Rom 12:8); and a track record of wise judgment. (Additions are your choice.)
+3. Teach; oversee and guard the flock against wolves; shepherd (including admonishing); and govern and steward resources (Acts 20:28; 1 Pet 5:1–4; 1 Tim 3). (Your descriptions are personal.)
+4. “Ministry creep” is the steady addition of layers of boards and committees (one church of 350 had several boards and about 40 committees, cut to one board and six committees). Churches must periodically restructure, keep standing committees temporary, and stay lean. (Your structures are personal reflection.)
+5. A leader is someone people follow, who influences others, and who knows where they are going. (The rest is personal reflection.)
 
 ## Lesson 14: Pastoral Leadership and Church Structure (Part 3)
 
@@ -1066,17 +1137,15 @@ Structures are meant to serve people, not the other way around. In my church or 
 
 ### Review questions
 
-1. How does the organism come to serve the organization, and why does that lead to decline?
-2. What makes a board meeting productive?
-3. Name five of the ten things to avoid in meetings.
-4. What is the difference between governing and managing?
-5. What should a healthy pastoral review include?
-6. Why is the board chair and pastor relationship so important?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What helps a church develop new leaders rather than wear out the same few?
-2. Why is planning for succession an act of faithfulness?
+1. Do you have a process for training elders in your church? What curriculum do you use for training and who oversees the process?
+2. What are the responsibilities of your elders? How do you communicate the expectations for elders in a way that encourages them to develop care and trust for each other?
+3. How do you purposefully relate to your elders in a way that encourages them and motivates them personally and in their responsibilities as an elder?
+4. What is the selection process for leaders in your church? Is there anything that could be changed in the process or people involved to identify and confirm better leaders in your church?
+5. Which of the four criteria for productive meetings do you already follow? On which of the four do you need improvement? What do you plan to do to make changes?
+6. Of the ten things that Dr. Johnson mentioned to avoid in a meeting, what are three (or more) that you have experienced in a board meeting recently? What can you do with your board to improve in those areas?
+7. On what questions does your board focus when they evaluate the staff? What input does the staff have in determining what questions should be considered in the evaluation process? What can you and your board do to bring encouragement and emphasize focus in areas of strength and bring support in areas where growth is needed? What can you do to agree on the areas and goals of evaluation and make the outcomes measurable?
 
 ### So what for my faith?
 
@@ -1084,12 +1153,15 @@ How I handle meetings and disagreements is part of my discipleship. I can come p
 
 ### Answer key
 
-1. Policies and bylaws gradually become more important than the mission, squeezing ministry into the rules.
-2. Preparation, a set agenda, time limits and a firm end time, clear procedures, and agreed values of civility.
-3. Any five: intimidation, avoiding tough issues, personal attacks, digression, unprepared hot-button issues, unpreparedness, too much on money or people, losing the mission, domination, insisting on unanimity.
-4. Governing sets mission, values, budget and policy and oversees; managing runs daily operations, which belongs to the staff.
-5. The pastor’s spiritual life, family, health and finances, as well as performance, with both encouragement and correction.
-6. Their unity or rivalry shapes the whole church’s unity; a loyal partnership protects the pastor and the church.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson urges a leadership ethos that trains leaders, a “farm system” for future elders.
+2. (Personal reflection.) From the lecture: Elders govern but don’t manage: they guard mission, vision and values, set the budget, steward resources, shape bylaws, help shepherd and review pastors.
+3. (Personal reflection.) From the lecture: Dr. Johnson stresses an intentional, loyal and honest relationship, especially between pastor and board chair.
+4. (Personal reflection.) From the lecture: Set clear qualifications (1 Tim 3; Rom 12) and a healthy selection process.
+5. Careful preparation by everyone; a clear agenda set in advance; time limits per item and a firm end time; proper procedures and agreed core values for civility. (The rest is personal reflection.)
+6. The ten: intimidation and manipulation; avoiding tough issues; disagreement turning into personal attack; drifting from the agenda; hot-button issues without preparation; unpreparedness; too much time on money or people issues; losing sight of mission and vision; letting a few dominate; insisting on unanimity rather than consensus. (Your experience is personal reflection.)
+7. (Personal reflection.) From the lecture: Dr. Johnson: pastor reviews should cover soul, family, health and pay as well as job duties, with both encouragement and correction.
 
 ## Lesson 15: Pastoral Leadership and Leading the Staff
 
@@ -1137,17 +1209,16 @@ How I handle meetings and disagreements is part of my discipleship. I can come p
 
 ### Review questions
 
-1. What makes a staff meeting effective rather than a simple check-in?
-2. How do mission, vision, strategy and tactics relate to an operational plan?
-3. Why is accountability essential to execution?
-4. What is a corrective action plan, and why does it matter before releasing staff?
-5. How can a board be helped to see the value of a sabbatical?
-6. What safeguards help protect leaders from false accusations or temptation?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What makes a church staff, or any team, work well together?
-2. How can a leader give honest feedback in a way that builds people up?
+1. Have you determined and clearly communicated who each staff person reports to and how often? Have you established the lines of communication to be used and set the parameters for mentoring and evaluation? What parts of the process are working well and what could be improved? Are you following through with the process you set up? If not, what do you need to improve and what steps will you take?
+2. Are you currently having regular staff meetings with 100% attendance? If not, how will you communicate that expectation and follow through to make sure it happens?
+3. Of the ten components of a good meeting, which are you doing well and which ones do you need to improve? How do you plan to make the improvements?
+4. Have you as a staff articulated a mission, vision, strategy and operational plan? If not, when and how will you do it? If you have already done that, how have you determined and communicated staff expectations related to each item? How will you structure your staff meetings to focus on how you as a staff are accomplishing what you have set out to do?
+5. What are you and each of your staff reading that is challenging you in an area of your ministry responsibilities? When was the last time you took time in a staff meeting to share something you learned and how it made a difference?
+6. Which members of your staff respond better to encouragement or confrontation? How do you interact differently with various staff members, in the staff meeting and one-on-one, based on their personality and background?
+7. Do you have periodic performance reviews that you keep a record of? Do you have a procedure for establishing an action plan when a staff member is not fulfilling their responsibilities? What verbiage do you use when having a conversation with a staff member that you are releasing because of continued unacceptable performance?
+8. Do you have a procedure for setting boundaries and monitoring behavior of people who have previously been convicted of violent crimes?
 
 ### So what for my faith?
 
@@ -1155,12 +1226,16 @@ Faithfulness includes following through. When I commit to something in my church
 
 ### Answer key
 
-1. It is regular and prioritized, has a clear agenda, keeps the mission and vision in front, and holds people accountable for commitments.
-2. Mission (why) drives vision (where), which shapes strategy (how), which produces tactics (who and when) in the operational plan.
-3. Without someone asking for progress on commitments, plans drift and nothing gets done.
-4. A written plan naming needed changes and a time frame; it gives a fair chance to improve and ensures a release is never a surprise.
-5. Show it is intentional, with a renewal plan, reading and a report back, and point to professions that already offer sabbaticals.
-6. Windows in office doors, telling your spouse about meetings, avoiding being alone in a home with someone of the opposite sex, and using common sense.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Determine reporting relationships, how often supervisors meet, and procedures for supervision and communication.
+2. (Personal reflection.) From the lecture: Dr. Johnson: staff meetings should be regular, a priority, with full participation.
+3. Components Dr. Johnson names include: regular meetings that are a priority; a clear agenda; a predictable time; full participation; encouragement; keeping mission, vision, strategy and tactics in view; accountability on the operational plan; information; innovation (“What are you reading?”); and prayer and nurture. (Your improvements are personal reflection.)
+4. (Personal reflection.) From the lecture: Mission is why we exist, vision is where we are going, strategy is how, and tactics are who and by when; work from a yearly operational plan with accountability.
+5. (Personal reflection; no set answer.)
+6. (Personal reflection.) From the lecture: Mix directing, explaining, persuading, encouraging and observing, and be culturally sensitive in how you correct, especially where shame runs deep.
+7. (Personal reflection.) From the lecture: Dr. Johnson: assess regularly; use a written corrective action plan with clear changes and a time frame; keep records; when releasing, make it about what’s best for the church, give time and generous severance (unless for moral failure), and say a gracious farewell.
+8. (Personal reflection.) From the lecture: For known offenders, Dr. Johnson says pastors monitor them with strict boundaries, and repeat offenses mean removal to protect the church.
 
 ## Lesson 16: Pastoral Leadership and Performance
 
@@ -1209,17 +1284,18 @@ Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · John 15:8
 
 ### Review questions
 
-1. What four objections to metrics does the lecturer acknowledge?
-2. Give three reasons churches should measure performance.
-3. How does the parable of the talents relate to metrics?
-4. Why is the number of returning visitors more telling than first-time visitors?
-5. What guidelines make metrics relevant?
-6. How can outcomes guide where a leader invests time?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. God calls us to be fruitful as well as faithful. How would you measure fruitfulness in your own ministry or service?
-2. What are the dangers of measuring spiritual growth, and how can we avoid them?
+1. When people ask you as the pastor, “How is the church doing?” How do you answer that question? In what ways would you like to be able to answer that question more specifically and completely than you can now?
+2. How would you answer each of the 4 objections to using metrics that Dr. Johnson mentioned using logic, Scripture and personal experience?
+3. Using the metaphor of a life cycle of birth, growth, decline and death, where on that continuum would you describe the church you are in right now? Why? What do you think it would look like if your church moved to a state of growth or continued in a stage of growth?
+4. What training, skills and experience do you need to successfully manage the business aspects of a church? What do you have already and what do you lack? How do you plan to get the necessary training, skills and experience that you lack?
+5. Dr. Johnson states that, “you measure what you value.” What are areas of your life that you measure? What are areas in your life that you say you value but you don’t measure?
+6. What are areas in your pastoral ministry that you measure? What are areas that you say you value but you don’t measure? What can you do to begin measuring those areas?
+7. What is an example of a need in your church that you identified by using metrics? How are you addressing that need? How has it made a difference in the lives of people?
+8. What is the mission and vision of your church? How are you measuring to determine if you are accomplishing them? In what areas are you doing well? In what areas do you need improvement? What are your goals moving forward? What metrics will you use to determine if you reach your goals?
+9. What are the desired outcomes for people in your church? What are the goals you set to reach those outcomes? What metrics will you use to determine if you reach your goals?
+10. How do you choose who you should spend time mentoring? Who are you mentoring now? Is there someone you should begin mentoring?
 
 ### So what for my faith?
 
@@ -1227,12 +1303,18 @@ Faithfulness and fruitfulness go together. I can name one or two outcomes I want
 
 ### Answer key
 
-1. Metrics can be reductionistic, feel too corporate, struggle to measure spirituality, and reveal uncomfortable truths.
-2. The church has a business side that needs standards; some things can and must be measured; Scripture values assessment; and effectiveness requires knowing real needs.
-3. God expects a return on what he entrusts, and there will be an accounting.
-4. Returns show whether people found a welcome and a reason to stay, not just whether they visited.
-5. Measure what you want to accomplish, in an actionable time frame, focusing on outcomes, on truly measurable things, with a manageable number.
-6. Investing in those showing real growth multiplies impact, as Jesus focused on those who would follow without excuses.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson notes most annual reports rely on stories; few churches can say how they know they’re doing well.
+2. Objections: metrics are reductionistic; too corporate; spiritual realities are hard to measure; results may be uncomfortable. Dr. Johnson’s answers: the church has a business side and decline is not inevitable; if people work hard for “soles,” how much more for souls; some things can and must be measured (giving, attendance, baptisms, membership), and we measure what we value; Scripture validates it (Numbers, the parable of the talents, the judgment seat, 2 Cor 5:10); and imprecise measurement of the right thing beats precise measurement of the wrong thing. (Your experience is personal.)
+3. (Personal reflection; no set answer.)
+4. (Personal reflection; no set answer.)
+5. (Personal reflection; no set answer.)
+6. (Personal reflection; no set answer.)
+7. (Personal reflection; no set answer.)
+8. (Personal reflection.) From the lecture: Dr. Johnson’s process: start with a clear mission and vision, define core outcomes, and create a manageable number of relevant outcome metrics, each with an owner and a reporting rhythm.
+9. (Personal reflection.) From the lecture: Metrics should measure outcomes, not activities, fit an actionable time frame, and be truly measurable.
+10. (Personal reflection.) From the lecture: Measuring outcomes also guides where to invest time: in people serious about growing, as Jesus chose whom to pour into (Luke 9:57–62).
 
 ## Lesson 17: Pastoral Leadership and Conflict (Part 1)
 
@@ -1282,17 +1364,13 @@ Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corin
 
 ### Review questions
 
-1. Why is conflict inevitable in pastoral ministry?
-2. What three reasons for conflict does the lecturer give?
-3. How can unresolved conflict harm a leader?
-4. Why does change create conflict between leaders and congregations?
-5. Name four other common sources of church conflict.
-6. How does a clear pastoral identity reduce conflict?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why is conflict unavoidable in ministry, and how might God use it to refine us?
-2. Is there an unresolved conflict you need to address?
+1. What is a conflict you are currently having? What is the root cause? How is it distracting you? How is it keeping you from fulfilling your calling? What are you doing to resolve it? What are you learning in the process about yourself and about how to approach conflict?
+2. What is a ministry conflict that you have had in the past that you waited too long to address? How did you resolve it? What did you learn in the process about yourself and about how to resolve conflict?
+3. In what ways are your relationship with your staff good? In what areas do you have conflict? What is the source of the conflict? What are you doing currently to strengthen areas of agreement and address areas of conflict?
+4. Over what aspects of your preaching has there been conflict? How have you dealt with those situations? In what areas was this a confirmation of how you approach preaching? How has your perspective on preaching changed as a result?
+5. What is your identity as a pastor? How have you let people define your role?
 
 ### So what for my faith?
 
@@ -1300,12 +1378,13 @@ Conflict doesn’t mean God has abandoned me; he often uses it to refine me. Whe
 
 ### Answer key
 
-1. Sin, competing desires and spiritual warfare are part of life, and leaders must confront and change things.
-2. It is part of life; it comes with the leadership role; God allows it for our growth.
-3. It drains energy, distracts and distorts perspective, and can derail a calling.
-4. Leaders are called to move people forward, while many people want things to stay the same.
-5. Any four: leadership style, worship style, staffing, budgets, preaching, disappointing metrics, unmet expectations.
-6. It lets a pastor filter expectations and decline roles that aren’t his calling, instead of trying to please everyone.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson: conflict depletes energy (the leader’s currency), distracts and turns us inward, and can derail a calling like black ice; God also uses it to refine us.
+2. (Personal reflection; no set answer.)
+3. (Personal reflection.) From the lecture: Staffing conflicts can come from disloyal or inherited staff, or outsiders wanting control.
+4. (Personal reflection.) From the lecture: Preaching conflicts commonly concern length, texts, approach and humor.
+5. (Personal reflection.) From the lecture: Dr. Johnson: without a settled theological identity, pastors chase everyone’s expectations; with one, they can say what they are not (therapist, referee, judge).
 
 ## Lesson 18: Pastoral Leadership and Conflict (Part 2)
 
@@ -1362,17 +1441,26 @@ Conflict doesn’t mean God has abandoned me; he often uses it to refine me. Whe
 
 ### Review questions
 
-1. What does “building capital before change” mean?
-2. Why does a theology of worship reduce worship wars?
-3. How can a church reduce conflict over the budget?
-4. Why can claiming “God told me” escalate conflict?
-5. What critical questions should leaders ask in conflict?
-6. What is pulpit abuse, and why should it be avoided?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What does it mean to build trust before making changes?
-2. How can you ground a disagreement in Scripture rather than personal preference?
+1. What specific actions have you taken to create “capital deposits” so that when you suggest or implement change, you have enough to “withdraw” to cover the relational and emotional costs that you will incur in the process?
+2. What’s a change you made where you planned ahead and managed it well? What were the short and long-term effects? What would you do the same? What would you do differently?
+3. What’s a change you made where you did not plan or manage it well? What were the short and long-term effects? What would you do differently? What would you do the same?
+4. What situations in the history of your church have caused people to feel hurt and betrayed? What are you doing to build trust over a period of years?
+5. What are some priorities that you have for mission or vision that are different than ones that your elders or congregation have articulated so far? How will you convince them of the importance of your priorities so they will agree with you and support you before you begin planning and implementing them?
+6. What is a strategy that was effective in growing your church to this point but will not be effective in helping your church to grow to the next stage? How will get the support of your board and congregation to make the transition to a new strategy?
+7. What are events and people of the past of your church that should be celebrated and honored? How are you structuring your ministry to include and build on these?
+8. What are events and people of the past that left a legacy that needs to be overcome? How are you structuring your ministry to recognize and deal with these?
+9. What are elements of your church and its culture that should not be changed, at least for a while? How do these elements advance the mission and vision of your church?
+10. What are the strengths of your leadership style and gifts? What are your weaknesses? How do your leadership style and gifts fit with leading the staff, board and congregation of your church? What fits well? What do you need to work on? What are you doing on an ongoing basis to improve your leadership skills?
+11. What is your theology of worship? How will you communicate that to your staff, board and congregation? What procedures will you put in place to work out the practical implications?
+12. What is your plan for you and your staff to read and study together the book, “5 Dysfunctions of a Team,” by Patrick Lencioni? What activities are you planning to build a team identity?
+13. How do you structure your congregational business meeting to focus on mission and vision so your congregation has a context in which to understand your budget?
+14. When there is a conflict in your church and one or both parties claim that their position is, “God’s will,” why does that often escalate the conflict? What can you do that is helpful in situations like this? (27:35)
+15. What is a conflict that you have been avoiding? What can you do today to set a specific time and strategy to deal with it?
+16. What is a situation in your church that the board made a decision based on consensus, not unanimity? How are they doing in supporting that decision as a group? How will you advise and encourage them in the future when these types of issues arise?
+17. What is a conflict you have had where the real issue isn’t what the conversations have been about? What can you do in a conflict you are having right now, or in future conflicts, to clarify what the real issue is?
+18. What is a time that you have considered preaching in a way that would be directed at one person or group? What do you do to avoid that urge?
 
 ### So what for my faith?
 
@@ -1380,12 +1468,26 @@ In my own disagreements, I can slow down, ask what the real issue is, consider w
 
 ### Answer key
 
-1. Earn trust through competent, caring, consistent ministry before making changes, which always cost trust.
-2. It moves the debate from personal taste to shared biblical principles, such as worship as response to revelation.
-3. Involve people early, frame the meeting around mission and vision, celebrate results, explain strategy, then show the cost.
-4. It forces others to argue with God, turning disagreements into black-and-white battles.
-5. What’s the aim? What’s the real issue? What am I doing to provoke this? What is the adversary doing?
-6. Using sermons to target a critic; it misuses God’s Word and neglects the whole congregation.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Competence, compassion, consistency and care are deposits; changes are withdrawals. Don’t spend the honeymoon on big changes.
+2. (Personal reflection; no set answer.)
+3. (Personal reflection; no set answer.)
+4. (Personal reflection.) From the lecture: Know the church’s history of conflict.
+5. (Personal reflection.) From the lecture: Be patient: help people become dissatisfied with the status quo before introducing change.
+6. (Personal reflection.) From the lecture: Create a culture for change: “What got us here won’t get us there.”
+7. (Personal reflection.) From the lecture: Respect the past and leave some things the same.
+8. (Personal reflection; no set answer.)
+9. (Personal reflection.) From the lecture: Respect the past and leave some things the same.
+10. (Personal reflection.) From the lecture: Keep growing, let people see your heart, and ask patience with your weaknesses.
+11. (Personal reflection.) From the lecture: Dr. Johnson teaches that worship is a response to revelation (Exod 15), so he places the sermon earlier and lets songs, prayer and giving respond to the Word.
+12. (Personal reflection.) From the lecture: Lencioni’s five dysfunctions: absence of trust, fear of conflict, lack of commitment, avoidance of accountability, inattention to results; build trust through vulnerability and shared fun.
+13. (Personal reflection.) From the lecture: Turn the “budget meeting” into a “mission meeting” that celebrates, reminds of vision and strategy, then shows the cost.
+14. Claiming God is on your side turns a disagreement into a spiritual verdict, leaving no room for discussion or compromise and making the other side seem opposed to God. Learn to disagree without claiming God’s authority for your position (Acts 15; Phil 4:2); seek consensus and use truth, not power.
+15. (Personal reflection; no set answer.)
+16. (Personal reflection.) From the lecture: Don’t insist on unanimity; aim for consensus and then speak with one voice.
+17. (Personal reflection.) From the lecture: Ask: What’s the real issue (“the thing in the bushes”)? What am I doing that provokes this? What is the adversary doing?
+18. (Personal reflection.) From the lecture: Avoid pulpit abuse: never preach at one person.
 
 ## Lesson 19: Pastoral Leadership and Enlisting the Congregation
 
@@ -1435,17 +1537,18 @@ Ephesians 4:11–16 · Matthew 5:13–16 · John 17:15–18
 
 ### Review questions
 
-1. Why do giving and volunteering problems often trace back to people not being “in the story”?
-2. How do mission and vision differ?
-3. What makes a good entry point for newcomers?
-4. Why are mentors at handoff points so important?
-5. How do churches often misuse volunteers, and what is the alternative?
-6. Describe the four models of how the church relates to culture.
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How can you help a newcomer find their place in your church's story?
-2. What part of your church's mission are you personally invested in?
+1. What does Dr. Johnson mean when he refers to people, “not being the in story?” Which people might that describe in your church? What can you do to change that?
+2. Greg Ogden speaks of the second reformation as the recovery of the ministry to the people. In what ways do the mission, vision and strategies of your church focus on this? In what ways do these need to be changed to reflect this?
+3. How do you want people to think and feel when they first enter your church? What are you doing to accomplish that?
+4. What characteristics do you look for in people who would create a good, “first impression.” What training to you have in place for them?
+5. How do you care for a new person in entry points like the worship service or a mid-group? How can you do better to make them more at ease and aware of what is happening?
+6. Do you have a multi-week, “entry” class for new people to tell them about the church and invites them to tell their story? What characteristics would you look for in people to lead this class? What kind of training would you give them?
+7. What is the path in your church to go from someone who is a new person, to being actively involved in the mission and vision of the church? Who will be the mentors to serve at key hand-off points? How will you identify and train these mentors?
+8. What mid-groups or small groups do you have that people can join? What process do you have to introduce people to these groups and help them join?
+9. At what point do you ask people what they are passionate about? What process do you have for helping people find a place to serve in an area that they are passionate about and also gifted in? What additional training and mentoring do you have available to help people be successful when they serve?
+10. What are you doing in your church to help people articulate their faith and be able to give rational arguments for current cultural issues?
 
 ### So what for my faith?
 
@@ -1453,12 +1556,18 @@ I’m not meant to be a spectator. I can look for the next step in my church, su
 
 ### Answer key
 
-1. People give their time and money to a mission they own; spectators don’t invest.
-2. Mission is the shared, biblical purpose of every church; vision is a church’s particular picture of its future.
-3. Welcoming greeters who remember being new, an alert worship service, clear signs and an entry class to hear people’s stories.
-4. Without guides at each transition, newcomers stall and never become committed members and servants.
-5. They fill gaps with untrained people in roles that don’t fit; instead, train people and place them by gifts and passions.
-6. The church separated from the world, in (conformed to) the world, over the world (politically), and engaging the world as salt and light.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. People not “in the story” have not been drawn into the church’s mission and vision, so they don’t give or serve; it often shows in giving and volunteering problems. (Who and how to change it is personal reflection.)
+2. (Personal reflection.) From the lecture: Leaders equip and the people do the ministry (Eph 4:11–13).
+3. (Personal reflection; no set answer.)
+4. (Personal reflection.) From the lecture: Use greeters who are newer members, trained in first impressions; walk through your church as a first-time guest.
+5. (Personal reflection; no set answer.)
+6. (Personal reflection; no set answer.)
+7. (Personal reflection.) From the lecture: Clear next steps: entry class, mid-size class, small group, membership, discovering gifts, serving, with mentors at each handoff (ideally an assimilation pastor).
+8. (Personal reflection.) From the lecture: Get newcomers into small groups early so they know someone.
+9. (Personal reflection.) From the lecture: Fit people to their gifts, passions and desires, not just the church’s gaps; offer training; encourage and celebrate volunteers.
+10. (Personal reflection.) From the lecture: Dr. Johnson favors the church engaging the world as salt and light, and mid-size teaching groups for substantive training.
 
 ## Lesson 20: Pastoral Leadership and Finances (Part 1)
 
@@ -1515,17 +1624,22 @@ I’m not meant to be a spectator. I can look for the next step in my church, su
 
 ### Review questions
 
-1. Why must a pastor model financial integrity before teaching on money?
-2. What is the difference between good and bad debt?
-3. Why should pastors preach on money without apology?
-4. Name the five wealth themes the lecturer teaches.
-5. Why does he say Christian giving isn’t bound to the tithe?
-6. How can a church give its general offering more dignity?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does your handling of your own money affect your credibility in teaching others about giving?
-2. What would it look like for your giving to be truly sacrificial?
+1. In what ways do you manage your household finances that models how to manage church finances well? In what ways do you manage your household finances poorly? How can you improve? What steps will you take to improve?
+2. Have you established a budget for your household? What is your process for creating a budget and sticking to it? How often do you evaluate your spending patterns?
+3. What items have you purchased on credit that are appreciating assets? What items have you purchased on credit that are depreciating assets?
+4. What are your priorities and goals for your long-term financial planning? What strategies are you implementing to achieve them? How often do you re-evaluate? What criteria do you use to choose a financial adviser?
+5. When is the last time that you preached a sermon and taught something about giving and/or managing your money as part of the central idea of the text? What specifically did you teach? What did you learn as a result? How did people in your congregation respond?
+6. What is a passage of scripture that you plan to preach in the future that has an element related to giving and/ or managing your money? What is the main point of the passage? How do you plan to apply it to your life? How will you encourage others to apply it?
+7. How have you invested wisely in the past? How have you invested poorly in the past? What can you invest in right now that looks like a wise investment?
+8. Of the five wealth themes that Dr. Johnson mentions, which are taught and illustrated by a passage of scripture that you have been reading or studying recently? What is God teaching you? How will you incorporate it into your preaching?
+9. In what ways would you describe your giving as regular and sacrificial? In what ways does God want you to change your giving patterns? How are you incorporating this concept into your preaching?
+10. What would you teach if you had a seminar at your church focusing on finances? What curriculum and strategies would you use to teach them? When will you schedule your next one?
+11. What do you say and do to encourage people to view giving with dignity? What can you do differently to improve in this area?
+12. What are your guidelines for special offerings? How do your guidelines help you to respond to needs pro-actively rather than reactively? What changes should you make in your current policy?
+13. What is a gift you made recently that required you to give up something else? What is the Lord asking you now to give toward something that will require sacrifice on your part? What passages of scripture teach sacrificial giving? How will you preach this principle?
+14. What debt do you have that is limiting what you can give? Is the Lord prompting you to pay it off? What is your strategy to do it?
 
 ### So what for my faith?
 
@@ -1533,12 +1647,22 @@ What I do with money shows where my heart is. I can review my budget, set aside 
 
 ### Answer key
 
-1. A leader who can’t manage his own finances has no credibility leading the church’s.
-2. Good debt finances things that hold or gain value; bad debt buys depreciating things on credit at high interest.
-3. Scripture speaks about money often, and teaching it helps people obey, trust God, escape idolatry and store treasure in heaven.
-4. Money is dangerous; it has limits; it is fragile; God owns it; and it reveals our heart.
-5. Grace calls for generous, sacrificial, systematic giving rather than a legal percentage (and the Old Testament total was well above ten percent).
-6. Treat it as a joyful act of worship and celebration, explaining why we give, rather than apologizing for it.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: A leader who can’t manage his household can’t manage God’s (1 Tim 3:5).
+2. (Personal reflection.) From the lecture: Make and review a budget against actual income.
+3. (Personal reflection.) From the lecture: Good debt finances appreciating assets (such as a home mortgage); bad debt finances depreciating purchases on credit.
+4. (Personal reflection.) From the lecture: Invest strategically with a trustworthy, skilled financial planner and set targets by age.
+5. (Personal reflection.) From the lecture: Preach on money whenever the text raises it, without twisting the text, manipulating or inducing guilt.
+6. (Personal reflection.) From the lecture: Passages Dr. Johnson mentions include Prov 3:9–10; Matt 6; Luke 16; Luke 19; 2 Cor 8–9; Phil 4.
+7. (Personal reflection; no set answer.)
+8. The five themes: money is dangerous (abundance breeds self-sufficiency); money has limits (no ultimate joy); wealth is fragile (it flies off like an eagle, Prov 23:5); God owns it and we are stewards; and it reveals our heart and loyalty (Luke 12:34; Matt 19:21). (The rest is personal reflection.)
+9. (Personal reflection.) From the lecture: Giving should be regular and planned, generous and sacrificial, first and best, proportional to prosperity.
+10. (Personal reflection.) From the lecture: Dr. Johnson urges teaching on money itself (debt, investing), not just giving, and checking seminars against your convictions.
+11. (Personal reflection.) From the lecture: Give general offerings dignity and joy as an act of worship, not an apologetic box at the back.
+12. (Personal reflection.) From the lecture: Set guidelines for special offerings so the church isn’t merely reactive.
+13. (Personal reflection.) From the lecture: Sacrificial giving costs us things we’d otherwise do; passages include 2 Cor 8–9.
+14. (Personal reflection.) From the lecture: Consumer culture and debt make people unable to give; teach discipline first.
 
 ## Lesson 21: Pastoral Leadership and Finances (Part 2)
 
@@ -1587,17 +1711,14 @@ James 2:1–4
 
 ### Review questions
 
-1. What problems can designated giving cause?
-2. Why does the lecturer question separate faith-promise budgets?
-3. When can church debt be appropriate?
-4. What controls help prevent embezzlement?
-5. What are the arguments for and against a pastor knowing what people give?
-6. How should a church handle the pastor’s salary in budget reporting?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why might giving to the general budget serve the church better than designating gifts?
-2. How can a church handle money in a way that builds trust?
+1. What is your current policy on designated gifts? Why does Dr. Johnson say that it is better for the church to determine their priorities in the budget then people give to the general budget? Are there changes that you can make to your church budget to reflect this approach?
+2. What is the purpose of “faith-promise” offerings? What are the advantages? What are the disadvantages? Would you encourage or discourage the use of this approach in your church? Why?
+3. What is the process in your church for proposing, creating and approving a budget? What is your process for soliciting and evaluating input so that people feel heard and you are considering accurate and relevant information? How do you determine and communicate which budget items will get paid first?
+4. What are your policies for spending the church’s money? What are your policies for reporting expenditures? How often and by whom are these expenditures audited?
+5. Who handles money in your church? What are your procedures for making deposits and balancing the accounts? How often and by whom are the accounts audited?
+6. What are the pros and cons of not knowing as a pastor, how much people in your church give to the church? What are the pros and cons of knowing? What is your position as a pastor on whether or not to know, and why?
 
 ### So what for my faith?
 
@@ -1605,12 +1726,14 @@ Giving to my church is an act of trust in God and in the leaders he has placed t
 
 ### Answer key
 
-1. It bypasses shared budget decisions, can circumvent leaders, and leaves basic operating costs underfunded.
-2. It can make one kind of giving seem more spiritual, when all giving should be faith-filled and promised.
-3. When it serves the mission, is manageable, and is paid off with discipline, as with a needed building.
-4. Prompt deposits, two signatures on checks, term limits for treasurers, verifying systems, and periodic audits.
-5. Not knowing guards against favoritism; knowing lets a pastor shepherd, since giving reveals the heart.
-6. Present total staff costs rather than individual salaries, and explain the guidelines used to set pay.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Gifts earmarked for a pet project or person can bypass the church’s budgeting process and starve basic costs. It is better for the church to set priorities in the budget (letting mission, vision and strategy drive it) and for people to give to the general budget, trusting leaders to decide. (Your changes are personal reflection.)
+2. A separate “faith-promise” budget asks people to pledge by faith beyond regular giving, usually for missions. It can raise extra funds, but Dr. Johnson warns it can create a spiritual hierarchy of giving; all giving should be faith and promise. (Your view is personal.)
+3. (Personal reflection.) From the lecture: Let mission, vision and strategy drive the budget and set priorities for what gets paid first if income falls short; pastors speak in discussions, then support what the leaders and church decide.
+4. (Personal reflection.) From the lecture: Treat the budget as a guideline, not a straitjacket; report basic income and expenses regularly, with nothing hidden; audit periodically.
+5. (Personal reflection.) From the lecture: Trained people of impeccable character (not preferably the pastor) handle money, with prompt deposits, two signatures, term limits, verification and periodic audits.
+6. Not knowing protects against favoritism (Jas 2:1–4); knowing helps a pastor shepherd, since giving reveals the heart. A middle way: the business manager flags families who may need pastoral attention. (Your position is personal.)
 
 ## Lesson 22: Pastoral Leadership and Innovation
 
@@ -1658,17 +1781,16 @@ Acts 17:6
 
 ### Review questions
 
-1. Why must churches keep innovating?
-2. How did believing and belonging change from the early church to Christendom to post-Christendom?
-3. Name four of Murray’s categories of believing and belonging.
-4. What steps help close a church’s back door?
-5. What three paradigm shifts does a post-Christendom church need?
-6. What does an “ancient-future” church look like?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How can a church engage its culture without becoming like the world?
-2. What new approach might help your church reach people today?
+1. What publications do you read to keep track of current trends and events in the world? What is an article you read recently that you incorporated into a sermon or as part of a strategy to implement your mission and vision? How did it make a difference?
+2. What books are you reading about Christian leaders and/ or ministries that are having a positive impact in their community and the world? What is an idea you used to incorporate into a sermon or as part of a strategy to implement your mission and vision? How did it make a difference?
+3. How did Stuart Murray describe what it meant for believers to, “believe and belong” in the historical eras of the early Church, Christendom and post-Christendom?
+4. How does Dr. Johnson describe people who attend your church who belong but don’t believe, or belong and partially believe? How do you identify the people that fit into this group? How does your mission and vision address the priority of moving these people into the category of believing and belonging? What strategies are you using to accomplish this? What metric will you use to determine if it’s happening?
+5. How does Dr. Johnson describe people who attend your church who believe but don’t belong, or believe and partially belong? How do you identify the people that fit into this group? How does your mission and vision address the priority of moving these people into the category of believing and belonging? What strategies are you using to accomplish this? What metric will you use to determine if it’s happening?
+6. How does Dr. Johnson describe people who attend your church who don’t believe or belong? How do you identify the people that fit into this group? How does your mission and vision address the priority of moving these people into the category of believing and belonging? What strategies are you using to accomplish this? What metric will you use to determine if it’s happening?
+7. Why does Dr. Johnson recommend that you focus your energies on a small number of innovations at one time? What are one or two innovations that are dynamic and likely to succeed in a short amount of time your church? How will they help you succeed in your mission and vision? What strategies will you use to implement them? How will you measure their effectiveness?
+8. How do you consciously structure your church services and ministries by including both traditional elements and innovative elements? What are the elements that help people value the authors, song writers, preachers, theologians and traditions of the past? What are the elements that create a sense of freshness, innovation and expectancy?
 
 ### So what for my faith?
 
@@ -1676,12 +1798,16 @@ I can be both rooted and fresh. Holding firmly to the faith handed down, I can a
 
 ### Answer key
 
-1. Culture keeps changing; methods that once worked lose effectiveness, so churches must find better ways to reach people.
-2. Early church: both essential for survival. Christendom: both mandated by the state. Post-Christendom: both optional.
-3. Any four: believe and belong; belong without believing; belong but partly believe; believe but partly belong; belong but not yet believe; believe but not ready to belong; neither.
-4. Pursue leavers, listen humbly in exit interviews, and assess and respond to the reasons people leave.
-5. From maintenance to mission, from institution to movement, and from the center to the margins.
-6. A church that honors historic tradition, liturgy and preaching while offering freshness and genuine engagement with today.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson urges reading widely (news, culture, important books) to stay current.
+2. (Personal reflection.) From the lecture: Learn from ministries making real impact without merely copying them.
+3. In the early church, believing and belonging were essential for survival; in Christendom both were mandated; in post-Christendom both are optional.
+4. Those who belong without believing, or belong but only partly believe, are part of the congregation’s life but not (fully) committed to the faith; churches need strategies that challenge them toward believing. (Identification, strategies and metrics are personal reflection.)
+5. Those who believe but are not ready to belong, or only partly belong, hold the faith but are not committed to the church community; the church must challenge them toward belonging. (The rest is personal reflection.)
+6. The growing group who neither believe nor belong. (The rest is personal reflection.)
+7. Endless brainstorming never gets done; pick two strategies and three goals and execute them. (Your innovations are personal reflection.)
+8. (Personal reflection.) From the lecture: People want an “ancient-future” church (Robert Webber), rooted in tradition and liturgy and also fresh; even worship space communicates reverence or informality.
 
 ## Lesson 23: Pastoral Leadership and Transitions
 
@@ -1734,17 +1860,15 @@ Jonah 1:1–3 · Numbers 27:18–23 · Deuteronomy 34:9 · Judges 2:7–10 · Is
 
 ### Review questions
 
-1. Why does the lecturer stress managing present leadership before thinking about transition?
-2. What does “the grass is brown on both sides” mean for pastors?
-3. Why shouldn’t hard times automatically signal it’s time to leave?
-4. List five of Fred Smith’s clues to a potential successor.
-5. What questions help a leader know when to leave?
-6. Describe the four types of departing leaders and which to imitate.
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What are you building now that you would want to leave behind?
-2. How can you tell the difference between God's call to move on and the pull of "greener grass"?
+1. What are you doing in your ministry now to build trust and develop a vision? How will you know if you are making progress?
+2. If it’s true that, “Success is not what you are going to, but what you are leaving behind,” what did you leave behind at the last place you were a pastor that you are proud of? What specific actions did you take that resulted in those things? What did you leave behind that was negative? What could you have done differently to prevent it?
+3. What is a time in your life when you changed your situation because you had a romanticized view of what you were going to? What did you realize later that you didn’t notice at first? How does that experience help you appreciate where you are and be cautious and discerning as you evaluate other situations?
+4. When have you experienced a difficult situation and stayed until it was resolved? What did you learn in the process? How has it changed you as a person and in your ministry as a pastor?
+5. When you are discipling someone who could take over for you, what ten characteristics does Fred Smith recommend that you look for in that person? Who have you decided that you will disciple? What is the process you will use to disciple them? How will you evaluate the process along the way?
+6. What are the questions that Dr. Johnson suggest that you ask yourself when you are considering whether it’s time for you to leave the position of pastor at a particular church? How would you answer them now? How often will you plan to revisit these questions?
+7. What are the four types of leaders that transition? Which one of these would describe you in previous churches you have transitioned out of? Which one was the previous pastor at your church? How has that affected your transition into the position you are in now? What type do you want to be when you transition out of your current church? What will you do to make that happen?
 
 ### So what for my faith?
 
@@ -1752,12 +1876,15 @@ Faithfulness where God has placed me matters more than dreaming of somewhere eas
 
 ### Answer key
 
-1. Effective ministry takes years, and success is measured by what you leave behind, not your next position.
-2. Every church has sinners and problems; moving won’t escape them, and idealizing other places is a trap.
-3. God often uses storms to deepen us, and leaving too soon cuts short growth and trust.
-4. Any five: proven leadership, visionary thinking, constructive discontent, practicality, taking responsibility, finishing, mental toughness, peer respect, family respect, listening.
-5. Have I reached my most effective years? Am I losing board or staff support? Has the church outgrown me? Have I lost passion? Is God calling me to a new chapter? Do trusted counselors agree?
-6. Monarchs cling, generals plot comebacks, governors disappear, ambassadors mentor successors and remain available; be an ambassador.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Effective ministry takes years; longevity builds trust.
+2. (Personal reflection.) From the lecture: Success is measured by what you leave behind, not where you go next.
+3. (Personal reflection.) From the lecture: Don’t lust after an “airbrushed” church (Peterson): every congregation is full of sinners, led by sinners.
+4. (Personal reflection.) From the lecture: Criticism and storms aren’t automatically signs to leave; God often uses them for growth.
+5. Fred Smith’s ten: proven leadership, vision, constructive discontent, practicality, willingness to take responsibility, finishing well, mental toughness, respect from peers, respect from family, and listening. (Your disciple and process are personal reflection.)
+6. Have you stayed long enough to reach your most effective years? Are you losing the board’s support or the staff’s cooperation? Has the church outgrown your abilities? Have you lost your passion and fresh voice? Is God calling you to a new chapter (be honest about ambition)? Does your closest counsel affirm it? (Your answers are personal.)
+7. Monarchs (cling until forced out), generals (leave and plot a comeback), governors (vanish completely) and ambassadors (mentor a strong successor and remain available). Dr. Johnson urges being an ambassador. (The rest is personal reflection.)
 
 ## Glossary
 

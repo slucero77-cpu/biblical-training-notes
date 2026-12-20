@@ -50,17 +50,17 @@ Matthew 28:19 · Titus 3:5 · Acts 22:16 · Romans 6:3–4 · 1 Corinthians 12:1
 
 ## Review questions
 
-1. What three truths does baptism picture?
-2. What are the three main historical debates about baptism?
-3. What four elements make up a clear baptism testimony?
-4. Why should baptism be public rather than private?
-5. What guideline helps decide when a child is ready?
-6. What are the arguments for immediate baptism versus a season of discipleship first?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does baptism picture about cleansing, union with Christ, and joining His body?
-2. How can a church make a baptism a meaningful moment for the whole congregation?
+1. What are the Biblical arguments for and against infant baptism? What are the Biblical arguments for and against baptism for someone who has confessed faith in Jesus?
+2. What is your church’s policy on baptism? Do you agree with it? If so why and how will you encourage people to participate? If not, why not, and how will you encourage your staff, leaders and congregation to change their position?
+3. Do you agree with Dr. Johnson that baptism is a means of grace that sanctifies but does not justify? If so, why? If not, why not?
+4. How do you explain the purpose for baptism to candidates? How do you check to determine what they understand?
+5. What are the elements that you recommend that people include in their testimony? What is your procedure for having them write it out and having someone go over it with them? What are the advantages that Dr. Johnson gives for recording someone’s testimony and presenting it as a video at the baptismal service? What process would you set up to make this happen?
+6. Why is it appropriate to create an atmosphere of enthusiasm, intensity and excitement, as well as dignity and reverence, at a public baptism? How will you structure the components of the service to promote these elements?
+7. What Biblical reasons does Dr. Johnson give for baptism being a requirement for church membership? Is baptism a requirement for membership in your church? How do you handle situations where people have been baptized in other denominations and/or using various modes?
+8. What are some of the risks involved in baptizing children? What criteria do you have for having a conversation with a child and their parents regarding the baptism of the child?
+9. How does Dr. Johnson explain the tension between someone getting baptized immediately when they come to faith, or waiting a while to confirm that their faith is real? What criteria do you have in place to have a conversation with someone about when they should be baptized?
 
 ## So what for my faith?
 
@@ -68,12 +68,17 @@ My baptism declared that my old life died and I rose with Christ into his family
 
 ## Answer key
 
-1. Cleansing, identification with Christ, and initiation into his body.
-2. Who should be baptized (infants or believers), the mode (immersion, sprinkling, pouring), and whether it saves or is a means of sanctifying grace.
-3. Life before Christ, realizing your need for a Savior, how you came to Christ, and how your life has changed.
-4. It is a public declaration and a corporate act of the church; private baptisms can also rob families of the moment.
-5. When the child can articulate a faith they own, not just a desire to please parents.
-6. Immediate baptism follows Acts 8 and announces conversion boldly; waiting allows discipleship and visible life change.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Your study.) For infant baptism: covenant continuity with circumcision and household baptisms (e.g. Acts 16:15, 33). Against: NT baptism follows repentance and faith (Acts 2:38), and infants cannot confess. For believer’s baptism: the NT pattern of repentance, faith, then baptism, and its meaning as identification with Christ’s death and resurrection (Rom 6:3–4). Dr. Johnson holds believer’s baptism.
+2. (Personal reflection; no set answer.)
+3. Dr. Johnson sees baptism as a means of grace that sanctifies but does not justify, because salvation is by grace, not works: baptism does not produce change; it announces it. (Whether you agree is your reflection.)
+4. (Personal reflection.) From the lecture: Teach its meaning: cleansing, identification with Christ’s death, burial and resurrection, and initiation into the visible people of God.
+5. Elements: life before Christ, the need for a Savior, how you came to Christ, and how life has changed, written as if for unbelievers. Recording testimonies on video lets people see them on the larger screen and allows coaching and adjustment beforehand. (Your process is personal reflection.)
+6. Baptism is a public “coming out” as Christ’s follower done in God’s name, so it calls for both passion and holiness, not indifference or casual hilarity. (Your service structure is personal reflection.)
+7. Baptism signals incorporation into the body of Christ (1 Cor 12:13), so it fits as a membership requirement; many churches now honor sprinkling or pouring if done after conversion. (Your church’s practice is personal reflection.)
+8. Children may be baptized to please parents rather than from a faith they own. Wait until they can articulate their own faith. (Your criteria are personal reflection.)
+9. Immediate baptism (as in Acts 8) announces conversion at once; a short season of discipleship shows real change. Both have wisdom. (Your criteria are personal reflection.)
 
 ---
 

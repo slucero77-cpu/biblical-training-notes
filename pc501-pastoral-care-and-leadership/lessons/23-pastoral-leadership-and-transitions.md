@@ -51,17 +51,15 @@ Jonah 1:1–3 · Numbers 27:18–23 · Deuteronomy 34:9 · Judges 2:7–10 · Is
 
 ## Review questions
 
-1. Why does the lecturer stress managing present leadership before thinking about transition?
-2. What does “the grass is brown on both sides” mean for pastors?
-3. Why shouldn’t hard times automatically signal it’s time to leave?
-4. List five of Fred Smith’s clues to a potential successor.
-5. What questions help a leader know when to leave?
-6. Describe the four types of departing leaders and which to imitate.
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What are you building now that you would want to leave behind?
-2. How can you tell the difference between God's call to move on and the pull of "greener grass"?
+1. What are you doing in your ministry now to build trust and develop a vision? How will you know if you are making progress?
+2. If it’s true that, “Success is not what you are going to, but what you are leaving behind,” what did you leave behind at the last place you were a pastor that you are proud of? What specific actions did you take that resulted in those things? What did you leave behind that was negative? What could you have done differently to prevent it?
+3. What is a time in your life when you changed your situation because you had a romanticized view of what you were going to? What did you realize later that you didn’t notice at first? How does that experience help you appreciate where you are and be cautious and discerning as you evaluate other situations?
+4. When have you experienced a difficult situation and stayed until it was resolved? What did you learn in the process? How has it changed you as a person and in your ministry as a pastor?
+5. When you are discipling someone who could take over for you, what ten characteristics does Fred Smith recommend that you look for in that person? Who have you decided that you will disciple? What is the process you will use to disciple them? How will you evaluate the process along the way?
+6. What are the questions that Dr. Johnson suggest that you ask yourself when you are considering whether it’s time for you to leave the position of pastor at a particular church? How would you answer them now? How often will you plan to revisit these questions?
+7. What are the four types of leaders that transition? Which one of these would describe you in previous churches you have transitioned out of? Which one was the previous pastor at your church? How has that affected your transition into the position you are in now? What type do you want to be when you transition out of your current church? What will you do to make that happen?
 
 ## So what for my faith?
 
@@ -69,12 +67,15 @@ Faithfulness where God has placed me matters more than dreaming of somewhere eas
 
 ## Answer key
 
-1. Effective ministry takes years, and success is measured by what you leave behind, not your next position.
-2. Every church has sinners and problems; moving won’t escape them, and idealizing other places is a trap.
-3. God often uses storms to deepen us, and leaving too soon cuts short growth and trust.
-4. Any five: proven leadership, visionary thinking, constructive discontent, practicality, taking responsibility, finishing, mental toughness, peer respect, family respect, listening.
-5. Have I reached my most effective years? Am I losing board or staff support? Has the church outgrown me? Have I lost passion? Is God calling me to a new chapter? Do trusted counselors agree?
-6. Monarchs cling, generals plot comebacks, governors disappear, ambassadors mentor successors and remain available; be an ambassador.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Effective ministry takes years; longevity builds trust.
+2. (Personal reflection.) From the lecture: Success is measured by what you leave behind, not where you go next.
+3. (Personal reflection.) From the lecture: Don’t lust after an “airbrushed” church (Peterson): every congregation is full of sinners, led by sinners.
+4. (Personal reflection.) From the lecture: Criticism and storms aren’t automatically signs to leave; God often uses them for growth.
+5. Fred Smith’s ten: proven leadership, vision, constructive discontent, practicality, willingness to take responsibility, finishing well, mental toughness, respect from peers, respect from family, and listening. (Your disciple and process are personal reflection.)
+6. Have you stayed long enough to reach your most effective years? Are you losing the board’s support or the staff’s cooperation? Has the church outgrown your abilities? Have you lost your passion and fresh voice? Is God calling you to a new chapter (be honest about ambition)? Does your closest counsel affirm it? (Your answers are personal.)
+7. Monarchs (cling until forced out), generals (leave and plot a comeback), governors (vanish completely) and ambassadors (mentor a strong successor and remain available). Dr. Johnson urges being an ambassador. (The rest is personal reflection.)
 
 ---
 

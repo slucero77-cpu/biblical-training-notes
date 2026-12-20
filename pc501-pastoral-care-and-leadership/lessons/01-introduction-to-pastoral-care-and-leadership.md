@@ -52,17 +52,15 @@ Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2
 
 ## Review questions
 
-1. What does the word behind “ministry” tell us about the nature of pastoral work?
-2. Why does Johnson think “shepherd” remains the best metaphor for pastoral leadership?
-3. Name the five tasks of a shepherd.
-4. What three descriptions of the church should shape a pastor’s work?
-5. What are the four parts of the church’s mission?
-6. How can a pastor move a congregation from passivity to involvement?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Who are you called to serve, and how do your gifts fit that calling?
-2. What does it look like for a pastor, or any leader, to act as a shepherd rather than a manager?
+1. As a minister, who does Dr. Johnson say that you are called to serve? Based on your gifts, abilities, training and your congregation, what will your priorities be in order to serve according to God’s calling for you? What strategies will you use?
+2. Describe what it means as a pastor to fulfill the role of a shepherd. What will your priorities be to accomplish this? What strategies will you use?
+3. How does Dr. Johnson describe the four aspects of the mission of any church? What is your vision for fulfilling each of them in the church you are currently in? How will you communicate this to your board and congregation to determine with them the strategies to accomplish them?
+4. What are you doing in your ministry to encourage people in your congregation to see themselves as a community, not just a collection of independent individuals?
+5. How are members of your congregation currently growing closer in their relationships with God and with each other? What is something that is hindering this from happening? What are you doing to encourage people to grow closer to God and to each other? How will you know whether or not it’s happening?
+6. How would you describe a church that is functioning as a missional community? How would you describe the mission that God has called your church to? How are you leading your church to accomplish that mission? How will you know if you are accomplishing your mission?
+7. In what ways do you see people in your church exhibiting attitudes of passivity? What would it look like for people to live out a culture of involvement characterized by activity? How can you lead in a way that causes this to happen?
 
 ## So what for my faith?
 
@@ -70,12 +68,15 @@ If I am part of a church, I am not an audience member but a minister. This week 
 
 ## Answer key
 
-1. It comes from everyday words for waiting on tables, so ministry is humble service of God and people, modeled by Jesus.
-2. It combines leadership and care, God uses it for himself and his leaders throughout Scripture, and no modern substitute captures both.
-3. Protect, provide (feed), guide and lead, exercise authority, and extend care.
-4. A community of souls, a reconciled community, and a missional community.
-5. Pursuing truth, worship as a response to truth, loving one another, and sharing the faith to win the lost.
-6. Teach that every believer is a minister, help people discover their gifts, release them to serve, engage them actively in preaching, and practice the “one anothers” such as hospitality.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Ministry (diakonia) is service: you are called to serve God first and then people, with submission and humility, as Jesus came not to be served but to serve (Mark 10:45). (Your priorities and strategies are personal reflection.)
+2. A shepherd holds together leadership and care: he protects the flock (including by praying over them), provides (feeds them the Word), guides and leads (clarifying mission, vision, strategy and tactics), exercises authority (keeping peace, calling out sin), and extends care to the physically, emotionally and spiritually hurting. (Your priorities and strategies are personal reflection.)
+3. Pursue truth, respond to it in worship, love one another, and share the faith to win the lost. (Your vision and communication plan are personal reflection.)
+4. (Personal reflection.) From the lecture: Dr. Johnson describes the church as a community of souls, a family adopted together (Eph 1:5), so preaching should address the body, not just individuals.
+5. (Personal reflection.) From the lecture: The church is meant to be a reconciled community, where people get right with God and with each other.
+6. A missional community is intentional and purposeful, with members complementing one another with their gifts (Rom 12; 1 Cor 12) rather than sitting passively. (Your church’s mission and measures are personal reflection.)
+7. (Personal reflection.) From the lecture: Dr. Johnson’s path: clarify identity (all are ministers), help people discover their gifts, then release them; equip the saints (Eph 4:11–13); engage listeners in preaching; and practice the “one anothers.”
 
 ---
 

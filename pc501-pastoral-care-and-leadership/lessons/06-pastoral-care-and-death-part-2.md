@@ -47,12 +47,19 @@ Matthew 13:24–30 · Hebrews 4:15 · Philippians 3:12 · 2 Timothy 4:7 · Eccle
 
 ## Review questions
 
-1. What is the pastoral counsel on cremation versus burial?
-2. Why should memorial gifts to the church usually be undesignated?
-3. How should a pastor speak at the service of someone who died by suicide?
-4. How can the parable of the weeds help a family after a murder?
-5. What practices help a pastor stay prepared for funerals?
-6. How can believers hold grief and celebration together?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. What guidelines do you have for appropriate ways for family members to be involved in the memorial service? (e.g., comments written out or videoed ahead of time, how many people, how long for each one, etc.) What questions do you have written out that you want to ask people to determine what they want included in the service? What do you think are important elements that should be included in the service?
+2. When discussing the choice between burial and cremation, what pro’s and con’s would you suggest about each option?
+3. When people give a memorial gift to the church that is designated, what is the risk involved? How can you encourage people that want to give a memorial gift to give it to the general fund of the church?
+4. What are the pro’s and con’s of having an open or closed casket at the memorial service? How will you present these options to the family?
+5. Why is it important to have a service for an infant who died? How can you encourage the parents about the child’s eternal state?
+6. What are wills and living trusts? How can you communicate the importance of writing these out ahead of time and updating them? Do you have attorneys or estate planners that you can recommend?
+7. What remarks would you give at a memorial service for a person who committed suicide to give comfort to people and also communicate that it is a self-centered act that can cause unnecessary grief and harm to others?
+8. In a memorial service for a murder victim, what do you say to acknowledge the tragedy of the situation and maintain God’s sovereignty without making God responsible? How could the parable of the wheat and tares (weeds) in Matthew 13 help you in this situation?
+9. What record do you have of memorial services you have conducted? How can you create a file that is more complete and organized that will give you a place to remember what you have done before and to collect ideas that you can use in the future?
+10. What’s the difference in Paul’s attitude toward death in Philippians 3 and 2 Timothy 4? What kinds of things do you say to people as they are going through that change in perspective?
+11. As your church grows, how do you maintain your role of pastoral care for individuals without being overwhelmed by the responsibilities of being a manager of an organization? What are you doing in your personal spiritual life to be sensitive to the leading of the spirit in your current situation so that as your circumstances change, you can be confident that you are responding to the leading of the Spirit each day, even when your circumstances are changing?
 
 ## From the course handouts
 
@@ -66,23 +73,25 @@ Dr. Johnson provides a simple "Memorial Instructions" form that people can fill 
 
 Filling it out is itself a spiritual exercise: it makes you think about how your life points to Christ, and it lifts a heavy burden from those you leave behind.
 
-## For discussion
-
-1. What would you want said at your own memorial service, and what Scripture would you choose?
-2. How can a church family carry the grieving long after the funeral is over?
-
 ## So what for my faith?
 
 I don’t have to fear these hard questions. God is both merciful and just, and one day everything will be made right. I can prepare now so my family won’t have to guess, and I can learn to sit with others in grief without rushing to clichés.
 
 ## Answer key
 
-1. Burial is the biblical pattern, but cremation isn’t forbidden; present pros and cons and protect families from costly pressure.
-2. Designated gifts can override decisions the church’s leaders have made; undesignated gifts let the community use them wisely.
-3. Bring comfort and say it is not unforgivable, but make clear it is a tragedy with no glory, causing lasting harm.
-4. It names an enemy who sows evil, shows that rushing to make things right can cause more damage, and promises a harvest when God sets all right.
-5. Keep a file on each service, know good funeral homes, learn the stages of grief, and help people prepare directives in advance.
-6. Allow real mourning first (the house of mourning teaches us), and celebrate hope without bypassing grief, perhaps at a later time.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson: invite family participation but never force it, and give speakers time limits.
+2. Burial is the biblical pattern, but Scripture does not forbid cremation, and the resurrection does not depend on the state of the body; guard families from being pressured into lavish spending. (How you present them is personal.)
+3. A designated memorial gift can sidestep the church board’s decisions and priorities (and tie the church to a project it did not choose). Encouraging undesignated gifts to the general fund lets the church use them where most needed. (The rest is personal reflection.)
+4. An open casket can bring closure; a closed casket preserves memories of the person in life. Present the pros and cons and let the family decide.
+5. It treats the child’s life with dignity and cares for the grieving family, including a proper burial. (What you say about the child’s eternal state is your own judgment from Scripture.)
+6. A will directs how a person’s estate is distributed after death; a living trust holds assets during life and passes them without probate. Get legal advice and know local law. (The rest is personal reflection.)
+7. (Personal reflection.) From the lecture: Dr. Johnson: suicide is not the unpardonable sin, but it is a deeply self-centered tragedy; never let a service glamorize it.
+8. (Personal reflection.) From the lecture: Avoid clichés like “God needed him in heaven.” The parable of the weeds (Matt 13:24–30) shows that “an enemy has done this,” so evil is not God’s doing, and that a harvest is coming when all will be made right.
+9. (Personal reflection.) From the lecture: Dr. Johnson keeps a file on every funeral, with notes, articles and poems.
+10. In Philippians 3 Paul is still “pressing on” toward the goal (3:12–14); in 2 Timothy 4 he says “I have finished the race, I have kept the faith” (4:7), ready to depart. Dying well moves from pressing on to finishing: settling relationships and resting in assurance. (What you say is personal reflection.)
+11. (Personal reflection.) From the lecture: Dr. Johnson: small groups are the first line of care, but a pastor in a large church must still find ways to shepherd individuals.
 
 ---
 

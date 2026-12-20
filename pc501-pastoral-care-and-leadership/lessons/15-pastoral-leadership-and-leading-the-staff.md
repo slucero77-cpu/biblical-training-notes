@@ -46,17 +46,16 @@
 
 ## Review questions
 
-1. What makes a staff meeting effective rather than a simple check-in?
-2. How do mission, vision, strategy and tactics relate to an operational plan?
-3. Why is accountability essential to execution?
-4. What is a corrective action plan, and why does it matter before releasing staff?
-5. How can a board be helped to see the value of a sabbatical?
-6. What safeguards help protect leaders from false accusations or temptation?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What makes a church staff, or any team, work well together?
-2. How can a leader give honest feedback in a way that builds people up?
+1. Have you determined and clearly communicated who each staff person reports to and how often? Have you established the lines of communication to be used and set the parameters for mentoring and evaluation? What parts of the process are working well and what could be improved? Are you following through with the process you set up? If not, what do you need to improve and what steps will you take?
+2. Are you currently having regular staff meetings with 100% attendance? If not, how will you communicate that expectation and follow through to make sure it happens?
+3. Of the ten components of a good meeting, which are you doing well and which ones do you need to improve? How do you plan to make the improvements?
+4. Have you as a staff articulated a mission, vision, strategy and operational plan? If not, when and how will you do it? If you have already done that, how have you determined and communicated staff expectations related to each item? How will you structure your staff meetings to focus on how you as a staff are accomplishing what you have set out to do?
+5. What are you and each of your staff reading that is challenging you in an area of your ministry responsibilities? When was the last time you took time in a staff meeting to share something you learned and how it made a difference?
+6. Which members of your staff respond better to encouragement or confrontation? How do you interact differently with various staff members, in the staff meeting and one-on-one, based on their personality and background?
+7. Do you have periodic performance reviews that you keep a record of? Do you have a procedure for establishing an action plan when a staff member is not fulfilling their responsibilities? What verbiage do you use when having a conversation with a staff member that you are releasing because of continued unacceptable performance?
+8. Do you have a procedure for setting boundaries and monitoring behavior of people who have previously been convicted of violent crimes?
 
 ## So what for my faith?
 
@@ -64,12 +63,16 @@ Faithfulness includes following through. When I commit to something in my church
 
 ## Answer key
 
-1. It is regular and prioritized, has a clear agenda, keeps the mission and vision in front, and holds people accountable for commitments.
-2. Mission (why) drives vision (where), which shapes strategy (how), which produces tactics (who and when) in the operational plan.
-3. Without someone asking for progress on commitments, plans drift and nothing gets done.
-4. A written plan naming needed changes and a time frame; it gives a fair chance to improve and ensures a release is never a surprise.
-5. Show it is intentional, with a renewal plan, reading and a report back, and point to professions that already offer sabbaticals.
-6. Windows in office doors, telling your spouse about meetings, avoiding being alone in a home with someone of the opposite sex, and using common sense.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Determine reporting relationships, how often supervisors meet, and procedures for supervision and communication.
+2. (Personal reflection.) From the lecture: Dr. Johnson: staff meetings should be regular, a priority, with full participation.
+3. Components Dr. Johnson names include: regular meetings that are a priority; a clear agenda; a predictable time; full participation; encouragement; keeping mission, vision, strategy and tactics in view; accountability on the operational plan; information; innovation (“What are you reading?”); and prayer and nurture. (Your improvements are personal reflection.)
+4. (Personal reflection.) From the lecture: Mission is why we exist, vision is where we are going, strategy is how, and tactics are who and by when; work from a yearly operational plan with accountability.
+5. (Personal reflection; no set answer.)
+6. (Personal reflection.) From the lecture: Mix directing, explaining, persuading, encouraging and observing, and be culturally sensitive in how you correct, especially where shame runs deep.
+7. (Personal reflection.) From the lecture: Dr. Johnson: assess regularly; use a written corrective action plan with clear changes and a time frame; keep records; when releasing, make it about what’s best for the church, give time and generous severance (unless for moral failure), and say a gracious farewell.
+8. (Personal reflection.) From the lecture: For known offenders, Dr. Johnson says pastors monitor them with strict boundaries, and repeat offenses mean removal to protect the church.
 
 ---
 
