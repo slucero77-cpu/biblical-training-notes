@@ -42,6 +42,11 @@ Matt 5:29–30, 33–37, 42 · Matt 6:2–6, 9 · Matt 7:3–5, 7–8 · Matt 10
 4. What is the real point of “pluck out your eye”?
 5. Why wouldn’t Jesus list exceptions to “ask and it will be given you”?
 
+## For discussion
+
+1. What everyday exaggerations do you use, and why? How does that help you understand Jesus' use of overstatement?
+2. How do the guidelines for spotting exaggeration help you obey Jesus' hard sayings rightly rather than dismiss them?
+
 ## So what for my faith?
 
 Jesus’ exaggerations are not loopholes but megaphones. “Hate your family” means love for Christ must outshine every other love; “pluck out your eye” means deal ruthlessly with sin. Ask what feeling and response a saying aims for, and let it do that work in you.

@@ -46,6 +46,12 @@ Mark 2:1 · Mark 5:1 · Mark 8:1, 22, 27 · Mark 9:2 · Mark 14:51–52 · Mark 
 4. How does the title “Son of Man” show the church passed on Jesus’ words faithfully?
 5. In what sense are the Gospels not “objective biographies,” and why is that not a problem for their truth?
 
+## For discussion
+
+1. Form criticism is a tool that can be used well or badly. How could it help you understand or teach the Gospels?
+2. The Gospels are not neutral; they were written to bring people to faith. Are you neutral toward their message?
+3. The early church faithfully passed on even the hard sayings of Jesus. How faithfully are you passing on the gospel?
+
 ## So what for my faith?
 
 The first Christians kept even the sayings they found hard, because the words were Jesus’ and not theirs to change. That faithfulness is a reason to trust the Gospels, and a model for us: let Scripture say what it says, even when it stretches our theology.

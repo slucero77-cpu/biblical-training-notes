@@ -40,6 +40,12 @@ Matt 1:1, 17 · Matt 2:1–6 · Matt 4:15–16 · Matt 5:17, 20 · Matt 9:13 · 
 4. What clues show Matthew wrote for Jewish readers?
 5. What is the main difficulty with the tradition that Matthew wrote this Gospel?
 
+## For discussion
+
+1. Matthew shows God orchestrating history to fulfill his promises. How does that comfort you when you bring your fears to God?
+2. Matthew insists the gospel is for the nations, not just for Israel. Who in your life have you not yet shared it with?
+3. Matthew avoids saying God's name out of reverence. What habits help you keep a sense of God's holiness?
+
 ## So what for my faith?
 
 Matthew shows that Jesus is the goal of the whole Old Testament story, and that his people now include every nation. His habit of saying “heaven” instead of “God” is also a quiet challenge to how casually we use God’s name.

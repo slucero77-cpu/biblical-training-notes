@@ -41,6 +41,11 @@ John 1:1–3, 14, 18 · John 2:13 · John 3:3–21, 36 · John 4:25–26 · John
 4. Name three historical details that only John provides.
 5. Why does Stein think John 3:13–21 may include the evangelist’s own commentary?
 
+## For discussion
+
+1. Which passages in John would you use to show that Jesus is God? What would you say to someone who doubts it?
+2. John contrasts light and darkness, truth and falsehood. Why is that emphasis important today?
+
 ## So what for my faith?
 
 John wrote “so that you may believe” and have life now, not only someday. Eternal life begins the moment we trust Jesus. And Thomas’s words, “My Lord and my God,” are the right response to the Jesus John shows us: worship, not just admiration.

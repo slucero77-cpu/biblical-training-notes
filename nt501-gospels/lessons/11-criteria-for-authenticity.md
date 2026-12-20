@@ -42,6 +42,11 @@ Mark 2:21–22 · Luke 11:20 · Luke 17:20–21 · Matt 5:17 · John 4:23 · Mar
 4. What is the danger of using the criterion of dissimilarity alone?
 5. Why does Herodias’ divorce weaken an argument against Mark 10:12?
 
+## For discussion
+
+1. Have you come across an apparent contradiction in the Gospels? What might be a reasonable explanation?
+2. Which criteria for authenticity do you find most helpful for strengthening confidence in the Gospels?
+
 ## So what for my faith?
 
 Our faith does not rest on passing scholars’ tests, but it is good to know the Gospels hold up under hard questioning. When you meet a difficulty you can’t solve, Stein’s approach is wise: you have seen many apparent problems resolved, so give God the benefit of the doubt.

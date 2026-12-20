@@ -4,7 +4,7 @@ Dr. Robert Stein · BiblicalTraining.org (NT501) · Institute Core course · Dec
 
 Dr. Stein’s 33 lessons move in three units: where the Gospels came from and how to study them (1–11), what Jesus taught and how he taught it (12–21), and the life of Jesus from birth to resurrection (22–33).
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short "So what for my faith?" application and an answer key.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short "So what for my faith?" application and an answer key.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

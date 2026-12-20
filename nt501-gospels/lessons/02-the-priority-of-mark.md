@@ -44,6 +44,11 @@ Mark 1:32 · Mark 2:9, 25 · Mark 3:10, 20–21 · Mark 5:41 · Mark 7:11 · Mar
 4. How does Matthew handle “Why do you call me good?” and why does that suggest he used Mark?
 5. According to Stein, what exactly is inerrant when Gospel writers word Jesus’ sayings differently?
 
+## For discussion
+
+1. Why might it have taken a few decades after the resurrection for the first written Gospel to appear?
+2. What practical value is there in knowing how the Gospels relate to each other?
+
 ## So what for my faith?
 
 Different wordings of Jesus’ sayings are not contradictions but faithful translations of what he meant. Reading Matthew and Luke alongside Mark shows how the Spirit led each writer to make Jesus’ meaning clear for his readers, which invites us to ask what each Gospel is stressing for us.

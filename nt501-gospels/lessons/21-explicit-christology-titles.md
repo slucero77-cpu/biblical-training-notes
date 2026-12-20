@@ -54,6 +54,11 @@ Acts 5:42 · Isa 45:1 · Mark 8:27–30 · Mark 14:61–62 · Mark 15:2, 26 · J
 6. Give two arguments that the Son of Man title goes back to Jesus himself.
 7. What three purposes did the title Son of Man serve for Jesus?
 
+## For discussion
+
+1. People in Jesus' day expected a warrior Messiah. What common misconceptions about Jesus are around today?
+2. “Son of Man” was Jesus' favorite way of speaking about himself. What does that tell you about how he understood his mission?
+
 ## So what for my faith?
 
 When I say “Jesus Christ,” I’m making a confession, not using a last name. The Son of Man I pray to is the same one who will come on the clouds to judge, and that one also ate with sinners and went to the cross. His humility about the hour of his return reminds me to hold my own guesses about the end loosely. And Lewis’s point presses on me personally: admiring Jesus from a distance is not an honest option. He asks for worship and trust.

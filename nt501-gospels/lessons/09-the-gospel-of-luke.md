@@ -40,6 +40,12 @@ Luke 2:1–2 · Luke 3:1–2, 38 · Luke 4:18–21 · Luke 5:19 · Luke 6:24–2
 4. How do the “we” sections support Luke’s authorship?
 5. Give two changes Luke makes for a Gentile audience.
 
+## For discussion
+
+1. Luke cares deeply about the poor and the outcast. How do you and your church show that concern?
+2. Luke warns repeatedly about riches. How are you heeding those warnings?
+3. How does reading Acts alongside Luke help you understand both books?
+
 ## So what for my faith?
 
 Luke wrote about God’s heart for the poor and the outcast to a wealthy, powerful man. That took courage. His Gospel asks us whom we invite to our table, how we hold our money, and whether we rejoice when the lost are found.

@@ -58,6 +58,11 @@ Matt 1:18–25 · Luke 1:26–38 · Gal 4:4 · John 1:13 · John 8:41 · Mark 6:
 6. Name two proposed explanations for the differences between the genealogies.
 7. What is the difference between the virgin birth and the incarnation, and which is central?
 
+## For discussion
+
+1. How would you help a fellow believer who struggles to believe in the virgin birth?
+2. God arranged countless details to bring Jesus into the world. What details of your own life do you need to trust to his care?
+
 ## So what for my faith?
 
 Stein’s honesty is a model: I can trust Scripture and still say “I don’t know yet” about a hard question, without either forcing an answer or giving up my faith. And Christmas is bigger than a miraculous birth story. It is the eternal Son choosing to become flesh and live among us. The way God did it was through a young, poor Jewish woman who treasured these things in her heart, which tells me God works through the humble and the faithful.

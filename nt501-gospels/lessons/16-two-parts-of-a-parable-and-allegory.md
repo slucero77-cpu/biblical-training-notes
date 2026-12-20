@@ -39,6 +39,11 @@ Luke 15:1–32 · Luke 16:19–31 · Luke 14:15–24 · Mark 12:1–12 / Matt 21
 5. What two questions help decide whether a parable is an allegory?
 6. What makes the wicked tenants an allegory, and what detail did Matthew and Luke sharpen?
 
+## For discussion
+
+1. When is it right to read some details of a parable allegorically, and who decides?
+2. What did you learn from the parable of the prodigal son, and from the older brother in particular?
+
 ## So what for my faith?
 
 It is easy to read this parable as the younger son and forget we can be the older brother: dutiful, resentful, unwilling to celebrate grace given to others. The Father comes out to both sons. Will you go in to the party?

@@ -53,6 +53,11 @@ John 18:12–24 · Luke 3:2 · Mark 14:53–65 · Matt 26:57–68 · Lev 5:1 · 
 6. List three objections to the trial based on the Mishnah, and three responses.
 7. How should Christians speak responsibly about who was responsible for Jesus’ death?
 
+## For discussion
+
+1. Jesus willingly submitted to an unjust trial. What does that tell you about God's love for you?
+2. If Jesus suffered for doing right, how should you expect and respond to suffering for obedience?
+
 ## So what for my faith?
 
 Jesus stayed silent under false accusation and spoke only to confess the truth about himself, even though it sealed his death. Pilate shows me how fear for my position can push me to betray what I know is right. And the trial reminds me that the real reason Jesus died was not the scheming of a few leaders but his love for me. That leaves no room for blaming others, only gratitude and repentance.

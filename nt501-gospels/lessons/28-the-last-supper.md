@@ -60,6 +60,11 @@ Mark 14:12–26 · Mark 15:42 · John 19:31 · Matt 27:62 · Luke 22:15–20 · 
 7. What forward-looking element appears in every account of the Supper, and why does it matter?
 8. How did the Passover meal’s retelling of the Exodus prepare for the meaning of the Lord’s Supper?
 
+## For discussion
+
+1. The Last Supper was a Passover meal. How does seeing that connection deepen your understanding of Jesus' death?
+2. What do you believe about the Lord's Supper, and how does it shape the way you take it?
+
 ## So what for my faith?
 
 Just as Israel said “*we* were slaves in Egypt,” the Lord’s Supper lets me say that Christ’s death was for *me*: I was in bondage to sin and he set me free. Each time I take the bread and cup I look back to the cross with gratitude and forward to his return with joy. Communion should leave me hopeful, not only sorrowful, because the meal points to a coming feast with him.

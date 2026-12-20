@@ -59,6 +59,11 @@ Mark 15:34 · Mark 6:30–44 · Mark 6:45–52 · John 2:1–11 · Mark 9:2–8 
 6. How did Wrede, Kähler and Dilthey each contribute to the end of the old quest?
 7. What is Stein’s test for whether we have made Jesus in our own image?
 
+## For discussion
+
+1. What is lost when Jesus is reduced to a great moral teacher?
+2. How do our presuppositions shape what we conclude from Scripture, and how should that affect conversations with people who see things differently?
+
 ## So what for my faith?
 
 It’s easy to see how others reshaped Jesus to fit their own ideas, and much harder to see when I do it. The Jesus of the Gospels is not always comfortable: he challenges my priorities, my politics, my habits and my pride. If my picture of Jesus only ever agrees with me, it’s probably my picture, not him. The goal of this whole course is to keep letting the real Jesus of the Gospels correct me, and to keep coming back to him in repentance and trust.

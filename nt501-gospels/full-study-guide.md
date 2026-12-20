@@ -82,6 +82,11 @@ Luke 1:1–4 · Mark 1:2–3 / Isa 40:3 · Mark 4:12 · Mark 5:8 · Mark 10:13�
 4. What does Luke 1:1–4 tell us about the stages between Jesus’ ministry and the written Gospels?
 5. How does Stein reconcile using sources with a high view of inspiration?
 
+### For discussion
+
+1. Have you noticed parallel passages in the Gospels that are almost word for word, or that differ in small ways? How did you make sense of them?
+2. Does the idea that the Gospel writers used sources change the way you think about inspiration? Why or why not?
+
 ### So what for my faith?
 
 The Gospels are not less trustworthy because their writers used sources; Luke says so openly. God worked through eyewitnesses, careful memory and careful research. That frees us to study the Gospels side by side, asking why each writer told a story his way, and to read them with confidence rather than anxiety over every difference.
@@ -138,6 +143,11 @@ Mark 1:32 · Mark 2:9, 25 · Mark 3:10, 20–21 · Mark 5:41 · Mark 7:11 · Mar
 4. How does Matthew handle “Why do you call me good?” and why does that suggest he used Mark?
 5. According to Stein, what exactly is inerrant when Gospel writers word Jesus’ sayings differently?
 
+### For discussion
+
+1. Why might it have taken a few decades after the resurrection for the first written Gospel to appear?
+2. What practical value is there in knowing how the Gospels relate to each other?
+
 ### So what for my faith?
 
 Different wordings of Jesus’ sayings are not contradictions but faithful translations of what he meant. Reading Matthew and Luke alongside Mark shows how the Spirit led each writer to make Jesus’ meaning clear for his readers, which invites us to ask what each Gospel is stressing for us.
@@ -186,6 +196,11 @@ Matt 6:24 / Luke 16:13 · Matt 7:7–11 / Luke 11:9–13 · Matt 12:27–28 / Lu
 3. What pattern marks the end of Matthew’s five teaching sections?
 4. What does “primitive” mean in this lesson, and why does it matter that both Gospels are sometimes more primitive?
 5. Why is Luke’s “finger of God” especially telling?
+
+### For discussion
+
+1. Could God inspire an author who also used other written sources? What does Luke 1:1–4 suggest?
+2. Matthew arranged his material with great care. What does that say about how much he valued the message, and how much do you?
 
 ### So what for my faith?
 
@@ -239,6 +254,11 @@ Luke 11:1–4 · Luke 1:1–4 · Mark 2:18–22 · Mark 4:1 · Mark 2:1–12 · 
 3. Give three reasons the Gospels were not written down sooner.
 4. What is a pericope, and how does Mark 2:18 show one?
 5. What is the difference between saying the church *preserved* stories that met its needs and saying it *created* them?
+
+### For discussion
+
+1. As the church spread, the gospel message needed protecting. Where do you see the gospel being reshaped today, and what would Scripture say in reply?
+2. How could recognizing the different forms in the Gospels (parables, miracle stories, sayings) help you read them better?
 
 ### So what for my faith?
 
@@ -298,6 +318,12 @@ Mark 2:1 · Mark 5:1 · Mark 8:1, 22, 27 · Mark 9:2 · Mark 14:51–52 · Mark 
 4. How does the title “Son of Man” show the church passed on Jesus’ words faithfully?
 5. In what sense are the Gospels not “objective biographies,” and why is that not a problem for their truth?
 
+### For discussion
+
+1. Form criticism is a tool that can be used well or badly. How could it help you understand or teach the Gospels?
+2. The Gospels are not neutral; they were written to bring people to faith. Are you neutral toward their message?
+3. The early church faithfully passed on even the hard sayings of Jesus. How faithfully are you passing on the gospel?
+
 ### So what for my faith?
 
 The first Christians kept even the sayings they found hard, because the words were Jesus’ and not theirs to change. That faithfulness is a reason to trust the Gospels, and a model for us: let Scripture say what it says, even when it stretches our theology.
@@ -347,6 +373,11 @@ Luke 1:10, 15–17, 35, 41, 67 · Luke 2:25–27 · Luke 3:16, 21–22 · Luke 4
 3. Which major events in Jesus’ life does Luke alone say happened during prayer?
 4. What is Matthew’s fulfillment formula, and give two places it appears.
 5. Why is “emphasis” a better word than “different theology” for these patterns?
+
+### For discussion
+
+1. Luke shows that when God's people pray, things happen. How does that encourage your prayer life?
+2. Matthew stresses that Jesus fulfills Scripture. What does that teach you about who Jesus is?
 
 ### So what for my faith?
 
@@ -402,6 +433,12 @@ Mark 1:1, 11, 32–34 · Mark 5:41 · Mark 6:48 · Mark 7:3–4, 11 · Mark 8:27
 5. Give two clues that Mark wrote for a Roman, Gentile audience.
 6. What two features of the tradition make Markan authorship believable?
 
+### For discussion
+
+1. Mark shows that Jesus' death was part of God's plan, not an accident. How does that shape the way you see the cross?
+2. Mark's call to discipleship is to deny yourself, take up your cross and follow Jesus. What has that looked like for you this past week?
+3. Why do you think Jesus kept his identity as Messiah quiet during his ministry?
+
 ### So what for my faith?
 
 The cross was not a tragic accident but God’s plan to ransom us. And the call that follows every passion prediction is the same: deny yourself, take up your cross, follow. Mark’s honest picture of slow, failing disciples is good news too. Jesus kept working with them, and he keeps working with us.
@@ -455,6 +492,12 @@ Matt 1:1, 17 · Matt 2:1–6 · Matt 4:15–16 · Matt 5:17, 20 · Matt 9:13 · 
 4. What clues show Matthew wrote for Jewish readers?
 5. What is the main difficulty with the tradition that Matthew wrote this Gospel?
 
+### For discussion
+
+1. Matthew shows God orchestrating history to fulfill his promises. How does that comfort you when you bring your fears to God?
+2. Matthew insists the gospel is for the nations, not just for Israel. Who in your life have you not yet shared it with?
+3. Matthew avoids saying God's name out of reverence. What habits help you keep a sense of God's holiness?
+
 ### So what for my faith?
 
 Matthew shows that Jesus is the goal of the whole Old Testament story, and that his people now include every nation. His habit of saying “heaven” instead of “God” is also a quiet challenge to how casually we use God’s name.
@@ -506,6 +549,12 @@ Luke 2:1–2 · Luke 3:1–2, 38 · Luke 4:18–21 · Luke 5:19 · Luke 6:24–2
 3. How does Luke’s genealogy show his universal concern?
 4. How do the “we” sections support Luke’s authorship?
 5. Give two changes Luke makes for a Gentile audience.
+
+### For discussion
+
+1. Luke cares deeply about the poor and the outcast. How do you and your church show that concern?
+2. Luke warns repeatedly about riches. How are you heeding those warnings?
+3. How does reading Acts alongside Luke help you understand both books?
 
 ### So what for my faith?
 
@@ -559,6 +608,11 @@ John 1:1–3, 14, 18 · John 2:13 · John 3:3–21, 36 · John 4:25–26 · John
 3. What does “realized eschatology” mean in John, and what still remains future?
 4. Name three historical details that only John provides.
 5. Why does Stein think John 3:13–21 may include the evangelist’s own commentary?
+
+### For discussion
+
+1. Which passages in John would you use to show that Jesus is God? What would you say to someone who doubts it?
+2. John contrasts light and darkness, truth and falsehood. Why is that emphasis important today?
 
 ### So what for my faith?
 
@@ -614,6 +668,11 @@ Mark 2:21–22 · Luke 11:20 · Luke 17:20–21 · Matt 5:17 · John 4:23 · Mar
 4. What is the danger of using the criterion of dissimilarity alone?
 5. Why does Herodias’ divorce weaken an argument against Mark 10:12?
 
+### For discussion
+
+1. Have you come across an apparent contradiction in the Gospels? What might be a reasonable explanation?
+2. Which criteria for authenticity do you find most helpful for strengthening confidence in the Gospels?
+
 ### So what for my faith?
 
 Our faith does not rest on passing scholars’ tests, but it is good to know the Gospels hold up under hard questioning. When you meet a difficulty you can’t solve, Stein’s approach is wise: you have seen many apparent problems resolved, so give God the benefit of the doubt.
@@ -667,6 +726,11 @@ Matt 5:29–30, 33–37, 42 · Matt 6:2–6, 9 · Matt 7:3–5, 7–8 · Matt 10
 3. Why did Jesus answer the high priest after staying silent?
 4. What is the real point of “pluck out your eye”?
 5. Why wouldn’t Jesus list exceptions to “ask and it will be given you”?
+
+### For discussion
+
+1. What everyday exaggerations do you use, and why? How does that help you understand Jesus' use of overstatement?
+2. How do the guidelines for spotting exaggeration help you obey Jesus' hard sayings rightly rather than dismiss them?
 
 ### So what for my faith?
 
@@ -724,6 +788,11 @@ Matt 23:23–24 · Matt 16:18 · John 3:5–8 · Luke 9:59–60 · Mark 4:9 · M
 3. What is a paradox? Give one example from Jesus.
 4. How did Jesus’ counter-question about John’s baptism trap his opponents?
 5. Identify the type of parallelism in Mark 8:35 and in Matthew 7:17–18.
+
+### For discussion
+
+1. Jesus worked hard at teaching well, using the forms of his day. What does that say about his care for his hearers?
+2. What hard work might God be calling you to so that you can share the gospel more clearly with those around you?
 
 ### So what for my faith?
 
@@ -783,6 +852,12 @@ Luke 10:25–37 · Mark 4:3–20 · 1 Thess 5:23 · John 8:48 · Ps 139:2 · Jam
 5. How does the framing question in Luke 10:29 and 10:36 rule out the allegorical reading?
 6. How would Jesus’ first hearers have reacted to a Samaritan as the hero?
 
+### For discussion
+
+1. Where have you seen difficult passages turned into allegory in church or devotional reading? What is the problem with that?
+2. Stein warns that every generation has blind spots. What might ours be, and what might yours be?
+3. How do the rules for interpreting parables help you understand them better?
+
 ### So what for my faith?
 
 The Good Samaritan is not a quaint moral tale; it shatters our ideas of who is “in” and who is “out.” Ask who your “Samaritan” is, the person you’d least expect to be good, and whether you are willing to be a neighbor to anyone in need. And handle Scripture with reverence: say only what it actually says.
@@ -839,6 +914,11 @@ Luke 10:25–37 · Acts 8 · Matt 13:44–46 · Matt 25:1–13 · Luke 16:1–9 
 4. Apply the four sub-rules to the laborers in the vineyard. Who are the main characters?
 5. Whom did the grumbling first-hour workers represent in Jesus’ setting?
 
+### For discussion
+
+1. Luke's parables show God's heart for the outcast. How would you describe your own concern for those on the margins?
+2. The parable of the unjust steward calls us to prepare for judgment. Are you ready, and who around you may not be?
+
 ### So what for my faith?
 
 These parables press two urgent questions. Is God’s kingdom worth more to you than everything else, and are you ready for the day you meet him? And the vineyard asks a third: do you rejoice or grumble when God is generous to people you think deserve less?
@@ -889,6 +969,11 @@ Luke 15:1–32 · Luke 16:19–31 · Luke 14:15–24 · Mark 12:1–12 / Matt 21
 4. What do Luke 15:1–3 tell us about the audience?
 5. What two questions help decide whether a parable is an allegory?
 6. What makes the wicked tenants an allegory, and what detail did Matthew and Luke sharpen?
+
+### For discussion
+
+1. When is it right to read some details of a parable allegorically, and who decides?
+2. What did you learn from the parable of the prodigal son, and from the older brother in particular?
 
 ### So what for my faith?
 
@@ -950,6 +1035,12 @@ Mark 1:14–15 · Matt 6:9–10, 33 · Luke 16:16 · Matt 5:3–4 / Luke 6:20 ·
 5. Explain Cullmann’s D-Day and V-Day analogy.
 6. What goes wrong when we stress only the “now” or only the “not yet”?
 
+### For discussion
+
+1. How would you have described the kingdom of God before this lesson, and how would you describe it now?
+2. What is the danger of stressing only the “already” or only the “not yet” of the kingdom? Which way do you tend to lean?
+3. List what has worried you this week. How much of it concerns your own kingdom, and how much God's?
+
 ### So what for my faith?
 
 We live between D-Day and V-Day. The decisive victory is won: the Spirit is ours, Satan is defeated, new life has begun. So we can expect real change. But sin, sickness and death still fight on, so we don’t despair when life is hard. Rejoice in the “already,” and let it make you long for the “not yet.”
@@ -1002,6 +1093,11 @@ Matt 10:29–30 · Mark 14:36 · Gal 4:6 · Rom 8:14–17 · Mark 15:34 · Matt 
 4. What evidence shows Jesus did not teach the universal fatherhood of God?
 5. What are the “thy” petitions ultimately asking for?
 6. What does John 20:17 reveal about Jesus’ relationship to the Father?
+
+### For discussion
+
+1. Jesus invites his followers to call God “Abba.” How intimate is your view of God, and what could help it grow?
+2. Do you find it hard to think of God as Father? Why or why not?
 
 ### So what for my faith?
 
@@ -1072,6 +1168,11 @@ Mark 12:17 · Matt 5:48 · Luke 6:36 · Matt 19:12 · Mark 10:17–22 · Mark 8:
 5. Which explanation of Jesus’ attitude toward the law does Stein favor, and what text supports it?
 6. How does Jesus summarize his ethic, and why is a summary of love not enough on its own?
 
+### For discussion
+
+1. Which attempts to explain Jesus' ethical teaching do you find most and least convincing?
+2. Do you tend to strive after the law at the expense of grace, or claim grace at the expense of obedience?
+
 ### So what for my faith?
 
 There is no “second tier” of discipleship that ordinary believers can skip. Jesus calls every follower to the whole of his teaching, but he gives it to people who already belong to him, along with a new heart and the Spirit’s help. That frees me to take his hard sayings seriously without treating them as a ladder to climb for acceptance. When I wonder what love requires in a hard situation, I can look to his specific teaching to shape what love actually does, and I can expect real but partial growth now, with perfection waiting for his return.
@@ -1131,6 +1232,11 @@ Mark 11:27–33 · Mark 3:22–27 · Mark 2:23–28 · 1 Maccabees 2:32–41 · 
 4. Why does Stein reject the “divine passive” reading of “your sins are forgiven”?
 5. How do the “You have heard... but I say” sayings reveal Jesus’ self-understanding?
 6. What does Stein mean by Jesus’ “totalitarian claim,” and what choice does it leave us?
+
+### For discussion
+
+1. Jesus acted with authority only God has, forgiving sins and ruling over the Sabbath. Why did that trouble the religious leaders, and does it still trouble people today?
+2. Stein says Jesus was either deluded or truly the Lord. Why are those the only real options?
 
 ### So what for my faith?
 
@@ -1199,6 +1305,11 @@ Acts 5:42 · Isa 45:1 · Mark 8:27–30 · Mark 14:61–62 · Mark 15:2, 26 · J
 6. Give two arguments that the Son of Man title goes back to Jesus himself.
 7. What three purposes did the title Son of Man serve for Jesus?
 
+### For discussion
+
+1. People in Jesus' day expected a warrior Messiah. What common misconceptions about Jesus are around today?
+2. “Son of Man” was Jesus' favorite way of speaking about himself. What does that tell you about how he understood his mission?
+
 ### So what for my faith?
 
 When I say “Jesus Christ,” I’m making a confession, not using a last name. The Son of Man I pray to is the same one who will come on the clouds to judge, and that one also ate with sinners and went to the cross. His humility about the hour of his return reminds me to hold my own guesses about the end loosely. And Lewis’s point presses on me personally: admiring Jesus from a distance is not an honest option. He asks for worship and trust.
@@ -1258,6 +1369,11 @@ Matt 2:1, 7, 16 · Luke 2:8–20 · Luke 2:21–24 · Lev 12:1–8 · Matt 2:11 
 4. How do we know Jesus was born before 4 BC, and why does Stein suggest about 7 BC?
 5. What three clues point to AD 27–28 for the start of Jesus’ ministry?
 6. How can Jesus rise “on the third day” if he died Friday afternoon and rose Sunday morning?
+
+### For discussion
+
+1. The Gospel writers did not always record dates precisely. What does that tell you about their main concern?
+2. How can Jesus' miracles strengthen faith, and why did he refuse to perform them for show?
 
 ### So what for my faith?
 
@@ -1330,6 +1446,11 @@ Matt 1:18–25 · Luke 1:26–38 · Gal 4:4 · John 1:13 · John 8:41 · Mark 6:
 6. Name two proposed explanations for the differences between the genealogies.
 7. What is the difference between the virgin birth and the incarnation, and which is central?
 
+### For discussion
+
+1. How would you help a fellow believer who struggles to believe in the virgin birth?
+2. God arranged countless details to bring Jesus into the world. What details of your own life do you need to trust to his care?
+
 ### So what for my faith?
 
 Stein’s honesty is a model: I can trust Scripture and still say “I don’t know yet” about a hard question, without either forcing an answer or giving up my faith. And Christmas is bigger than a miraculous birth story. It is the eternal Son choosing to become flesh and live among us. The way God did it was through a young, poor Jewish woman who treasured these things in her heart, which tells me God works through the humble and the faithful.
@@ -1394,6 +1515,11 @@ Luke 2:41–52 · Mark 6:1–6 · John 2:11 · Matt 1:24–25 · John 19:26–27
 6. Why is Jesus’ baptism considered historically certain, and why was he baptized?
 7. What does “baptize with the Holy Spirit” mean in John’s message?
 
+### For discussion
+
+1. What is the significance of Jesus' baptism for his mission, and for yours?
+2. Jesus spent years in an ordinary life of work and family. How does Hebrews 4:15 encourage you in your everyday life?
+
 ### So what for my faith?
 
 Jesus spent most of his life in ordinary work and family life, and that was not wasted time. My ordinary days can be lived faithfully before God too. Because he was truly tempted and never gave in, I can bring my struggles to him without shame, knowing he understands. And if I belong to Christ, I already have the Spirit. I don’t need to chase a second experience to be a full Christian; I need to walk in what he has already given.
@@ -1454,6 +1580,11 @@ Matt 4:1–11 · Luke 4:1–13 · Mark 8:31–33 · John 6:15 · John 7:2–5 ·
 5. Why does John 1:35–51 help explain why the fishermen left everything to follow Jesus?
 6. How does Stein argue that Thaddeus and Judas son of James are the same person?
 7. What did the choice of twelve disciples symbolize, and what is the strongest evidence that the Twelve are historical?
+
+### For discussion
+
+1. Jesus refused to be the kind of Messiah Satan offered. How does that change the way you see your own suffering?
+2. Why is it significant that Jesus chose twelve disciples?
 
 ### So what for my faith?
 
@@ -1521,6 +1652,11 @@ Mark 8:27–38 · Matt 16:13–28 · Luke 9:18–27 · Mark 2:19–20 · Matt 18
 6. What was Peter’s mistake in offering to build three booths, and how did the voice correct it?
 7. How does “Listen to him” link the Transfiguration back to Caesarea Philippi?
 
+### For discussion
+
+1. How does the transfiguration show Jesus' glory, and how did the disciples miss the point? How do we miss it too?
+2. What did Peter's confession at Caesarea Philippi get right, and what did he still need to learn about the cross?
+
 ### So what for my faith?
 
 Peter got the title right and the mission wrong: he wanted a Messiah without a cross. I can do the same, confessing Jesus as Lord while resisting the parts of following him that involve suffering. The Father’s word to me is the same as to Peter: “Listen to him.” And the glimpse of glory on the mountain is a promise that the road through the cross ends in Jesus’ return in glory.
@@ -1581,6 +1717,11 @@ Mark 11:1–11 · Mark 10:1 · Matt 21:1–11 · Zech 9:9 · Ps 118:19–27 · J
 5. How does Stein account for the different timing of the temple cleansing in John and the Synoptics?
 6. Why did selling animals and changing money in the temple become a problem?
 7. What is a “Markan sandwich,” and how does it show the meaning of the cleansing?
+
+### For discussion
+
+1. The crowds cheered Jesus without understanding him. How does today's culture “celebrate” Jesus without knowing him?
+2. Jesus' cleansing of the temple was an act of judgment. What does it teach about treating holy things casually?
 
 ### So what for my faith?
 
@@ -1656,6 +1797,11 @@ Mark 14:12–26 · Mark 15:42 · John 19:31 · Matt 27:62 · Luke 22:15–20 · 
 7. What forward-looking element appears in every account of the Supper, and why does it matter?
 8. How did the Passover meal’s retelling of the Exodus prepare for the meaning of the Lord’s Supper?
 
+### For discussion
+
+1. The Last Supper was a Passover meal. How does seeing that connection deepen your understanding of Jesus' death?
+2. What do you believe about the Lord's Supper, and how does it shape the way you take it?
+
 ### So what for my faith?
 
 Just as Israel said “*we* were slaves in Egypt,” the Lord’s Supper lets me say that Christ’s death was for *me*: I was in bondage to sin and he set me free. Each time I take the bread and cup I look back to the cross with gratitude and forward to his return with joy. Communion should leave me hopeful, not only sorrowful, because the meal points to a coming feast with him.
@@ -1721,6 +1867,11 @@ Deut 16:5–6 · Mark 14:32–42 · Matt 26:36–46 · Luke 22:39–46 · Mark 1
 5. What did Judas actually betray, and why is the “messianic secret” explanation unlikely?
 6. Why did the arresting party need Judas’ kiss?
 7. How does Stein respond to the claim that Luke 22:36 shows Jesus was a Zealot?
+
+### For discussion
+
+1. In Gethsemane, Jesus faced the cup of God's judgment. How does that deepen your understanding of the cross?
+2. Jesus did not flinch at his arrest. What does his calm obedience teach you about trusting the Father?
 
 ### So what for my faith?
 
@@ -1789,6 +1940,11 @@ John 18:12–24 · Luke 3:2 · Mark 14:53–65 · Matt 26:57–68 · Lev 5:1 · 
 6. List three objections to the trial based on the Mishnah, and three responses.
 7. How should Christians speak responsibly about who was responsible for Jesus’ death?
 
+### For discussion
+
+1. Jesus willingly submitted to an unjust trial. What does that tell you about God's love for you?
+2. If Jesus suffered for doing right, how should you expect and respond to suffering for obedience?
+
 ### So what for my faith?
 
 Jesus stayed silent under false accusation and spoke only to confess the truth about himself, even though it sealed his death. Pilate shows me how fear for my position can push me to betray what I know is right. And the trial reminds me that the real reason Jesus died was not the scheming of a few leaders but his love for me. That leaves no room for blaming others, only gratitude and repentance.
@@ -1856,6 +2012,11 @@ Mark 15:15–47 · Rom 16:13 · Heb 13:12 · Matt 27:32–37 · Prov 31:6 · Mar
 5. How can Mark’s “third hour” and John’s “sixth hour” both be accurate?
 6. How did crucifixion actually kill, and what was crurifragium?
 7. Give two reasons the Gospels describe the crucifixion so briefly, and the lesson Stein draws.
+
+### For discussion
+
+1. What struck you most about the reality of crucifixion?
+2. Jesus endured unthinkable suffering to save us. How does that change the way you relate to God and to others?
 
 ### So what for my faith?
 
@@ -1933,6 +2094,11 @@ The cross was meant to be the most shameful and degrading death imaginable, and 
 6. How does the switch to Sunday worship support the empty tomb?
 7. What is the “third witness,” and how does it relate to the historical evidence?
 
+### For discussion
+
+1. In your own words, why does the resurrection matter so much?
+2. How would you respond to a friend who doubts that Jesus rose from the dead?
+
 ### So what for my faith?
 
 My faith doesn’t rest on a nice idea or a dead hero’s memory. It rests on an event: Jesus rose bodily and conquered death. That means death is not the end for me either, and my own body has a future. The disciples went from frightened and doubting to bold and joyful, and the same living Lord who changed them is present with me now. When I gather on Sunday, I’m celebrating an empty tomb.
@@ -2005,6 +2171,11 @@ Mark 15:34 · Mark 6:30–44 · Mark 6:45–52 · John 2:1–11 · Mark 9:2–8 
 5. What did Schweitzer conclude about the liberal portraits of Jesus?
 6. How did Wrede, Kähler and Dilthey each contribute to the end of the old quest?
 7. What is Stein’s test for whether we have made Jesus in our own image?
+
+### For discussion
+
+1. What is lost when Jesus is reduced to a great moral teacher?
+2. How do our presuppositions shape what we conclude from Scripture, and how should that affect conversations with people who see things differently?
 
 ### So what for my faith?
 

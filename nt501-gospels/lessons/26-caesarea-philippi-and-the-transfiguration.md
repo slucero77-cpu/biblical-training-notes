@@ -52,6 +52,11 @@ Mark 8:27–38 · Matt 16:13–28 · Luke 9:18–27 · Mark 2:19–20 · Matt 18
 6. What was Peter’s mistake in offering to build three booths, and how did the voice correct it?
 7. How does “Listen to him” link the Transfiguration back to Caesarea Philippi?
 
+## For discussion
+
+1. How does the transfiguration show Jesus' glory, and how did the disciples miss the point? How do we miss it too?
+2. What did Peter's confession at Caesarea Philippi get right, and what did he still need to learn about the cross?
+
 ## So what for my faith?
 
 Peter got the title right and the mission wrong: he wanted a Messiah without a cross. I can do the same, confessing Jesus as Lord while resisting the parts of following him that involve suffering. The Father’s word to me is the same as to Peter: “Listen to him.” And the glimpse of glory on the mountain is a promise that the road through the cross ends in Jesus’ return in glory.

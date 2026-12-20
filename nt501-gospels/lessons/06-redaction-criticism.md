@@ -38,6 +38,11 @@ Luke 1:10, 15–17, 35, 41, 67 · Luke 2:25–27 · Luke 3:16, 21–22 · Luke 4
 4. What is Matthew’s fulfillment formula, and give two places it appears.
 5. Why is “emphasis” a better word than “different theology” for these patterns?
 
+## For discussion
+
+1. Luke shows that when God's people pray, things happen. How does that encourage your prayer life?
+2. Matthew stresses that Jesus fulfills Scripture. What does that teach you about who Jesus is?
+
 ## So what for my faith?
 
 Luke shows that Jesus himself lived by the Spirit’s power and in constant prayer, especially before major decisions. If the Son of God prayed all night before choosing the Twelve, we should bring our own big decisions to God in prayer and ask for the Spirit, the best gift the Father gives.

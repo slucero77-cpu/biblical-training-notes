@@ -46,6 +46,12 @@ Luke 10:25–37 · Mark 4:3–20 · 1 Thess 5:23 · John 8:48 · Ps 139:2 · Jam
 5. How does the framing question in Luke 10:29 and 10:36 rule out the allegorical reading?
 6. How would Jesus’ first hearers have reacted to a Samaritan as the hero?
 
+## For discussion
+
+1. Where have you seen difficult passages turned into allegory in church or devotional reading? What is the problem with that?
+2. Stein warns that every generation has blind spots. What might ours be, and what might yours be?
+3. How do the rules for interpreting parables help you understand them better?
+
 ## So what for my faith?
 
 The Good Samaritan is not a quaint moral tale; it shatters our ideas of who is “in” and who is “out.” Ask who your “Samaritan” is, the person you’d least expect to be good, and whether you are willing to be a neighbor to anyone in need. And handle Scripture with reverence: say only what it actually says.

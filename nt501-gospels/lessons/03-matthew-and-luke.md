@@ -37,6 +37,11 @@ Matt 6:24 / Luke 16:13 · Matt 7:7–11 / Luke 11:9–13 · Matt 12:27–28 / Lu
 4. What does “primitive” mean in this lesson, and why does it matter that both Gospels are sometimes more primitive?
 5. Why is Luke’s “finger of God” especially telling?
 
+## For discussion
+
+1. Could God inspire an author who also used other written sources? What does Luke 1:1–4 suggest?
+2. Matthew arranged his material with great care. What does that say about how much he valued the message, and how much do you?
+
 ## So what for my faith?
 
 When Luke writes “the Holy Spirit” where Matthew writes “good things,” he is not correcting Jesus. He is showing his readers the best gift Jesus had in mind. Comparing parallels this way lets us see the Spirit-led emphases of each writer, and invites us to ask God for that best gift ourselves.

@@ -47,6 +47,11 @@ Mark 11:27–33 · Mark 3:22–27 · Mark 2:23–28 · 1 Maccabees 2:32–41 · 
 5. How do the “You have heard... but I say” sayings reveal Jesus’ self-understanding?
 6. What does Stein mean by Jesus’ “totalitarian claim,” and what choice does it leave us?
 
+## For discussion
+
+1. Jesus acted with authority only God has, forgiving sins and ruling over the Sabbath. Why did that trouble the religious leaders, and does it still trouble people today?
+2. Stein says Jesus was either deluded or truly the Lord. Why are those the only real options?
+
 ## So what for my faith?
 
 I don’t need to prove Jesus’ identity only from a few titles. The way he acted and spoke already claims a place no mere teacher could hold. That shuts the door on treating him as a wise man I can admire from a distance. If he can forgive sins in his own name, then his word to me, “your sins are forgiven,” is not a hopeful guess but a settled fact. And if he claims first place over even my family, the honest response is to give it to him.

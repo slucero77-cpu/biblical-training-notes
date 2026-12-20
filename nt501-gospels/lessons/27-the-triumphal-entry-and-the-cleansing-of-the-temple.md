@@ -47,6 +47,11 @@ Mark 11:1–11 · Mark 10:1 · Matt 21:1–11 · Zech 9:9 · Ps 118:19–27 · J
 6. Why did selling animals and changing money in the temple become a problem?
 7. What is a “Markan sandwich,” and how does it show the meaning of the cleansing?
 
+## For discussion
+
+1. The crowds cheered Jesus without understanding him. How does today's culture “celebrate” Jesus without knowing him?
+2. Jesus' cleansing of the temple was an act of judgment. What does it teach about treating holy things casually?
+
 ## So what for my faith?
 
 Jesus came as King, but quietly, on a colt, and almost no one understood what they were seeing. Sometimes God is doing more in a moment than I can grasp until later. The temple scene warns me that religious activity can become a business that crowds out true worship, and that God looks for real fruit, not just leaves. I want to ask whether my worship is bearing fruit or only looking busy.

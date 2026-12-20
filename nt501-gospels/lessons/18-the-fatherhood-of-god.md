@@ -40,6 +40,11 @@ Matt 10:29–30 · Mark 14:36 · Gal 4:6 · Rom 8:14–17 · Mark 15:34 · Matt 
 5. What are the “thy” petitions ultimately asking for?
 6. What does John 20:17 reveal about Jesus’ relationship to the Father?
 
+## For discussion
+
+1. Jesus invites his followers to call God “Abba.” How intimate is your view of God, and what could help it grow?
+2. Do you find it hard to think of God as Father? Why or why not?
+
 ## So what for my faith?
 
 If you belong to Jesus, you can come to the holy God and call him “Abba, Father,” something no devout Jew of Jesus’ day dared to do. Hold that intimacy together with reverence: treat his name with care, and let your prayers, like the Lord’s Prayer, long for the day his kingdom comes in full.

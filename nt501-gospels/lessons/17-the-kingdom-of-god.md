@@ -47,6 +47,12 @@ Mark 1:14–15 · Matt 6:9–10, 33 · Luke 16:16 · Matt 5:3–4 / Luke 6:20 ·
 5. Explain Cullmann’s D-Day and V-Day analogy.
 6. What goes wrong when we stress only the “now” or only the “not yet”?
 
+## For discussion
+
+1. How would you have described the kingdom of God before this lesson, and how would you describe it now?
+2. What is the danger of stressing only the “already” or only the “not yet” of the kingdom? Which way do you tend to lean?
+3. List what has worried you this week. How much of it concerns your own kingdom, and how much God's?
+
 ## So what for my faith?
 
 We live between D-Day and V-Day. The decisive victory is won: the Spirit is ours, Satan is defeated, new life has begun. So we can expect real change. But sin, sickness and death still fight on, so we don’t despair when life is hard. Rejoice in the “already,” and let it make you long for the “not yet.”

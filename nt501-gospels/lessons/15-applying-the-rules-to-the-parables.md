@@ -43,6 +43,11 @@ Luke 10:25–37 · Acts 8 · Matt 13:44–46 · Matt 25:1–13 · Luke 16:1–9 
 4. Apply the four sub-rules to the laborers in the vineyard. Who are the main characters?
 5. Whom did the grumbling first-hour workers represent in Jesus’ setting?
 
+## For discussion
+
+1. Luke's parables show God's heart for the outcast. How would you describe your own concern for those on the margins?
+2. The parable of the unjust steward calls us to prepare for judgment. Are you ready, and who around you may not be?
+
 ## So what for my faith?
 
 These parables press two urgent questions. Is God’s kingdom worth more to you than everything else, and are you ready for the day you meet him? And the vineyard asks a third: do you rejoice or grumble when God is generous to people you think deserve less?

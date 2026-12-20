@@ -47,6 +47,11 @@ Matt 4:1–11 · Luke 4:1–13 · Mark 8:31–33 · John 6:15 · John 7:2–5 ·
 6. How does Stein argue that Thaddeus and Judas son of James are the same person?
 7. What did the choice of twelve disciples symbolize, and what is the strongest evidence that the Twelve are historical?
 
+## For discussion
+
+1. Jesus refused to be the kind of Messiah Satan offered. How does that change the way you see your own suffering?
+2. Why is it significant that Jesus chose twelve disciples?
+
 ## So what for my faith?
 
 Jesus’ temptations mirror my own: to use what I have for myself, to demand that God prove himself on my terms, and to compromise to get ahead. He answered each with Scripture and trust, and he chose the hard road of obedience. That shows me temptation is not proof I’m far from God; it is a place to choose his way again. And being his disciple means following Jesus himself, not just admiring his teaching.

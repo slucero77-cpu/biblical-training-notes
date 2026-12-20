@@ -46,6 +46,11 @@ Matt 2:1, 7, 16 · Luke 2:8–20 · Luke 2:21–24 · Lev 12:1–8 · Matt 2:11 
 5. What three clues point to AD 27–28 for the start of Jesus’ ministry?
 6. How can Jesus rise “on the third day” if he died Friday afternoon and rose Sunday morning?
 
+## For discussion
+
+1. The Gospel writers did not always record dates precisely. What does that tell you about their main concern?
+2. How can Jesus' miracles strengthen faith, and why did he refuse to perform them for show?
+
 ## So what for my faith?
 
 The Gospels invite me to approach Jesus with honest openness, not with my conclusions already decided. A Jesus trimmed down to what I find believable is a Jesus I made. The dates also remind me that the gospel is rooted in real history: real rulers, a real temple, real Passovers. My faith rests on things that happened, not on timeless ideas, and I can celebrate Christmas gladly without needing the exact date.

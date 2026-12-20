@@ -42,6 +42,12 @@ Mark 1:1, 11, 32–34 · Mark 5:41 · Mark 6:48 · Mark 7:3–4, 11 · Mark 8:27
 5. Give two clues that Mark wrote for a Roman, Gentile audience.
 6. What two features of the tradition make Markan authorship believable?
 
+## For discussion
+
+1. Mark shows that Jesus' death was part of God's plan, not an accident. How does that shape the way you see the cross?
+2. Mark's call to discipleship is to deny yourself, take up your cross and follow Jesus. What has that looked like for you this past week?
+3. Why do you think Jesus kept his identity as Messiah quiet during his ministry?
+
 ## So what for my faith?
 
 The cross was not a tragic accident but God’s plan to ransom us. And the call that follows every passion prediction is the same: deny yourself, take up your cross, follow. Mark’s honest picture of slow, failing disciples is good news too. Jesus kept working with them, and he keeps working with us.

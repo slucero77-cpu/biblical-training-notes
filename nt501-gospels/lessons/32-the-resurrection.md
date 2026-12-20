@@ -62,6 +62,11 @@
 6. How does the switch to Sunday worship support the empty tomb?
 7. What is the “third witness,” and how does it relate to the historical evidence?
 
+## For discussion
+
+1. In your own words, why does the resurrection matter so much?
+2. How would you respond to a friend who doubts that Jesus rose from the dead?
+
 ## So what for my faith?
 
 My faith doesn’t rest on a nice idea or a dead hero’s memory. It rests on an event: Jesus rose bodily and conquered death. That means death is not the end for me either, and my own body has a future. The disciples went from frightened and doubting to bold and joyful, and the same living Lord who changed them is present with me now. When I gather on Sunday, I’m celebrating an empty tomb.

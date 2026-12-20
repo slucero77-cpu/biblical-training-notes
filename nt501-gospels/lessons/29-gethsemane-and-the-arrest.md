@@ -51,6 +51,11 @@ Deut 16:5–6 · Mark 14:32–42 · Matt 26:36–46 · Luke 22:39–46 · Mark 1
 6. Why did the arresting party need Judas’ kiss?
 7. How does Stein respond to the claim that Luke 22:36 shows Jesus was a Zealot?
 
+## For discussion
+
+1. In Gethsemane, Jesus faced the cup of God's judgment. How does that deepen your understanding of the cross?
+2. Jesus did not flinch at his arrest. What does his calm obedience teach you about trusting the Father?
+
 ## So what for my faith?
 
 Jesus did not pretend to be unafraid, and I don’t have to either. Faith is not cheerfully wanting hard things; it is trusting the Father enough to say “your will be done” when I don’t want what’s coming. And because Jesus bore the full weight of sin and God’s wrath alone in the dark, I will never have to face death that way. When my time comes, I can expect his nearness, the very thing he gave up for me.

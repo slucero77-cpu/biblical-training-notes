@@ -56,6 +56,11 @@ Mark 12:17 · Matt 5:48 · Luke 6:36 · Matt 19:12 · Mark 10:17–22 · Mark 8:
 5. Which explanation of Jesus’ attitude toward the law does Stein favor, and what text supports it?
 6. How does Jesus summarize his ethic, and why is a summary of love not enough on its own?
 
+## For discussion
+
+1. Which attempts to explain Jesus' ethical teaching do you find most and least convincing?
+2. Do you tend to strive after the law at the expense of grace, or claim grace at the expense of obedience?
+
 ## So what for my faith?
 
 There is no “second tier” of discipleship that ordinary believers can skip. Jesus calls every follower to the whole of his teaching, but he gives it to people who already belong to him, along with a new heart and the Spirit’s help. That frees me to take his hard sayings seriously without treating them as a ladder to climb for acceptance. When I wonder what love requires in a hard situation, I can look to his specific teaching to shape what love actually does, and I can expect real but partial growth now, with perfection waiting for his return.

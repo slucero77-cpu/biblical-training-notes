@@ -38,6 +38,11 @@ Luke 1:1–4 · Mark 1:2–3 / Isa 40:3 · Mark 4:12 · Mark 5:8 · Mark 10:13�
 4. What does Luke 1:1–4 tell us about the stages between Jesus’ ministry and the written Gospels?
 5. How does Stein reconcile using sources with a high view of inspiration?
 
+## For discussion
+
+1. Have you noticed parallel passages in the Gospels that are almost word for word, or that differ in small ways? How did you make sense of them?
+2. Does the idea that the Gospel writers used sources change the way you think about inspiration? Why or why not?
+
 ## So what for my faith?
 
 The Gospels are not less trustworthy because their writers used sources; Luke says so openly. God worked through eyewitnesses, careful memory and careful research. That frees us to study the Gospels side by side, asking why each writer told a story his way, and to read them with confidence rather than anxiety over every difference.

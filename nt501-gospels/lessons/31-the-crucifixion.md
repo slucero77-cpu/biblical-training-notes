@@ -54,6 +54,11 @@ Mark 15:15–47 · Rom 16:13 · Heb 13:12 · Matt 27:32–37 · Prov 31:6 · Mar
 6. How did crucifixion actually kill, and what was crurifragium?
 7. Give two reasons the Gospels describe the crucifixion so briefly, and the lesson Stein draws.
 
+## For discussion
+
+1. What struck you most about the reality of crucifixion?
+2. Jesus endured unthinkable suffering to save us. How does that change the way you relate to God and to others?
+
 ## So what for my faith?
 
 The cross was meant to be the most shameful and degrading death imaginable, and Jesus went there for me, refusing even the drink that would have dulled the pain. The Gospels’ restraint teaches me reverence. I don’t need graphic retellings to be moved; I need to remember who suffered and why. The cross should lead me to quiet gratitude and worship, not just strong feelings.

@@ -50,6 +50,11 @@ Luke 2:41–52 · Mark 6:1–6 · John 2:11 · Matt 1:24–25 · John 19:26–27
 6. Why is Jesus’ baptism considered historically certain, and why was he baptized?
 7. What does “baptize with the Holy Spirit” mean in John’s message?
 
+## For discussion
+
+1. What is the significance of Jesus' baptism for his mission, and for yours?
+2. Jesus spent years in an ordinary life of work and family. How does Hebrews 4:15 encourage you in your everyday life?
+
 ## So what for my faith?
 
 Jesus spent most of his life in ordinary work and family life, and that was not wasted time. My ordinary days can be lived faithfully before God too. Because he was truly tempted and never gave in, I can bring my struggles to him without shame, knowing he understands. And if I belong to Christ, I already have the Spirit. I don’t need to chase a second experience to be a full Christian; I need to walk in what he has already given.

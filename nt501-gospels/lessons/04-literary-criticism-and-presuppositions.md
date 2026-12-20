@@ -41,6 +41,11 @@ Luke 11:1–4 · Luke 1:1–4 · Mark 2:18–22 · Mark 4:1 · Mark 2:1–12 · 
 4. What is a pericope, and how does Mark 2:18 show one?
 5. What is the difference between saying the church *preserved* stories that met its needs and saying it *created* them?
 
+## For discussion
+
+1. As the church spread, the gospel message needed protecting. Where do you see the gospel being reshaped today, and what would Scripture say in reply?
+2. How could recognizing the different forms in the Gospels (parables, miracle stories, sayings) help you read them better?
+
 ## So what for my faith?
 
 Every Gospel story was kept because it helped real believers live and worship. When you read one, ask what need it met for the first Christians; the same story can meet that need in your life today. And the stories came first: the church’s practices grew out of what Jesus actually did, not the other way round.

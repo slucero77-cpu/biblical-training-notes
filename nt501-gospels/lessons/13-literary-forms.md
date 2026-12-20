@@ -45,6 +45,11 @@ Matt 23:23–24 · Matt 16:18 · John 3:5–8 · Luke 9:59–60 · Mark 4:9 · M
 4. How did Jesus’ counter-question about John’s baptism trap his opponents?
 5. Identify the type of parallelism in Mark 8:35 and in Matthew 7:17–18.
 
+## For discussion
+
+1. Jesus worked hard at teaching well, using the forms of his day. What does that say about his care for his hearers?
+2. What hard work might God be calling you to so that you can share the gospel more clearly with those around you?
+
 ## So what for my faith?
 
 Jesus did not just say true things; he said them brilliantly, in ways that stick and make us think. Take his hard sayings as invitations to wrestle and “eat your own fruit,” and store his words in memory so the Spirit can connect them as you read the rest of Scripture.
