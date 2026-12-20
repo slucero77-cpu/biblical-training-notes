@@ -109,7 +109,7 @@ details[open]>summary{border-bottom:1px solid var(--rule)}
 .qa button{margin-top:6px;font:600 14px -apple-system,system-ui,sans-serif;padding:7px 12px;border-radius:8px;border:1px solid var(--rule);background:var(--tint);color:var(--at);cursor:pointer}
 .qa .ans{margin-top:8px;padding:9px 12px;border-radius:8px;background:var(--tint);border-left:3px solid var(--g)}
 .qa .ans[hidden]{display:none}
-.ext{font:600 14px -apple-system,system-ui,sans-serif;display:inline-block;margin:4px 0 14px}
+.ext{font:600 14px -apple-system,system-ui,sans-serif;display:inline-block;margin:0 0 14px}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 85%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-top:1px solid var(--rule)}
 .bar .btn{flex:1;min-height:50px;padding:6px 8px;font-size:15px}
 .bar .btn.on{background:var(--ok);border-color:transparent;color:#fff}
@@ -197,6 +197,7 @@ function courseView(c){
 function lessonView(c,l){
  st.last={c:c.id,n:l.n};save();
  var h='<div class="crumb"><a href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a></div><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2>';
+ if(l.url)h+='<a class="ext" href="'+esc(l.url)+'" target="_blank" rel="noopener">▶ Watch or read the lecture on BiblicalTraining.org ↗</a>';
  h+='<div class="big"><b class="k">Big idea</b>'+l.big+'</div>';
  var rq=null,ak=null;l.secs.forEach(function(s){var t=s.t.toLowerCase();if(t.indexOf('review')===0)rq=s;if(t.indexOf('answer')===0)ak=s});
  l.secs.forEach(function(s){
@@ -204,7 +205,6 @@ function lessonView(c,l){
   var body=s.h,open=s!==ak;
   if(s===rq&&ak){body=quiz(rq.h,ak.h);}
   h+='<details'+(open?' open':'')+'><summary>'+esc(s===rq&&ak?'Review questions (tap to check answers)':s.t)+'</summary><div class="body">'+body+'</div></details>'});
- if(l.url)h+='<a class="ext" href="'+esc(l.url)+'" target="_blank" rel="noopener">Watch or read this lesson on BiblicalTraining.org ↗</a>';
  M.innerHTML=h;
  M.querySelectorAll('.qa button').forEach(function(b){b.addEventListener('click',function(){var a=b.nextElementSibling;a.hidden=!a.hidden;b.textContent=a.hidden?'Show answer':'Hide answer'})});
  var i=c.lessons.indexOf(l),p=c.lessons[i-1],n=c.lessons[i+1],key=c.id+':'+l.n,d=st.done[key];
