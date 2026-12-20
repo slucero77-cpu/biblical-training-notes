@@ -57,7 +57,7 @@
 
 ## Scripture references
 
-1 Kgs 15:25–17:24 · Josh 6:26 · 2 Kgs 8:18, 26 · Matt 6:19–21 · Luke 4:25–26 · Jas 5:17–18
+1 Kgs 15:25–17:24 · Josh 6:26 · 2 Kgs 8:18, 26 · Matt 6:19–21 · Luke 4:25–26
 
 ## Review questions
 

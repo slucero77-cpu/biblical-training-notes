@@ -1204,9 +1204,9 @@ Eliphaz shows how a good person can slide into cruelty while defending the faith
    - Sackcloth, dust, a face red with weeping, “yet my hands are free of violence and my prayer is pure.”
    - The grave awaits him, yet he must cling to hope of vindication.
 5. The pivot: “My witness is in heaven” (16:18–21)
-   - “O earth, do not cover my blood” (compare Abel’s blood crying out, Gen 4:10).
+   - “O earth, do not cover my blood”.
    - “My witness is in heaven; my advocate is on high... that he would argue the case of a man with God as one does for a neighbor.”
-   - From imagining a mediator (9:33) to confessing one: answered in Christ, our high priest who lives to intercede for us, fully human and able to speak to God as an equal (Heb 7:25; 1 John 2:1).
+   - From imagining a mediator (9:33) to confessing one: answered in Christ, our high priest who lives to intercede for us, fully human and able to speak to God as an equal (Heb 7:25).
 6. Bildad’s second speech (ch. 18)
    - Why do you regard us as cattle? (answering Job’s “you closed their minds”). Must the earth be abandoned for you? Reality won’t change for Job; in fact it is the friends who won’t face reality.
    - The proverbial wicked man: his lamp snuffed out, caught in his own snares; disease eats his skin (“death’s firstborn”); fire in his tent; roots dry, branches wither; no name, no offspring. Each line points at Job.
@@ -1224,7 +1224,7 @@ Eliphaz shows how a good person can slide into cruelty while defending the faith
 
 ### Scripture references
 
-Job 16–18 · Job 9:33 · Genesis 4:10 · Hosea 14:9 · Hebrews 7:25 · 1 John 2:1 · Proverbs 26:27
+Job 16–18 · Job 9:33 · Hosea 14:9 · Hebrews 7:25 · Proverbs 26:27
 
 ### Review questions
 
@@ -1432,7 +1432,7 @@ It is possible to quote nothing but Bible verses and still do wrong. Zophar neve
 
 ### Scripture references
 
-Job 21 · Psalm 73:3–14 · Jeremiah 12:1 · Ecclesiastes 9:2–3
+Job 21 · Psalm 73:3–14
 
 ### Review questions
 
@@ -1575,7 +1575,7 @@ God is not indifferent to my righteousness. He takes joy in it, as a father in h
 
 ### Scripture references
 
-Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Ruth 2 · Psalm 8:5 · Psalm 139:14 · 2 Peter 3:9
+Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Ruth 2 · Psalm 139:14
 
 ### Review questions
 
@@ -2927,7 +2927,7 @@ When evil seems to be winning, I am only seeing the earthly side of the story. L
 
 ### Scripture references
 
-Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 19:25–27 · Isa 59:17 · Ps 3:7 · Ps 68:5 · Mark 10:45 · Matt 8:20 · Matt 4:3–4 · 1 Tim 2:5 · Heb 4:15
+Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 19:25–27 · Isa 59:17 · Ps 3:7 · Ps 68:5 · Mark 10:45 · Matt 8:20 · Matt 4:3–4 · 1 Tim 2:5
 
 ### Review questions
 

@@ -36,7 +36,7 @@
 
 ## Scripture references
 
-Psalm 23 · 1 Samuel 16:11 · 1 Samuel 17:34–35
+Psalm 23 · 1 Samuel 16:11
 
 ## Review questions
 

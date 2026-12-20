@@ -58,7 +58,7 @@
 
 ## Scripture references
 
-1 Kgs 20–22 · Lev 25:23 · Num 36:7 · Judg 7 · 2 Sam 12:1–13 · Matt 9:36 · Mark 6:34 · Jer 6:14
+1 Kgs 20–22 · Lev 25:23 · Judg 7 · 2 Sam 12:1–13 · Matt 9:36 · Mark 6:34 · Jer 6:14
 
 ## Review questions
 

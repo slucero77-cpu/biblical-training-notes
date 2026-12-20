@@ -58,7 +58,7 @@
 
 ## Scripture references
 
-Genesis 15; 17:7 · Exodus 24:3–8 · Deuteronomy 1:1–5 · Deuteronomy 4:10–14, 44 · Deuteronomy 5:2–3 · Deuteronomy 14:1–2 · Deuteronomy 26:16–19 · Deuteronomy 27:8–10 · Deuteronomy 29:1, 10–15 · Deuteronomy 30:19 · Deuteronomy 31:9–13 · Deuteronomy 32:9, 15 · 2 Kings 16:7 · Isaiah 1:2 · Jeremiah 31:31–34 · 1 Peter 2:9
+Genesis 15; 17:7 · Exodus 24:3–8 · Deuteronomy 1:1–5 · Deuteronomy 4:10–14, 44 · Deuteronomy 5:2–3 · Deuteronomy 14:1–2 · Deuteronomy 26:16–19 · Deuteronomy 27:8–10 · Deuteronomy 29:1, 10–15 · Deuteronomy 30:19 · Deuteronomy 31:9–13 · Deuteronomy 32:9, 15 · 2 Kings 16:7 · Isaiah 1:2 · Jeremiah 31:31–34
 
 ## Review questions
 

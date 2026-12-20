@@ -50,7 +50,7 @@
 
 ## Scripture references
 
-Isaiah 63:1–6 · Isaiah 59:16 · Isaiah 34 · Isaiah 61:2 · Isaiah 63:7–19 · Isaiah 64 · Isaiah 65 · Isaiah 11:6–9 · Isaiah 66 · Isaiah 1 · Ezekiel 8–11 · 2 Corinthians 5:21 · 1 John 2:15–17 · Revelation 21:1–4
+Isaiah 63:1–6 · Isaiah 59:16 · Isaiah 34 · Isaiah 61:2 · Isaiah 63:7–19 · Isaiah 64 · Isaiah 65 · Isaiah 11:6–9 · Isaiah 66 · Isaiah 1 · Ezekiel 8–11 · 1 John 2:15–17 · Revelation 21:1–4
 
 ## Review questions
 

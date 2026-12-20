@@ -186,7 +186,7 @@ I may have read God’s commands as a burden. Moses, the psalmists and Jesus all
 
 ### Scripture references
 
-Genesis 15; 17:7 · Exodus 24:3–8 · Deuteronomy 1:1–5 · Deuteronomy 4:10–14, 44 · Deuteronomy 5:2–3 · Deuteronomy 14:1–2 · Deuteronomy 26:16–19 · Deuteronomy 27:8–10 · Deuteronomy 29:1, 10–15 · Deuteronomy 30:19 · Deuteronomy 31:9–13 · Deuteronomy 32:9, 15 · 2 Kings 16:7 · Isaiah 1:2 · Jeremiah 31:31–34 · 1 Peter 2:9
+Genesis 15; 17:7 · Exodus 24:3–8 · Deuteronomy 1:1–5 · Deuteronomy 4:10–14, 44 · Deuteronomy 5:2–3 · Deuteronomy 14:1–2 · Deuteronomy 26:16–19 · Deuteronomy 27:8–10 · Deuteronomy 29:1, 10–15 · Deuteronomy 30:19 · Deuteronomy 31:9–13 · Deuteronomy 32:9, 15 · 2 Kings 16:7 · Isaiah 1:2 · Jeremiah 31:31–34
 
 ### Review questions
 
@@ -1203,7 +1203,7 @@ I tend to lean on God in lean times and drift when life is comfortable. This les
 
 ### Scripture references
 
-Deut 9:1–24 · Deut 10:12 · Rom 12:1 · Exod 24:18 · Exod 31:18 · Exod 32–34 · Num 11:1–3 · Exod 17:1–7 · Num 11:31–34 · Num 13–14 · Matt 6:13
+Deut 9:1–24 · Deut 10:12 · Exod 24:18 · Exod 31:18 · Exod 32–34 · Num 11:1–3 · Exod 17:1–7 · Num 11:31–34 · Num 13–14
 
 ### Review questions
 
@@ -2154,7 +2154,7 @@ Any authority I have over others, especially in my home, is a charge to carry th
 
 ## Lesson 28: Celebrating the Goodness of Yahweh in the Land (Deuteronomy 26:1–15)
 
-[Lesson page](https://www.biblicaltraining.org/learn/institute/ot608-deuteronomy/ot608-28-celebrating-the-goodness-of-yahweh-in-the-land-26-1-15)
+[Lesson page](https://www.biblicaltraining.org/learn/institute/ot608-deuteronomy/ot608-28-celebrating-the-goodness-of-yhwh-in-the-land-26-1-15)
 
 **Big idea:** When an Israelite brought the first fruits of his harvest to the sanctuary, he recited Israel’s creed: the story of a homeless ancestor, slavery in Egypt, rescue by Yahweh and the gift of the land. Every harvest became an occasion to tell the gospel. A second ritual for the third-year tithe affirmed his covenant faithfulness and ended with a prayer for all God’s people.
 
@@ -2728,11 +2728,11 @@ Moses left his people with blessing, not bitterness, and pointed them to the Kin
    - The narrator kept Moses’ failures in the record: an honest biographer
 5. “No prophet like Moses”
    - The narrator writes perhaps two or three centuries later (Judg 11:26) and has known many prophets, none equal to Moses
-   - Block does not read this as a direct prophecy of Christ; John the Baptist stands in the prophetic line, and Block sees Paul as the closest New Testament counterpart to Moses (compare Gal 1:8–9)
+   - Block does not read this as a direct prophecy of Christ; John the Baptist stands in the prophetic line, and Block sees Paul as the closest New Testament counterpart to Moses
 6. Lessons from Moses’ life
    - Laying on of hands passes on authority and blessing, a pattern for ordination and commissioning
    - Moses was only a man: he resisted his call, yet God answered every objection with “I will” rather than with Moses’ qualifications (Exod 3–4)
-   - God does not call people because they are gifted; he gives gifts to fit the calling (1 Cor 1:27)
+   - God does not call people because they are gifted; he gives gifts to fit the calling
    - Natural gifts can be a danger; weakness teaches trust
    - Moses did not seek a legacy; pray daily for a soft heart: “He must increase, but I must decrease” (John 3:30)
 
@@ -2747,7 +2747,7 @@ Moses left his people with blessing, not bitterness, and pointed them to the Kin
 
 ### Scripture references
 
-Deut 34:1–12 · Deut 32:48–52 · Deut 18:15–18 · Num 12:3 · Num 20:12 · Num 27:18–23 · Judg 11:26 · Judg 18 · Exod 3–4 · Jude 9 · Gal 1:8–9 · 1 Cor 1:27 · John 3:30
+Deut 34:1–12 · Deut 32:48–52 · Deut 18:15–18 · Num 12:3 · Num 20:12 · Num 27:18–23 · Judg 11:26 · Judg 18 · Exod 3–4 · Jude 9 · John 3:30
 
 ### Review questions
 

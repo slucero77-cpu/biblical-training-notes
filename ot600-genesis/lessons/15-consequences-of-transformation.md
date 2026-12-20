@@ -50,7 +50,7 @@
 
 ## Scripture references
 
-Genesis 32:30 · Genesis 33:1–20 · Genesis 34:1–31 · Genesis 35:1–29 · Psalm 1:1 · Matthew 5:30 · John 8:10–11 · Colossians 3:3–5 · 1 John 2:15–17
+Genesis 32:30 · Genesis 33:1–20 · Genesis 34:1–31 · Genesis 35:1–29 · Psalm 1:1 · Matthew 5:30 · John 8:10–11 · 1 John 2:15–17
 
 ## Review questions
 

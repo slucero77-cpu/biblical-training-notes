@@ -51,7 +51,7 @@
 
 ## Scripture references
 
-1 Kgs 22:41–53 · 2 Kgs 1–2 · 2 Chr 17–20 · Deut 21:17 · Josh 3–4 · Hos 4:15 · Amos 4:4; 7:13 · Matt 5:13 · Matt 17:3
+1 Kgs 22:41–53 · 2 Kgs 1–2 · 2 Chr 17–20 · Deut 21:17 · Josh 3–4 · Hos 4:15 · Amos 4:4; 7:13 · Matt 5:13
 
 ## Review questions
 

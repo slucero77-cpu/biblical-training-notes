@@ -52,7 +52,7 @@
 
 ## Scripture references
 
-Deut 9:1–24 · Deut 10:12 · Rom 12:1 · Exod 24:18 · Exod 31:18 · Exod 32–34 · Num 11:1–3 · Exod 17:1–7 · Num 11:31–34 · Num 13–14 · Matt 6:13
+Deut 9:1–24 · Deut 10:12 · Exod 24:18 · Exod 31:18 · Exod 32–34 · Num 11:1–3 · Exod 17:1–7 · Num 11:31–34 · Num 13–14
 
 ## Review questions
 

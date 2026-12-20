@@ -58,7 +58,7 @@
 
 ## Scripture references
 
-2 Kgs 5:1–8:6 · 2 Chr 7:14 · Isa 10:5 · Luke 4:27 · Luke 23:42–43 · Rom 10:9 · Matt 10:29–30 · 2 Cor 4:18
+2 Kgs 5:1–8:6 · 2 Chr 7:14 · Isa 10:5 · Luke 23:42–43 · Rom 10:9 · Matt 10:29–30 · 2 Cor 4:18
 
 ## Review questions
 

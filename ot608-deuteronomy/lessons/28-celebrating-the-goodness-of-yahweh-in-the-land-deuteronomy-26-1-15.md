@@ -2,7 +2,7 @@
 
 # Lesson 28: Celebrating the Goodness of Yahweh in the Land (Deuteronomy 26:1–15)
 
-[Lesson page](https://www.biblicaltraining.org/learn/institute/ot608-deuteronomy/ot608-28-celebrating-the-goodness-of-yahweh-in-the-land-26-1-15)
+[Lesson page](https://www.biblicaltraining.org/learn/institute/ot608-deuteronomy/ot608-28-celebrating-the-goodness-of-yhwh-in-the-land-26-1-15)
 
 **Big idea:** When an Israelite brought the first fruits of his harvest to the sanctuary, he recited Israel’s creed: the story of a homeless ancestor, slavery in Egypt, rescue by Yahweh and the gift of the land. Every harvest became an occasion to tell the gospel. A second ritual for the third-year tithe affirmed his covenant faithfulness and ended with a prayer for all God’s people.
 

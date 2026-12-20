@@ -52,7 +52,7 @@
 
 ## Scripture references
 
-Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 19:25–27 · Isa 59:17 · Ps 3:7 · Ps 68:5 · Mark 10:45 · Matt 8:20 · Matt 4:3–4 · 1 Tim 2:5 · Heb 4:15
+Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 19:25–27 · Isa 59:17 · Ps 3:7 · Ps 68:5 · Mark 10:45 · Matt 8:20 · Matt 4:3–4 · 1 Tim 2:5
 
 ## Review questions
 

@@ -56,7 +56,7 @@
 
 ## Scripture references
 
-Ps 44 · Rom 8:35–37 · Ps 73:1–3 · Ps 51 · Josh 24:12 · Matt 27:39–44 · Heb 11:4–7 · 2 Tim 3:12 · 1 Pet 4:12–13
+Ps 44 · Rom 8:35–37 · Ps 73:1–3 · Ps 51 · Josh 24:12 · Matt 27:39–44 · Heb 11:4–7 · 1 Pet 4:12–13
 
 ## Review questions
 

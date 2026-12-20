@@ -56,7 +56,7 @@
 
 ## Scripture references
 
-2 Kgs 3–4 · 2 Kgs 8:11–12, 16 · Exod 4:2 · Exod 7–10 · 1 Kgs 17:8–24 · Matt 14:13–21 · Luke 7:11–17
+2 Kgs 3–4 · 2 Kgs 8:11–12, 16 · Exod 4:2 · Exod 7–10 · 1 Kgs 17:8–24 · Matt 14:13–21
 
 ## Review questions
 

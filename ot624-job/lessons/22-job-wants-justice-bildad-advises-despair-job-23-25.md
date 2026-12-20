@@ -46,7 +46,7 @@
 
 ## Scripture references
 
-Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Ruth 2 · Psalm 8:5 · Psalm 139:14 · 2 Peter 3:9
+Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Ruth 2 · Psalm 139:14
 
 ## Review questions
 

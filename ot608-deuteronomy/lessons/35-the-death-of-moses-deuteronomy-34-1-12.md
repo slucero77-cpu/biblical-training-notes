@@ -33,11 +33,11 @@
    - The narrator kept Moses’ failures in the record: an honest biographer
 5. “No prophet like Moses”
    - The narrator writes perhaps two or three centuries later (Judg 11:26) and has known many prophets, none equal to Moses
-   - Block does not read this as a direct prophecy of Christ; John the Baptist stands in the prophetic line, and Block sees Paul as the closest New Testament counterpart to Moses (compare Gal 1:8–9)
+   - Block does not read this as a direct prophecy of Christ; John the Baptist stands in the prophetic line, and Block sees Paul as the closest New Testament counterpart to Moses
 6. Lessons from Moses’ life
    - Laying on of hands passes on authority and blessing, a pattern for ordination and commissioning
    - Moses was only a man: he resisted his call, yet God answered every objection with “I will” rather than with Moses’ qualifications (Exod 3–4)
-   - God does not call people because they are gifted; he gives gifts to fit the calling (1 Cor 1:27)
+   - God does not call people because they are gifted; he gives gifts to fit the calling
    - Natural gifts can be a danger; weakness teaches trust
    - Moses did not seek a legacy; pray daily for a soft heart: “He must increase, but I must decrease” (John 3:30)
 
@@ -52,7 +52,7 @@
 
 ## Scripture references
 
-Deut 34:1–12 · Deut 32:48–52 · Deut 18:15–18 · Num 12:3 · Num 20:12 · Num 27:18–23 · Judg 11:26 · Judg 18 · Exod 3–4 · Jude 9 · Gal 1:8–9 · 1 Cor 1:27 · John 3:30
+Deut 34:1–12 · Deut 32:48–52 · Deut 18:15–18 · Num 12:3 · Num 20:12 · Num 27:18–23 · Judg 11:26 · Judg 18 · Exod 3–4 · Jude 9 · John 3:30
 
 ## Review questions
 

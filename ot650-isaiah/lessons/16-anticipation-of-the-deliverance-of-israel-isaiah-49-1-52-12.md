@@ -39,7 +39,7 @@
    - “Awake, awake, put on strength, O arm of the Lord… Was it not you who cut Rahab in pieces?… who dried up the sea?” (51:9–10). Isaiah uses mythic language for real history: the exodus. “The ransomed of the Lord shall return… everlasting joy” (51:11; repeating 35:10). “I, I am he who comforts you” (51:12).
    - “Wake yourself, O Jerusalem, you who have drunk the cup of his wrath… I have taken from your hand the cup of staggering” (51:17–22). Jesus took that cup in Gethsemane (Matthew 26:39).
    - “Awake… shake yourself from the dust and arise, O Jerusalem” (52:1–2), reversing Babylon’s fall to the dust (47:1). “You were sold for nothing, and you shall be redeemed without money” (52:3). “My people shall know my name” (52:6).
-   - **The messenger (52:7–10):** “How beautiful upon the mountains are the feet of him who brings good news… who says to Zion, ‘Your God reigns.’” Like a besieged city watching a runner bring news that its king has defeated the enemy (compare Romans 10:15). “The Lord has bared his holy arm before the eyes of all the nations.”
+   - **The messenger (52:7–10):** “How beautiful upon the mountains are the feet of him who brings good news… who says to Zion, ‘Your God reigns.’” Like a besieged city watching a runner bring news that its king has defeated the enemy. “The Lord has bared his holy arm before the eyes of all the nations.”
    - “Depart, depart… touch no unclean thing… the Lord will go before you, and the God of Israel will be your rear guard” (52:11–12).
    - Deliverance language fills these chapters, yet Babylon is never mentioned: Israel’s deepest problem is spiritual. God cares about our material struggles, but his ultimate goal is to change our hearts.
 
@@ -60,7 +60,7 @@
 
 ## Scripture references
 
-Isaiah 49:1–26 · Isaiah 49:6 · Isaiah 49:15–16 · Isaiah 50:1–11 · Isaiah 51:1–23 · Isaiah 52:1–12 · Isaiah 52:7 · Ezekiel 36:20–27 · Luke 9:51 · John 5:19 · Matthew 26:39 · Acts 13:47 · Romans 10:15 · 2 Corinthians 6:17
+Isaiah 49:1–26 · Isaiah 49:6 · Isaiah 49:15–16 · Isaiah 50:1–11 · Isaiah 51:1–23 · Isaiah 52:1–12 · Isaiah 52:7 · Ezekiel 36:20–27 · Luke 9:51 · John 5:19 · Matthew 26:39 · Acts 13:47 · 2 Corinthians 6:17
 
 ## Review questions
 

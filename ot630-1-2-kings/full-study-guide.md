@@ -719,7 +719,7 @@ Asa wasn’t perfect, but his heart was wholly the Lord’s, and that turned a w
 
 ### Scripture references
 
-1 Kgs 15:25–17:24 · Josh 6:26 · 2 Kgs 8:18, 26 · Matt 6:19–21 · Luke 4:25–26 · Jas 5:17–18
+1 Kgs 15:25–17:24 · Josh 6:26 · 2 Kgs 8:18, 26 · Matt 6:19–21 · Luke 4:25–26
 
 ### Review questions
 
@@ -801,7 +801,7 @@ Omri built a capital the world remembered, but God measured him by faithfulness,
 
 ### Scripture references
 
-1 Kgs 18–19 · Gen 35:1 · Exod 19; 33:18–23 · Luke 18:1–8 · Rom 11:2–5 · Jas 5:17–18 · Ruth 1–4
+1 Kgs 18–19 · Gen 35:1 · Exod 19; 33:18–23 · Luke 18:1–8 · Rom 11:2–5 · Ruth 1–4
 
 ### Review questions
 
@@ -883,7 +883,7 @@ I can’t manipulate God, but I can pray to him with confidence and keep praying
 
 ### Scripture references
 
-1 Kgs 20–22 · Lev 25:23 · Num 36:7 · Judg 7 · 2 Sam 12:1–13 · Matt 9:36 · Mark 6:34 · Jer 6:14
+1 Kgs 20–22 · Lev 25:23 · Judg 7 · 2 Sam 12:1–13 · Matt 9:36 · Mark 6:34 · Jer 6:14
 
 ### Review questions
 
@@ -958,7 +958,7 @@ God kept showing Ahab grace, but Ahab kept ignoring the One who gave it. My real
 
 ### Scripture references
 
-1 Kgs 22:41–53 · 2 Kgs 1–2 · 2 Chr 17–20 · Deut 21:17 · Josh 3–4 · Hos 4:15 · Amos 4:4; 7:13 · Matt 5:13 · Matt 17:3
+1 Kgs 22:41–53 · 2 Kgs 1–2 · 2 Chr 17–20 · Deut 21:17 · Josh 3–4 · Hos 4:15 · Amos 4:4; 7:13 · Matt 5:13
 
 ### Review questions
 
@@ -1038,7 +1038,7 @@ When trouble comes, where do I turn first? Ahaziah went to a false god; the ques
 
 ### Scripture references
 
-2 Kgs 3–4 · 2 Kgs 8:11–12, 16 · Exod 4:2 · Exod 7–10 · 1 Kgs 17:8–24 · Matt 14:13–21 · Luke 7:11–17
+2 Kgs 3–4 · 2 Kgs 8:11–12, 16 · Exod 4:2 · Exod 7–10 · 1 Kgs 17:8–24 · Matt 14:13–21
 
 ### Review questions
 
@@ -1120,7 +1120,7 @@ When trouble comes, I can assume God is against me like Joram, or ask what God i
 
 ### Scripture references
 
-2 Kgs 5:1–8:6 · 2 Chr 7:14 · Isa 10:5 · Luke 4:27 · Luke 23:42–43 · Rom 10:9 · Matt 10:29–30 · 2 Cor 4:18
+2 Kgs 5:1–8:6 · 2 Chr 7:14 · Isa 10:5 · Luke 23:42–43 · Rom 10:9 · Matt 10:29–30 · 2 Cor 4:18
 
 ### Review questions
 

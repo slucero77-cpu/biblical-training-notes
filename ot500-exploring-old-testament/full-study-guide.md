@@ -1239,7 +1239,7 @@ The prophets remind me that God’s warnings are not arbitrary; they grow out of
    - The book ends with a promise to restore David’s fallen tent (9:11–15), later quoted in Acts 15.
 2. Hosea
    - Ministered about 760–720 BC, in the last decades of the northern kingdom.
-   - The marriage metaphor: “a wife of prostitution” pictures Israel’s covenant unfaithfulness; Stuart reads Gomer as representing an unfaithful people rather than requiring a literal prostitute.
+   - The marriage metaphor: “a wife of prostitution” pictures Israel’s covenant unfaithfulness; Stuart reads her as representing an unfaithful people rather than requiring a literal prostitute.
    - Divorce, judgment, then restoration.
    - Chapter 14 invites Israel to return, bringing words of repentance rather than sacrifices.
 3. Jonah in four movements
@@ -2113,7 +2113,7 @@ Haggai asks me whether I’m busy with my own house while God’s work waits. Ze
    - Emphases: obedience to covenant law amid moral decline; the promise of the Messiah and his forerunner.
    - Disputation style, six times: God’s assertion (“I have loved you”), the people’s objection (“How have you loved us?”), God’s response, and the implication.
 4. Love and hate as the language of covenant alliance
-   - “I have loved Jacob, but Esau I have hated” (1:2–3) speaks of nations: Israel as God’s chosen ally and Edom as enemy. Edom was later absorbed by the Nabataeans.
+   - “I have loved Jacob, but Esau I have hated” (1:2–3) speaks of nations: Israel as God’s chosen ally and Edom as enemy.
    - Paul quotes it in Romans 9 to show God chooses his people, not to settle individual election.
 5. Malachi’s concerns
    - Enemies; corrupt priests accepting blemished sacrifices (more income for them, easy offerings for farmers, but not pleasing to God).

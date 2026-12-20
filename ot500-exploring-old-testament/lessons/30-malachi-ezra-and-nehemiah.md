@@ -20,7 +20,7 @@
    - Emphases: obedience to covenant law amid moral decline; the promise of the Messiah and his forerunner.
    - Disputation style, six times: God’s assertion (“I have loved you”), the people’s objection (“How have you loved us?”), God’s response, and the implication.
 4. Love and hate as the language of covenant alliance
-   - “I have loved Jacob, but Esau I have hated” (1:2–3) speaks of nations: Israel as God’s chosen ally and Edom as enemy. Edom was later absorbed by the Nabataeans.
+   - “I have loved Jacob, but Esau I have hated” (1:2–3) speaks of nations: Israel as God’s chosen ally and Edom as enemy.
    - Paul quotes it in Romans 9 to show God chooses his people, not to settle individual election.
 5. Malachi’s concerns
    - Enemies; corrupt priests accepting blemished sacrifices (more income for them, easy offerings for farmers, but not pleasing to God).

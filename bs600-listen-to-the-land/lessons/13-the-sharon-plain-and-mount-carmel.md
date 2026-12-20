@@ -48,7 +48,7 @@
 
 ## Scripture references
 
-Genesis 41:50–52 · Genesis 37:25 · Joshua 3:16 · Joshua 17:14–18 · 1 Kings 18:19–40 · 2 Kings 5:1–14 · Acts 10:1 · Acts 23:33–27:2
+Genesis 41:50–52 · Genesis 37:25 · Joshua 3:16 · Joshua 17:14–18 · 1 Kings 18:19–40 · 2 Kings 5:1–14 · Acts 23:33–27:2
 
 ## Review questions
 

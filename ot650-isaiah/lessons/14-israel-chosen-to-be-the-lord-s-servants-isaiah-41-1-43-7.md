@@ -57,7 +57,7 @@
 
 ## Scripture references
 
-Isaiah 41:1–29 · Isaiah 41:10 · Isaiah 42:1–9 · Isaiah 42:10–25 · Isaiah 43:1–7 · Isaiah 61:1–2 · Matthew 3:13–17 · Matthew 12:18–21 · Luke 4:16–21 · John 8:58 · Ezekiel 1 · Psalm 2
+Isaiah 41:1–29 · Isaiah 41:10 · Isaiah 42:1–9 · Isaiah 42:10–25 · Isaiah 43:1–7 · Isaiah 61:1–2 · Matthew 3:13–17 · Matthew 12:18–21 · John 8:58 · Ezekiel 1 · Psalm 2
 
 ## Review questions
 
