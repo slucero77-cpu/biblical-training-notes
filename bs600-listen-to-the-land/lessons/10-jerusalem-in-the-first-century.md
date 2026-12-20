@@ -47,17 +47,16 @@ Ezra 3–6 · John 5:1–15 · John 9:1–11 · John 11:1, 18 · Matthew 21:1–
 
 ## Review questions
 
-1. Why did the ancient world consider Herod’s temple a must-see?
-2. How do archaeologists know the wealthy homes on the Western Hill belonged to priestly families?
-3. Where did the poorest of Jerusalem gather, and why does that matter in John 5 and 9?
-4. What did riding a donkey and shouting “Hosanna” with palm branches signal?
-5. Trace Jesus’s movements from the Last Supper to the cross.
-6. Why is it misleading to say the same crowd that praised Jesus later called for his death?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does mapping Jesus' last week in Jerusalem deepen your understanding of the Passion?
-2. What divisions in Jerusalem did Jesus cross, and what divisions do you need to cross?
+1. What happened to Solomon’s temple in the 4th century BC? What did Ezra and Nehemiah do? What was the condition of the temple when Herod the Great became king? What nationality was Herod? Why did he build a new temple? How did he do it? Why was it different from other temples in the world at that time? How does worshipping God and living by faith set you apart from other religions and philosophies?
+2. Where did Herod build his palace? Where was it in relation to the temple? What does this tell you about Herod?
+3. Who were the wealthy people and where did they live? Why did they want to live there?
+4. What was the purpose of the miqveh? Where were they located? Do you have a process for preparing yourself to come into the presence of God to worship him?
+5. Where was the Antonia Fortress built? Why was this a strategic location? Why was it difficult for the people of Israel to see a military fortress when they came to worship at the temple? What symbols of political and economic power do you often see? What do you do to remind yourself of what God has done in the past and what he is doing in the present in your life and in the world?
+6. What was the event that began the celebration of Hanukkah? Why would the coming of Jesus to Jerusalem just before his crucifixion remind people of this event?
+7. What prophecies was Jesus fulfilling when he came up from Jericho, through the wilderness, over the Mount of Olives and into Jerusalem? Why was riding on a donkey also significant?
+8. What insights did you get from understanding the geography involved in the trials of Jesus that happened the night before his crucifixion?
 
 ## So what for my faith?
 
@@ -65,12 +64,16 @@ Jesus moved easily between scholars in the temple courts and beggars at the pool
 
 ## Answer key
 
-1. It was a vast platform that held a single temple and no statues, unlike other Greco-Roman temple complexes.
-2. Nearly every mansion had one or more private ritual baths, along with frescoes and bathtubs that showed great wealth.
-3. At the large rainwater pools on the edge of the city; Jesus healed people there and sent them to the temple, restoring them to the community and God’s presence.
-4. A donkey meant a king who already holds the city; palms and “Save us!” echoed the Maccabean victory and hope of freedom from Rome.
-5. From the upper room (site unknown) to Gethsemane on the Mount of Olives, to Caiaphas’s house, to Pilate in Herod’s palace, to Herod Antipas and back to Pilate, then outside the city gate to be crucified.
-6. The trials happened at night in a small elite district, and a select crowd called for his death; the pilgrim crowds woke to find him already on the cross.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Solomon’s temple was destroyed (by Babylon in 586 BC, not the 4th century); the exiles who returned in the time of Ezra and Nehemiah rebuilt a smaller, plainer temple, later refurbished under the Hasmoneans. Herod was seen as only partly Jewish, so to win favor he expanded the temple on a vast flattened platform. It was a wonder of the ancient world because it held one temple and no statues. (Personal reflection; no set answer.)
+2. On the higher Western Hill, physically above the temple, which matched his ego.
+3. The wealthy priestly families, mostly Sadducees, built mansions near Herod’s palace on the Western Hill, near power and with a bridge that let them cross straight to the temple without mixing with the crowds.
+4. A mikveh is a ritual bath for purification before entering the temple. Nearly every wealthy priestly house had one, hundreds of public ones surrounded the Temple Mount for pilgrims, and the large pools (Siloam and Bethesda) probably served the poorest. (Personal reflection; no set answer.)
+5. At the northern (northwest) corner of the Temple Mount, where Roman soldiers could look down on the temple courts and watch for unrest, especially at festivals. Pilgrims came to remember God’s past deliverance, and a foreign fortress overlooking the temple was a painful reminder of Roman rule. (Personal reflection; no set answer.)
+6. The Maccabean revolt against the Greeks, when the desecrated temple was rededicated. Jesus’ arrival at Passover, with palms waved and cries of “Hosanna” (“Save us!”), echoed that victory and stirred hopes of deliverance from Rome.
+7. Coming up from Jericho over the Mount of Olives, Jesus retraced David’s joyful return to Jerusalem and Ezekiel’s returning glory. Riding a donkey, not a war horse, signaled a king who already holds the city.
+8. (Personal reflection.) Parker shows that the trials happened at night in a small, politically connected district behind gates (Caiaphas’s house, Pilate in Herod’s palace, Herod Antipas). A select crowd called for his death; the pilgrim crowds who welcomed him woke to find him on a cross.
 
 ---
 

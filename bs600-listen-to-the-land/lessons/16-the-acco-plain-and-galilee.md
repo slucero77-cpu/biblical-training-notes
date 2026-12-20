@@ -55,17 +55,17 @@ Joshua 19:10–39 · Judges 5:21 · 2 Kings 15:29 · Isaiah 7:14 · Isaiah 9:1�
 
 ## Review questions
 
-1. Why didn’t Israel make much use of Acco’s harbor?
-2. How do Upper and Lower Galilee differ?
-3. What did the Horns of Hattin contribute to eastern Lower Galilee?
-4. How might Sepphoris have shaped Jesus’s upbringing?
-5. Why did Isaiah call the region “Galilee of the Gentiles”?
-6. What new challenge did Alexander’s empire bring to the Jewish people?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Galilee was rich and open to the nations. Why might Jesus have chosen to minister there?
-2. How can open crossroads be opportunities for the gospel?
+1. What nations near Israel were known for using the sea for transporting goods for trade? In the writings of the people of Israel, how do they describe the sea?
+2. What is alluvial soil? Why is alluvial soil abundant on the Acco Plain?
+3. What is the difference in elevation of the two Galilees? What is the geographical feature that separates these two areas?
+4. What is the weather and vegetation like in Upper Galilee? Why?
+5. What type of geographical feature is the Horns of Hittim? How did it affect the area of Lower Galilee?
+6. What factors in Lower Galilee make it a productive place for agriculture? Why is it a good place for roads? What makes it such a desirable place to live and travel compared to Judah and upper Galilee?
+7. What are the three major valleys in Lower Galilee? What are the ridges that define them?
+8. How did Assyria influence “gentile Galilee?” In what time period did this happen? What were the promises that Isaiah prophesied that were fulfilled during that time? How was the fulfillment in Isaiah’s time similar to the way Christ fulfilled them in his ministry? What are you doing in your life and in your faith community to live in a way that continues to bring the light of God into the lives of people in the world around you?
+9. Why was the influence of the Greek empire on the people of Israel different from the influence of the Egyptian, Assyrian, Babylonian and Persian Empires? What is one example in the New Testament of Greek influence on the culture of the people of Israel? In what areas are you currently challenged in how to live by faith in your culture? What is one thing that God has revealed to you recently that you have put into practice?
 
 ## So what for my faith?
 
@@ -73,12 +73,17 @@ Galilee’s abundance came with constant pressure from outside cultures. My life
 
 ## Answer key
 
-1. Israel was land-oriented and saw the sea as chaos; seafaring belonged to the Phoenicians.
-2. Upper Galilee is high, rainy and forested with few roads or stories; Lower Galilee has lower ridges, broad fertile valleys and many roads.
-3. Basalt: rich black soil and durable stone for building and grinding.
-4. Joseph likely worked there, so Jesus would have seen a city built on a Roman pattern with a strong Jewish population, a different way of life from his village.
-5. Assyria conquered Naphtali and Zebulun first, deporting Israelites and bringing in Gentiles.
-6. Hellenism, a Western culture with new language, philosophy, religion and entertainment, forced Jews to decide how far to adapt.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The Phoenicians of Tyre and Sidon. Israel stayed land-minded and described the sea (yam) as chaos that God must tame.
+2. Soil carried and deposited by water. On the Acco Plain the Kishon River and runoff carry soil from the hills and the Jezreel Valley down to the coast.
+3. Upper Galilee rises to about 4,000 feet (Mount Meron), while Lower Galilee stays under about 2,000 feet. The Beth-hakkerem ridge, where the land lifts sharply, separates them.
+4. Wet and forested: about 48 inches of rain, because it is north, west and high (the rules of rainfall).
+5. An old volcanic cone. It spread basalt over eastern Lower Galilee, giving rich black soil and durable stone for grinding and building.
+6. Rich soil, good rain and wide valleys between ridges make it productive, and the valleys make easy routes for roads to Acco, the Sea of Galilee, Damascus and the Jezreel. It is more open and easier to farm and travel than rugged Judah and high, forested Upper Galilee.
+7. The Beth Netofa Valley, the Turan Valley and the Jezreel Valley, defined by the Turan Ridge and the Nazareth Ridge (each ridge has a steep south face and a gentle north slope).
+8. Assyria came in waves in the 8th century BC (2 Kings 15:29), taking Naphtali and Zebulun first, so the region filled with Gentiles. Isaiah 9:1–2 promised that the lands first humbled would be the first to see a great light; Matthew applies it to Jesus’ ministry in Galilee (Matthew 4:13–16). (Personal reflection; no set answer.)
+9. Earlier empires came from the Fertile Crescent; Alexander brought the first Western empire, with Greek language, philosophy, religion and entertainment. Jews had to decide how far to adapt: Greek language, Greek names, the theater. The New Testament itself is written in Greek. (Personal reflection; no set answer.)
 
 ---
 

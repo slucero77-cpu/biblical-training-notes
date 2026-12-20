@@ -57,17 +57,14 @@ Genesis 12:1–3 · Genesis 12:10 · Genesis 37:12–28 · Judges 1:19, 27 · 1 
 
 ## Review questions
 
-1. What advantages did a great river give Egypt and Mesopotamia?
-2. Why couldn’t Israel’s land support a world-dominating empire?
-3. What made the land of the Bible a world-influencing place?
-4. What three things did God ask Abram to leave, and why was that so radical?
-5. Name the four north-south zones and the two east-west corridors.
-6. How did the difference between local and international roads shape Joseph’s story and Solomon’s wealth?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Israel's land had no great river, so it depended on rain from God. Where are you tempted to rely on your own "river" instead of God?
-2. How did the roads through Israel put God's people on the world's stage?
+1. What is the value of using your own map when you are studying the Bible?
+2. What were the nations that existed near the Nile, Tigris and Euphrates Rivers? What enabled them to become dominant political and military empires?
+3. Since Israel did not have the resources to become dominant militarily or economically, in what way does the geography give Israel the opportunity to have an impact on the whole known world? How is Ezekiel 27 an example of this? How does Jesus model this in his ministry? How is this a model for the way that you can have an impact in your sphere of relationships?
+4. What are the three things that God asks Abram to leave in Genesis 12:1-2? Why are these particularly significant in the culture in which Abram lived? As God called Abram to have faith to follow him, in what ways is God calling you to live by faith in your life?
+5. What road does Joseph use to travel to find his brothers? What town are they in when he meets up with them? Why is that significant for Joseph ending up in Egypt?
+6. What are the cities that Solomon built that are listed in 1 Kings 9:15? What is significant about their location? How does this contribute to Solomon’s accumulation of power and wealth?
 
 ## So what for my faith?
 
@@ -75,12 +72,14 @@ God placed his people where the world passed through, not where they could rule 
 
 ## Answer key
 
-1. Constant fresh water, yearly floods with rich soil, easy farming with surplus, simple river trade and the means to build strong nations.
-2. It is rugged and mountainous with no usable great river, so it lacked the resources for a great empire.
-3. All the major land and sea trade routes passed through it.
-4. His gods, his land and his family, the three foundations of identity in the ancient world.
-5. Coastal plain, central mountains, Rift Valley and Transjordan; the Jezreel and Harod Valleys and the biblical Negev.
-6. Dothan’s spot on the international road put Joseph in the path of a caravan to Egypt; Solomon grew rich by controlling the international roads through cities like Hazor, Megiddo and Gezer.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Parker urges students to use their own map, whatever version they have, and learn to see on it what she points out, because then they are more likely to keep using maps in their own Bible study.
+2. Egypt on the Nile, and the Mesopotamian powers on the Tigris and Euphrates (Assyria, Babylon, later Persia). Constant fresh water and yearly floods leaving rich soil made farming easy, produced surplus, made river trade simple and led to strong nations and empires.
+3. All the land and sea trade routes pass through Israel, so it could influence the world even without dominating it; mapping the trading partners of Ezekiel 27 shows this. As travelers passed through a people living by God’s covenant, God’s reputation went home with them. (Personal reflection.) We too can influence those who pass through our lives.
+4. His gods, his land and his family (Genesis 12:1–3). Ancient identity rested on these three things, so leaving them meant leaving his whole identity in faith. (Personal reflection; no set answer.)
+5. Joseph went north from Hebron to Shechem on the local road along the hill-country spine, then on to Dothan (Genesis 37). Dothan sat on the international road, where a caravan bound for Egypt passed by, which is how he ended up in Egypt.
+6. Hazor, Megiddo and Gezer. They sat at key points on the international road, so building them let Solomon control the trade routes, the source of his wealth and power.
 
 ---
 

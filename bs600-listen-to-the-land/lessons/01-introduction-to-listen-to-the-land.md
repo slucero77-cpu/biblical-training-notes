@@ -40,17 +40,13 @@ Psalm 23 · 1 Samuel 16:11
 
 ## Review questions
 
-1. What does it mean to call the land a “character” in the Bible?
-2. How did living in the hill country versus the coastal plain shape people differently?
-3. How does the setting of the Judean wilderness change the meaning of Psalm 23?
-4. Define topography, toponymy and archaeology.
-5. How did Robinson and Smith identify biblical sites?
-6. What can archaeology do for Bible study, and what can it not do?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does picturing the actual place help a Bible story come alive for you?
-2. What place in your own life has shaped your faith?
+1. Think of a couple of places that have different geography and climate, for instance a Scandinavian country and an equatorial island nation. Think of the different lifestyles, food, cultures, customs and worldviews they would have. Which places in Israel have different climates and geography? How will that affect their lifestyle, occupation, politics, relationships, etc.?
+2. The biblical writers used their landscape to explain their theology. When you read the Bible, you fill in those pictures and analogies with what you are familiar with. What is the danger in that? How can understanding the geography help with this problem?
+3. When you think about God being your shepherd in Psalm 23, how does imagining sheep in a lush fenced pasture rather than out in the open in an arid wilderness area change your theology and your relationship with God?
+4. What does “geography cannot prove the Bible, but the events of the Bible are not disproved by it” mean? Do you think the Bible is trustworthy? Why or why not?
+5. What is archaeology? What is the process archaeologists use to get artifacts that they can examine? How does this help to get more information about events that are recorded in the Bible?
 
 ## So what for my faith?
 
@@ -58,12 +54,13 @@ If the Lord is my shepherd in a dangerous land, then I need him every day, not j
 
 ## Answer key
 
-1. The land influences what people do and how stories unfold, just as human characters do.
-2. The hill country made people more closed off, rugged and family-centered; the coastal plain made people more open to outside ideas and trade.
-3. It shows the shepherd is essential for daily survival amid danger and scarcity, and the sheep must keep following him.
-4. Topography is the land’s physical features; toponymy links place names to locations; archaeology studies the past through excavation and artifacts.
-5. They asked local Arabic speakers what they called each place and found that many ancient names had been preserved.
-6. It clarifies history, corrects wrong assumptions and fills in daily life, but it does not prove every biblical claim.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Rugged mountains tend to produce heavier clothing and food, few visitors and a closed, family-centered life; flat coasts produce lighter food and dress, a relaxed sense of time and many outside contacts. In Israel the hill country produced a closed, family-oriented people, while the coastal plain was open to international influence. (Personal reflection; no set answer.)
+2. If we fill the Bible’s pictures with our own landscape, the meaning shifts and our theology shifts with it. Learning the real geography lets us see what the writers saw, moving the text from black-and-white print to living color. (Personal reflection; no set answer.)
+3. In a lush fenced pasture the shepherd seems needed only to get us there. In the real Judean wilderness, with rough ground, predators, snakes and scarce grass, the sheep is in danger every day, so the Shepherd is essential to survival and the sheep must get up and follow him daily. (Personal reflection; no set answer.)
+4. Geography cannot prove the Bible’s events happened, but the events fit the real landscape and are not contradicted by it. (Personal reflection; no set answer.)
+5. Archaeology studies human history through excavation and artifacts. Archaeologists dig a tel, an artificial mound built up by layers of settlement, use pottery types to date each layer, and leave a baulk (an unexcavated wall) to show the sequence from newest at the top to oldest below. It does not prove every detail, but it corrects our blind spots and fills out the lives of ordinary people.
 
 ---
 

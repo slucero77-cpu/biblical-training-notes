@@ -53,17 +53,17 @@ Genesis 14:14–15 · Joshua 11:10–13 · Joshua 19:40–48 · Judges 4:2 · Ju
 
 ## Review questions
 
-1. Why is the Huleh basin so well watered, and why was its center hard to farm?
-2. What made Hazor such an important city?
-3. What does the story of the wise woman of Abel reveal about Israelite society?
-4. How did the tribe of Dan end up in the far north?
-5. Why does Genesis 14 say Abraham chased the kings “as far as Dan”?
-6. How does the setting of Caesarea Philippi shape the meaning of Matthew 16:13–23?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. At Caesarea Philippi, a center of pagan worship, Peter confessed Jesus as the Christ. Where is your "Caesarea Philippi"?
-2. Why is it significant that Jesus asked "Who do you say I am?" in that place?
+1. What are the sources of water in the Huleh Basin? How is the soil formed there? What is the challenge for growing crops here and managing the ecosystem here?
+2. What biblical stories involve the city of Hazor? How do these stories indicate the economic and strategic importance of Hazor?
+3. What is there about the location of Abel-bet Maacah that makes it strategic?
+4. What can we learn from the story in 2 Samuel 20:15ff about Abel-bet Maacah in particular and the culture of the people of Israel in general?
+5. When the people of Israel first came to the promised land, where was the allotment for the tribe of Dan? Why didn’t it work out well? What did the people of the tribe of Dan do about it?
+6. What is unique about the design of the gate at Dan that was built about the time of Abraham? What does it tell you about the writers of the Hebrew Bible that the city is referred to as Dan in Genesis 14:14-15?
+7. In Matthew 16 when Jesus asks the disciples who people say that he is, why is it significant that they are in Caesarea Phillippi? When Jesus says about his church that, “the gates of Hades will not overcome it,” who is on the offense? Why does this make a difference? How does this make a difference as you interact with people in your sphere of influence and participate in your community of faith?
+8. What rabbinical practice is Jesus referring to by “binding and loosing?” Why was this a critical teaching for the disciples when they later were forming the church?
+9. What is the contrast that Jesus is making in Matthew 16 between the human power and authority symbolized in the buildings in Caesarea Phillippi and the suffering servant Messiah that he came to be and is modeling as a lifestyle for the disciples?
 
 ## So what for my faith?
 
@@ -71,12 +71,17 @@ Jesus chose the most Roman place around to ask who he is, and to say that the ga
 
 ## Answer key
 
-1. It gets heavy rain, runoff from Upper Galilee and Bashan, and four huge springs; the basalt sill traps the water, making the middle swampy.
-2. It guarded the international road north toward Damascus at the head of the basin, with trade ties reaching Mesopotamia.
-3. Israel had recognized women leaders and a structure of larger “mother” cities that settled disputes for the villages around them.
-4. It could not hold its allotment near the Philistines, so it sought new land and conquered Laish, renaming it Dan.
-5. The writer used the name his readers knew, though in Abraham’s day the city was still called Laish.
-6. Surrounded by temples to Caesar and Pan and a “gate of Hades,” Jesus declared himself Messiah, promised his church would overcome Hades, and redefined messiahship as suffering love rather than Roman-style power.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Heavy rain (40–48 inches), runoff from Upper Galilee and Bashan, and four great springs that form the Jordan’s headwaters. The soils are rich terra rossa and basalt. The swampy center could be farmed only at the edges until modern draining; part has been re-flooded for the migrating birds that fly this rift.
+2. Jabin of Hazor oppressed Israel through Sisera (Judges 4); Joshua took Hazor to open the north (Joshua 11:10–13); Solomon fortified it with Megiddo and Gezer (1 Kings 9:15). The Mari tablets mention it often. It guarded the road north to Damascus, so it was a key trade and military gatekeeper.
+3. It is a northern gateway city, and a local road may climb from it over the hills to Tyre.
+4. When Joab besieged Sheba there, a wise woman negotiated from the wall; Abel was known as a city where people came to settle disputes, a “mother in Israel.” The city handed over Sheba’s head and was spared. It shows the value placed on wisdom, and that a woman could speak for a city.
+5. Dan was allotted land touching the Philistine plain and the Sorek Valley but was squeezed into a corner. So it sent spies from Zorah and Eshtaol, conquered quiet Laish in the far north, and renamed it Dan (Judges 18).
+6. It is a Middle Bronze mud-brick gate with an arch, showing Canaanites used arches long before the Greeks and Romans; it survived because residents buried it. Genesis 14:14 uses the later name “Dan,” familiar to its readers, a clue that the text was written and updated over time.
+7. It was a showcase of Roman power, with temples to Caesar and Pan and a cave seen as a gate to Hades. Gates cannot attack, so Jesus’ church is on the offense against Hades. (Personal reflection; no set answer.)
+8. Rabbinic language for interpreting the law, deciding what is forbidden or permitted. Jesus gave his apostles that authority, which they needed when forming the church (as in Acts 15).
+9. Against Rome’s worship of power in Caesarea Philippi’s buildings, Jesus foretold his suffering and death; his kingdom is built on self-giving love, not political power, though even Peter still expected a political Messiah.
 
 ---
 
