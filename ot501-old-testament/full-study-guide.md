@@ -87,17 +87,19 @@ Col 3:15–16 · 2 Tim 3:16–17 · Gen 2:7 · Heb 4:12 · 1 Pet 1:23–25 · Ps
 
 ### Review questions
 
-1. In what sense is the Old Testament “one story told twice”?
-2. How does Genesis 2:7 illustrate what “God-breathed” means?
-3. What three lenses does Van Pelt draw from Acts 28:23?
-4. Why do anonymous Old Testament books pose no problem for their authority?
-5. What is wrong with the “Where’s Waldo” approach?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Think of a time a verse or passage of Scripture taught, corrected or encouraged you (Colossians 3:16). What made it come alive?
-2. Pick a “pair” from your recent Bible reading. How does seeing the two together sharpen what the Bible is teaching?
-3. Where have you been tempted to read yourself into an Old Testament story? How would reading it as “for us, but about Christ” change it?
+1. In Colossians 3:15–16, what two clauses does Miles emphasize? What is a time in your life when a verse or passage has done this for you?
+2. What is the story that is told twice in the Old Testament? What are the similarities each time, and what are the differences?
+3. What are examples of pairs in the Bible? What is an example of a “pair” from a verse or passage you have read recently that Miles doesn’t mention? Choose one example and explain how looking at the pair together helps you understand better what the Bible is teaching.
+4. What illustration does Miles use to explain the idea that the Bible is God-breathed? How does this affect the way you read the Bible compared to other literature?
+5. Why does Miles say that verses like Hebrews 4:12 and 1 Peter 1:23–25 were referring only to the Old Testament when they were written? What is something you read recently from the Old Testament where you heard God speak to you and it changed your life?
+6. What does Miles mean when he says that God is the author of the Bible? Why does that give you confidence that the content of all the books is inspired, even though we don’t know the authorship of some of them?
+7. What is the theological center of the Old Testament? What are a couple of verses or passages from the Old Testament that would be consistent with this idea?
+8. What is the thematic framework of the Bible? What are some examples in the Old Testament?
+9. What is the overall structure of the Bible? What difference does this make when you are reading and studying the Bible?
+10. To understand the different books of the Bible, why is it important to know who the original audience was and what the author intended? What do Romans 15:4 and 1 Corinthians 10:11 say was the ultimate purpose for the writing of the Bible? As you read the Bible this past week, what is one example of how you have experienced this?
+11. What does Miles mean when he says, “The Bible is written for us, but not about us”? Give one example of a passage where that would make a difference in how you understand and apply the Old Testament.
 
 ### So what for my faith?
 
@@ -105,11 +107,19 @@ When I open the Old Testament, my first question can be “What does this show m
 
 ### Answer key
 
-1. Genesis runs from creation through sin to exile in Egypt; Exodus–Chronicles repeats it, from a new creation at the Red Sea through sin to exile in Babylon.
-2. Dust becomes a living being only by God’s breath; in the same way God’s breath makes the Bible living and different from all other books.
-3. Jesus as the theological center, the kingdom of God as the thematic framework, and the Law and the Prophets as the covenantal structure.
-4. The Spirit of Christ is the primary author working through the human writers.
-5. It makes the Bible about us; the stories mainly point to Christ, and our place is usually among the sinners who need his rescue.
+*Personal-reflection parts of the questions have no set answer.*
+
+1. “Let the peace of Christ rule in your hearts” and “let the word of Christ dwell in you richly,” teaching and admonishing one another. *(Taken from the passage itself; not yet confirmed against the lecture.)*
+2. Creation, sin and exile. Genesis runs from creation through sin to exile in Egypt; Exodus–Chronicles tells it again, from a new creation at the Red Sea through sin to exile in Babylon.
+3. Two testaments, two creation accounts, two Adams, two covenants, two exiles (2 Kings 17 and 25), paired leaders (Moses and Joshua, David and Solomon, Elijah and Elisha), and two comings of Christ.
+4. Genesis 2:7: dust becomes a living being only when God breathes into it. In the same way God’s breath makes the Bible living and sets it apart from every other book.
+5. When they were written, the Old Testament was the Scripture their readers had. Even so, it is “living and active” (Heb 4:12) and gives new birth (1 Pet 1:23–25).
+6. The Spirit of Christ guided the human writers (1 Pet 1:10–11), so every book, anonymous or not, has one true Author.
+7. The person and work of Jesus Christ (Acts 28:23).
+8. The kingdom of God, which takes in every theme and office in the Bible.
+9. A covenantal structure, the Law and the Prophets: God rules his kingdom through covenants, so the Bible reads as a covenant document.
+10. Knowing the original audience and the author’s intent keeps us from misreading a book. Romans 15:4 and 1 Corinthians 10:11 say it was written for our instruction, so that through endurance and encouragement we might have hope.
+11. Its stories point mainly to Christ rather than to us. The judges, for example, are types of Christ the deliverer, not models for finding ourselves in the story (the “Where’s Waldo” approach).
 
 ## Lesson 2: Theological Center
 
