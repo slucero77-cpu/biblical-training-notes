@@ -47,17 +47,14 @@ James 2:1–4
 
 ## Review questions
 
-1. What problems can designated giving cause?
-2. Why does the lecturer question separate faith-promise budgets?
-3. When can church debt be appropriate?
-4. What controls help prevent embezzlement?
-5. What are the arguments for and against a pastor knowing what people give?
-6. How should a church handle the pastor’s salary in budget reporting?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why might giving to the general budget serve the church better than designating gifts?
-2. How can a church handle money in a way that builds trust?
+1. What is your current policy on designated gifts? Why does Dr. Johnson say that it is better for the church to determine their priorities in the budget then people give to the general budget? Are there changes that you can make to your church budget to reflect this approach?
+2. What is the purpose of “faith-promise” offerings? What are the advantages? What are the disadvantages? Would you encourage or discourage the use of this approach in your church? Why?
+3. What is the process in your church for proposing, creating and approving a budget? What is your process for soliciting and evaluating input so that people feel heard and you are considering accurate and relevant information? How do you determine and communicate which budget items will get paid first?
+4. What are your policies for spending the church’s money? What are your policies for reporting expenditures? How often and by whom are these expenditures audited?
+5. Who handles money in your church? What are your procedures for making deposits and balancing the accounts? How often and by whom are the accounts audited?
+6. What are the pros and cons of not knowing as a pastor, how much people in your church give to the church? What are the pros and cons of knowing? What is your position as a pastor on whether or not to know, and why?
 
 ## So what for my faith?
 
@@ -65,12 +62,14 @@ Giving to my church is an act of trust in God and in the leaders he has placed t
 
 ## Answer key
 
-1. It bypasses shared budget decisions, can circumvent leaders, and leaves basic operating costs underfunded.
-2. It can make one kind of giving seem more spiritual, when all giving should be faith-filled and promised.
-3. When it serves the mission, is manageable, and is paid off with discipline, as with a needed building.
-4. Prompt deposits, two signatures on checks, term limits for treasurers, verifying systems, and periodic audits.
-5. Not knowing guards against favoritism; knowing lets a pastor shepherd, since giving reveals the heart.
-6. Present total staff costs rather than individual salaries, and explain the guidelines used to set pay.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Gifts earmarked for a pet project or person can bypass the church’s budgeting process and starve basic costs. It is better for the church to set priorities in the budget (letting mission, vision and strategy drive it) and for people to give to the general budget, trusting leaders to decide. (Your changes are personal reflection.)
+2. A separate “faith-promise” budget asks people to pledge by faith beyond regular giving, usually for missions. It can raise extra funds, but Dr. Johnson warns it can create a spiritual hierarchy of giving; all giving should be faith and promise. (Your view is personal.)
+3. (Personal reflection.) From the lecture: Let mission, vision and strategy drive the budget and set priorities for what gets paid first if income falls short; pastors speak in discussions, then support what the leaders and church decide.
+4. (Personal reflection.) From the lecture: Treat the budget as a guideline, not a straitjacket; report basic income and expenses regularly, with nothing hidden; audit periodically.
+5. (Personal reflection.) From the lecture: Trained people of impeccable character (not preferably the pastor) handle money, with prompt deposits, two signatures, term limits, verification and periodic audits.
+6. Not knowing protects against favoritism (Jas 2:1–4); knowing helps a pastor shepherd, since giving reveals the heart. A middle way: the business manager flags families who may need pastoral attention. (Your position is personal.)
 
 ---
 

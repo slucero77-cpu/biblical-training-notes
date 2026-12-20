@@ -47,17 +47,18 @@ Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · John 15:8
 
 ## Review questions
 
-1. What four objections to metrics does the lecturer acknowledge?
-2. Give three reasons churches should measure performance.
-3. How does the parable of the talents relate to metrics?
-4. Why is the number of returning visitors more telling than first-time visitors?
-5. What guidelines make metrics relevant?
-6. How can outcomes guide where a leader invests time?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God calls us to be fruitful as well as faithful. How would you measure fruitfulness in your own ministry or service?
-2. What are the dangers of measuring spiritual growth, and how can we avoid them?
+1. When people ask you as the pastor, “How is the church doing?” How do you answer that question? In what ways would you like to be able to answer that question more specifically and completely than you can now?
+2. How would you answer each of the 4 objections to using metrics that Dr. Johnson mentioned using logic, Scripture and personal experience?
+3. Using the metaphor of a life cycle of birth, growth, decline and death, where on that continuum would you describe the church you are in right now? Why? What do you think it would look like if your church moved to a state of growth or continued in a stage of growth?
+4. What training, skills and experience do you need to successfully manage the business aspects of a church? What do you have already and what do you lack? How do you plan to get the necessary training, skills and experience that you lack?
+5. Dr. Johnson states that, “you measure what you value.” What are areas of your life that you measure? What are areas in your life that you say you value but you don’t measure?
+6. What are areas in your pastoral ministry that you measure? What are areas that you say you value but you don’t measure? What can you do to begin measuring those areas?
+7. What is an example of a need in your church that you identified by using metrics? How are you addressing that need? How has it made a difference in the lives of people?
+8. What is the mission and vision of your church? How are you measuring to determine if you are accomplishing them? In what areas are you doing well? In what areas do you need improvement? What are your goals moving forward? What metrics will you use to determine if you reach your goals?
+9. What are the desired outcomes for people in your church? What are the goals you set to reach those outcomes? What metrics will you use to determine if you reach your goals?
+10. How do you choose who you should spend time mentoring? Who are you mentoring now? Is there someone you should begin mentoring?
 
 ## So what for my faith?
 
@@ -65,12 +66,18 @@ Faithfulness and fruitfulness go together. I can name one or two outcomes I want
 
 ## Answer key
 
-1. Metrics can be reductionistic, feel too corporate, struggle to measure spirituality, and reveal uncomfortable truths.
-2. The church has a business side that needs standards; some things can and must be measured; Scripture values assessment; and effectiveness requires knowing real needs.
-3. God expects a return on what he entrusts, and there will be an accounting.
-4. Returns show whether people found a welcome and a reason to stay, not just whether they visited.
-5. Measure what you want to accomplish, in an actionable time frame, focusing on outcomes, on truly measurable things, with a manageable number.
-6. Investing in those showing real growth multiplies impact, as Jesus focused on those who would follow without excuses.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) From the lecture: Dr. Johnson notes most annual reports rely on stories; few churches can say how they know they’re doing well.
+2. Objections: metrics are reductionistic; too corporate; spiritual realities are hard to measure; results may be uncomfortable. Dr. Johnson’s answers: the church has a business side and decline is not inevitable; if people work hard for “soles,” how much more for souls; some things can and must be measured (giving, attendance, baptisms, membership), and we measure what we value; Scripture validates it (Numbers, the parable of the talents, the judgment seat, 2 Cor 5:10); and imprecise measurement of the right thing beats precise measurement of the wrong thing. (Your experience is personal.)
+3. (Personal reflection; no set answer.)
+4. (Personal reflection; no set answer.)
+5. (Personal reflection; no set answer.)
+6. (Personal reflection; no set answer.)
+7. (Personal reflection; no set answer.)
+8. (Personal reflection.) From the lecture: Dr. Johnson’s process: start with a clear mission and vision, define core outcomes, and create a manageable number of relevant outcome metrics, each with an owner and a reporting rhythm.
+9. (Personal reflection.) From the lecture: Metrics should measure outcomes, not activities, fit an actionable time frame, and be truly measurable.
+10. (Personal reflection.) From the lecture: Measuring outcomes also guides where to invest time: in people serious about growing, as Jesus chose whom to pour into (Luke 9:57–62).
 
 ---
 
