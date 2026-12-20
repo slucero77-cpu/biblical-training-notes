@@ -61,10 +61,9 @@ h2.grp+p.meta{margin:-4px 4px 12px}
 .gh .gv{margin-left:auto;color:var(--g);font-size:18px;transition:transform .2s}
 .gh[aria-expanded=true] .gv{transform:rotate(90deg)}
 .gb[hidden]{display:none}
-.inst{margin:18px 0 4px;padding-left:12px;border-left:3px solid var(--g)}
-.inst .it{font:700 20px/1.2 Georgia,'Times New Roman',serif;color:var(--ink)}
-.inst .im{margin:4px 0 2px}
-.insb{padding-left:12px}
+.inst{margin:6px 0 14px;padding-bottom:10px;border-bottom:2px solid var(--rule)}
+.inst .it{font:700 34px/1.1 Georgia,'Times New Roman',serif;color:var(--ink);letter-spacing:-.01em}
+.inst .im{margin:6px 0 0}
 .gb>p.meta{margin:0 4px 12px}
 .card p{color:var(--mut);font-size:.9em;margin-top:3px}
 .prog{height:4px;border-radius:2px;background:var(--tint);margin-top:14px;overflow:hidden}
@@ -161,18 +160,15 @@ function plain(h){var d=document.createElement('div');d.innerHTML=String(h).repl
 function bar(html){if(html){B.innerHTML=html;B.hidden=false}else{B.hidden=true;B.innerHTML=''}}
 
 function home(){
- var h='';
+ var h='<div class="inst"><h2 class="it">Institute</h2><p class="meta im">BiblicalTraining.org Institute courses. Tap Core or Elective to open the list. Your progress is saved on this phone.</p></div>';
  if(st.last){var c=course(st.last.c),l=c&&lesson(c,st.last.n);if(l)h+='<a class="btn pri full" href="#/c/'+c.id+'/'+l.n+'">Continue: '+esc(c.title)+', Lesson '+l.n+'</a>'}
- h+='<h2 class="t">Courses</h2><p class="meta">Tap Core or Elective to open the list, then tap a course. Your progress is saved on this phone.</p>';
- h+='<div class="inst"><div class="it">Institute</div><p class="meta im">BiblicalTraining.org Institute program: Core and Elective courses.</p></div><div class="insb">';
  [['core','Core courses','The 10 required Institute courses, in the recommended order.'],['elective','Elective courses','Optional Institute courses.']].forEach(function(g){
   var cs=C.filter(function(c){return (c.cat||'core')===g[0]});if(!cs.length)return;
   var op=!!(st.grp&&st.grp[g[0]]);
   h+='<button type="button" class="gh" data-g="'+g[0]+'" aria-expanded="'+op+'" aria-controls="gb-'+g[0]+'"><span class="gt">'+g[1]+'</span><span class="gc">'+cs.length+' course'+(cs.length===1?'':'s')+'</span><span class="gv" aria-hidden="true">›</span></button><div class="gb" id="gb-'+g[0]+'"'+(op?'':' hidden')+'><p class="meta">'+g[2]+'</p>';
   cs.forEach(function(c){var d=doneCount(c),p=Math.round(100*d/c.lessons.length);
-   h+='<a class="card" href="#/c/'+c.id+'"><span class="tag">'+catName(c)+'</span><h3>'+esc(c.title)+'</h3><p class="sans">'+esc(c.teacher)+' · '+c.lessons.length+' lessons</p><div class="prog"><i style="width:'+p+'%"></i></div><div class="pl sans">'+d+' of '+c.lessons.length+' studied</div></a>'});
+   h+='<a class="card" href="#/c/'+c.id+'"><span class="tag">Institute · '+catName(c)+'</span><h3>'+esc(c.title)+'</h3><p class="sans">'+esc(c.teacher)+' · '+c.lessons.length+' lessons</p><div class="prog"><i style="width:'+p+'%"></i></div><div class="pl sans">'+d+' of '+c.lessons.length+' studied</div></a>'});
   h+='</div>'});
- h+='</div>';
  h+='<p class="note">Tip: add this page to your home screen (Share, then Add to Home Screen on iPhone, or the ⋮ menu, then Add to Home screen on Android). It also works offline once you have opened it.</p>';
  M.innerHTML=h;bar();document.title='Bible Study Notes';
  M.querySelectorAll('.gh').forEach(function(b){b.addEventListener('click',function(){var g=b.dataset.g,bd=document.getElementById('gb-'+g),op=bd.hidden;bd.hidden=!op;b.setAttribute('aria-expanded',op);st.grp=st.grp||{};if(op)st.grp[g]=1;else delete st.grp[g];save()})});
