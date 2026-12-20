@@ -59,6 +59,11 @@ Numbers 11:10–29 · Deuteronomy 7:6 · 1 Samuel 11:5–7 · 1 Samuel 13–15 �
 5. What does Ezekiel 36:26–27 promise, and why does God say he will do it?
 6. How does the new covenant overturn each of the three Old Testament characteristics?
 
+## For discussion
+
+1. The prophets longed for a day when the Spirit would be poured out on all God's people. How should we value living in that day?
+2. How has the Spirit transformed you from within?
+
 ## So what for my faith?
 
 Moses could only dream of what I have: God’s Spirit living in me. I never need to fear that God will take his Spirit away the way he did with Saul. And the Spirit is not here just to help me with a task but to change my whole life, giving me a heart that wants to say, “I belong to the Lord.”

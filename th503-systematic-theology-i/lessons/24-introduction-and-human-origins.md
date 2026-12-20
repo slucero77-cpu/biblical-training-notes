@@ -65,6 +65,24 @@ Rom 1:21 · Gen 1:26–31 · Gen 2:7, 15–25 · Gen 9:6 · Acts 17:25 · Gen 5:
 5. List several of Ware’s reasons for male headship before the fall. How does 1 Peter 3:7 balance this?
 6. What biblical evidence supports a historical Adam and Eve, and how does Ware distinguish micro- from macroevolution?
 
+## From the course handouts
+
+Ware's course outline places a lesson on angels just before this one. That lecture is not in the online series, but his handout on angels is free to download. In brief:
+
+| | Holy angels | Fallen angels (demons) |
+|---|---|---|
+| Origin | Created good by God, before the world (Ps 148:2–5; Col 1:16; Job 38:7) | Created good, but rebelled with Satan and fell (2 Pet 2:4; Jude 6) |
+| Character | Personal (mind, emotions, will), spirits, mighty, holy, chosen; never to be worshiped (Rev 22:8–9) | Personal and powerful, but evil, deceitful and cruel |
+| Activity | Worship God, served Jesus in His earthly life, protect God's people (Ps 34:7), come with Christ at His return | Push Satan's goals: idolatry, false teaching, opposing believers' faith (Eph 6:10–16) |
+| Destiny | Serve God forever in the new Jerusalem | Already defeated at the cross (John 12:31); no salvation offered (Heb 2:16); final end in the lake of fire (Matt 25:41) |
+
+Why study angels? Holy angels remind us that God sends help in weakness and that His victory is sure. Fallen angels expose Satan's schemes (2 Cor 2:11), show what sin really looks like without its disguise, and make us marvel that God provided salvation for us but not for them.
+
+## For discussion
+
+1. What does being made in God's image mean for how you treat others?
+2. How can you rule creation as a faithful steward in your daily life?
+
 ## So what for my faith?
 
 Every breath I take is a gift, and I was made to give God glory, not to run my own life. Being “human” doesn’t mean being a sinner; Jesus shows what humanity is meant to be, and God is restoring that in me. I also need other people; going it alone was “not good” even in paradise.

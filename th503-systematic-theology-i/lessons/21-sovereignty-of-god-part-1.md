@@ -53,6 +53,11 @@ Deut 32:39 · 1 Sam 2:1–7 · Isa 45:5–7 · Dan 4:29–35 · Isa 6:1 · Isa 4
 5. Why does the question in Romans 9:14 show that God’s choice of Jacob was not based on Jacob’s merit?
 6. State the mechanical issue and the moral issue that sovereignty raises.
 
+## For discussion
+
+1. God carries out His perfect will over everything. Where do you need to rest in His sovereignty this week?
+2. How can God's sovereignty comfort you when life feels out of control?
+
 ## So what for my faith?
 
 Nothing in my life falls outside God’s hands, not even the painful parts. That is hard, but it also means no illness, boss or enemy has the last word. When someone else’s decision affects me, I can pray to the God who turns hearts like streams of water. And when I see his mercy, I should be astonished, not entitled.

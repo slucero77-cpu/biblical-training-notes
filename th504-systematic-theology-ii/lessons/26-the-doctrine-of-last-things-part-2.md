@@ -70,6 +70,11 @@ Rev 20:1–10 · Rev 19:7–21 · 2 Cor 4:4 · Matt 24–25 · Rev 6 · 1 Thess 
 5. What does Scripture teach about proportionate judgment for unbelievers and believers?
 6. Why does Ware believe our eternal home will be a renewed earth?
 
+## For discussion
+
+1. How does the certainty of future judgment motivate you to live faithfully today?
+2. How can Christians hold different views of the end times while sharing the same hope?
+
 ## So what for my faith?
 
 I can hold my views on the rapture humbly while being certain that Christ is coming and that I will give an account of my faithfulness. That should move me to serve quietly where only God sees, and to keep heaven and hell in view as I deal with the people around me.

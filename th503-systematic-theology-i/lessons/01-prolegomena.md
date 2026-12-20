@@ -59,6 +59,11 @@ Isa 55:11 · John 14:28 · Acts 17:22–23 · Ps 19:1
 5. What is the difference between descriptive and prescriptive pluralism?
 6. Describe the movement of truth from head to heart to hands.
 
+## For discussion
+
+1. Why does it matter that God, not us, is at the center of theology?
+2. How can studying doctrine deepen your love for God rather than just fill your head?
+
 ## So what for my faith?
 
 Studying doctrine is not meant to make me a walking encyclopedia but a worshiper. If I learn more about God and my heart doesn’t warm toward him, I’ve missed the point. I want what I learn to move from my head into my heart, and then out through my hands into the people and places around me. And I want to hold Scripture above every teacher I learn from, including the ones I love most.

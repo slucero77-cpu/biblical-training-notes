@@ -62,6 +62,11 @@ Exodus 3:14 · Psalm 102:25–27 · Isaiah 9:6–7 · Isaiah 42:8 · Isaiah 43:2
 5. List four ways Scripture shows Christ receiving worship that belongs to God alone.
 6. Why did Jesus’ hearers understand “I and the Father are one” as a claim to deity?
 
+## For discussion
+
+1. Which line of evidence for Christ's deity (names, attributes, works, worship, His own claims) do you find strongest?
+2. How should knowing that Jesus is fully God shape your worship and prayer?
+
 ## So what for my faith?
 
 When Jesus says “your sins are forgiven,” he speaks for God himself, because he is God. My forgiveness is not a hopeful guess; it comes from the only one who can remove guilt. And since all glory belongs to God, I can stop grasping for credit when God uses me. I get the joy of being his instrument, and he gets the glory.

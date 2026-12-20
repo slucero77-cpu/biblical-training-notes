@@ -64,6 +64,11 @@ Isaiah 28:11–12 · Matthew 16:19 · John 7:39 · John 10:16 · John 16:13–14
 5. What reasons does Ware give that tongues is not a required sign of the Spirit, nor a private prayer language?
 6. How does Ephesians 2:20 support the view that apostles and prophets have ceased, and how does Ware distinguish the gift of healing from God healing today?
 
+## For discussion
+
+1. How has God gifted you to build up others in your church?
+2. How can believers who disagree about the sign gifts still serve together in love?
+
 ## So what for my faith?
 
 If I’ve trusted Christ, I already have the Spirit; I’m not waiting for a second blessing. My gift, whatever it is, is meant to help others grow, and I’ll find it by serving, listening to others, and noticing what makes my heart “ring.” And when I pray for the lost, I should also pray for boldness for myself and for those sharing the gospel.

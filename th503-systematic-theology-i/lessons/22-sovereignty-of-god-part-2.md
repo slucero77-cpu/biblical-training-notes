@@ -53,6 +53,11 @@ Gen 4 · Rom 9:14 · Titus 1:2 · Rom 12:2 · Phil 2:12–13
 5. What is compatibilist freedom, and how does it ground God’s foreknowledge?
 6. What pastoral benefit does Ware draw from “we always do what we most want to do”?
 
+## For discussion
+
+1. Which model of God's sovereignty and human freedom makes the most sense to you, and why?
+2. How can we hold both God's control and our responsibility without dropping either?
+
 ## So what for my faith?
 
 If I always do what I most want, then fighting sin is not just about willpower in the moment; it is about what I love. Prayer, Scripture and worship reshape my desires so that, over time, obeying God becomes what I most want. That is God’s work of sanctification in me.

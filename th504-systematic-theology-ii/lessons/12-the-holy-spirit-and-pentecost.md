@@ -63,6 +63,11 @@ Numbers 11:17 · Isaiah 61:2 · Isaiah 65:17–20 · Ezekiel 36:27 · Joel 2:28�
 5. How did John 10:16 shape William Carey’s view of missions?
 6. What are the two broad categories of spiritual gifts in 1 Peter 4, and what is the purpose of all gifts?
 
+## For discussion
+
+1. Why did Jesus say it was better for His disciples that He leave?
+2. How does the Spirit glorify Christ in your life today?
+
 ## So what for my faith?
 
 Jesus said having his Spirit in me is better than having him beside me. When I share the gospel, the Spirit is speaking through my voice, and Christ’s sheep hear their shepherd. And whatever gift I have, whether speaking or serving, it is meant to help others become more like Jesus, not to make me look good.

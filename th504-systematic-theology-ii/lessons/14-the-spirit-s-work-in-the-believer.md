@@ -60,6 +60,11 @@ Deuteronomy 26:1–11 · Ezekiel 36:26–27 · Matthew 13:1–23 · John 3:4–8
 5. What is biblical freedom, and why is it called slavery in Romans 6?
 6. Explain the three terms firstfruits, pledge, and seal, and what each says about the Spirit.
 
+## For discussion
+
+1. Which work of the Spirit (new birth, indwelling, filling, fruit, freedom) do you most need to remember this week?
+2. How does the Spirit as God's seal and pledge give you hope?
+
 ## So what for my faith?
 
 The Spirit isn’t just using me while I stay the same; he is actually changing who I am. I can bring stubborn sins to him in prayer and in his Word and expect real change over time. And whatever good I taste now is just a nibble from the kitchen. The banquet is coming, and the Spirit in me is God’s promise that I will be there.

@@ -55,6 +55,11 @@ Gen 45:1–8 · Gen 50:15–20 · John 15:5 · Phil 2:12–13 · Matt 5:16 · Is
 5. How do inspiration and the cross (Acts 2:23; 4:27–28) illustrate compatibilism?
 6. Explain Ware’s distinction between determinative and permissive will, and the role of middle knowledge.
 
+## For discussion
+
+1. Joseph's brothers meant evil, but God meant it for good. Where have you seen God bring good from someone else's wrong in your life?
+2. How does this truth help you forgive others?
+
 ## So what for my faith?
 
 Even the evil done against me is not outside God’s purpose. What others mean for evil, God can mean for good, as he did with Joseph and supremely at the cross. That doesn’t excuse sin, mine or theirs, but it means I can trust him when I can’t see the reason. And every good thing I manage to do is his work in me, so the credit is his.

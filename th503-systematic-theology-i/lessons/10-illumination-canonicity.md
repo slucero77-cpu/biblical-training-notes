@@ -62,6 +62,11 @@ John 3:19–20 · John 8:58 · John 16:12–14 · Acts 26:15–18 · Rom 1:21 ·
 5. List the six criteria for recognizing canonical books.
 6. Give four reasons the canon is closed.
 
+## For discussion
+
+1. Why can an unbeliever explain the gospel yet not see its glory? What does that mean for how you pray for others?
+2. How did the church recognize, rather than create, the canon?
+
 ## So what for my faith?
 
 If I find Jesus beautiful and not just interesting, that is the Spirit’s work in me. I can’t argue anyone into seeing Christ’s glory, but I can share the truth and pray for God to open their eyes. And I can rest in having a complete Bible: I don’t need to chase new revelations, because God has spoken finally in his Son.

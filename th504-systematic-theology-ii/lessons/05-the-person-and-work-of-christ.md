@@ -62,6 +62,11 @@ Genesis 2:17 · Matthew 12:24–28 · Matthew 26:39 · Mark 2:5–12 · Romans 2
 5. Why are human sin and God’s holiness necessary but not sufficient for the atonement?
 6. Why couldn’t another sinless human being have paid for our sins?
 
+## For discussion
+
+1. At the cross, God's holiness and mercy meet. How does that truth move you?
+2. Why must the one who saves us be both fully God and fully human?
+
 ## So what for my faith?
 
 God didn’t sweep my sin under the rug, and he didn’t make me pay what I never could. He paid it himself, in his Son. That means my forgiveness is not God bending his standards; it is God keeping them perfectly. I can rest in that, and I can stop trying to earn what has already been paid in full.

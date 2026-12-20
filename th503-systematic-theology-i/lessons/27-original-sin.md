@@ -63,6 +63,11 @@ Gen 1:31 · Rom 5:12–19 · Rom 1:18 · Rom 3:9–23 · 1 Cor 15:22 · Josh 7:1
 5. How does Ware interpret Romans 7:14–25, and why does it matter pastorally?
 6. What does Ware mean by God’s cosmic triumph over sin, and how does he differ from C. S. Lewis on hell?
 
+## For discussion
+
+1. How does Adam's headship help us understand Christ's headship over those He saves?
+2. Why is the doctrine of original sin also a doorway to grace?
+
 ## So what for my faith?
 
 I can’t blame Adam for my sin; I own it. But the same Bible that shows my deep connection to Adam’s fall shows Christ as a better head, who gives me what I could never earn. Sin will not have the last word, in me or in the world. One day I’ll be free of every jealous thought and selfish impulse, and that hope fuels my fight against sin now.

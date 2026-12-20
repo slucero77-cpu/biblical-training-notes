@@ -63,6 +63,11 @@ Genesis 1:2 · Exodus 31:2–5 · Exodus 34:34 · Judges 3:9–10 · Judges 6:34
 5. What do the Old Testament statistics on the Spirit suggest about the new age?
 6. What do judges, prophets, and craftsmen have in common in how the Spirit worked in them?
 
+## For discussion
+
+1. Why is it important that the Holy Spirit is a person and not a force?
+2. How does knowing the Spirit is fully God change how you relate to Him?
+
 ## So what for my faith?
 
 The Spirit is not a power I tap into but a person who lives in me and can be grieved by my sin. That changes how I think about sin: it’s personal, like lying to someone I love. And he is God’s brand on me, his pledge that I belong to him and that he will finish making me holy.

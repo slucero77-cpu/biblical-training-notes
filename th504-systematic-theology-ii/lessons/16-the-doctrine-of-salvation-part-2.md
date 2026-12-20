@@ -68,6 +68,11 @@ Eph 1:11 · Eph 2:1–3, 8–9 · 2 Tim 1:9 · 1 Cor 1:22–29 · 1 Cor 2:1–5 
 5. What is the difference between natural and moral inability, and why does it matter for God’s justice?
 6. How does God’s ordaining of means support evangelism and prayer?
 
+## For discussion
+
+1. Unconditional election says God's choice rests on nothing in us. How does that humble you and fuel your gratitude?
+2. How can the doctrine of election encourage rather than discourage evangelism?
+
 ## So what for my faith?
 
 If God set his love on me before I ever looked for him, my security rests on his choice, not on the strength of my decision. That frees me to share the gospel plainly and pray boldly, trusting the Spirit to open hearts rather than my own skill at persuading.

@@ -60,6 +60,11 @@ Genesis 18 · Genesis 32 · Exodus 23:20 · Deuteronomy 18:15 · Deuteronomy 28:
 5. Why are miracles and qualities like holiness not good proofs of Christ’s deity?
 6. Give three reasons John 1:1 should read “the Word was God,” not “a god.”
 
+## For discussion
+
+1. Why does it matter that Jesus existed before He was born in Bethlehem?
+2. What does the incarnation tell you about how far God was willing to come for you?
+
 ## So what for my faith?
 
 The one who came as a baby in Bethlehem is the same Son who shared the Father’s glory before the world began. When I worship Jesus, I am not honoring a great teacher; I am bowing, with Thomas, to my Lord and my God. And this exalted Son of Man came to serve. If he stooped that low for me, I can serve others without worrying about my status.

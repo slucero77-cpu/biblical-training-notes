@@ -57,6 +57,11 @@
 5. How did John 10:16 shape William Carey’s view of missions, and how does it lighten evangelism?
 6. What evidence shows that elders and overseers are the same office?
 
+## For discussion
+
+1. How are you being equipped for ministry in your church, and how are you serving?
+2. What does it mean to you that the church is God's living temple?
+
 ## So what for my faith?
 
 My job is not to save anyone but to be a faithful voice for the Shepherd and to follow him myself. I can stop comparing myself with other believers, use my gifts to build up my church, and trust Christ to call his sheep.

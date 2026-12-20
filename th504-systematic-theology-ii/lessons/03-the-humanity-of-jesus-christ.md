@@ -64,6 +64,11 @@ Genesis 3:6 · 2 Samuel 7:12–13 · Psalm 22 · Isaiah 7:14 · Isaiah 9:6 · Is
 5. What is the kenotic heresy, and what in the wording of Philippians 2:7 counts against it?
 6. How does the king-as-beggar illustration explain what Christ gave up?
 
+## For discussion
+
+1. Jesus lived as a man by the Spirit's power. How does that encourage you in your own walk with God?
+2. Why does it matter that Jesus remains human forever?
+
 ## So what for my faith?
 
 Jesus did not live his perfect life by leaning on his deity. He lived as a man, learning Scripture, praying, and depending on the Spirit. That means his life is a real pattern for mine, not an impossible one. The same Spirit who strengthened him now lives in me, so I can’t excuse myself by saying, “But he was God.”

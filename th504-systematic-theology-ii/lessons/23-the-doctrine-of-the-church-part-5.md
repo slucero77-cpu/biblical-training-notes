@@ -57,6 +57,11 @@ Gen 1:26–28 · Gen 2:18–24 · Gen 3:16 · Gen 4:7 · Gal 3:28 · 1 Tim 2:11�
 5. How do the two views read Genesis 3:16, and how does Genesis 4:7 help?
 6. What does “in everything” in Ephesians 5:24 mean, and what does it not mean?
 
+## For discussion
+
+1. How can men and women be fully equal in worth while having different roles?
+2. How can believers discuss this issue with grace when they disagree?
+
 ## So what for my faith?
 
 Whether I find this teaching easy or hard, I should ask God to help me see his design as good, not just accept it reluctantly. For husbands and fathers, it is a call to active, sacrificial leadership at home rather than passivity.

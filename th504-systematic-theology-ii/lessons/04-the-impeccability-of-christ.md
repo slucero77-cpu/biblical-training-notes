@@ -61,6 +61,11 @@ Genesis 3:6 · Psalm 1:2 · Psalm 16:11 · Psalm 102:25–27 · Isaiah 11:1–2 
 5. Why did Jesus feel the force of temptation more than we do?
 6. Using the swimmer illustration, explain the difference between why Christ could not sin and why he did not sin.
 
+## For discussion
+
+1. Jesus resisted temptation through the Word, the Spirit, and prayer. Which of these do you most need to lean on?
+2. How does Christ's real temptation make Him a sympathetic High Priest for you?
+
 ## So what for my faith?
 
 Jesus never pulled out the “calculator” of his deity. He beat temptation as a man, with Scripture, the Spirit, and prayer, the very resources God has given me. When I’m tempted, I have a Savior who knows the full weight of it and a real model for how to stand. And I can stop treating temptation itself as failure; the question is what I do with it.

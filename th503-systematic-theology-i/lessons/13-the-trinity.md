@@ -63,6 +63,11 @@ John 8:32 · John 1:1 · John 8:58 · John 10:30 · Phil 2:6 · Eph 4:30 · Acts
 5. State the Augustinian definition of the Trinity and explain the role of “equally,” “simultaneously” and “fully.”
 6. Why does Ware question eternal generation and procession, and what does he affirm instead?
 
+## For discussion
+
+1. Why did the early church fight so hard to say the Son and Spirit share the very nature of the Father?
+2. How does Augustine's picture of the Trinity help you worship?
+
 ## So what for my faith?
 
 The God I worship is not one person wearing three masks, nor a top God with two lesser helpers. The Father, Son and Spirit are each fully God, and each is fully at work in my salvation. When I give glory to Jesus, it rises to the glory of the Father, and the Spirit delights to make Christ known to me.

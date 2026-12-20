@@ -4,7 +4,7 @@ Dr. Bruce Ware · BiblicalTraining.org (TH503) · Institute Core course · Dec 1
 
 This guide follows Dr. Bruce Ware’s 27 lectures on Systematic Theology I: how to do evangelical theology and the major theological systems, the doctrine of Scripture, the existence of God and the Trinity, God’s attributes and sovereignty, and the doctrines of humanity and sin. Ware writes as a Baptist and a modified Calvinist, and he explains other views fairly before giving his own.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

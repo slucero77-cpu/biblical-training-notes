@@ -66,6 +66,11 @@ Rom 5:12–19 · Rom 7:12 · Rom 8:5–8 · John 3:19–20 · John 6:37, 44 · J
 5. Where did the “five points of Calvinism” come from historically?
 6. What does “irresistible grace” mean, and what image best explains it?
 
+## For discussion
+
+1. What do Calvinists and Arminians agree on about sin and grace? Why is that common ground important?
+2. How can believers disagree on these questions and still treat each other with charity?
+
 ## So what for my faith?
 
 If I believe in Christ, it’s because God’s grace opened my eyes, not because I was wiser or better than anyone else. That leaves no room for pride and lots of room for gratitude. And whatever side someone lands on in this debate, I want to treat fellow believers with patience, since these are hard questions and many godly people have wrestled with them.

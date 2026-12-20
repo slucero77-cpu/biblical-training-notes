@@ -70,6 +70,11 @@
 5. What problem does the unbelieving elect person pose for limited atonement, and how does Ware answer it?
 6. What does Christ do now at the Father’s right hand, and what will he do when he returns?
 
+## For discussion
+
+1. How can the cross both secure the salvation of God's people and ground a sincere offer of the gospel to all?
+2. How does this discussion shape the way you share the gospel?
+
 ## So what for my faith?
 
 I can look anyone in the eye and say, “Christ died for your sins,” and mean it. And right now Jesus is praying for me, perfectly and constantly, while ruling over every headline I read. One day I will stand before him, so I want to live for what lasts, not build my own little kingdom that will burn up like stubble.

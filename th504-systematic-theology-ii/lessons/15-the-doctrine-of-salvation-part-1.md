@@ -69,6 +69,11 @@ Deuteronomy 7:6–11 · Matthew 11:28 · Matthew 28:19–20 · John 3:16 · Acts
 5. What is corporate election, and what are three problems with it?
 6. List four of the Arminian arguments for conditional election.
 
+## For discussion
+
+1. How does the goal of God's glory shape the way you think about your own salvation?
+2. What is at stake in the debate over the ground of election?
+
 ## So what for my faith?
 
 My salvation is ultimately about God’s glory, not mine, and that’s actually freeing. Paul praised God first for choosing him. Whatever I conclude about election, I want to reach the place where it moves me to worship, not to argue. And I can rest in the fact that what God started in me, he will finish.

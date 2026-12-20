@@ -65,6 +65,11 @@ Gen 1:1 · Exod 3:14 · John 5:26 · 1 Cor 4:7 · Isa 6:3 · Ps 50 · Isa 40:12�
 5. Describe Boethius’ view of timeless eternity and the main argument for temporal eternity.
 6. Explain Ware’s “omnitemporality” proposal and how it differs from William Lane Craig’s view.
 
+## For discussion
+
+1. God is beyond space and time yet fills them. How does His presence with you today encourage you?
+2. Which of God's incommunicable attributes leaves you most in awe?
+
 ## So what for my faith?
 
 I can never go where God is not, and that is both comfort and warning. He has no limits, so he never runs short of patience or strength for me. And though he is above time, he is really with me today, in this moment, not watching from a distance. Everything I have is received, so I have nothing to boast about.

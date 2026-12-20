@@ -62,6 +62,11 @@ Romans 2:5 · Romans 3:23–26 · Romans 4:5 · Romans 5:10–11 · Romans 6:23 
 5. How does Ephesians 2:16 connect reconciliation with God and reconciliation between people?
 6. How can Colossians 1:20 say “all things” are reconciled without teaching universalism?
 
+## For discussion
+
+1. How do propitiation, expiation, and reconciliation each describe what Christ did for you?
+2. How does the resurrection assure you that your debt is fully paid?
+
 ## So what for my faith?
 
 My certificate of debt was nailed to the cross and stamped “paid in full.” I don’t need to add anything to it, and trying would insult what Christ did. And because God reconciled me to himself, I can’t hold onto hostility toward other believers, whatever their background. Peace with God should show up as peace with his people.

@@ -61,6 +61,11 @@ John 1:1 · Rom 7 · Rev 20
 5. Name and explain the four criteria for evaluating a doctrine.
 6. Why should doctrines be held on a spectrum of confidence, and how is that different from the line between orthodoxy and heresy?
 
+## For discussion
+
+1. Theology tests its conclusions against Scripture like a scientist tests a theory. Which of your beliefs have you never tested against the Bible?
+2. Why should our theology stay open to correction by Scripture?
+
 ## So what for my faith?
 
 I don’t have to choose between a firm faith and an open mind. I can hold the core truths of the gospel with deep confidence and still hold some views more loosely, ready to be corrected by God’s word. That keeps me humble, and it keeps me from throwing out the Trinity just because I change my mind about the end times. Everything I know of God is a gift, so there’s no room for pride.

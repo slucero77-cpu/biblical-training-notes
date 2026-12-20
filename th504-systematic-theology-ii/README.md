@@ -4,7 +4,7 @@ Dr. Bruce Ware · BiblicalTraining.org (TH504) · Institute Core course · Dec 1
 
 This guide follows Dr. Bruce Ware’s 26 lectures on Systematic Theology II: the person and work of Christ, the person and work of the Holy Spirit, the doctrine of salvation, the church and its ordinances, and the last things. Lectures 15, 16 and 18 were given by guest lecturers. Ware writes as a Baptist, a Calvinist on election, a complementarian and a progressive dispensationalist, and he explains other views fairly before giving his own.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

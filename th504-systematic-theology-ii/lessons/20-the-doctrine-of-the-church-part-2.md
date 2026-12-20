@@ -58,6 +58,11 @@ Rom 16:25–26 · Eph 3:3–6 · Eph 5:22–32 · Gen 2:24 · Gen 12:3 · Isa 2:
 5. What four truths does the body metaphor teach?
 6. What does the bride metaphor teach about Christ’s love and the church’s calling?
 
+## For discussion
+
+1. How does the unity of Jew and Gentile in one new people challenge divisions in today's church?
+2. Where could your church better show that Christ has broken down walls?
+
 ## So what for my faith?
 
 I belong to the church only because God kept his promise to bless the nations through Abraham’s seed, so I can marvel at being included. As part of Christ’s body and bride, I should depend on him daily, guard the unity of my church, and keep my heart pure and devoted to him.

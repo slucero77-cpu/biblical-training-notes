@@ -61,6 +61,11 @@ Rom 9:22–24 · 1 Pet 2:8 · Ps 5:4 · Gen 1:31; 3 · Rom 3:10–12 · Rom 8:7�
 5. Why must the call in Romans 8:30 be an effectual call rather than the general call?
 6. How do unconditional election and the effectual call imply each other?
 
+## For discussion
+
+1. What is the difference between the general call and the effectual call?
+2. How did God effectively call you to Himself?
+
 ## So what for my faith?
 
 The gospel I share is a real offer to everyone, and I can make it freely. When someone believes, the credit belongs to God’s call, not my persuasiveness; when I look at my own salvation, I can say, “God gets all the glory and I get all the blame,” and rest in that.

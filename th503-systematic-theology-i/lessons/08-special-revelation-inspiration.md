@@ -58,6 +58,11 @@ Exod 3:13–15 · Exod 14 · Exod 34:6 · Num 22–24 · Isa 37:36 · John 1:1, 
 5. What are verbal and plenary inspiration?
 6. Why does “ontology precede function” matter for our view of Scripture?
 
+## For discussion
+
+1. God's fullest revelation is His Son. How does looking at Jesus change your picture of God?
+2. What is the difference between revelation that shows God's glory and revelation that can save?
+
 ## So what for my faith?
 
 The Bible isn’t just a good book about God; it is God’s own breath in human words. That should change how I read it: carefully, gladly and expecting God to teach, correct and equip me. And when I look at Jesus, I see what God is like: full of grace and truth. I want to be like that, holding the truth without losing grace, and showing grace without letting go of truth.

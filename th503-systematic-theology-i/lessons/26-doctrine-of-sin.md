@@ -61,6 +61,11 @@ Rom 5:20 · 1 Kgs 18 · Ps 51:4 · Josh 7:1 · Ps 128:1–4 · Rom 6:14 · Rom 8
 5. Distinguish total depravity from total inability. In what sense is depravity “total”?
 6. List the categories of sin Ware describes, including social sin.
 
+## For discussion
+
+1. Sin at its root is a desire for independence from God. Where do you see that desire in yourself?
+2. How does seeing sin as personal betrayal change how you confess it?
+
 ## So what for my faith?
 
 My sin is not just rule-breaking; it is personal betrayal of a God who loves me, and it affects the people around me. At the root is my wish to run my own life. Seeing that clearly doesn’t crush me; it makes the cross more amazing, and it reminds me to fight sin by believing God’s promises.

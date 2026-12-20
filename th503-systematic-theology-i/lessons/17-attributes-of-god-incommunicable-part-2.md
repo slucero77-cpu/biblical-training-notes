@@ -56,6 +56,11 @@ Gen 22 · Heb 11:17–19 · Ps 15:4 · Ps 102:25–27 · Heb 1:10–12 · Mal 3:
 5. Why does Ware call God’s emotions “theomorphic”?
 6. How does 1 Samuel 15:29 show that verses 11 and 35 should not be read as God learning something new?
 
+## For discussion
+
+1. God never changes in His being or promises, yet He responds to people. How does that help you trust Him in prayer?
+2. How does God's unchanging faithfulness steady you in a changing world?
+
 ## So what for my faith?
 
 God’s character never shifts, so his promises to me are as solid as he is. Yet he is not cold: my sin truly grieves him, and my repentance truly meets his mercy. He is never caught off guard by my failures. And because he keeps his word, I should be a person who keeps mine.

@@ -66,6 +66,11 @@ Deut 7:6–8 · Rom 11:26 · 1 Tim 2:4 · John 3:16 · Eph 1:4–5 · Rom 3:23�
 5. Why does Ware call wrath, grace and mercy “accidental” attributes?
 6. Explain voluntarism, necessitarianism and Ware’s essentialism.
 
+## For discussion
+
+1. How do God's grace and mercy differ, and how have you experienced each?
+2. Why is God's holiness the root of His justice?
+
 ## So what for my faith?
 
 I was both undeserving and helpless, and God met me with grace for the first and mercy for the second, because he chose to love me. That leaves no room to boast. And because his law comes from his good nature, I can trust that his commands are not arbitrary; the problem has always been my heart, not his rules.

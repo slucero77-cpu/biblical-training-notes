@@ -53,6 +53,11 @@ Eph 2:1 · Rom 1:30 · Rom 5:10 · John 1:12–13 · 1 John 2:29 · 1 John 3:9 �
 5. What does the perfect tense in 1 John 5:1 show?
 6. In what sense is the order of salvation logical rather than chronological?
 
+## For discussion
+
+1. Regeneration gives a new heart that turns toward God. What changes did you notice after you came to faith?
+2. Why does it matter whether new birth comes before or after faith?
+
 ## So what for my faith?
 
 My love for God did not begin with me; it is the sign of a new heart he gave. When my desires for him feel weak, I can thank him that they exist at all and ask him to keep growing what he started.

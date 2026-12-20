@@ -62,6 +62,11 @@ Gen 1:1 · Ps 50:4–15 · Isa 40:12–31 · Rev 5:9 · Acts 17:16–25 · Ps 19
 5. Define *chesed* and *agape*.
 6. Why must God be self-sufficient to love unconditionally, and why then does he demand so much of us?
 
+## For discussion
+
+1. God needs nothing from us, yet He loves us. How does that free you from trying to earn His love?
+2. How does God's self-sufficiency make His grace more amazing?
+
 ## So what for my faith?
 
 I don’t serve a needy God who is anxious for my help. I serve a God who is overflowing and wants to fill me. That frees me from pride when I serve and from fear when I fail. My first calling each day is to receive his love, and then to pass on what he has given me. Everything I have is his, not just a tenth.

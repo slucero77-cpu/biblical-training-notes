@@ -59,6 +59,11 @@ Rom 3:23 · Mark 8:36
 5. What did Barth get right, and where did his view of Scripture fall short?
 6. What two corrections did Carl Henry call fundamentalism to make?
 
+## For discussion
+
+1. Can we truly know God? How do liberalism, neo-orthodoxy, and evangelicalism answer differently?
+2. Why is it good news that God has spoken in words we can understand?
+
 ## So what for my faith?
 
 I can know God because he has chosen to make himself known. My faith doesn’t rest on my feelings, which rise and fall, but on what God has said. That truth should then reach my heart and my hands. Like Henry and Graham, I want to hold sound doctrine and also love people well, sharing the gospel and caring for their needs.

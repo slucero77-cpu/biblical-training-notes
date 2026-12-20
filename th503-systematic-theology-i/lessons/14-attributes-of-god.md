@@ -59,6 +59,11 @@ John 16:13–14 · Rom 10:13–15 · Isa 57:15 · Isa 66:1–2 · Col 1:17
 5. What weakness does Ware see in the greatness/goodness and natural/moral schemes?
 6. How did the early church’s stress on transcendence shape its view of immutability, emotion and time?
 
+## For discussion
+
+1. Why is it dangerous to separate the Spirit's work from Christ?
+2. Which attribute of God do you find most comforting right now?
+
 ## So what for my faith?
 
 The God who fills heaven and earth chooses to look at the humble and contrite. I don’t deserve that attention, and I should stop acting as if God is lucky to have me. Grace becomes amazing again when I remember who he is and who I am. And the Spirit’s work in me will always point me back to Jesus.

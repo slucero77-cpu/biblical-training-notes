@@ -56,6 +56,11 @@ Luke 23:43 · Matt 10:28 · 2 Cor 5:8 · Phil 1:21–24 · John 12:27 · John 13
 5. Compare creationism and traducianism on the origin of the soul.
 6. How does Ware explain Christ’s sinlessness on a traducian view?
 
+## For discussion
+
+1. Why does it matter that we are both body and soul?
+2. How should a biblical view of the body shape how you care for it?
+
 ## So what for my faith?
 
 When a believer dies, they are with the Lord, even while their body waits for the resurrection. That is real comfort. And growing spiritually is not escaping my mind and emotions; it is having my thinking, feeling and choosing reshaped by God’s word. Children, too, are not just bodies but whole persons from the start, bearers of God’s image.

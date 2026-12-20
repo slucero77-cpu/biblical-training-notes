@@ -65,6 +65,11 @@ Jer 9:23–24 · Jer 31:31–34 · Phil 3:5–9 · 2 Cor 12:1–4 · Ps 19:1 · 
 5. Give an example of design in time and one of design in space. What does Behe mean by irreducible complexity?
 6. What can the arguments for God’s existence accomplish, and what can’t they?
 
+## For discussion
+
+1. What does it mean to know God personally and not just know about Him?
+2. Which argument for God's existence do you find most helpful in conversation, and why?
+
 ## So what for my faith?
 
 The goal of all this study is not winning arguments but knowing God. The arguments help clear the path, yet what I need most is to grow in true knowledge of who he is so that my trust in him rests on reality. I can bring my doubts honestly, and I can hold out these reasons to friends who think faith is blind.

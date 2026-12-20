@@ -62,6 +62,11 @@ Genesis 22:12–13 · Leviticus 4–7 · Leviticus 16 · Deuteronomy 28 · Isaia
 5. How can *huper* express substitution, and what illustration does Ware use?
 6. Why does Ware reject the idea that the ransom was paid to Satan, and how does Hebrews 9:15 show it was paid to God?
 
+## For discussion
+
+1. Which facet of the atonement (sacrifice, substitution, redemption) means the most to you, and why?
+2. What does it mean to you personally that Christ died in your place?
+
 ## So what for my faith?
 
 “The Lord was pleased to crush him” is the most staggering line in Scripture, and it was for me. Jesus stood where I should have stood and took what I deserved. I was bought with a price, so I am not my own. That truth humbles me and frees me at the same time: the debt is paid, by God, to God.

@@ -58,6 +58,11 @@
 5. What does contextualized normativity mean, and which word is dominant?
 6. What were Pelagius’s main convictions about the will and sin?
 
+## For discussion
+
+1. Where do you see your own culture shaping the way Christians around you talk about God?
+2. How can we express unchanging truth in ways today's hearers can understand without changing its content?
+
 ## So what for my faith?
 
 It’s easy to assume God sees things exactly the way my culture and upbringing do. Some of my preferences, like music styles, may be just that: preferences, not holiness. I need to keep the gospel unchanged while being flexible about its packaging, and I need to let God’s word correct my own culture, not just everyone else’s.

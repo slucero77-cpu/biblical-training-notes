@@ -64,6 +64,11 @@ Josh 4:6–7 · Matt 28:19–20 · Rom 6:3–4 · Gal 2:20 · Acts 2:38 · Acts 
 5. Why does Ware hold to immersion?
 6. What are the four views of the Lord’s Supper, and why does Ware favor the memorial view?
 
+## For discussion
+
+1. What does baptism declare about a believer's union with Christ?
+2. How can you come to the Lord's Supper with deeper meaning next time?
+
 ## So what for my faith?
 
 My baptism declares that I belong to Christ and am not my own, so I can wake each day remembering whose I am. At the Lord’s Table I should come prepared, examining my heart and letting the memory of the cross renew my gratitude and commitment.

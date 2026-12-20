@@ -58,6 +58,11 @@ Matt 10:30 · Ps 139:1–4 · Matt 11:21–23 · 1 Cor 2:7–8 · Gen 22:5, 10�
 5. How does Ware answer the claim that foreknowledge rules out freedom, and how does he read Genesis 22:12?
 6. Why are Isaiah 40–48 and Daniel 11 so hard for open theism?
 
+## For discussion
+
+1. God knows everything, including your future. Does that bring you fear or comfort? Why?
+2. How does God's complete knowledge shape the way you plan and make decisions?
+
 ## So what for my faith?
 
 Nothing about my life surprises God. He knew every word before I spoke it, and every turn of my future is already open to him. I can trust his guidance completely, because he never looks back and wishes he’d led me differently.

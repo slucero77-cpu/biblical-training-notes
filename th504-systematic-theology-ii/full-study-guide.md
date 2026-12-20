@@ -97,6 +97,11 @@ Genesis 18 · Genesis 32 · Exodus 23:20 · Deuteronomy 18:15 · Deuteronomy 28:
 5. Why are miracles and qualities like holiness not good proofs of Christ’s deity?
 6. Give three reasons John 1:1 should read “the Word was God,” not “a god.”
 
+### For discussion
+
+1. Why does it matter that Jesus existed before He was born in Bethlehem?
+2. What does the incarnation tell you about how far God was willing to come for you?
+
 ### So what for my faith?
 
 The one who came as a baby in Bethlehem is the same Son who shared the Father’s glory before the world began. When I worship Jesus, I am not honoring a great teacher; I am bowing, with Thomas, to my Lord and my God. And this exalted Son of Man came to serve. If he stooped that low for me, I can serve others without worrying about my status.
@@ -171,6 +176,11 @@ Exodus 3:14 · Psalm 102:25–27 · Isaiah 9:6–7 · Isaiah 42:8 · Isaiah 43:2
 4. How do the stories of Peter, Paul, the angel in Revelation, and Herod set up the argument from worship?
 5. List four ways Scripture shows Christ receiving worship that belongs to God alone.
 6. Why did Jesus’ hearers understand “I and the Father are one” as a claim to deity?
+
+### For discussion
+
+1. Which line of evidence for Christ's deity (names, attributes, works, worship, His own claims) do you find strongest?
+2. How should knowing that Jesus is fully God shape your worship and prayer?
 
 ### So what for my faith?
 
@@ -249,6 +259,11 @@ Genesis 3:6 · 2 Samuel 7:12–13 · Psalm 22 · Isaiah 7:14 · Isaiah 9:6 · Is
 5. What is the kenotic heresy, and what in the wording of Philippians 2:7 counts against it?
 6. How does the king-as-beggar illustration explain what Christ gave up?
 
+### For discussion
+
+1. Jesus lived as a man by the Spirit's power. How does that encourage you in your own walk with God?
+2. Why does it matter that Jesus remains human forever?
+
 ### So what for my faith?
 
 Jesus did not live his perfect life by leaning on his deity. He lived as a man, learning Scripture, praying, and depending on the Spirit. That means his life is a real pattern for mine, not an impossible one. The same Spirit who strengthened him now lives in me, so I can’t excuse myself by saying, “But he was God.”
@@ -322,6 +337,11 @@ Genesis 3:6 · Psalm 1:2 · Psalm 16:11 · Psalm 102:25–27 · Isaiah 11:1–2 
 4. How do Jesus’ three wilderness temptations parallel Genesis 3:6?
 5. Why did Jesus feel the force of temptation more than we do?
 6. Using the swimmer illustration, explain the difference between why Christ could not sin and why he did not sin.
+
+### For discussion
+
+1. Jesus resisted temptation through the Word, the Spirit, and prayer. Which of these do you most need to lean on?
+2. How does Christ's real temptation make Him a sympathetic High Priest for you?
 
 ### So what for my faith?
 
@@ -398,6 +418,11 @@ Genesis 2:17 · Matthew 12:24–28 · Matthew 26:39 · Mark 2:5–12 · Romans 2
 5. Why are human sin and God’s holiness necessary but not sufficient for the atonement?
 6. Why couldn’t another sinless human being have paid for our sins?
 
+### For discussion
+
+1. At the cross, God's holiness and mercy meet. How does that truth move you?
+2. Why must the one who saves us be both fully God and fully human?
+
 ### So what for my faith?
 
 God didn’t sweep my sin under the rug, and he didn’t make me pay what I never could. He paid it himself, in his Son. That means my forgiveness is not God bending his standards; it is God keeping them perfectly. I can rest in that, and I can stop trying to earn what has already been paid in full.
@@ -473,6 +498,11 @@ Genesis 22:12–13 · Leviticus 4–7 · Leviticus 16 · Deuteronomy 28 · Isaia
 5. How can *huper* express substitution, and what illustration does Ware use?
 6. Why does Ware reject the idea that the ransom was paid to Satan, and how does Hebrews 9:15 show it was paid to God?
 
+### For discussion
+
+1. Which facet of the atonement (sacrifice, substitution, redemption) means the most to you, and why?
+2. What does it mean to you personally that Christ died in your place?
+
 ### So what for my faith?
 
 “The Lord was pleased to crush him” is the most staggering line in Scripture, and it was for me. Jesus stood where I should have stood and took what I deserved. I was bought with a price, so I am not my own. That truth humbles me and frees me at the same time: the debt is paid, by God, to God.
@@ -547,6 +577,11 @@ Romans 2:5 · Romans 3:23–26 · Romans 4:5 · Romans 5:10–11 · Romans 6:23 
 4. What are the three aspects of reconciliation?
 5. How does Ephesians 2:16 connect reconciliation with God and reconciliation between people?
 6. How can Colossians 1:20 say “all things” are reconciled without teaching universalism?
+
+### For discussion
+
+1. How do propitiation, expiation, and reconciliation each describe what Christ did for you?
+2. How does the resurrection assure you that your debt is fully paid?
 
 ### So what for my faith?
 
@@ -631,6 +666,11 @@ My certificate of debt was nailed to the cross and stamped “paid in full.” I
 5. What problem does the unbelieving elect person pose for limited atonement, and how does Ware answer it?
 6. What does Christ do now at the Father’s right hand, and what will he do when he returns?
 
+### For discussion
+
+1. How can the cross both secure the salvation of God's people and ground a sincere offer of the gospel to all?
+2. How does this discussion shape the way you share the gospel?
+
 ### So what for my faith?
 
 I can look anyone in the eye and say, “Christ died for your sins,” and mean it. And right now Jesus is praying for me, perfectly and constantly, while ruling over every headline I read. One day I will stand before him, so I want to live for what lasts, not build my own little kingdom that will burn up like stubble.
@@ -707,6 +747,11 @@ Genesis 1:2 · Exodus 31:2–5 · Exodus 34:34 · Judges 3:9–10 · Judges 6:34
 5. What do the Old Testament statistics on the Spirit suggest about the new age?
 6. What do judges, prophets, and craftsmen have in common in how the Spirit worked in them?
 
+### For discussion
+
+1. Why is it important that the Holy Spirit is a person and not a force?
+2. How does knowing the Spirit is fully God change how you relate to Him?
+
 ### So what for my faith?
 
 The Spirit is not a power I tap into but a person who lives in me and can be grieved by my sin. That changes how I think about sin: it’s personal, like lying to someone I love. And he is God’s brand on me, his pledge that I belong to him and that he will finish making me holy.
@@ -778,6 +823,11 @@ Numbers 11:10–29 · Deuteronomy 7:6 · 1 Samuel 11:5–7 · 1 Samuel 13–15 �
 4. How does Romans 8:3–4 support discontinuity between the covenants?
 5. What does Ezekiel 36:26–27 promise, and why does God say he will do it?
 6. How does the new covenant overturn each of the three Old Testament characteristics?
+
+### For discussion
+
+1. The prophets longed for a day when the Spirit would be poured out on all God's people. How should we value living in that day?
+2. How has the Spirit transformed you from within?
 
 ### So what for my faith?
 
@@ -851,6 +901,11 @@ Isaiah 9:6–7 · Isaiah 11:1–9 · Isaiah 32:15 · Isaiah 42:1–9 · Isaiah 4
 4. Why did John the Baptist ask whether Jesus was the one, and what did Jesus answer?
 5. Explain inaugurated (already/not yet) eschatology with an example.
 6. Why did the disciples not yet have the Spirit during Jesus’ ministry, according to John 7:39?
+
+### For discussion
+
+1. How was Jesus' whole life lived by the Spirit's power?
+2. What does it mean for you that the Messiah and the Spirit's promises meet in Jesus?
 
 ### So what for my faith?
 
@@ -927,6 +982,11 @@ Numbers 11:17 · Isaiah 61:2 · Isaiah 65:17–20 · Ezekiel 36:27 · Joel 2:28�
 4. In what sense was Joel 2 fulfilled at Pentecost, and in what sense is it still future?
 5. How did John 10:16 shape William Carey’s view of missions?
 6. What are the two broad categories of spiritual gifts in 1 Peter 4, and what is the purpose of all gifts?
+
+### For discussion
+
+1. Why did Jesus say it was better for His disciples that He leave?
+2. How does the Spirit glorify Christ in your life today?
 
 ### So what for my faith?
 
@@ -1005,6 +1065,11 @@ Isaiah 28:11–12 · Matthew 16:19 · John 7:39 · John 10:16 · John 16:13–14
 5. What reasons does Ware give that tongues is not a required sign of the Spirit, nor a private prayer language?
 6. How does Ephesians 2:20 support the view that apostles and prophets have ceased, and how does Ware distinguish the gift of healing from God healing today?
 
+### For discussion
+
+1. How has God gifted you to build up others in your church?
+2. How can believers who disagree about the sign gifts still serve together in love?
+
 ### So what for my faith?
 
 If I’ve trusted Christ, I already have the Spirit; I’m not waiting for a second blessing. My gift, whatever it is, is meant to help others grow, and I’ll find it by serving, listening to others, and noticing what makes my heart “ring.” And when I pray for the lost, I should also pray for boldness for myself and for those sharing the gospel.
@@ -1077,6 +1142,11 @@ Deuteronomy 26:1–11 · Ezekiel 36:26–27 · Matthew 13:1–23 · John 3:4–8
 4. Why does Ware prefer a transformation model of sanctification over the Keswick replacement model?
 5. What is biblical freedom, and why is it called slavery in Romans 6?
 6. Explain the three terms firstfruits, pledge, and seal, and what each says about the Spirit.
+
+### For discussion
+
+1. Which work of the Spirit (new birth, indwelling, filling, fruit, freedom) do you most need to remember this week?
+2. How does the Spirit as God's seal and pledge give you hope?
 
 ### So what for my faith?
 
@@ -1160,6 +1230,11 @@ Deuteronomy 7:6–11 · Matthew 11:28 · Matthew 28:19–20 · John 3:16 · Acts
 5. What is corporate election, and what are three problems with it?
 6. List four of the Arminian arguments for conditional election.
 
+### For discussion
+
+1. How does the goal of God's glory shape the way you think about your own salvation?
+2. What is at stake in the debate over the ground of election?
+
 ### So what for my faith?
 
 My salvation is ultimately about God’s glory, not mine, and that’s actually freeing. Paul praised God first for choosing him. Whatever I conclude about election, I want to reach the place where it moves me to worship, not to argue. And I can rest in the fact that what God started in me, he will finish.
@@ -1241,6 +1316,11 @@ Eph 1:11 · Eph 2:1–3, 8–9 · 2 Tim 1:9 · 1 Cor 1:22–29 · 1 Cor 2:1–5 
 5. What is the difference between natural and moral inability, and why does it matter for God’s justice?
 6. How does God’s ordaining of means support evangelism and prayer?
 
+### For discussion
+
+1. Unconditional election says God's choice rests on nothing in us. How does that humble you and fuel your gratitude?
+2. How can the doctrine of election encourage rather than discourage evangelism?
+
 ### So what for my faith?
 
 If God set his love on me before I ever looked for him, my security rests on his choice, not on the strength of my decision. That frees me to share the gospel plainly and pray boldly, trusting the Spirit to open hearts rather than my own skill at persuading.
@@ -1315,6 +1395,11 @@ Rom 9:22–24 · 1 Pet 2:8 · Ps 5:4 · Gen 1:31; 3 · Rom 3:10–12 · Rom 8:7�
 5. Why must the call in Romans 8:30 be an effectual call rather than the general call?
 6. How do unconditional election and the effectual call imply each other?
 
+### For discussion
+
+1. What is the difference between the general call and the effectual call?
+2. How did God effectively call you to Himself?
+
 ### So what for my faith?
 
 The gospel I share is a real offer to everyone, and I can make it freely. When someone believes, the credit belongs to God’s call, not my persuasiveness; when I look at my own salvation, I can say, “God gets all the glory and I get all the blame,” and rest in that.
@@ -1381,6 +1466,11 @@ Eph 2:1 · Rom 1:30 · Rom 5:10 · John 1:12–13 · 1 John 2:29 · 1 John 3:9 �
 5. What does the perfect tense in 1 John 5:1 show?
 6. In what sense is the order of salvation logical rather than chronological?
 
+### For discussion
+
+1. Regeneration gives a new heart that turns toward God. What changes did you notice after you came to faith?
+2. Why does it matter whether new birth comes before or after faith?
+
 ### So what for my faith?
 
 My love for God did not begin with me; it is the sign of a new heart he gave. When my desires for him feel weak, I can thank him that they exist at all and ask him to keep growing what he started.
@@ -1444,6 +1534,11 @@ Matt 16:18 · 1 Cor 10:32 · 1 Cor 15:9 · Eph 3:10 · Col 1:24 · Col 4:15 · G
 4. Why must “formed by the Spirit” come right after “Christ is Lord”?
 5. What are the main ways the church testifies?
 6. Why is it right for God to command worship, and what does worship do to us?
+
+### For discussion
+
+1. What makes a local church truly a church?
+2. How does seeing your local church as part of the universal church shape your commitment to it?
 
 ### So what for my faith?
 
@@ -1516,6 +1611,11 @@ Rom 16:25–26 · Eph 3:3–6 · Eph 5:22–32 · Gen 2:24 · Gen 12:3 · Isa 2:
 5. What four truths does the body metaphor teach?
 6. What does the bride metaphor teach about Christ’s love and the church’s calling?
 
+### For discussion
+
+1. How does the unity of Jew and Gentile in one new people challenge divisions in today's church?
+2. Where could your church better show that Christ has broken down walls?
+
 ### So what for my faith?
 
 I belong to the church only because God kept his promise to bless the nations through Abraham’s seed, so I can marvel at being included. As part of Christ’s body and bride, I should depend on him daily, guard the unity of my church, and keep my heart pure and devoted to him.
@@ -1586,6 +1686,11 @@ I belong to the church only because God kept his promise to bless the nations th
 5. How did John 10:16 shape William Carey’s view of missions, and how does it lighten evangelism?
 6. What evidence shows that elders and overseers are the same office?
 
+### For discussion
+
+1. How are you being equipped for ministry in your church, and how are you serving?
+2. What does it mean to you that the church is God's living temple?
+
 ### So what for my faith?
 
 My job is not to save anyone but to be a faithful voice for the Shepherd and to follow him myself. I can stop comparing myself with other believers, use my gifts to build up my church, and trust Christ to call his sheep.
@@ -1654,6 +1759,11 @@ My job is not to save anyone but to be a faithful voice for the Shepherd and to 
 4. Why does Ware argue for a plurality of elders?
 5. How does Acts 6 shape the role of deacons?
 6. Why does Ware read 1 Timothy 3:11 as women deacons, and what caution does he add?
+
+### For discussion
+
+1. Why is character the main qualification for elders and deacons?
+2. How can you support and pray for the leaders of your church?
 
 ### So what for my faith?
 
@@ -1724,6 +1834,11 @@ Gen 1:26–28 · Gen 2:18–24 · Gen 3:16 · Gen 4:7 · Gal 3:28 · 1 Tim 2:11�
 4. How does the Trinity answer the charge that role distinction implies inferiority?
 5. How do the two views read Genesis 3:16, and how does Genesis 4:7 help?
 6. What does “in everything” in Ephesians 5:24 mean, and what does it not mean?
+
+### For discussion
+
+1. How can men and women be fully equal in worth while having different roles?
+2. How can believers discuss this issue with grace when they disagree?
 
 ### So what for my faith?
 
@@ -1802,6 +1917,11 @@ Josh 4:6–7 · Matt 28:19–20 · Rom 6:3–4 · Gal 2:20 · Acts 2:38 · Acts 
 5. Why does Ware hold to immersion?
 6. What are the four views of the Lord’s Supper, and why does Ware favor the memorial view?
 
+### For discussion
+
+1. What does baptism declare about a believer's union with Christ?
+2. How can you come to the Lord's Supper with deeper meaning next time?
+
 ### So what for my faith?
 
 My baptism declares that I belong to Christ and am not my own, so I can wake each day remembering whose I am. At the Lord’s Table I should come prepared, examining my heart and letting the memory of the cross renew my gratitude and commitment.
@@ -1874,6 +1994,11 @@ Heb 6:4–5 · Rom 8:23, 29 · Eph 1:4 · Rev 4–5 · Gen 2:16–17 · Rom 5:12
 4. What do Philippians 1, 2 Corinthians 5 and Luke 23 teach about believers at death?
 5. How do postmillennialism, amillennialism and premillennialism differ?
 6. What three arguments from Revelation 20 support premillennialism?
+
+### For discussion
+
+1. How does living in the "already, not yet" shape your hopes and expectations?
+2. How does the hope of bodily resurrection comfort you when facing death?
 
 ### So what for my faith?
 
@@ -1957,6 +2082,11 @@ Rev 20:1–10 · Rev 19:7–21 · 2 Cor 4:4 · Matt 24–25 · Rev 6 · 1 Thess 
 4. How do historic and dispensational premillennialists differ on the purpose of the millennium?
 5. What does Scripture teach about proportionate judgment for unbelievers and believers?
 6. Why does Ware believe our eternal home will be a renewed earth?
+
+### For discussion
+
+1. How does the certainty of future judgment motivate you to live faithfully today?
+2. How can Christians hold different views of the end times while sharing the same hope?
 
 ### So what for my faith?
 

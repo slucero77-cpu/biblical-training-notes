@@ -97,6 +97,11 @@ Isa 55:11 · John 14:28 · Acts 17:22–23 · Ps 19:1
 5. What is the difference between descriptive and prescriptive pluralism?
 6. Describe the movement of truth from head to heart to hands.
 
+### For discussion
+
+1. Why does it matter that God, not us, is at the center of theology?
+2. How can studying doctrine deepen your love for God rather than just fill your head?
+
 ### So what for my faith?
 
 Studying doctrine is not meant to make me a walking encyclopedia but a worshiper. If I learn more about God and my heart doesn’t warm toward him, I’ve missed the point. I want what I learn to move from my head into my heart, and then out through my hands into the people and places around me. And I want to hold Scripture above every teacher I learn from, including the ones I love most.
@@ -171,6 +176,11 @@ John 1:1 · Rom 7 · Rev 20
 5. Name and explain the four criteria for evaluating a doctrine.
 6. Why should doctrines be held on a spectrum of confidence, and how is that different from the line between orthodoxy and heresy?
 
+### For discussion
+
+1. Theology tests its conclusions against Scripture like a scientist tests a theory. Which of your beliefs have you never tested against the Bible?
+2. Why should our theology stay open to correction by Scripture?
+
 ### So what for my faith?
 
 I don’t have to choose between a firm faith and an open mind. I can hold the core truths of the gospel with deep confidence and still hold some views more loosely, ready to be corrected by God’s word. That keeps me humble, and it keeps me from throwing out the Trinity just because I change my mind about the end times. Everything I know of God is a gift, so there’s no room for pride.
@@ -241,6 +251,11 @@ I don’t have to choose between a firm faith and an open mind. I can hold the c
 4. Why does attempting a culture-free Christianity end up producing culture Christianity?
 5. What does contextualized normativity mean, and which word is dominant?
 6. What were Pelagius’s main convictions about the will and sin?
+
+### For discussion
+
+1. Where do you see your own culture shaping the way Christians around you talk about God?
+2. How can we express unchanging truth in ways today's hearers can understand without changing its content?
 
 ### So what for my faith?
 
@@ -321,6 +336,11 @@ Rom 5:12–19 · Rom 7:12 · Rom 8:5–8 · John 3:19–20 · John 6:37, 44 · J
 5. Where did the “five points of Calvinism” come from historically?
 6. What does “irresistible grace” mean, and what image best explains it?
 
+### For discussion
+
+1. What do Calvinists and Arminians agree on about sin and grace? Why is that common ground important?
+2. How can believers disagree on these questions and still treat each other with charity?
+
 ### So what for my faith?
 
 If I believe in Christ, it’s because God’s grace opened my eyes, not because I was wiser or better than anyone else. That leaves no room for pride and lots of room for gratitude. And whatever side someone lands on in this debate, I want to treat fellow believers with patience, since these are hard questions and many godly people have wrestled with them.
@@ -394,6 +414,11 @@ Gen 2:17 · Gen 9:3–6 · Gen 12:3 · Deut 7:6–8 · Isa 9:6–7 · Jer 31:31�
 5. How does Romans 11 help bring the two views together?
 6. Explain “already but not yet” using John the Baptist’s question.
 
+### For discussion
+
+1. How do covenant theology and dispensationalism differ in how they see Israel and the church?
+2. Which parts of the Bible's unity and progression stand out most to you?
+
 ### So what for my faith?
 
 God keeps every promise he makes, even when it takes far longer than people expect. Like John the Baptist, I can be tempted to doubt when the world doesn’t look like God’s kingdom has come. But Jesus has already begun fulfilling God’s promises, and he will finish the rest. I live in the “already”: forgiven and given the Spirit. And I wait in hope for the “not yet.”
@@ -466,6 +491,11 @@ Rom 3:23 · Mark 8:36
 5. What did Barth get right, and where did his view of Scripture fall short?
 6. What two corrections did Carl Henry call fundamentalism to make?
 
+### For discussion
+
+1. Can we truly know God? How do liberalism, neo-orthodoxy, and evangelicalism answer differently?
+2. Why is it good news that God has spoken in words we can understand?
+
 ### So what for my faith?
 
 I can know God because he has chosen to make himself known. My faith doesn’t rest on my feelings, which rise and fall, but on what God has said. That truth should then reach my heart and my hands. Like Henry and Graham, I want to hold sound doctrine and also love people well, sharing the gospel and caring for their needs.
@@ -533,6 +563,11 @@ Ps 19:1–3 · Isa 6:2 · Matt 6:25–34 · Matt 11:21–27 · Matt 16:13–17 �
 4. How do general and special revelation differ in scope and substance?
 5. How does Romans 2:14–16 describe conscience?
 6. What can general revelation accomplish, and what can it not?
+
+### For discussion
+
+1. Everyone knows God through creation and conscience. How should that shape the way you share your faith?
+2. Why does revelation humble us?
 
 ### So what for my faith?
 
@@ -604,6 +639,11 @@ Exod 3:13–15 · Exod 14 · Exod 34:6 · Num 22–24 · Isa 37:36 · John 1:1, 
 4. What does “inspiration” mean, and why is it not usually dictation?
 5. What are verbal and plenary inspiration?
 6. Why does “ontology precede function” matter for our view of Scripture?
+
+### For discussion
+
+1. God's fullest revelation is His Son. How does looking at Jesus change your picture of God?
+2. What is the difference between revelation that shows God's glory and revelation that can save?
 
 ### So what for my faith?
 
@@ -677,6 +717,11 @@ The Bible isn’t just a good book about God; it is God’s own breath in human 
 4. Compare technical inerrancy, kerygmatic infallibility and full inerrancy.
 5. Explain the train schedule analogy.
 6. What two problems does illumination address?
+
+### For discussion
+
+1. How can Scripture be fully divine and fully human at the same time?
+2. How does confidence in inerrancy affect how you read hard passages?
 
 ### So what for my faith?
 
@@ -752,6 +797,11 @@ John 3:19–20 · John 8:58 · John 16:12–14 · Acts 26:15–18 · Rom 1:21 ·
 4. Did the church give the canon its authority? Explain.
 5. List the six criteria for recognizing canonical books.
 6. Give four reasons the canon is closed.
+
+### For discussion
+
+1. Why can an unbeliever explain the gospel yet not see its glory? What does that mean for how you pray for others?
+2. How did the church recognize, rather than create, the canon?
 
 ### So what for my faith?
 
@@ -831,6 +881,11 @@ Jer 9:23–24 · Jer 31:31–34 · Phil 3:5–9 · 2 Cor 12:1–4 · Ps 19:1 · 
 5. Give an example of design in time and one of design in space. What does Behe mean by irreducible complexity?
 6. What can the arguments for God’s existence accomplish, and what can’t they?
 
+### For discussion
+
+1. What does it mean to know God personally and not just know about Him?
+2. Which argument for God's existence do you find most helpful in conversation, and why?
+
 ### So what for my faith?
 
 The goal of all this study is not winning arguments but knowing God. The arguments help clear the path, yet what I need most is to grow in true knowledge of who he is so that my trust in him rests on reality. I can bring my doubts honestly, and I can hold out these reasons to friends who think faith is blind.
@@ -906,6 +961,11 @@ Deut 6:4 · Deut 4:35 · Gen 1:1 · 1 Kgs 18 · Isa 45:5–7 · Isa 46:9 · Luke
 4. Show how John 1:1 and 1 Cor 8:6 hold together identity and distinction.
 5. Why does Ware prefer “triadic” to “Trinitarian” for passages like Matt 28:19?
 6. Compare Arianism and Modalism. Why did Modalism need no council to refute it?
+
+### For discussion
+
+1. How do prayer and the cross depend on the Trinity?
+2. How would you explain one God in three persons to a curious friend?
 
 ### So what for my faith?
 
@@ -983,6 +1043,11 @@ John 8:32 · John 1:1 · John 8:58 · John 10:30 · Phil 2:6 · Eph 4:30 · Acts
 5. State the Augustinian definition of the Trinity and explain the role of “equally,” “simultaneously” and “fully.”
 6. Why does Ware question eternal generation and procession, and what does he affirm instead?
 
+### For discussion
+
+1. Why did the early church fight so hard to say the Son and Spirit share the very nature of the Father?
+2. How does Augustine's picture of the Trinity help you worship?
+
 ### So what for my faith?
 
 The God I worship is not one person wearing three masks, nor a top God with two lesser helpers. The Father, Son and Spirit are each fully God, and each is fully at work in my salvation. When I give glory to Jesus, it rises to the glory of the Father, and the Spirit delights to make Christ known to me.
@@ -1054,6 +1119,11 @@ John 16:13–14 · Rom 10:13–15 · Isa 57:15 · Isa 66:1–2 · Col 1:17
 4. What does “communicable” mean in the incommunicable/communicable scheme? Give examples of each.
 5. What weakness does Ware see in the greatness/goodness and natural/moral schemes?
 6. How did the early church’s stress on transcendence shape its view of immutability, emotion and time?
+
+### For discussion
+
+1. Why is it dangerous to separate the Spirit's work from Christ?
+2. Which attribute of God do you find most comforting right now?
 
 ### So what for my faith?
 
@@ -1129,6 +1199,11 @@ Gen 1:1 · Ps 50:4–15 · Isa 40:12–31 · Rev 5:9 · Acts 17:16–25 · Ps 19
 4. What do the “lonely God” view and Hartshorne’s process theology have in common?
 5. Define *chesed* and *agape*.
 6. Why must God be self-sufficient to love unconditionally, and why then does he demand so much of us?
+
+### For discussion
+
+1. God needs nothing from us, yet He loves us. How does that free you from trying to earn His love?
+2. How does God's self-sufficiency make His grace more amazing?
 
 ### So what for my faith?
 
@@ -1208,6 +1283,11 @@ Gen 1:1 · Exod 3:14 · John 5:26 · 1 Cor 4:7 · Isa 6:3 · Ps 50 · Isa 40:12�
 5. Describe Boethius’ view of timeless eternity and the main argument for temporal eternity.
 6. Explain Ware’s “omnitemporality” proposal and how it differs from William Lane Craig’s view.
 
+### For discussion
+
+1. God is beyond space and time yet fills them. How does His presence with you today encourage you?
+2. Which of God's incommunicable attributes leaves you most in awe?
+
 ### So what for my faith?
 
 I can never go where God is not, and that is both comfort and warning. He has no limits, so he never runs short of patience or strength for me. And though he is above time, he is really with me today, in this moment, not watching from a distance. Everything I have is received, so I have nothing to boast about.
@@ -1276,6 +1356,11 @@ Gen 22 · Heb 11:17–19 · Ps 15:4 · Ps 102:25–27 · Heb 1:10–12 · Mal 3:
 4. How can we tell when Scripture’s language about God is anthropomorphic?
 5. Why does Ware call God’s emotions “theomorphic”?
 6. How does 1 Samuel 15:29 show that verses 11 and 35 should not be read as God learning something new?
+
+### For discussion
+
+1. God never changes in His being or promises, yet He responds to people. How does that help you trust Him in prayer?
+2. How does God's unchanging faithfulness steady you in a changing world?
 
 ### So what for my faith?
 
@@ -1347,6 +1432,11 @@ Matt 10:30 · Ps 139:1–4 · Matt 11:21–23 · 1 Cor 2:7–8 · Gen 22:5, 10�
 4. What is compatibilist freedom?
 5. How does Ware answer the claim that foreknowledge rules out freedom, and how does he read Genesis 22:12?
 6. Why are Isaiah 40–48 and Daniel 11 so hard for open theism?
+
+### For discussion
+
+1. God knows everything, including your future. Does that bring you fear or comfort? Why?
+2. How does God's complete knowledge shape the way you plan and make decisions?
 
 ### So what for my faith?
 
@@ -1425,6 +1515,11 @@ Ps 104:24 · Prov 3:19 · 1 Cor 1:18–24 · 1 John 5:20 · John 17:17 · Titus 
 4. Explain Chalmers’ “expulsive power of a new affection.”
 5. What does *hesed* mean, and why does Ware prefer “steadfast love”?
 6. How do Romans 9 and Malachi 1 show that God’s love can be particular?
+
+### For discussion
+
+1. Where do you need to trust God's wisdom over your own understanding right now?
+2. How is real joy found only in God's goodness?
 
 ### So what for my faith?
 
@@ -1505,6 +1600,11 @@ Deut 7:6–8 · Rom 11:26 · 1 Tim 2:4 · John 3:16 · Eph 1:4–5 · Rom 3:23�
 5. Why does Ware call wrath, grace and mercy “accidental” attributes?
 6. Explain voluntarism, necessitarianism and Ware’s essentialism.
 
+### For discussion
+
+1. How do God's grace and mercy differ, and how have you experienced each?
+2. Why is God's holiness the root of His justice?
+
 ### So what for my faith?
 
 I was both undeserving and helpless, and God met me with grace for the first and mercy for the second, because he chose to love me. That leaves no room to boast. And because his law comes from his good nature, I can trust that his commands are not arbitrary; the problem has always been my heart, not his rules.
@@ -1571,6 +1671,11 @@ Deut 32:39 · 1 Sam 2:1–7 · Isa 45:5–7 · Dan 4:29–35 · Isa 6:1 · Isa 4
 5. Why does the question in Romans 9:14 show that God’s choice of Jacob was not based on Jacob’s merit?
 6. State the mechanical issue and the moral issue that sovereignty raises.
 
+### For discussion
+
+1. God carries out His perfect will over everything. Where do you need to rest in His sovereignty this week?
+2. How can God's sovereignty comfort you when life feels out of control?
+
 ### So what for my faith?
 
 Nothing in my life falls outside God’s hands, not even the painful parts. That is hard, but it also means no illness, boss or enemy has the last word. When someone else’s decision affects me, I can pray to the God who turns hearts like streams of water. And when I see his mercy, I should be astonished, not entitled.
@@ -1636,6 +1741,11 @@ Gen 4 · Rom 9:14 · Titus 1:2 · Rom 12:2 · Phil 2:12–13
 4. How does Arminianism answer the mechanical and moral issues?
 5. What is compatibilist freedom, and how does it ground God’s foreknowledge?
 6. What pastoral benefit does Ware draw from “we always do what we most want to do”?
+
+### For discussion
+
+1. Which model of God's sovereignty and human freedom makes the most sense to you, and why?
+2. How can we hold both God's control and our responsibility without dropping either?
 
 ### So what for my faith?
 
@@ -1704,6 +1814,11 @@ Gen 45:1–8 · Gen 50:15–20 · John 15:5 · Phil 2:12–13 · Matt 5:16 · Is
 4. Why does Ware say simple foreknowledge and permission don’t help the Arminian view?
 5. How do inspiration and the cross (Acts 2:23; 4:27–28) illustrate compatibilism?
 6. Explain Ware’s distinction between determinative and permissive will, and the role of middle knowledge.
+
+### For discussion
+
+1. Joseph's brothers meant evil, but God meant it for good. Where have you seen God bring good from someone else's wrong in your life?
+2. How does this truth help you forgive others?
 
 ### So what for my faith?
 
@@ -1783,6 +1898,24 @@ Rom 1:21 · Gen 1:26–31 · Gen 2:7, 15–25 · Gen 9:6 · Acts 17:25 · Gen 5:
 5. List several of Ware’s reasons for male headship before the fall. How does 1 Peter 3:7 balance this?
 6. What biblical evidence supports a historical Adam and Eve, and how does Ware distinguish micro- from macroevolution?
 
+### From the course handouts
+
+Ware's course outline places a lesson on angels just before this one. That lecture is not in the online series, but his handout on angels is free to download. In brief:
+
+| | Holy angels | Fallen angels (demons) |
+|---|---|---|
+| Origin | Created good by God, before the world (Ps 148:2–5; Col 1:16; Job 38:7) | Created good, but rebelled with Satan and fell (2 Pet 2:4; Jude 6) |
+| Character | Personal (mind, emotions, will), spirits, mighty, holy, chosen; never to be worshiped (Rev 22:8–9) | Personal and powerful, but evil, deceitful and cruel |
+| Activity | Worship God, served Jesus in His earthly life, protect God's people (Ps 34:7), come with Christ at His return | Push Satan's goals: idolatry, false teaching, opposing believers' faith (Eph 6:10–16) |
+| Destiny | Serve God forever in the new Jerusalem | Already defeated at the cross (John 12:31); no salvation offered (Heb 2:16); final end in the lake of fire (Matt 25:41) |
+
+Why study angels? Holy angels remind us that God sends help in weakness and that His victory is sure. Fallen angels expose Satan's schemes (2 Cor 2:11), show what sin really looks like without its disguise, and make us marvel that God provided salvation for us but not for them.
+
+### For discussion
+
+1. What does being made in God's image mean for how you treat others?
+2. How can you rule creation as a faithful steward in your daily life?
+
 ### So what for my faith?
 
 Every breath I take is a gift, and I was made to give God glory, not to run my own life. Being “human” doesn’t mean being a sinner; Jesus shows what humanity is meant to be, and God is restoring that in me. I also need other people; going it alone was “not good” even in paradise.
@@ -1851,6 +1984,11 @@ Luke 23:43 · Matt 10:28 · 2 Cor 5:8 · Phil 1:21–24 · John 12:27 · John 13
 4. What pastoral danger does Ware see in trichotomy?
 5. Compare creationism and traducianism on the origin of the soul.
 6. How does Ware explain Christ’s sinlessness on a traducian view?
+
+### For discussion
+
+1. Why does it matter that we are both body and soul?
+2. How should a biblical view of the body shape how you care for it?
 
 ### So what for my faith?
 
@@ -1925,6 +2063,11 @@ Rom 5:20 · 1 Kgs 18 · Ps 51:4 · Josh 7:1 · Ps 128:1–4 · Rom 6:14 · Rom 8
 4. What is the essence of sin, and what three urges express it in Genesis 3:6?
 5. Distinguish total depravity from total inability. In what sense is depravity “total”?
 6. List the categories of sin Ware describes, including social sin.
+
+### For discussion
+
+1. Sin at its root is a desire for independence from God. Where do you see that desire in yourself?
+2. How does seeing sin as personal betrayal change how you confess it?
 
 ### So what for my faith?
 
@@ -2001,6 +2144,11 @@ Gen 1:31 · Rom 5:12–19 · Rom 1:18 · Rom 3:9–23 · 1 Cor 15:22 · Josh 7:1
 4. What is Ware’s hybrid view, and how does Romans 6:23 shape it?
 5. How does Ware interpret Romans 7:14–25, and why does it matter pastorally?
 6. What does Ware mean by God’s cosmic triumph over sin, and how does he differ from C. S. Lewis on hell?
+
+### For discussion
+
+1. How does Adam's headship help us understand Christ's headship over those He saves?
+2. Why is the doctrine of original sin also a doorway to grace?
 
 ### So what for my faith?
 

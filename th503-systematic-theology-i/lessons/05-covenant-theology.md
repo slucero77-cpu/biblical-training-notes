@@ -60,6 +60,11 @@ Gen 2:17 · Gen 9:3–6 · Gen 12:3 · Deut 7:6–8 · Isa 9:6–7 · Jer 31:31�
 5. How does Romans 11 help bring the two views together?
 6. Explain “already but not yet” using John the Baptist’s question.
 
+## For discussion
+
+1. How do covenant theology and dispensationalism differ in how they see Israel and the church?
+2. Which parts of the Bible's unity and progression stand out most to you?
+
 ## So what for my faith?
 
 God keeps every promise he makes, even when it takes far longer than people expect. Like John the Baptist, I can be tempted to doubt when the world doesn’t look like God’s kingdom has come. But Jesus has already begun fulfilling God’s promises, and he will finish the rest. I live in the “already”: forgiven and given the Spirit. And I wait in hope for the “not yet.”

@@ -56,6 +56,11 @@
 5. How does Acts 6 shape the role of deacons?
 6. Why does Ware read 1 Timothy 3:11 as women deacons, and what caution does he add?
 
+## For discussion
+
+1. Why is character the main qualification for elders and deacons?
+2. How can you support and pray for the leaders of your church?
+
 ## So what for my faith?
 
 I should pray for my church’s leaders and make their work a joy rather than a burden, because that is for my own good. And whatever my role, whether teaching or serving practical needs, I represent Christ and should pursue the character these passages describe.

@@ -60,6 +60,11 @@ Isaiah 9:6–7 · Isaiah 11:1–9 · Isaiah 32:15 · Isaiah 42:1–9 · Isaiah 4
 5. Explain inaugurated (already/not yet) eschatology with an example.
 6. Why did the disciples not yet have the Spirit during Jesus’ ministry, according to John 7:39?
 
+## For discussion
+
+1. How was Jesus' whole life lived by the Spirit's power?
+2. What does it mean for you that the Messiah and the Spirit's promises meet in Jesus?
+
 ## So what for my faith?
 
 Like John the Baptist, I sometimes wonder why God’s kingdom doesn’t show up all at once in my world or my heart. But the kingdom has truly begun, and the Spirit is changing me step by step. The same Spirit who filled Jesus’ whole life now fills mine, so I can trust the slow work and keep walking in his power.

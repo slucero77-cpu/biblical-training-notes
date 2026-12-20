@@ -55,6 +55,11 @@ Ps 19:1–3 · Isa 6:2 · Matt 6:25–34 · Matt 11:21–27 · Matt 16:13–17 �
 5. How does Romans 2:14–16 describe conscience?
 6. What can general revelation accomplish, and what can it not?
 
+## For discussion
+
+1. Everyone knows God through creation and conscience. How should that shape the way you share your faith?
+2. Why does revelation humble us?
+
 ## So what for my faith?
 
 Everything I know about God, I know because he chose to show me. That makes me grateful rather than proud. And since creation and conscience can show people they’re guilty but can’t show them the way to be forgiven, the people around me need to hear about Jesus. That’s a reason to pray, to give and to speak.

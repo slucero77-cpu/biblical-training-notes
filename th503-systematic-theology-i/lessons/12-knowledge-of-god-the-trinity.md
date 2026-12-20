@@ -63,6 +63,11 @@ Deut 6:4 · Deut 4:35 · Gen 1:1 · 1 Kgs 18 · Isa 45:5–7 · Isa 46:9 · Luke
 5. Why does Ware prefer “triadic” to “Trinitarian” for passages like Matt 28:19?
 6. Compare Arianism and Modalism. Why did Modalism need no council to refute it?
 
+## For discussion
+
+1. How do prayer and the cross depend on the Trinity?
+2. How would you explain one God in three persons to a curious friend?
+
 ## So what for my faith?
 
 When I pray, I come to the Father, on the strength of Jesus’ name rather than my own, helped by the Spirit. My salvation is the work of all three. And because Jesus resisted sin as a man filled with the Spirit, his call to follow in his steps is not unfair; the same Spirit lives in me.

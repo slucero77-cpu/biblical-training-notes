@@ -60,6 +60,11 @@
 5. Explain the train schedule analogy.
 6. What two problems does illumination address?
 
+## For discussion
+
+1. How can Scripture be fully divine and fully human at the same time?
+2. How does confidence in inerrancy affect how you read hard passages?
+
 ## So what for my faith?
 
 I can trust every word God has given. When I hit a passage that’s hard to understand or seems to conflict with another, I don’t have to panic or start editing the Bible; I can keep studying and give God’s word the benefit of the doubt. And I need to pray for the Spirit to open my eyes, because understanding and loving God’s word is his gift.

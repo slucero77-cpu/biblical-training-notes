@@ -60,6 +60,11 @@ Heb 6:4–5 · Rom 8:23, 29 · Eph 1:4 · Rev 4–5 · Gen 2:16–17 · Rom 5:12
 5. How do postmillennialism, amillennialism and premillennialism differ?
 6. What three arguments from Revelation 20 support premillennialism?
 
+## For discussion
+
+1. How does living in the "already, not yet" shape your hopes and expectations?
+2. How does the hope of bodily resurrection comfort you when facing death?
+
 ## So what for my faith?
 
 Because my destiny is set at death and everyone I meet is headed for glory or ruin, I should take my witness seriously today. And because my hope is not just heaven but a resurrected life on a renewed earth, I can hold this life’s possessions loosely and live now for what will last.

@@ -51,6 +51,11 @@ Matt 16:18 · 1 Cor 10:32 · 1 Cor 15:9 · Eph 3:10 · Col 1:24 · Col 4:15 · G
 5. What are the main ways the church testifies?
 6. Why is it right for God to command worship, and what does worship do to us?
 
+## For discussion
+
+1. What makes a local church truly a church?
+2. How does seeing your local church as part of the universal church shape your commitment to it?
+
 ## So what for my faith?
 
 When the news is unsettling, I can remember that Christ rules over all of it to build his church. And my deepest belonging is with his people, across every border, so I should invest in my local church as a real expression of that bond.

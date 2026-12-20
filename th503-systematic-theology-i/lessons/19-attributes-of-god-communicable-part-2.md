@@ -65,6 +65,11 @@ Ps 104:24 · Prov 3:19 · 1 Cor 1:18–24 · 1 John 5:20 · John 17:17 · Titus 
 5. What does *hesed* mean, and why does Ware prefer “steadfast love”?
 6. How do Romans 9 and Malachi 1 show that God’s love can be particular?
 
+## For discussion
+
+1. Where do you need to trust God's wisdom over your own understanding right now?
+2. How is real joy found only in God's goodness?
+
 ## So what for my faith?
 
 I keep falling for sin because part of me still believes the good is somewhere else. The way out is not just gritting my teeth but tasting more of God’s goodness until lesser pleasures lose their pull. And if I belong to Christ, his love for me is not generic; he chose to set his love on me.
