@@ -39,3 +39,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Song of Songs](ot565-song-of-songs/README.md) (Dr. Miles V. Van Pelt, 22 lessons)
 - [Isaiah](ot650-isaiah/README.md) (Dr. John N. Oswalt, 20 lessons)
 - [Ezekiel](ot664-ezekiel/README.md) (Dr. Daniel I. Block, 50 lessons)
+- [Daniel](ot666-daniel/README.md) (Dr. Tremper Longman III, 22 lessons)
