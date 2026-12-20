@@ -64,6 +64,11 @@ Ps 137 · Ps 6:8 · Ps 7:8–9 · Ps 8:2 · Ps 35:27–28 · Ps 58:10–11 · Ps
 5. What does Jer 18 teach about the conditional nature of these curses?
 6. Why did Jesus stop reading Isa 61 before “the day of vengeance,” and what does that mean for how the church prays?
 
+## For discussion
+
+1. How can the imprecatory psalms be prayers of faith?
+2. How do they help you hand over real wrongs to God instead of taking revenge?
+
 ## So what for my faith?
 
 I don’t have to pretend evil is fine; God shares my outrage at injustice, and I can tell him so. But I don’t take revenge. I hand judgment to God, ask him to restrain evil, and pray first that my enemies will be saved, because this is still the day of his favor.

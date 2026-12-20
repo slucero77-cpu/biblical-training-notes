@@ -62,6 +62,11 @@ Genesis 39:2–23 · Genesis 41:38 · Genesis 43:23 · Genesis 46:1–4 · Genes
 5. Trace the development of covenant through Genesis.
 6. How does Genesis end, and how does that ending answer the problem of chapters 1–11?
 
+## For discussion
+
+1. "You meant it for evil, but God meant it for good." Where have you seen this in your life?
+2. How does Joseph's forgiveness challenge you?
+
 ## So what for my faith?
 
 God’s presence is not a shield from every hardship but a promise that hardship doesn’t get the last word. If I keep trusting, believing, and obeying when life goes wrong, God can bring good through it. And like Jacob before Pharaoh, even an ordinary person who belongs to God can be a channel of blessing to the powerful.

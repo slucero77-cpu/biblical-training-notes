@@ -60,6 +60,11 @@ Genesis 14:14–15 · Joshua 11:10–13 · Joshua 19:40–48 · Judges 4:2 · Ju
 5. Why does Genesis 14 say Abraham chased the kings “as far as Dan”?
 6. How does the setting of Caesarea Philippi shape the meaning of Matthew 16:13–23?
 
+## For discussion
+
+1. At Caesarea Philippi, a center of pagan worship, Peter confessed Jesus as the Christ. Where is your "Caesarea Philippi"?
+2. Why is it significant that Jesus asked "Who do you say I am?" in that place?
+
 ## So what for my faith?
 
 Jesus chose the most Roman place around to ask who he is, and to say that the gates of Hades will not hold out against his church. I’m not called to hunker down but to push into dark places with his self-giving love. And like Peter, I can confess Jesus rightly yet still want him to be the Messiah I expect; I need to let him define his kingdom.

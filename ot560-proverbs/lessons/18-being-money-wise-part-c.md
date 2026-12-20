@@ -66,6 +66,11 @@ Prov 10:15 · Prov 22:7 · Prov 28:8 · Exod 22:25 · Ezek 18:8 · Prov 12:9 · 
 5. What do diligence, contentment and patience look like with money?
 6. Why does Waltke end with the heart and grace?
 
+## For discussion
+
+1. What real good can wealth do?
+2. How can you use what God has given you generously?
+
 ## So what for my faith?
 
 Money is a tool God gives me to live, to stay free and to bless others. I want to give first to God, keep an open hand toward real need, work steadily instead of chasing shortcuts, and lean on grace when I fall short.

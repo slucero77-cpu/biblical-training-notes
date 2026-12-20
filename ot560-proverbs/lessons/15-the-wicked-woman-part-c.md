@@ -70,6 +70,11 @@ Prov 7:6–27 · Prov 8:22–36 · Job 38:8–11 · Rev 21:1, 25 · Prov 9:1–1
 5. Why is 9:10 placed at the center of the chapter?
 6. Name the four types of people in Proverbs and how to respond to each.
 
+## For discussion
+
+1. How does Wisdom's open speech contrast with the adulteress's secrecy?
+2. What does it mean that Wisdom was present at creation?
+
 ## So what for my faith?
 
 Evil is real but bounded; God has set its limits, so I can trust him in the meantime. And every day two banquets are set before me. I want to keep accepting Wisdom’s invitation, and to be one of the servants inviting others in.

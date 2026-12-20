@@ -56,6 +56,11 @@ Song 1:1 · Song 3:9 · Song 8:6–10 · Prov 1:1 · Prov 22:17–24:22 · Eccl 
 5. How does Van Pelt answer it?
 6. How do the superscription and the closing wisdom lesson together guide interpretation?
 
+## For discussion
+
+1. Why is it called the "Song of Songs"?
+2. How does knowing who wrote it help us read it?
+
 ## So what for my faith?
 
 Solomon’s best song is about the marriage he never had. That humbles me: knowing what is right is not the same as living it. I want to receive this book not just as information but as a warning and an invitation, from someone who learned the cost of folly the hard way.

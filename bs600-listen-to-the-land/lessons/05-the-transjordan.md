@@ -69,6 +69,11 @@ Genesis 16:1–12 · Genesis 19:30–38 · Genesis 21 · Genesis 28:9 · Genesis
 5. How does geography explain why Naomi’s family went to Moab?
 6. What does Deuteronomy 2 reveal about God’s attitude toward Ammon, Moab and Edom?
 
+## For discussion
+
+1. How does knowing Israel's neighbors east of the Jordan help you read stories like Ruth or Elijah?
+2. What does it look like to live faithfully next to people with very different beliefs?
+
 ## So what for my faith?
 
 Deuteronomy 2 surprised me: God gave lands to Israel’s awkward relatives and told his people to leave them alone. His care reaches beyond the people at the center of the story. I can trust that he sees and provides for others too, and I should treat them with the same respect.

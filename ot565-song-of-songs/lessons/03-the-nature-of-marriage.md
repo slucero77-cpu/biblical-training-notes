@@ -75,6 +75,11 @@ Gen 1:26–28, 31 · Gen 2:7–8, 18–25 · Gen 3:16 · Gen 6–9 · Gen 19 · 
 5. What is the cultural mandate, and how is marriage tied to it?
 6. How do the flood and Sodom accounts show the seriousness of corrupting marriage?
 
+## For discussion
+
+1. How does Genesis 1–2 show marriage as very good?
+2. What does marriage picture about God's purposes?
+
 ## So what for my faith?
 
 Marriage isn’t the problem; I am, a sinner who needs grace every day. And whether married or single, my deepest longing is meant to be met only in Christ, the Bridegroom. That frees me to love without demanding that a person satisfy me completely, and it calls me to live so that others glimpse God’s love through how I love.

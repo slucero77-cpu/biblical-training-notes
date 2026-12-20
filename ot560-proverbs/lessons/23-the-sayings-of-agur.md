@@ -66,6 +66,11 @@ Prov 30:1–33 · 2 Sam 23:1 · Prov 8:27–29 · Exod 4:22–23 · Job 28:12–
 5. What do the four insatiable things picture?
 6. What do the four small creatures and the four stately marchers teach?
 
+## For discussion
+
+1. Agur admits he cannot reach certain knowledge on his own. Why is that humility the start of wisdom?
+2. How does God's word supply what we cannot find ourselves?
+
 ## So what for my faith?
 
 I can’t figure out life’s biggest questions from my own resources; I need God’s flawless word. Like Agur, I can pray to be kept honest and to have just enough, and learn to thrive within God’s boundaries instead of grabbing for more.

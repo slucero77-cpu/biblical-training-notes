@@ -49,6 +49,11 @@
 5. Which covenant elements appear in Samuel’s farewell speech?
 6. How is the Lord’s Supper a covenant renewal?
 
+## For discussion
+
+1. David was deeply flawed yet a man after God's heart. What made the difference?
+2. What can you learn from the contrast between Saul and David?
+
 ## So what for my faith?
 
 What makes me a person after God’s heart is not a spotless record but exclusive trust in him: “You are my only hope.” That is good news for anyone who feels too messed up to be used by God. But Saul and Solomon warn me that divided loyalties slowly hollow out faith. Every time I take communion, I am renewing my covenant with Christ, who redeemed me at the highest price.

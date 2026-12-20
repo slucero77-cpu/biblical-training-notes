@@ -67,6 +67,11 @@ Ps 49 · Ps 42:5, 11; 43:5 · Ps 2 · Ps 23 · Ps 24:7–10 · Ps 100 · Ps 51:1
 5. What is the pivot in 1 Kgs 1–11, and what does it reveal about Solomon?
 6. How does Ps 24:7–10 use intercalation and ancient imagery?
 
+## For discussion
+
+1. How can paying attention to a psalm's structure help you understand its message?
+2. Which psalm's structure stood out to you?
+
 ## So what for my faith?
 
 Noticing how Scripture is crafted slows me down and helps me hear what God is actually saying. Psalm 49 asks me what gives me security and significance; wealth will stay behind, but God can ransom me from the grave and take me to himself.

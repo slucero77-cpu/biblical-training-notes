@@ -58,6 +58,11 @@ Ps 22 · Ps 14 · Ps 53 · Ps 110 · Matt 27:39–46 · Mark 15:34 · Luke 23:34
 5. Which details of Ps 22 match the crucifixion rather than David’s life?
 6. How does the praise section move outward, and how did this happen in history?
 
+## For discussion
+
+1. Jesus prayed Psalm 22 on the cross. How does that deepen your understanding of His suffering?
+2. How does the psalm move from abandonment to praise?
+
 ## So what for my faith?
 
 When God feels silent, I can pray Jesus’ own words, knowing he has felt abandonment with me and kept trusting. His story did not end in forsakenness but in praise to the ends of the earth, and so will mine.

@@ -66,6 +66,11 @@ Genesis 35:27–29 · Genesis 36:1–43 · Genesis 37:1–11 · Genesis 45:1–8
 5. How does the Joseph narrative show both continuity and continuation with the earlier stories?
 6. What question does the Joseph story raise at a deeper level?
 
+## For discussion
+
+1. Why was Peniel the turning point in Jacob's life?
+2. Have you had a "wrestling with God" moment? What came out of it?
+
 ## So what for my faith?
 
 I can trust God when life is going well; Joseph’s story asks whether I’ll trust him when it isn’t. God’s provision may be himself rather than better circumstances. And the reminder that I don’t have to defend or justify myself is freeing: I can let God be my defender.

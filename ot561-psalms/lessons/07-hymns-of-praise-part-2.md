@@ -65,6 +65,11 @@ Rom 1:20 · Exod 33:12–16 · Gen 50:24–25 · Ruth 3:10 · Deut 4:39 · 1 Cor
 5. How did Hebrew poets use pagan chaos myths, and why?
 6. How does the biblical view of history differ from pagan religion?
 
+## For discussion
+
+1. How do the hymns teach theology through praise?
+2. What does God's loyal love (hesed) mean to you?
+
 ## So what for my faith?
 
 God’s hesed means he helps the helpless, and I am one of them. I cannot rescue myself, but he has bound himself to me in love. The same God who tames the raging sea can bring order to the chaos in my life.

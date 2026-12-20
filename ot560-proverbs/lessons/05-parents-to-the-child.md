@@ -67,6 +67,11 @@ Prov 1:8–33 · Prov 4:1–3 · Deut 6:4–9 · Jer 31:33 · Isa 59:7 · Ps 2:4
 5. Why does Waltke reject identifying Woman Wisdom directly with Christ, and how does she still point to him?
 6. What are the first two conditions in Prov 2, and what do the scribes and magi illustrate?
 
+## For discussion
+
+1. The gang's offer of easy money ends in death. What modern "easy money" temptations do young people face?
+2. How can parents warn their children wisely?
+
 ## So what for my faith?
 
 The choices I make now matter for eternity; there is no rehearsal. I want God’s word not just memorized but treasured, so it actually moves me toward Christ like the magi rather than leaving me informed but unmoved like the scribes.

@@ -51,6 +51,11 @@ Song 5:9–16 · Song 4:1–7 · Dan 2:31–33 · Rev 1:13–16 · John 14:2–3
 5. Why does he say love is not blind but “sees better”?
 6. How does her portrait answer Solomon’s offer?
 
+## For discussion
+
+1. Why is her beloved better than Solomon in her eyes?
+2. What makes Christ more worthy of your love than anything the world offers?
+
 ## So what for my faith?
 
 I can look at the people I love with “eschatological eyes”: past the wear and tear of this life to who God is making them to be. That vision makes love grow deeper with time instead of fading, and it keeps me from being dazzled by lesser things.

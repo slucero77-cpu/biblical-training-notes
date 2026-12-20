@@ -57,6 +57,11 @@ Job 1–2 · Job 3:3–9 · Job 28:25–28 · Job 40:15–41:34 · Daniel 7:1–
 5. How does Job’s curse on his birth echo the undoing of creation?
 6. What four lessons does Garrett draw from these parallels?
 
+## For discussion
+
+1. What is happening in heaven that Job cannot see? How does that change how you view your own trials?
+2. How does Job share themes with Daniel and Revelation?
+
 ## So what for my faith?
 
 What I see around me is not the whole story. Behind the suffering of God’s people is a real conflict with evil, and God alone will bring the final answer. Like Job and the saints in Revelation, I am called to hold on, to keep fearing the Lord, and to wait for him to act.

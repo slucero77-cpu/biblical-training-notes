@@ -63,6 +63,11 @@ Daniel 2 · Daniel 5 · Daniel 7–12 · Esther 2 · Esther 4:14 · Esther 8:8�
 5. What is the significance of God’s name not appearing in Esther?
 6. Why did many exiles not return, and what did Isaiah 40–66 urge them to do?
 
+## For discussion
+
+1. How do Daniel and Esther show God's care for His people under foreign rule?
+2. How can you remain faithful as a minority in your culture?
+
 ## So what for my faith?
 
 Daniel reminds me that the powers of this world are temporary and Christ’s kingdom is forever. Esther shows that God stays faithful even to people who have drifted. Isaiah challenges me not to settle for comfort when God is calling me home to wholehearted worship.

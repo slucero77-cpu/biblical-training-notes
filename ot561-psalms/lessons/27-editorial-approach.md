@@ -70,6 +70,11 @@ Ps 1–2 · Ps 3:5 · Ps 4:8 · Ps 7:17 · Ps 14 · Ps 53 · Ps 41:13 · Ps 72 �
 5. How are the five books marked off?
 6. Trace the story told by the five books from David to the coming King.
 
+## For discussion
+
+1. How does the shape of the five books of Psalms tell a story?
+2. How does knowing that shape help you read the Psalter as a whole?
+
 ## So what for my faith?
 
 The Psalter does not hide the dark chapters: ruined temples and broken thrones. But it doesn’t end there. When every human support fails, God still reigns, gathers his people, and keeps his promise of a King. I can read the Psalms as one story that leads to Jesus and to endless praise.

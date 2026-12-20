@@ -53,6 +53,11 @@ Ezekiel 1 · Ezekiel 3:17 · Ezekiel 8–11 · Ezekiel 18 · Ezekiel 26–32 · 
 5. How do Ezekiel’s pictures of the future land, city and temple differ from the historical ones, and why?
 6. Why should we not read prophetic descriptions of restoration in a purely material way?
 
+## For discussion
+
+1. How did Ezekiel's vision of God's glory leaving and returning give hope to the exiles?
+2. Where do you need God to breathe new life into dry bones?
+
 ## So what for my faith?
 
 Ezekiel takes away hopes God never promised so I can rest on the ones he did. No place, even exile, is beyond his presence, and the future he is preparing is better than anything I can picture. Hardship doesn’t mean I’m outside God’s will.

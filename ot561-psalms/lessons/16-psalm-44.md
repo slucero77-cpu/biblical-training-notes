@@ -67,6 +67,11 @@ Ps 44 · Rom 8:35–37 · Ps 73:1–3 · Ps 51 · Josh 24:12 · Matt 27:39–44 
 5. Why is the repeated “you” in the lament significant?
 6. How does the NT use Ps 44:22, and what truths sustain believers in this kind of suffering?
 
+## For discussion
+
+1. Psalm 44 is the prayer of faithful people who suffer anyway. How do you pray when faithfulness seems to go unrewarded?
+2. How does Romans 8 use this psalm?
+
 ## So what for my faith?
 
 Faithfulness does not guarantee comfort; sometimes it brings shame and loss. When God seems asleep, I can still recall his past deeds, confess that he is sovereign, tell him honestly how it feels, and appeal to his unfailing love, walking in the company of Christ, the apostles, and the martyrs.

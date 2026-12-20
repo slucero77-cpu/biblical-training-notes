@@ -64,6 +64,11 @@ Ps 92 · Ps 100 · 1 Chr 16:4 · Luke 24:44 · Ps 22:1 · Isa 29:15 · Rom 11:33
 5. What is the significance of comparing the righteous to palm trees and cedars “planted in the house of I AM”?
 6. What do “upright” and “my Rock” say about God in v. 15?
 
+## For discussion
+
+1. How does Psalm 92 answer the problem of the prospering wicked?
+2. What does it mean to flourish like a palm tree in God's house?
+
 ## So what for my faith?
 
 When evil seems to be winning, I can remember that it flourishes like grass, for a moment, while God is on high forever. My part is to stay planted in God’s house, drawing on his Word and worship, so I keep bearing fruit even in old age and keep telling others what he has done.

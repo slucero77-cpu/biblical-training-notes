@@ -58,6 +58,11 @@ Genesis 12:6–7 · Genesis 33:18–20 · Genesis 34 · Deuteronomy 6:8–9 · D
 5. Describe Deuteronomy’s pattern of the chosen place and the towns.
 6. What, beyond the golden calves, made up the sin of Jeroboam?
 
+## For discussion
+
+1. Why did the richest, most open land often bring the greatest temptations?
+2. How does wealth or openness to the world test your faithfulness?
+
 ## So what for my faith?
 
 Jeroboam didn’t abandon God outright; he made small changes, each familiar enough not to alarm anyone, driven by fear. I can do the same, putting myself at the center while God drifts to the edges. I need regular “Gerizim and Ebal” reminders in my daily path, and to bring what I receive in worship back into my ordinary life.

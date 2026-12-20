@@ -52,6 +52,11 @@ Genesis 2:24 · Genesis 15:16 · Numbers 27:1–11 · Numbers 35 · Deuteronomy 
 5. Why did Joshua call the people to renew the covenant, and what did he mean by “you are not able to serve the Lord”?
 6. What was the real spiritual danger facing Joshua’s generation?
 
+## For discussion
+
+1. Israel received a land they did not earn. What have you received from God that you did not earn?
+2. What does Joshua teach about faithfulness in a new season?
+
 ## So what for my faith?
 
 I cannot ride on my parents’ faith; every generation, and every person, has to choose whom they will serve. Joshua’s challenge is the same one Jesus makes: following God is exclusive, with no side gods of money, comfort or reputation. I also see that God is willing to break my culture’s habits, like revenge, when they stand in the way of holiness.

@@ -57,6 +57,11 @@
 5. Why did Israel need not just a king but a good king?
 6. How does the book’s structure show a transition like a relay race?
 
+## For discussion
+
+1. Why did Israel's demand for a king reveal a problem in their hearts?
+2. How do 1 and 2 Samuel point forward to a better King?
+
 ## So what for my faith?
 
 God’s choice of David was not a reward for good character; David was gifted but deeply flawed. God works through imperfect people to keep his promises, and that gives me hope. At the same time, David’s sin brought lasting pain to his family, so grace is no excuse for carelessness. When I read a Bible story, I want to ask how it fits the whole story of redemption that leads to Jesus.

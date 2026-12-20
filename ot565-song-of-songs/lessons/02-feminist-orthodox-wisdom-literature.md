@@ -77,6 +77,11 @@ Song 1:1, 7 · Song 2:8–3:5 · Song 3:5–11 · Song 5:9 · Song 6:8–9, 13 �
 6. Who are the two men in the Song, and who are the daughters of Jerusalem?
 7. In what three ways is the Song “feminist” wisdom literature?
 
+## For discussion
+
+1. What lesson does the Song's climax teach about love?
+2. How does reading the Song as wisdom change how you view it?
+
 ## So what for my faith?
 
 I tend to settle for one half of the lesson: either faithfulness without warmth, or feeling without commitment. The Song calls me to work at both, and to see that a marriage kept rock solid and white hot is God’s own help for enduring trials and resisting the many voices telling me that what I have is not enough.

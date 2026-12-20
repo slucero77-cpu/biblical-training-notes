@@ -52,6 +52,11 @@ Deuteronomy 28–32 · Amos 1–2 · Isaiah 1:2 · Isaiah 20 · Ezekiel 4–5 ·
 5. How did Amos’s list of foreign nations catch his audience off guard?
 6. Name four of Hosea’s major themes.
 
+## For discussion
+
+1. The prophets enforced the covenant God had already made. How does that change how you read them?
+2. What prophetic warning do you think the church most needs to hear today?
+
 ## So what for my faith?
 
 The prophets remind me that God’s warnings are not arbitrary; they grow out of promises he already made. When I read a prophet, I can ask what covenant promise or warning lies behind the words, and trust that the same God who disciplines also restores.

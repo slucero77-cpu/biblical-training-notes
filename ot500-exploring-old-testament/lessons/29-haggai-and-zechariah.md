@@ -60,6 +60,11 @@ Haggai 1:2–11 · Haggai 2:6–9 · Haggai 2:10–19 · Haggai 2:20–23 · Ezr
 5. How does Zechariah differ from Haggai?
 6. Explain the vision of the four horns and four workers.
 
+## For discussion
+
+1. Haggai called the people to put God first. Where have your priorities slipped?
+2. How do Zechariah's visions encourage a discouraged people?
+
 ## So what for my faith?
 
 Haggai asks me whether I’m busy with my own house while God’s work waits. Zechariah encourages me that God can restore and use people who failed before, and that his work goes forward “not by might, nor by power, but by my Spirit.”

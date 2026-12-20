@@ -52,6 +52,11 @@ Deuteronomy 20 · Joshua 6–9 · Joshua 8:30–35 · Judges 5:20 · 1 Samuel 14
 5. Why did thirty-six deaths at Ai cause such panic?
 6. How does the holy war theme reach its climax in Revelation?
 
+## For discussion
+
+1. How was the conquest a unique act of God's judgment, not a model for today?
+2. What does the sin at Ai teach about hidden disobedience?
+
 ## So what for my faith?
 
 In spiritual battles I am not the hero; God is. My part is to stand behind him, trust him, and obey fully. Ai warns me that “small” hidden disobedience is not small; it can put me on the wrong side. And Revelation promises that God’s war ends with the defeat of all evil, even death.

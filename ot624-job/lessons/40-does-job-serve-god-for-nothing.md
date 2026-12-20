@@ -51,6 +51,11 @@ Job 1:9 · Luke 14:12–14 · Matt 19:29 · 2 Tim 4:1–8 · Job 42:10–17
 5. What is Garrett’s answer to Satan’s question?
 6. What does Job ultimately learn about his reward?
 
+## For discussion
+
+1. Does anyone serve God "for nothing"? How is your devotion mixed with self-interest?
+2. What would it look like to love God for who He is?
+
 ## So what for my faith?
 
 I do not have to pretend I serve God with no hope of reward; Jesus himself promises a hundredfold. What proves my love is real is staying faithful when the rewards are hidden and the suffering is real. And the best reward is not anything God gives, but God himself.

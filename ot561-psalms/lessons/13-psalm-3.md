@@ -58,6 +58,11 @@ Ps 3 · Ps 1–2 · Ps 4 · Ps 88 · 2 Sam 11–18 · 2 Sam 15:7–37 · 2 Sam 1
 5. Why is “I lay down and slept” such a striking statement of faith?
 6. How did the church read Ps 3 in light of Christ?
 
+## For discussion
+
+1. How did David find peace while fleeing from his own son?
+2. What helps you sleep in faith when you feel rejected?
+
 ## So what for my faith?
 
 When many say “God won’t help you,” I can answer with who God is and who I am in him. I can do what lies in my hands, then lie down and sleep, trusting that deliverance belongs to the Lord, just as Jesus entrusted himself to the Father in death and rose again.

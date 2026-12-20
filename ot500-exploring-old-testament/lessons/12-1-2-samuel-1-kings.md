@@ -55,6 +55,11 @@ Exodus 17:8–16 · Exodus 30:11–16 · Deuteronomy 17:14–20 · Deuteronomy 2
 5. Why was David’s census sinful, and how did God bring good out of it?
 6. In what ways did Solomon break the law of the king in Deuteronomy 17?
 
+## For discussion
+
+1. Why did Saul's "partial obedience" cost him so much?
+2. Where might ambition push you beyond what God allows?
+
 ## So what for my faith?
 
 God is more pleased by obedience than by impressive religious activity. Saul offered sacrifices while ignoring a clear command; I can do the same with busy service that covers up disobedience. Solomon’s story warns that even great gifts and blessings do not protect me if my priorities drift toward myself. And the temple standing on the site of David’s failure shows that God can build something good where I have failed.

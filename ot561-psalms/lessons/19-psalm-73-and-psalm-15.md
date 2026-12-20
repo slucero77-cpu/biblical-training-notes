@@ -62,6 +62,11 @@ Ps 73 · Ps 15 · Ps 46 · Ps 48 · Ps 84 · Ps 122 · Ps 50 · Ps 26:6–8 · P
 5. How did David expand the Mosaic cultus?
 6. What does Ps 15 require of those who would dwell on God’s holy hill?
 
+## For discussion
+
+1. In Psalm 73 Asaph's crisis is resolved in God's presence. How has worship helped you see things clearly?
+2. What does Psalm 15 say about who may dwell with God?
+
 ## So what for my faith?
 
 When I look at life through a keyhole, I will envy those who seem to have it easy. I need to come into God’s presence regularly, where I see the end of the story and remember that God himself holds my hand and is my true portion, and I need to come with a life of integrity, not just words.

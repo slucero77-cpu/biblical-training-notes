@@ -48,6 +48,11 @@ Job 1:1–3, 13–17 · Job 2:11 · Job 32:2 · Genesis 11:28 · Jeremiah 25:20�
 5. What are the four theories for Job’s difficult Hebrew, and what is Garrett’s view?
 6. What does Job’s spelling suggest about its date, and why is the Septuagint shorter?
 
+## For discussion
+
+1. Why might the book leave Job's time and place vague?
+2. How does that vagueness make Job's story speak to every reader?
+
 ## So what for my faith?
 
 Job’s story is not tied to a particular nation or century, so it belongs to everyone. Suffering and the question of God’s justice are human problems, not just ancient Israelite ones. I can read Job as speaking directly into my own world.

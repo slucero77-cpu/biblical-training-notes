@@ -54,6 +54,11 @@ Job 38:25–27 · Gen 1:26–28
 5. How did Job and his friends view violent creatures like lions?
 6. Why is it striking that God sends rain on a land where no one lives?
 
+## For discussion
+
+1. Ancient people saw wild nature as chaos. How does that change the way you hear God's speech?
+2. Where do you see chaos that only God can control?
+
 ## So what for my faith?
 
 I tend to judge whether God is in control by whether things are going well for people, especially me. God’s care for wild places no one sees reminds me that his management of the world is far bigger than my corner of it, and that what looks like chaos to me is fully under his hand.

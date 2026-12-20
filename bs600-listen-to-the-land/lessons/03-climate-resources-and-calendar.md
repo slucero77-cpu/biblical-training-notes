@@ -62,6 +62,11 @@ Deuteronomy 8:7–10 · Deuteronomy 11:14 · Deuteronomy 32:2 · Jeremiah 2:13 �
 5. What does the calendar suggest about the season of Jesus’ birth?
 6. Why did Jesus’ words in John 7:37–38 hit so hard at the Feast of Booths?
 
+## For discussion
+
+1. How do rain and the farming seasons shape the Bible's picture of God's provision?
+2. Which biblical image drawn from rain or harvest speaks to you most?
+
 ## So what for my faith?
 
 In a thirsty land, God calls himself living water. I can ask myself where I am drawing from: God himself, or broken cisterns of my own making. Jesus still offers a source that never runs dry, even at the end of my driest season.

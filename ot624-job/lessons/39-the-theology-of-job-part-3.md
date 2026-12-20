@@ -63,6 +63,11 @@ Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 
 5. What two qualifications must a true mediator have, and why?
 6. Why is it significant that Jesus called himself the Son of Man?
 
+## For discussion
+
+1. How did suffering shape Job's character in ways abundance could not?
+2. Where has God used hardship to shape you?
+
 ## So what for my faith?
 
 I might wish to serve God from a place of strength where everything works and I always have the answer. But Job and Jesus show that suffering and weakness are where real compassion grows. My pain can make me more human, and more like Christ, in how I serve others.

@@ -49,6 +49,11 @@ Job 11 · Job 6:5 · Job 39:5–8 · Jeremiah 13:23
 5. How does the friends’ tone change across the first cycle?
 6. What are the four main lessons of the first cycle?
 
+## For discussion
+
+1. Why is Zophar's anger so unhelpful?
+2. How do you respond when someone's pain makes you uncomfortable?
+
 ## So what for my faith?
 
 Zophar wanted to tame Job, to get him back in line and make the world tidy again. God, though, delights in the wild things he made and rules over what we cannot control. I can trust a God whose wisdom is bigger than my need for everything to fit neatly.

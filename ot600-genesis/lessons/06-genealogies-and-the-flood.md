@@ -66,6 +66,11 @@ Genesis 5:1–32 · Genesis 6:1–8 · Genesis 6:5 · Genesis 6:9–13 · Genesi
 5. Why does the flood fail to solve the human problem?
 6. What does “make a name for ourselves” reveal about the builders of Babel?
 
+## For discussion
+
+1. How does the flood show both God's judgment and His mercy?
+2. What does Noah's obedience teach about living faithfully in a corrupt culture?
+
 ## So what for my faith?
 
 I’m tempted to think the world would be fixed if we just got rid of the bad people, or if I could just stop doing bad things. Genesis says the problem goes deeper, into the heart that wants its own way. That drives me to the only real solution: a God who changes hearts, not just behavior.

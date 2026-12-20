@@ -53,6 +53,11 @@ Song 6:4–13 · Song 7:1–9 · Song 4:5 · 1 Kgs 11:3 · Prov 26:4–5 · Gen 
 5. What is the difference between words that give and words that get?
 6. What is dittography, and where does it appear in this passage?
 
+## For discussion
+
+1. How does the woman leave the harem?
+2. What steps can you take to walk away from temptation?
+
 ## So what for my faith?
 
 The same beautiful words can be a gift or a hook. I want my compliments and kindnesses to be giving words, offered for the other person’s good and not to get something. And I want discernment to recognize flattery when it’s aimed at me.

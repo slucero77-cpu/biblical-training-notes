@@ -64,6 +64,11 @@ Ps 16 · Acts 2:25–32 · Acts 13:34–37 · 2 Sam 23:2 · 1 Sam 2:1–10 · Ps
 5. How does the psalmist face death in vv. 9–11?
 6. What evidence shows that shachat in v. 10 means “corruption” rather than “pit”?
 
+## For discussion
+
+1. David trusted God even with his body in death. How does Psalm 16 give you hope beyond the grave?
+2. How did Peter use Psalm 16 at Pentecost?
+
 ## So what for my faith?
 
 If God is my portion, I already have the best inheritance, and no loss can take it. I can face death the way David did and Jesus did, entrusting even my body to God, because Christ’s resurrection guarantees that the path of life leads to joy in his presence forever.

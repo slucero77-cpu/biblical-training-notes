@@ -52,6 +52,11 @@ Job 1–2 · Zechariah 3:1–2 · Exodus 21:24 · Matthew 23:2–3
 5. Why does Garrett say the test is over by the end of chapter 2?
 6. How do the three friends begin, and how are they like the Pharisees?
 
+## For discussion
+
+1. Job worshiped after losing everything. How is that possible?
+2. Do you serve God for His gifts or for Himself?
+
 ## So what for my faith?
 
 Job’s friends were sincere, Bible-believing people who wound up wounding a suffering friend. Being right about doctrine is not enough if I apply it carelessly. When someone near me is suffering, my first calling may be to sit with them in silence, not to explain their pain.

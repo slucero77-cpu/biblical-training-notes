@@ -65,6 +65,11 @@ Prov 2:17 · Mal 2:16 · 1 Cor 6:9–13 · Gen 1:27–28 · Gen 2:18–24 · Num
 5. What are the marks of a wise husband in Proverbs?
 6. What are the marks of a wise wife?
 
+## For discussion
+
+1. Why is success in marriage less about finding the right person than being the right person?
+2. What does a wise spouse do daily?
+
 ## So what for my faith?
 
 The biggest question in marriage isn’t “did I find the right person?” but “am I being the right person?” I can treasure my spouse as God’s gift, serve sacrificially, praise often, and keep the fear of the LORD at the center.

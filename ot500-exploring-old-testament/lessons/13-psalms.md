@@ -52,6 +52,11 @@ Psalm 1 · Psalm 3 · Psalm 12 · Psalm 22 · Psalm 23 · Psalm 110 · Psalm 119
 5. What is biblical wisdom, and how do wisdom psalms teach it?
 6. Why should we be cautious about the historical notes in psalm headings?
 
+## For discussion
+
+1. Which type of psalm fits your life right now: lament, thanksgiving, praise, or trust?
+2. How could knowing the psalm types help you pray them?
+
 ## So what for my faith?
 
 No matter what I am facing, the psalmists have been there, or worse, and they invite me to put my own trouble in the blank and bring it to God. Even when I am pleading for help, I can also trust, expect rescue and praise him. And when he answers, I should come back with thanks and tell others what he did.

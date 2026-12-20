@@ -79,6 +79,11 @@ Psalm 23 · 1 Samuel 16:11 · 1 Samuel 17:34–35
 5. How did Robinson and Smith identify biblical sites?
 6. What can archaeology do for Bible study, and what can it not do?
 
+### For discussion
+
+1. How does picturing the actual place help a Bible story come alive for you?
+2. What place in your own life has shaped your faith?
+
 ### So what for my faith?
 
 If the Lord is my shepherd in a dangerous land, then I need him every day, not just to get me somewhere comfortable. Reading the Bible with the right pictures in mind can deepen my trust and remind me to get up and follow him daily.
@@ -156,6 +161,11 @@ Genesis 12:1–3 · Genesis 12:10 · Genesis 37:12–28 · Judges 1:19, 27 · 1 
 5. Name the four north-south zones and the two east-west corridors.
 6. How did the difference between local and international roads shape Joseph’s story and Solomon’s wealth?
 
+### For discussion
+
+1. Israel's land had no great river, so it depended on rain from God. Where are you tempted to rely on your own "river" instead of God?
+2. How did the roads through Israel put God's people on the world's stage?
+
 ### So what for my faith?
 
 God placed his people where the world passed through, not where they could rule it. My calling is similar: to live God’s way where others can see it, so that his reputation travels with them. Influence, not domination, is the shape of his kingdom.
@@ -230,6 +240,11 @@ Deuteronomy 8:7–10 · Deuteronomy 11:14 · Deuteronomy 32:2 · Jeremiah 2:13 �
 4. Trace the agricultural year from early rains to olives.
 5. What does the calendar suggest about the season of Jesus’ birth?
 6. Why did Jesus’ words in John 7:37–38 hit so hard at the Feast of Booths?
+
+### For discussion
+
+1. How do rain and the farming seasons shape the Bible's picture of God's provision?
+2. Which biblical image drawn from rain or harvest speaks to you most?
 
 ### So what for my faith?
 
@@ -306,6 +321,11 @@ Deuteronomy 8:7–10 · Deuteronomy 11:9–15 · Exodus 3:8 · Genesis 1:31 · 1
 4. What do “milk” and “honey” each represent?
 5. What contrast does Deuteronomy 11 draw between Egypt and the promised land?
 6. Why does Parker prefer the name “the land between”?
+
+### For discussion
+
+1. What does "a land flowing with milk and honey" tell you about the variety of God's gifts?
+2. How did the land's rocks and soil shape the way people lived and worked?
 
 ### So what for my faith?
 
@@ -389,6 +409,11 @@ Genesis 16:1–12 · Genesis 19:30–38 · Genesis 21 · Genesis 28:9 · Genesis
 5. How does geography explain why Naomi’s family went to Moab?
 6. What does Deuteronomy 2 reveal about God’s attitude toward Ammon, Moab and Edom?
 
+### For discussion
+
+1. How does knowing Israel's neighbors east of the Jordan help you read stories like Ruth or Elijah?
+2. What does it look like to live faithfully next to people with very different beliefs?
+
 ### So what for my faith?
 
 Deuteronomy 2 surprised me: God gave lands to Israel’s awkward relatives and told his people to leave them alone. His care reaches beyond the people at the center of the story. I can trust that he sees and provides for others too, and I should treat them with the same respect.
@@ -455,6 +480,11 @@ Deuteronomy 2 surprised me: God gave lands to Israel’s awkward relatives and t
 4. How does the land explain Isaac’s quarrels over wells?
 5. Why was Solomon’s control of the Negev so valuable?
 6. What does “streams in the Negev” mean in Psalm 126?
+
+### For discussion
+
+1. The coastal plain was contested land. Where in your life do you feel pressure from the surrounding culture?
+2. How do the Negev's dry places help you understand times of spiritual dryness?
 
 ### So what for my faith?
 
@@ -525,6 +555,11 @@ Jeremiah 17:5–8 · Psalm 92:12 · 1 Samuel 23:29–24:2 · Habakkuk 3:19 · Ps
 5. How does Hosea 2 turn the Valley of Achor into a door of hope?
 6. Which leadership hand-offs happened at the Jordan near Jericho, and why does that matter for Jesus’s baptism?
 
+### For discussion
+
+1. Springs in the dry Rift Valley give Scripture its picture of living water. How has God refreshed you in a dry season?
+2. What does Ezekiel's river flowing into the Dead Sea promise about God's power to bring life?
+
 ### So what for my faith?
 
 Living water does nothing for me if I only admire it from a distance; I have to step into it. And God may not move me to an easier place, but he gives me feet fit for the cliffs I’m on. When I feel led into a wilderness, Hosea reminds me God may be wooing me back, turning my valley of trouble into a door of hope.
@@ -589,6 +624,11 @@ Isaiah 5:1–7 · Psalm 80:8–15 · John 15:1–8 · Genesis 23 · Genesis 35:2
 4. Why is Hebron called the natural capital of Judah?
 5. How does Bethlehem’s location help explain the book of Ruth?
 6. What does Amos’s job description reveal about life in Tekoa?
+
+### For discussion
+
+1. Israel saw itself as God's vine. What does it mean for you to be fruitful in Christ?
+2. How does the vineyard imagery in Isaiah 5 and John 15 speak to you?
 
 ### So what for my faith?
 
@@ -658,6 +698,11 @@ Joshua 10:1–27 · Judges 19:10–15 · 2 Samuel 5:5–9 · 2 Samuel 15:30 · P
 5. Trace the movement of God’s glory in Ezekiel and the river in Ezekiel 47.
 6. How did the Valley of Hinnom come to stand for hell?
 
+### For discussion
+
+1. How does Jerusalem's setting among higher hills shed light on Psalm 125?
+2. Why do you think God chose such an isolated city for His name?
+
 ### So what for my faith?
 
 Jerusalem was not impressive by nature; God’s presence made it great. The same is true of me. And Ezekiel’s river reaches even the Dead Sea, so no place in my life is too lifeless for God’s living water to heal. The memory of Hinnom also warns me how far I can drift when I give my heart to other gods.
@@ -725,6 +770,11 @@ Ezra 3–6 · John 2:20 · John 5:1–15 · John 9:1–11 · John 11:1, 18 · Ma
 5. Trace Jesus’s movements from the Last Supper to the cross.
 6. Why is it misleading to say the same crowd that praised Jesus later called for his death?
 
+### For discussion
+
+1. How does mapping Jesus' last week in Jerusalem deepen your understanding of the Passion?
+2. What divisions in Jerusalem did Jesus cross, and what divisions do you need to cross?
+
 ### So what for my faith?
 
 Jesus moved easily between scholars in the temple courts and beggars at the pools, and he kept bringing outsiders into God’s presence. I want that same reach. And the cross was not the will of “the people” but of a few with power to protect; it reminds me how fear of losing position can make anyone resist Jesus.
@@ -788,6 +838,11 @@ Joshua 9 · Joshua 10:1–15 · Judges 20:16 · 1 Chronicles 12:1–2 · 1 Samue
 4. Why did Gibeon’s treaty alarm the king of Jerusalem?
 5. How did Joshua use geography to win at Gibeon?
 6. What did Asa gain by moving the fortifications from Ramah to Geba and Mizpah?
+
+### For discussion
+
+1. Benjamin was small but strategic. How can God use small things in important ways?
+2. What crossroads moments have you faced in your walk with God?
 
 ### So what for my faith?
 
@@ -856,6 +911,11 @@ Joshua 10:10–14 · 1 Samuel 14 · 2 Samuel 5:17–25 · 1 Kings 9:15–17 · 1
 4. Why was the Elah Valley strategically important in the David and Goliath story?
 5. What might Shaaraim, the “two gates,” refer to?
 6. Why does Micah sound so much more urgent than Isaiah?
+
+### For discussion
+
+1. The Shephelah was a buffer zone where faith was tested. Where are your "buffer zones" of temptation?
+2. What does the story of David and Goliath gain when set in this valley?
 
 ### So what for my faith?
 
@@ -929,6 +989,11 @@ Genesis 41:50–52 · Genesis 37:25 · Joshua 3:16 · Joshua 17:14–18 · 1 Kin
 5. How did Caesarea change trade patterns?
 6. Why is the house of Joseph more open to the outside than Judah?
 
+### For discussion
+
+1. How did geography shape where the great international road ran, and why does that matter for Israel's mission?
+2. What does Elijah's contest on Mount Carmel teach about choosing whom to serve?
+
 ### So what for my faith?
 
 Naaman nearly missed healing because the Jordan looked too muddy and ordinary. I can do the same when God works through humble means. Herod could build a harbor in the sea to make a name for himself, but everything he built is in ruins; what lasts is obedience to God’s word, however plain it looks.
@@ -1000,6 +1065,11 @@ Genesis 12:6–7 · Genesis 33:18–20 · Genesis 34 · Deuteronomy 6:8–9 · D
 5. Describe Deuteronomy’s pattern of the chosen place and the towns.
 6. What, beyond the golden calves, made up the sin of Jeroboam?
 
+### For discussion
+
+1. Why did the richest, most open land often bring the greatest temptations?
+2. How does wealth or openness to the world test your faithfulness?
+
 ### So what for my faith?
 
 Jeroboam didn’t abandon God outright; he made small changes, each familiar enough not to alarm anyone, driven by fear. I can do the same, putting myself at the center while God drifts to the edges. I need regular “Gerizim and Ebal” reminders in my daily path, and to bring what I receive in worship back into my ordinary life.
@@ -1070,6 +1140,11 @@ Jeroboam didn’t abandon God outright; he made small changes, each familiar eno
 4. How did the split between Jews and Samaritans develop?
 5. Why does the Samaritan argument for Gerizim make sense from the Pentateuch alone?
 6. What does John 4 reveal when read with this background?
+
+### For discussion
+
+1. How does the history of Samaria explain the tension between Jews and Samaritans?
+2. How does Jesus' welcome of Samaritans challenge your prejudices?
 
 ### So what for my faith?
 
@@ -1145,6 +1220,11 @@ Joshua 19:10–39 · Judges 5:21 · 2 Kings 15:29 · Isaiah 7:14 · Isaiah 9:1�
 4. How might Sepphoris have shaped Jesus’s upbringing?
 5. Why did Isaiah call the region “Galilee of the Gentiles”?
 6. What new challenge did Alexander’s empire bring to the Jewish people?
+
+### For discussion
+
+1. Galilee was rich and open to the nations. Why might Jesus have chosen to minister there?
+2. How can open crossroads be opportunities for the gospel?
 
 ### So what for my faith?
 
@@ -1225,6 +1305,11 @@ Judges 4–5 · Judges 7:1–8 · 1 Samuel 11 · 1 Samuel 28 · 1 Samuel 31 · 1
 5. What Elisha stories does Jesus echo in this region?
 6. Why did the men of Jabesh-gilead risk rescuing Saul’s body?
 
+### For discussion
+
+1. Why did so many battles take place in the Jezreel Valley?
+2. What does this valley's history teach about God's control over the nations?
+
 ### So what for my faith?
 
 Where Baal, the storm god, should have won, the Lord sent the fire and then the rain, and the chariots that seemed unstoppable got stuck in mud. God is Lord over the very things I’m tempted to trust or fear. And like Jesus looking across this valley, I can learn God’s character by remembering what he has done before.
@@ -1302,6 +1387,11 @@ Where Baal, the storm god, should have won, the Lord sent the fire and then the 
 5. Why did Jesus say “tell no one” in Galilee but “go tell everyone” in the Decapolis?
 6. How did Jesus use the local horizon in Matthew 5 and Luke 14?
 
+### For discussion
+
+1. Capernaum stood where different worldviews met. Where in your life do worldviews meet, and how can you shine there?
+2. How does knowing the lake's geography deepen the storm stories?
+
 ### So what for my faith?
 
 Jesus gathered fishermen, a tax collector and a Zealot and taught them to live together. I’m called to that same kind of community with people I’d never naturally choose. And Jesus pointed at real things, salt, a city, a tower, to say what my life should look like; I can let ordinary sights around me preach too.
@@ -1375,6 +1465,11 @@ Genesis 14:14–15 · Joshua 11:10–13 · Joshua 19:40–48 · Judges 4:2 · Ju
 5. Why does Genesis 14 say Abraham chased the kings “as far as Dan”?
 6. How does the setting of Caesarea Philippi shape the meaning of Matthew 16:13–23?
 
+### For discussion
+
+1. At Caesarea Philippi, a center of pagan worship, Peter confessed Jesus as the Christ. Where is your "Caesarea Philippi"?
+2. Why is it significant that Jesus asked "Who do you say I am?" in that place?
+
 ### So what for my faith?
 
 Jesus chose the most Roman place around to ask who he is, and to say that the gates of Hades will not hold out against his church. I’m not called to hunker down but to push into dark places with his self-giving love. And like Peter, I can confess Jesus rightly yet still want him to be the Messiah I expect; I need to let him define his kingdom.
@@ -1441,6 +1536,11 @@ Luke 9:51 · Luke 19:28–44 · Exodus 19:16–19 · Exodus 32:28 · Leviticus 2
 5. How could 3,000 people be baptized in one day, and what does the number recall?
 6. What did the first church have to work out as the gospel went beyond the land?
 
+### For discussion
+
+1. How does reading Pentecost with the calendar enrich your understanding of it?
+2. The gospel goes out from the land to the nations. What is your part in that mission?
+
 ### So what for my faith?
 
 The Spirit came the way God came at Sinai, and the same God who once gave the law now writes it on hearts. The gospel moved out to people who knew nothing of Israel’s story, including me. I’m a guest invited into that story, so I want to learn its land and history and keep my faith anchored in what Jesus did in Jerusalem.
@@ -1496,6 +1596,11 @@ John 6:1–14, 30–35 · Exodus 16 · Mark 5:1–20 · Mark 7:31 · Mark 8:1–
 4. Where does the feeding of the 4,000 take place, and why does that matter?
 5. What might the seven loaves and seven baskets signify?
 6. What questions should we ask of every Bible story, according to this course?
+
+### For discussion
+
+1. How do the two feeding miracles show Jesus' care for both Jews and Gentiles?
+2. What have you learned in this course about reading the Bible with the map in mind?
 
 ### So what for my faith?
 

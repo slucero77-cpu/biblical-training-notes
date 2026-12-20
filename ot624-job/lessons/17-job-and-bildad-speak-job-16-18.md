@@ -57,6 +57,11 @@ Job 16–18 · Job 9:33 · Genesis 4:10 · Hosea 14:9 · Hebrews 7:25 · 1 John 
 5. What does Job confess in 16:19–21, and how is it fulfilled in Christ?
 6. How does Bildad’s portrait of the wicked man point at Job?
 
+## For discussion
+
+1. "My witness is in heaven." What does that confession mean for Job, and for you?
+2. How does Job's hope grow even as his suffering continues?
+
 ## So what for my faith?
 
 Job, abandoned by friends, said, “My witness is in heaven.” I can say that with even more confidence: Jesus is my advocate with the Father. When people misunderstand me or accuse me falsely, I do not have to win every argument. I have someone on high who speaks for me.

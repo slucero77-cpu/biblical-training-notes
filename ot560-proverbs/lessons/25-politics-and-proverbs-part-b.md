@@ -67,6 +67,11 @@ Prov 23:1–3 · Gen 1:26–28 · Matt 6:10 · Prov 1:22 · Matt 12:43–45 · E
 5. What benefits do the governed receive from righteous rule?
 6. What qualities uphold a ruler’s throne in Proverbs?
 
+## For discussion
+
+1. Why is political involvement unavoidable for Christians?
+2. How can believers disagree politically and still love one another?
+
 ## So what for my faith?
 
 I can’t claim “I didn’t know” when people around me are being harmed. God calls me to care about justice for the vulnerable, to pray for those in authority, and to use whatever influence I have, from my vote to my workplace, for the common good.

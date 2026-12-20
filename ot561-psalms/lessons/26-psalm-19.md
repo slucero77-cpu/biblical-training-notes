@@ -54,6 +54,11 @@ Ps 19 · John 1:1–3 · Rom 1:20 · Job 28 · Prov 30:1–5 · Ruth 4:15 · Ps 
 5. What are the two petitions of vv. 12–13, and what do they reveal about the psalmist?
 6. Why is Psalm 19 not a legalistic prayer?
 
+## For discussion
+
+1. Psalm 19 praises God's word as more precious than gold. How do you value Scripture?
+2. What hidden faults do you need God to reveal?
+
 ## So what for my faith?
 
 God’s word is not a cage but the most valuable and life-giving thing I have. Since I can’t even see all my own sins, I can pray David’s prayer daily, trusting God to forgive what I don’t know and to keep me from walking away from him, because I can’t keep myself.

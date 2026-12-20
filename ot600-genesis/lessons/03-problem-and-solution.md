@@ -65,6 +65,11 @@ Genesis 1:1–2:3 · Genesis 1:2 · Genesis 1:21 · Genesis 1:26–28 · Genesis
 5. What does creation by speech reveal about God and about us?
 6. What does it mean that humans are made in God’s image and given dominion?
 
+## For discussion
+
+1. Genesis 1–11 says humanity's problem is refusing to trust God. Where do you see that problem today?
+2. How does Genesis 12 begin God's answer to that problem?
+
 ## So what for my faith?
 
 If God is the transcendent Creator and I am made in his image, then I don’t have to manufacture my own significance the way Babel did. My worth is given, not earned, and my calling is to steward what he has made toward the good he intends. When I’m tempted to be my own supplier, I can return to the one who spoke me into being.

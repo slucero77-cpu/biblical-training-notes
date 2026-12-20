@@ -55,6 +55,11 @@ Joshua 10:1–27 · Judges 19:10–15 · 2 Samuel 5:5–9 · 2 Samuel 15:30 · P
 5. Trace the movement of God’s glory in Ezekiel and the river in Ezekiel 47.
 6. How did the Valley of Hinnom come to stand for hell?
 
+## For discussion
+
+1. How does Jerusalem's setting among higher hills shed light on Psalm 125?
+2. Why do you think God chose such an isolated city for His name?
+
 ## So what for my faith?
 
 Jerusalem was not impressive by nature; God’s presence made it great. The same is true of me. And Ezekiel’s river reaches even the Dead Sea, so no place in my life is too lifeless for God’s living water to heal. The memory of Hinnom also warns me how far I can drift when I give my heart to other gods.

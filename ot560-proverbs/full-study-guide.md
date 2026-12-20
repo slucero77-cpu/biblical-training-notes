@@ -100,6 +100,11 @@ Prov 1:1, 7, 8 · Prov 3:5–6 · Prov 4:7 · Prov 10:2 · Prov 30:1 · Prov 31:
 5. Who is the “simple” (peti), and why is the book written for such a person?
 6. What makes the theology and form of Proverbs distinctive?
 
+### For discussion
+
+1. Proverbs is a curriculum for the young. What wisdom do you wish you had learned earlier?
+2. Who taught you wisdom when you were young?
+
 ### So what for my faith?
 
 Being open to everything and committed to nothing is not neutral; it leaves me defenseless. Proverbs invites me to commit to God’s way and to learn the everyday skills of loving God and neighbor, including choosing to give up my own advantage for someone else’s good.
@@ -191,6 +196,11 @@ Being open to everything and committed to nothing is not neutral; it leaves me d
 5. How does the sage’s way of receiving revelation differ from Moses’ and the prophets’?
 6. Why is Proverbs not “natural theology,” even though it draws lessons from ordinary life?
 
+### For discussion
+
+1. Why must we read Proverbs with tools that fit its nature?
+2. How do divine and human authorship both matter for reading Proverbs?
+
 ### So what for my faith?
 
 I can’t read Proverbs well with my head alone. Before I study, I should come in the fear of the LORD, read slowly, pray the text back to God, and let him change me, not just inform me.
@@ -268,6 +278,11 @@ Prov 1:1–7 · Prov 1:8 · Prov 1:20 · Prov 9:1–18 · Deut 6–12 · Eph 1�
 4. What does “to know wisdom” mean in Hebrew, and why is “to gain” a weaker translation?
 5. Why does Proverbs pair wisdom with righteousness?
 6. What do Agur’s four small creatures teach about overcoming limitations?
+
+### For discussion
+
+1. What is the purpose of Proverbs, according to its preamble?
+2. Why does wisdom begin with the fear of the Lord?
 
 ### So what for my faith?
 
@@ -358,6 +373,11 @@ Prov 1:2–7 · Prov 1:8–19 · 1 Sam 17 · Lev 19:17–18 · Prov 19:27 · 1 K
 5. What was the turning point in Solomon’s life, according to the chiasm of 1 Kings?
 6. In what two senses is “the fear of the LORD” used, and how do fear and love fit together?
 
+### For discussion
+
+1. The heart of wisdom is moral: righteousness, justice and equity. How does that change your view of being "wise"?
+2. Where do you need wisdom to do what is right this week?
+
 ### So what for my faith?
 
 Wisdom isn’t mainly cleverness; its center is doing right by others. I’m also challenged to keep God’s house ahead of my own, and to stay teachable when someone loves me enough to correct me.
@@ -437,6 +457,11 @@ Prov 1:8–33 · Prov 4:1–3 · Deut 6:4–9 · Jer 31:33 · Isa 59:7 · Ps 2:4
 4. Why does Waltke insist that Wisdom’s rebuke points to a final, irreversible judgment?
 5. Why does Waltke reject identifying Woman Wisdom directly with Christ, and how does she still point to him?
 6. What are the first two conditions in Prov 2, and what do the scribes and magi illustrate?
+
+### For discussion
+
+1. The gang's offer of easy money ends in death. What modern "easy money" temptations do young people face?
+2. How can parents warn their children wisely?
 
 ### So what for my faith?
 
@@ -518,6 +543,11 @@ Prov 2:1–22 · Prov 22:4 · Prov 28:13 · Heb 11:6 · Prov 8:22–25 · Ps 51:
 5. How does James’s teaching on wisdom fit Proverbs?
 6. Why can the parent’s words be trusted to produce the knowledge of God (2:6)?
 
+### For discussion
+
+1. Proverbs 2 says we must search for wisdom like hidden treasure. How diligently do you seek it?
+2. What practices help you store up God's words?
+
 ### So what for my faith?
 
 Growing in wisdom isn’t passive. I need to accept God’s word, memorize it, really pay attention when it’s read, pray for wisdom, and dig into it like treasure. And I should pray mainly for God to change my character, not just to guide my choices.
@@ -597,6 +627,11 @@ Prov 2:5–22 · Prov 4:18–19 · Rom 1:18, 32 · Prov 3:1–12 · Ruth 1:8 · 
 5. Define hesed and explain why it is paired with emet.
 6. What does it mean to “honor the LORD with your wealth”?
 
+### For discussion
+
+1. How does godly character protect us from evil?
+2. What does discretion look like in your daily choices?
+
 ### So what for my faith?
 
 I can trust God’s protection and also the character he builds in me. When life doesn’t match the promises, that’s not a broken contract; the proverbs show God’s normal way, and his discipline is a father bringing me back to where he can bless me.
@@ -671,6 +706,11 @@ Prov 3:1–12 · Job 1:8 · Job 4:3–6 · Job 22:5–9 · Job 42:7 · 2 Tim 3:1
 4. How does the epigrammatic nature of proverbs help resolve the problem?
 5. How does Prov 12:28 point to life beyond death?
 6. What do “all your heart,” “all your ways” and “lean not on your own understanding” add up to?
+
+### For discussion
+
+1. Does Proverbs promise too much? How do you understand its promises of life and prosperity?
+2. How can these promises hold true even when life is hard?
 
 ### So what for my faith?
 
@@ -759,6 +799,11 @@ Prov 3:13–35 · Job 5:17 · Matt 5:3–12 · Gen 2:9 · Gen 3:22–24 · Gal 6
 5. List the neighbor obligations in 3:27–31.
 6. Describe how the seductress in Prov 7 persuades the youth, and what lie lies underneath.
 
+### For discussion
+
+1. Why is wisdom worth more than wealth?
+2. What does it mean that God used wisdom to create the world?
+
 ### So what for my faith?
 
 The same wisdom God used to make the world is offered to me, and it’s worth more than anything money buys. It shows up in ordinary kindness: helping my neighbor today rather than tomorrow. And when temptation sounds smooth, I need to remember where that road ends.
@@ -832,6 +877,11 @@ Prov 4:1–27 · Ps 1:1, 6 · Matt 13:45–46 · 1 Cor 1:30 · 1 Sam 25:36–38 
 4. How does Prov 4:18–19 contrast the two ways?
 5. What is the epiphora in 4:10–19, and how does it escalate?
 6. Why is the heart central in 4:20–27, and how do we guard it?
+
+### For discussion
+
+1. "Get wisdom, whatever it costs." What has gaining wisdom cost you?
+2. What heritage of wisdom do you want to pass on?
 
 ### So what for my faith?
 
@@ -909,6 +959,11 @@ Prov 15:30–33 · Prov 16:1–16 · Prov 3:13–14 · Prov 4:3 · Rom 8:28 · G
 5. How does 16:6 complement the sacrificial system?
 6. What caveat does 16:8 add to the book’s teaching on reward?
 
+### For discussion
+
+1. How does seeing Proverbs 15–16 as a crafted unit change how you read it?
+2. Which saying in this section speaks most to you?
+
 ### So what for my faith?
 
 I can make plans, but I should hold them open-handed, rolling them onto the LORD who weighs my motives and has the last word. And his rule is good news: the world isn’t random; it’s governed by a just King.
@@ -976,6 +1031,11 @@ Prov 16:10–15 · Prov 16:5–7 · Prov 15:30 · Matt 6:10 · 2 Cor 3:18
 4. Why does Waltke say “king” here means a true king?
 5. How does the unit find its fulfillment in Christ?
 6. Summarize the three teachings of 15:30–16:15.
+
+### For discussion
+
+1. How should a ruler reflect God's justice?
+2. Pray for those who lead in your community. What would you ask God for them?
 
 ### So what for my faith?
 
@@ -1053,6 +1113,11 @@ Prov 4:20–23 · 1 Sam 25:37–38 · Matt 15:18–19 · Prov 7:10–27 · Prov 
 5. Why is adultery worse than prostitution or theft in 6:26–35?
 6. What losses does adultery bring in one’s own community (5:11–14)?
 
+### For discussion
+
+1. Why is the seductress such a central warning in Proverbs?
+2. What guards your heart against temptation?
+
 ### So what for my faith?
 
 Sexual sin promises pleasure but costs everything. The practical defense is simple: guard what I look at, deal with temptation immediately by confessing it, and make my faith visible so people know where I stand.
@@ -1127,6 +1192,11 @@ Prov 5:15–23 · Song 4:11–16 · Prov 8:1–36 · Prov 3:14–15 · Ps 139:13
 4. Describe the symmetrical structure of Prov 8.
 5. What are the three ways to translate qanah in 8:22, and which does Waltke favor and why?
 6. Why does wisdom’s existence before creation matter?
+
+### For discussion
+
+1. How does Proverbs commend the delight of married love?
+2. How can couples guard their marriage from outside threats?
 
 ### So what for my faith?
 
@@ -1211,6 +1281,11 @@ Prov 7:6–27 · Prov 8:22–36 · Job 38:8–11 · Rev 21:1, 25 · Prov 9:1–1
 5. Why is 9:10 placed at the center of the chapter?
 6. Name the four types of people in Proverbs and how to respond to each.
 
+### For discussion
+
+1. How does Wisdom's open speech contrast with the adulteress's secrecy?
+2. What does it mean that Wisdom was present at creation?
+
 ### So what for my faith?
 
 Evil is real but bounded; God has set its limits, so I can trust him in the meantime. And every day two banquets are set before me. I want to keep accepting Wisdom’s invitation, and to be one of the servants inviting others in.
@@ -1293,6 +1368,11 @@ Prov 6:1–19 · Exod 21:2 · Luke 18:1–8 · Prov 12:11 · Prov 13:11 · Prov 
 5. What is the main message of Ps 49 about wealth and death?
 6. What is the one-letter riddle in the refrain of Ps 49?
 
+### For discussion
+
+1. What does Proverbs teach about debts and pledges?
+2. How does the ant teach diligence?
+
 ### So what for my faith?
 
 I want to be generous and diligent but careful with debt, and not to trust money for security or significance. No portfolio can ransom my life; only God can, and he will.
@@ -1369,6 +1449,11 @@ Prov 22:4 · Exod 14:31 · Jer 9:23–24 · Prov 28:11 · Prov 26:12, 16 · Prov
 4. What is the difference between wealth and “the rich” in Proverbs?
 5. How do 18:10 and 18:11 contrast true and false security?
 6. What does Deut 8 warn about prosperity?
+
+### For discussion
+
+1. How can wealth tempt us to make money our god?
+2. Where might money be competing for your trust?
 
 ### So what for my faith?
 
@@ -1448,6 +1533,11 @@ Prov 10:15 · Prov 22:7 · Prov 28:8 · Exod 22:25 · Ezek 18:8 · Prov 12:9 · 
 4. What guidelines does Proverbs give for wise generosity?
 5. What do diligence, contentment and patience look like with money?
 6. Why does Waltke end with the heart and grace?
+
+### For discussion
+
+1. What real good can wealth do?
+2. How can you use what God has given you generously?
 
 ### So what for my faith?
 
@@ -1531,6 +1621,11 @@ Prov 20:15 · Prov 10:6–14 · Prov 11:30 · Prov 13:14 · Prov 18:20–21 · P
 5. What does each letter of “gentle BREATH” stand for?
 6. What are the four sources of good speech?
 
+### For discussion
+
+1. Which kind of words come most easily to you: words that heal or words that wound?
+2. How can you use your words to bless someone this week?
+
 ### So what for my faith?
 
 My words can heal or wound, and I usually feel the effects myself too. I want to answer gently, stop gossip with me, think before I speak, and aim to love rather than to win the argument.
@@ -1609,6 +1704,11 @@ Prov 2:17 · Mal 2:16 · 1 Cor 6:9–13 · Gen 1:27–28 · Gen 2:18–24 · Num
 5. What are the marks of a wise husband in Proverbs?
 6. What are the marks of a wise wife?
 
+### For discussion
+
+1. Why is success in marriage less about finding the right person than being the right person?
+2. What does a wise spouse do daily?
+
 ### So what for my faith?
 
 The biggest question in marriage isn’t “did I find the right person?” but “am I being the right person?” I can treasure my spouse as God’s gift, serve sacrificially, praise often, and keep the fear of the LORD at the center.
@@ -1686,6 +1786,11 @@ Prov 1:8–9 · Prov 10:1 · Prov 31:26 · 1 Tim 2:11–3:1 · Gen 3:15 · Rom 1
 4. Why is discipline an act of love?
 5. How should we understand Prov 22:6 when a child raised in faith turns away?
 6. What does Ezek 18:20 add to the picture?
+
+### For discussion
+
+1. How do love and discipline work together in wise parenting?
+2. What did your parents do well, and what would you do differently?
 
 ### So what for my faith?
 
@@ -1774,6 +1879,11 @@ Prov 31:1–31 · Ruth 3:11 · 1 Pet 3:6 · Jer 25:10 · Job 18:6 · Job 29:8 ·
 5. What is at the center of the chiasm in vv. 20–27, and why does it matter?
 6. Why is she ultimately praised?
 
+### For discussion
+
+1. What qualities of the valiant wife stand out to you?
+2. How does Proverbs 31 honor work and generosity?
+
 ### So what for my faith?
 
 The ideal woman in Proverbs is strong, enterprising, generous and wise, and her deepest beauty is the fear of the LORD. Whoever I am, I can aim for that same mix of hard work, open-handedness and godliness, and be quick to praise it in others.
@@ -1853,6 +1963,11 @@ Prov 30:1–33 · 2 Sam 23:1 · Prov 8:27–29 · Exod 4:22–23 · Job 28:12–
 5. What do the four insatiable things picture?
 6. What do the four small creatures and the four stately marchers teach?
 
+### For discussion
+
+1. Agur admits he cannot reach certain knowledge on his own. Why is that humility the start of wisdom?
+2. How does God's word supply what we cannot find ourselves?
+
 ### So what for my faith?
 
 I can’t figure out life’s biggest questions from my own resources; I need God’s flawless word. Like Agur, I can pray to be kept honest and to have just enough, and learn to thrive within God’s boundaries instead of grabbing for more.
@@ -1924,6 +2039,11 @@ I can’t figure out life’s biggest questions from my own resources; I need Go
 4. How does Rom 13 shape his view of government?
 5. Name several of his reasons for Christian involvement.
 6. What evidence shows that Proverbs assumes political life?
+
+### For discussion
+
+1. Proverbs assumes God's people take part in public life. How should Christians engage in politics?
+2. How can we do that with wisdom and humility?
 
 ### So what for my faith?
 
@@ -2005,6 +2125,11 @@ Prov 23:1–3 · Gen 1:26–28 · Matt 6:10 · Prov 1:22 · Matt 12:43–45 · E
 5. What benefits do the governed receive from righteous rule?
 6. What qualities uphold a ruler’s throne in Proverbs?
 
+### For discussion
+
+1. Why is political involvement unavoidable for Christians?
+2. How can believers disagree politically and still love one another?
+
 ### So what for my faith?
 
 I can’t claim “I didn’t know” when people around me are being harmed. God calls me to care about justice for the vulnerable, to pray for those in authority, and to use whatever influence I have, from my vote to my workplace, for the common good.
@@ -2080,6 +2205,11 @@ Deut 17:8–12, 18–20 · 1 Kgs 2:1–4 · Rom 13:8–10 · Prov 10:12 · Prov 
 4. Why does Waltke argue that democracy depends on Christianity?
 5. List several marks of a good ruler in Proverbs.
 6. How do the wise gain political influence?
+
+### For discussion
+
+1. What does Proverbs say makes for good government?
+2. How can you pray for your nation's leaders?
 
 ### So what for my faith?
 
@@ -2165,6 +2295,11 @@ Ps 18:30 · Prov 30:4–5 · Deut 17:18–20 · John 1:1 · Col 1:17 · Num 23:1
 4. What does Proverbs teach about God’s inscrutability, and how should we respond?
 5. How does Proverbs relate to Egyptian wisdom such as Amenemope?
 6. In what ways is Christ “greater than Solomon”?
+
+### For discussion
+
+1. How is Proverbs tied to Israel's covenant faith even though it rarely mentions it?
+2. How does Christ fulfill the wisdom of Proverbs?
 
 ### So what for my faith?
 

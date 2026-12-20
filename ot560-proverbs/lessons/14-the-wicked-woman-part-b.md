@@ -62,6 +62,11 @@ Prov 5:15–23 · Song 4:11–16 · Prov 8:1–36 · Prov 3:14–15 · Ps 139:13
 5. What are the three ways to translate qanah in 8:22, and which does Waltke favor and why?
 6. Why does wisdom’s existence before creation matter?
 
+## For discussion
+
+1. How does Proverbs commend the delight of married love?
+2. How can couples guard their marriage from outside threats?
+
 ## So what for my faith?
 
 God isn’t embarrassed by married love; he blesses it and wants it to delight us. And the wisdom that calls me at life’s crossroads is older than the mountains: it carries God’s own authority, so it’s worth listening to before I choose.

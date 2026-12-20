@@ -49,6 +49,11 @@ Job 3 · Job 4:12–16 · Job 5:2, 9–16, 19 · Job 21:17–21 · Job 28 · Psa
 5. What is a numerical saying? Give an example.
 6. What is reflective questioning, and how does Job’s use differ from Ecclesiastes’?
 
+## For discussion
+
+1. Job is wisdom for people facing harder questions than Proverbs answers. When have simple rules not seemed to fit your experience?
+2. How do Proverbs and Job work together?
+
 ## So what for my faith?
 
 The Bible gives me more than simple rules. It also gives me laments, hard questions and honest struggle. I do not have to pretend that life fits neatly into easy formulas. God’s word has room for my questions, and it meets me in them.

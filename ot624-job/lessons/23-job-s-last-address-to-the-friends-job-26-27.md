@@ -60,6 +60,11 @@ Job 26:2–14 · Job 27:1–23 · Job 25:1–6 · Ps 23:5 · Rev 20:13
 5. Why does Job’s agreement with the friends’ theology create his crisis rather than solve it?
 6. Describe the two journeys traced through the three cycles of speeches.
 
+## For discussion
+
+1. Why does Job refuse to make a false confession?
+2. How does integrity matter even in suffering?
+
 ## So what for my faith?
 
 Job shows that faith can confess God’s greatness and justice while still not understanding what he is doing. I do not have to fake a confession or pretend everything makes sense; I can be honest about my pain and still hold on to who God is, hoping against hope.

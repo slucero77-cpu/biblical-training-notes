@@ -57,6 +57,11 @@ Song 1:9–17 · Song 2:16 · Esth 2:12 · Eccl 2:4–11 · 1 Kgs 7:1–12 · 1 
 5. What contrast frames 1:12 and 1:16–17?
 6. How can we tell who is speaking in 1:15?
 
+## For discussion
+
+1. The harem offers jewelry and luxury. What riches tempt people to compromise?
+2. How does the woman resist?
+
 ## So what for my faith?
 
 The world offers to upgrade me so I’ll fit its idea of beauty. The woman answers with a little bag of myrrh and a green bed under the trees. Contentment with what God has given, and gratitude for the person he has given, is a quiet but strong defense against the pull of “more.”

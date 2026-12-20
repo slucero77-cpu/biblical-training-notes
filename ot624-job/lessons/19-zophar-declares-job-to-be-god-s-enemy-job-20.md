@@ -45,6 +45,11 @@ Job 20 · Job 16:13 · Job 19:25 · Psalm 37:10, 35–36 · Habakkuk 2:5–17 ·
 5. How does 20:11 respond to Job’s confession in 19:25?
 6. What warning does Garrett draw from Zophar’s speech?
 
+## For discussion
+
+1. Zophar's teaching sounds orthodox but is aimed wrongly. How can sound doctrine be misused?
+2. How do we keep our theology from becoming a weapon?
+
 ## So what for my faith?
 
 It is possible to quote nothing but Bible verses and still do wrong. Zophar never said anything unbiblical here, but he used God’s word to crush a hurting man. Before I use Scripture to correct someone, I want to ask whether it truly fits their situation and whether I am speaking from love or from the desire to win.

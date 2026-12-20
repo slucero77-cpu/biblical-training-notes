@@ -54,6 +54,11 @@ Ezra 3–6 · John 2:20 · John 5:1–15 · John 9:1–11 · John 11:1, 18 · Ma
 5. Trace Jesus’s movements from the Last Supper to the cross.
 6. Why is it misleading to say the same crowd that praised Jesus later called for his death?
 
+## For discussion
+
+1. How does mapping Jesus' last week in Jerusalem deepen your understanding of the Passion?
+2. What divisions in Jerusalem did Jesus cross, and what divisions do you need to cross?
+
 ## So what for my faith?
 
 Jesus moved easily between scholars in the temple courts and beggars at the pools, and he kept bringing outsiders into God’s presence. I want that same reach. And the cross was not the will of “the people” but of a few with power to protect; it reminds me how fear of losing position can make anyone resist Jesus.

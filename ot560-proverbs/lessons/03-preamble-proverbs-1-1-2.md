@@ -65,6 +65,11 @@ Prov 1:1–7 · Prov 1:8 · Prov 1:20 · Prov 9:1–18 · Deut 6–12 · Eph 1�
 5. Why does Proverbs pair wisdom with righteousness?
 6. What do Agur’s four small creatures teach about overcoming limitations?
 
+## For discussion
+
+1. What is the purpose of Proverbs, according to its preamble?
+2. Why does wisdom begin with the fear of the Lord?
+
 ## So what for my faith?
 
 Wisdom isn’t just knowing things; it’s skill for living that only comes from God’s revealed word and a heart that accepts correction. Like the ant, I need to store up God’s word now, before the hard season comes.

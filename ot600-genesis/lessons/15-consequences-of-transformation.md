@@ -61,6 +61,11 @@ Genesis 32:30 · Genesis 33:1–20 · Genesis 34:1–31 · Genesis 35:1–29 · 
 5. What three things does Jacob tell his household to do before going to Bethel?
 6. What changes once transformation is realized in chapter 35?
 
+## For discussion
+
+1. What changed in Jacob after meeting God? Why is transformation gradual?
+2. Which fruit of transformation (courage, humility, generosity) do you most want to see in your life?
+
 ## So what for my faith?
 
 A real encounter with God is a beginning, not an ending. Like Jacob, I can have a genuine experience and then settle down near Shechem, trying to keep God and the world’s way side by side. The way forward is back to Bethel: naming my foreign gods, getting rid of them, and recommitting myself wholly to him.

@@ -53,6 +53,11 @@ Joel 2:11 · Joel 2:28–32 · Joel 3:1–16 · Acts 2:16–21 · Matthew 11:11 
 5. Why was Habakkuk 2:4 important to Paul and Luther?
 6. How does Zephaniah connect to Josiah’s revival?
 
+## For discussion
+
+1. What is the Day of the Lord, and why is it both fearful and hopeful?
+2. How does Habakkuk teach us to trust God when we don't understand His ways?
+
 ## So what for my faith?
 
 Habakkuk gives me permission to bring honest questions to God, and an answer for times when the world seems to be getting worse: live by faith, and rejoice in the Lord even when the fields are empty. Joel reminds me that God’s Spirit is given to every believer, so no one is too young, too old or too ordinary to be used by him.

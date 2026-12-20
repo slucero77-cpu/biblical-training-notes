@@ -63,6 +63,11 @@ Gen 3:15 · Gen 49:10 · 2 Sam 7:12–16 · 2 Kgs 11 · Ps 2 · Ps 22 · Ps 41:9
 5. What is the difference between a type and a direct prophecy? Give an example of each.
 6. Name and describe the four kinds of messianic psalms.
 
+## For discussion
+
+1. How do the Psalms point to Jesus?
+2. Which messianic psalm means most to you?
+
 ## So what for my faith?
 
 The Psalms are not just ancient prayers; they are robes made for my King. When I pray them, I can look for Jesus in them and pray with him and to him, knowing that the story that began in Eden is moving toward his full reign.

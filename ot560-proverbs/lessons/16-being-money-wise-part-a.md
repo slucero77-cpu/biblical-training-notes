@@ -69,6 +69,11 @@ Prov 6:1–19 · Exod 21:2 · Luke 18:1–8 · Prov 12:11 · Prov 13:11 · Prov 
 5. What is the main message of Ps 49 about wealth and death?
 6. What is the one-letter riddle in the refrain of Ps 49?
 
+## For discussion
+
+1. What does Proverbs teach about debts and pledges?
+2. How does the ant teach diligence?
+
 ## So what for my faith?
 
 I want to be generous and diligent but careful with debt, and not to trust money for security or significance. No portfolio can ransom my life; only God can, and he will.

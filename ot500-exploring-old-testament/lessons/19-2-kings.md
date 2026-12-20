@@ -49,6 +49,11 @@
 5. What happened to the northern kingdom in 722 BC, and how does it relate to the Samaritans?
 6. Which three kings stand out in 2 Kings 18–25, and how?
 
+## For discussion
+
+1. What do Elijah and Elisha teach about God's power in a time of widespread idolatry?
+2. How did Israel's slide into idolatry happen little by little?
+
 ## So what for my faith?
 
 The world’s empires seemed to be running history, but 2 Kings shows God working through them to keep his word. When the powers of my day feel overwhelming, I can remember that God is still the one in charge, and that faithfulness like Hezekiah’s and Josiah’s still matters.

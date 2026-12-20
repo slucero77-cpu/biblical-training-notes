@@ -56,6 +56,11 @@
 5. Why does Isaiah 9 single out Zebulun and Naphtali?
 6. Name four emphases of Chronicles and why they suited its first readers.
 
+## For discussion
+
+1. Even in Israel's darkest moments, God kept a remnant. How does that encourage you today?
+2. What causes spiritual instability in a nation or a church?
+
 ## So what for my faith?
 
 Ahaz was tempted to trust alliances instead of God, and so am I when I lean on my own arrangements. Isaiah 9 reminds me that God promised light to the very places that first fell into darkness, and kept that promise in Jesus.

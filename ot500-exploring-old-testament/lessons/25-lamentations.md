@@ -52,6 +52,11 @@ Lamentations 1–5 · Lamentations 3:21–24 · 2 Chronicles 35:25 · Psalms 44,
 5. What stands at the center of the book’s chiastic structure?
 6. Why do so many exilic and post-exilic prophecies carry dates?
 
+## For discussion
+
+1. How can lament be an act of faith rather than a loss of faith?
+2. What would it look like to lament honestly before God in a hard season?
+
 ## So what for my faith?
 
 Lamentations gives me words for grief that don’t pretend things are fine, and it shows me that grief can be prayed. In the middle of the worst loss, I can still say that the Lord’s compassions never fail and are new every morning.

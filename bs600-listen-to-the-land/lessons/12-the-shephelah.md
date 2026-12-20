@@ -55,6 +55,11 @@ Joshua 10:10–14 · 1 Samuel 14 · 2 Samuel 5:17–25 · 1 Kings 9:15–17 · 1
 5. What might Shaaraim, the “two gates,” refer to?
 6. Why does Micah sound so much more urgent than Isaiah?
 
+## For discussion
+
+1. The Shephelah was a buffer zone where faith was tested. Where are your "buffer zones" of temptation?
+2. What does the story of David and Goliath gain when set in this valley?
+
 ## So what for my faith?
 
 Israel lived with enemies always pushing at the door, so trusting God instead of alliances felt foolish. I’m not so different when trouble is in my face. Before I judge them, I can ask where I am relying on my own strategies. And Micah’s alarm reminds me that real love sometimes shouts a warning.

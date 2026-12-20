@@ -56,6 +56,11 @@
 5. In which section of the Hebrew Bible is the Song found, and what is that section about?
 6. Which two Pauline texts show that the Old Testament was written for Christians?
 
+## For discussion
+
+1. Why might God have included a book of love poetry in Scripture?
+2. How have you been taught to read the Song of Songs?
+
 ## So what for my faith?
 
 If the Song is as much God’s Word as Romans, I can’t skip it because it feels awkward. I want to come to it expecting the same thing I expect from the Gospels: that God will search my heart, give me life, and build hope and endurance in me.

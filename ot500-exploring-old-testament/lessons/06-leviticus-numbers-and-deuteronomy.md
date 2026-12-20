@@ -52,6 +52,11 @@ Exodus 20:5–6 · Genesis 4:24 · Job 33:14 · Proverbs 6:16 · Proverbs 30:15�
 5. Why did Israel wander for forty years in Numbers?
 6. Why is Deuteronomy so important, and how is it structured?
 
+## For discussion
+
+1. God wants to bless thousands of generations. How does that encourage you about your family's future?
+2. What does Israel's wilderness failure teach about trusting God?
+
 ## So what for my faith?
 
 God’s warning about the “third and fourth generation” turns out to be a promise: his heart is to bless thousands of generations. And loving him and my neighbor is not about working up a feeling; it is about loyal, practical action. I can obey the great commandments today, even on days my emotions lag behind.

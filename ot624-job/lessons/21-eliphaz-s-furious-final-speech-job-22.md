@@ -50,6 +50,11 @@ Job 22 · Job 21:14–16 · Job 7:19 · Job 10:6, 14 · Job 14:3, 6 · Job 1:16 
 5. How does Eliphaz twist Job’s words from chapter 21?
 6. What is the irony in Eliphaz’s final promise about intercession?
 
+## For discussion
+
+1. Eliphaz invents sins to fit his theory. When are we tempted to make facts fit our assumptions?
+2. What does this teach about humility in counseling others?
+
 ## So what for my faith?
 
 God is not indifferent to my righteousness. He takes joy in it, as a father in his child. And Eliphaz warns me how far anger can carry me: from kind counsel to outright falsehood about a friend. The humbling twist is that the man Eliphaz accused became the one who prayed for him.

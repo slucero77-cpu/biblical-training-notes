@@ -51,6 +51,11 @@ Job 3 · Genesis 1:1–19 · Ecclesiastes 6:3–5
 5. What does Job say about the grave in 3:11–19, and how does it compare with Ecclesiastes 6:3?
 6. Why is Job’s misery more than physical?
 
+## For discussion
+
+1. Job curses the day of his birth. Is it all right to bring our deepest pain to God in strong words?
+2. What does Job 3 teach about honest lament?
+
 ## So what for my faith?
 
 Job’s lament shows that faith can be shaken to the foundation when life stops fitting my explanations. Scripture does not hide that kind of anguish; it gives it words. When my framework for understanding God cracks, I can bring that honest pain to him instead of pretending everything still makes sense.

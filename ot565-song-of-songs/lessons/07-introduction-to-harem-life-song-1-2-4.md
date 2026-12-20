@@ -55,6 +55,11 @@ Song 1:2–4 · Song 5:1 · Song 2:7 · Song 8:6–10 · 1 Kgs 11:3 · Gen 2:24
 5. What would being brought into the king’s chambers mean for a harem virgin?
 6. Why must we read the harem’s words as a lie in the Song’s larger context?
 
+## For discussion
+
+1. How does the harem try to draw the woman in?
+2. What attractive offers today pull people away from faithful love?
+
 ## So what for my faith?
 
 Temptation rarely sounds ugly; it sounds like a celebration everyone else is already enjoying. “Rightly do they love you” is the voice that says it’s normal and fine. I need the end of the story, God’s design, to judge what the crowd is selling.

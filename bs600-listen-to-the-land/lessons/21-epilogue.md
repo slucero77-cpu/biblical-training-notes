@@ -43,6 +43,11 @@ John 6:1–14, 30–35 · Exodus 16 · Mark 5:1–20 · Mark 7:31 · Mark 8:1–
 5. What might the seven loaves and seven baskets signify?
 6. What questions should we ask of every Bible story, according to this course?
 
+## For discussion
+
+1. How do the two feeding miracles show Jesus' care for both Jews and Gentiles?
+2. What have you learned in this course about reading the Bible with the map in mind?
+
 ## So what for my faith?
 
 Jesus fed the Jewish crowd and then the Gentile crowd with the same abundance. There is no second-class guest at his table, and that includes me. This course has taught me to read slowly, with a map and a calendar, asking where and when, so that familiar stories come alive.

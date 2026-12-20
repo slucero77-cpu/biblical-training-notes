@@ -4,7 +4,7 @@ Dr. Bruce K. Waltke · BiblicalTraining.org (OT561) · Institute Elective course
 
 A study guide to Dr. Bruce K. Waltke’s 27-lesson course on the Psalms (OT561) at BiblicalTraining.org. Waltke teaches several accredited ways of reading the Psalms (historical, form-critical, liturgical, rhetorical, messianic, wisdom, and editorial) and models each with a close study of one or two psalms, always reading with one eye on Israel’s king and the other on Christ.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

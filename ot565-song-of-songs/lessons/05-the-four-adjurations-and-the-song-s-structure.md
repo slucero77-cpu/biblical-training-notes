@@ -59,6 +59,11 @@ Song 1:2–17 · Song 2:1–7, 8–17 · Song 3:1–5, 6–11 · Song 4:1–5:1 
 5. How many times does Solomon try to win her, and how does she answer?
 6. What is significant about the woman “coming up from the wilderness” in 8:5?
 
+## For discussion
+
+1. What does the refrain "do not arouse or awaken love until it pleases" teach?
+2. How does this apply to dating and relationships today?
+
 ## So what for my faith?
 
 The woman repeats her vow (“my beloved is mine and I am his”) every time the pressure rises. Faithfulness isn’t one decision but a promise I keep renewing, out loud, each time I’m tempted to trade it for something shinier.

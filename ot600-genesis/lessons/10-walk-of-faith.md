@@ -65,6 +65,11 @@ Genesis 5:24 · Genesis 16:1–16 · Genesis 17:1–27 · Deuteronomy 10:16 · J
 5. Why was circumcision placed where it was, according to Oswalt?
 6. How does the Old Testament itself point beyond physical circumcision?
 
+## For discussion
+
+1. Abram and Sarai tried to fulfill God's promise their own way. Where have you tried to "help" God?
+2. How does God's patience with Abraham encourage you?
+
 ## So what for my faith?
 
 Thirteen years after his biggest mistake, Abram hears not a lecture but an invitation: walk with me and become whole. God hasn’t kicked me off the road either. My failures don’t disqualify me; he can build the next step out of them. The mark he wants most isn’t on my body but on my heart.

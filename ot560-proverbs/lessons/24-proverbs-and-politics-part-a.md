@@ -59,6 +59,11 @@
 5. Name several of his reasons for Christian involvement.
 6. What evidence shows that Proverbs assumes political life?
 
+## For discussion
+
+1. Proverbs assumes God's people take part in public life. How should Christians engage in politics?
+2. How can we do that with wisdom and humility?
+
 ## So what for my faith?
 
 Faith isn’t only private; how I vote, speak and serve in my community either restrains evil or lets it spread. I can engage public life as salt and light, while keeping my ultimate hope in God’s kingdom rather than any party.

@@ -44,6 +44,11 @@ Proverbs 1:7 · Proverbs 1–9 · Proverbs 10:1 · Proverbs 13:17 · Proverbs 22
 5. How does context change the meaning of “prostitute” in Proverbs versus the prophets?
 6. What qualities does Proverbs 31 commend in choosing a spouse?
 
+## For discussion
+
+1. Why does Proverbs begin with the fear of the Lord?
+2. Which proverb has helped you make a wise choice?
+
 ## So what for my faith?
 
 Life is a constant stream of choices, and Proverbs trains me to see that many of them are moral choices. The starting point is fearing the Lord. A good practice is to take one proverb at a time, think it through, and talk about it with family or friends until it sticks. When it comes to the big decisions, like marriage, I should look for character, not just attraction.

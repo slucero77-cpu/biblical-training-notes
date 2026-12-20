@@ -65,6 +65,11 @@ Ps 3–7 · Ps 13 · Ps 18:32–44 · Ps 22 · Ps 25:11, 18 · Ps 26 · Ps 28:2 
 5. Name the motifs of a petition psalm and the three sub-motifs of the lament.
 6. How do many petition psalms end, and what explains the shift?
 
+## For discussion
+
+1. Petition psalms are honest cries for help. What is your honest cry to God today?
+2. How do lament psalms move from complaint to trust?
+
 ## So what for my faith?
 
 Trouble does not mean God has abandoned me; it is the normal path where faith is formed. I can bring honest complaint, confession, or protest to God, but I should keep praying until confidence in who he is and what he has done turns my lament into praise.

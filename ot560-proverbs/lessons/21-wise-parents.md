@@ -65,6 +65,11 @@ Prov 1:8–9 · Prov 10:1 · Prov 31:26 · 1 Tim 2:11–3:1 · Gen 3:15 · Rom 1
 5. How should we understand Prov 22:6 when a child raised in faith turns away?
 6. What does Ezek 18:20 add to the picture?
 
+## For discussion
+
+1. How do love and discipline work together in wise parenting?
+2. What did your parents do well, and what would you do differently?
+
 ## So what for my faith?
 
 Correction is love, both God’s toward me and mine toward the people in my care. I can give my best in teaching and training, trust God with the outcome, and not be crushed when someone I love makes their own choices.

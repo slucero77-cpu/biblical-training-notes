@@ -52,6 +52,11 @@ Genesis 2:4 · Genesis 5:1 · Genesis 6:9 · Genesis 10:1, 32 · Genesis 11:1–
 5. What is the problem in Genesis 1–11, and where does it climax?
 6. Why does Oswalt say only Jesus is the hero of the Bible?
 
+## For discussion
+
+1. Genesis is built around real people and their families. How does that show God working through ordinary lives?
+2. Why might genealogies matter more than we usually think?
+
 ## So what for my faith?
 
 God knows people by name and works through real, flawed lives, including mine. He doesn’t solve the world’s problem with a grand program but with people who let him work through them. I want to be like Abraham and Sarah, who let God begin his solution in them.

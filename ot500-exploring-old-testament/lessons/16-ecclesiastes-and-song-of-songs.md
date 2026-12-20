@@ -51,6 +51,11 @@ Ecclesiastes 1–6 · Ecclesiastes 3:1–8 · Ecclesiastes 12:13–14 · Matthew
 5. What storyline does the lecturer see in the Song of Songs?
 6. Name four lessons about true love from the Song of Songs.
 
+## For discussion
+
+1. How does Ecclesiastes show the emptiness of life without God?
+2. What does Song of Songs teach about the goodness of married love?
+
 ## So what for my faith?
 
 If this life were all there is, Ecclesiastes would be right: nothing would really matter. But God will judge every deed, so my choices, words and relationships carry eternal weight. That includes marriage: the Song calls me to keep romance alive through faithfulness, attention and tenderness, not to let love fade into routine.

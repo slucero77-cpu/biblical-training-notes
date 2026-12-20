@@ -67,6 +67,11 @@
 5. What is the structure of Micah?
 6. Against whom is Nahum directed, and how can we date it?
 
+## For discussion
+
+1. How does Isaiah move from judgment to hope?
+2. Which promise in Isaiah do you hold onto most?
+
 ## So what for my faith?
 
 Isaiah shows that rescue depends on God’s opportunity, not my resources. When I feel cornered, I can remember the God who named Cyrus in advance and sent his Servant to carry my sin. I’m also challenged to keep personal holiness and justice for others together.

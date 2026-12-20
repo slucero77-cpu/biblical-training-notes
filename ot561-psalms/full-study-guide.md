@@ -104,6 +104,11 @@ Ps 90 · Ps 137 · Ps 44:22 · Rom 8:36 · Ps 22:1 · Ps 23 · Ps 88 · 2 Tim 3:
 5. Describe alternating, chiastic, and concentric structures, with Waltke’s water images.
 6. What distinguishes the psalmists’ complaints from Job’s, according to Waltke?
 
+### For discussion
+
+1. Which psalm has meant the most to you, and why?
+2. How can the Psalms train you to pray?
+
 ### So what for my faith?
 
 The Psalms give me words for every mood, from anguish to joy, and they teach me to speak to God, not just about him. Studying them should lead me back into prayer, with a humble heart that depends on God the way the psalmists did.
@@ -185,6 +190,11 @@ Ps 1:1–6 · Job 5:17–18 · Matt 5:3–12 · John 14:6 · Pss 15, 24 · Ps 36
 5. Explain the progressive hardening in verse 1.
 6. Why did the psalmist find the law to be life while Paul found it brought death?
 
+### For discussion
+
+1. Psalm 1 contrasts two ways of life. Which path describes your habits this week?
+2. What does it look like to delight in God's instruction?
+
 ### So what for my faith?
 
 What I let into my mind day after day shapes the way I walk. Sin that once shocked me can slowly become normal. Psalm 1 calls me to delight in God’s Word and to stay rooted near that stream, depending on God like a child.
@@ -259,6 +269,11 @@ Ps 4:1–8 · Ps 49:2 · Ps 62:9 · Ps 85:12 · Jer 5:24–25 · 1 Kgs 8:35–36
 4. Why does God allow a gap between virtue and reward?
 5. What is the difference between Elohim and Yahweh?
 6. How did David know he was king, and how did Jesus show who he was?
+
+### For discussion
+
+1. Psalm 4 is the prayer of a king whose men are losing faith. Where are people around you losing heart?
+2. How can trust in God steady you when others doubt?
 
 ### So what for my faith?
 
@@ -340,6 +355,11 @@ Ps 4:4–8 · Eph 4:26 · Ps 21:7 · Isa 26:3 · Phil 4:6–7 · Judg 4:19; 5:25
 5. How do John 19 and Matthew 21 illustrate the “B adds to A” view?
 6. Describe the three scenes of Psalm 23 and the shift in who is addressed.
 
+### For discussion
+
+1. How can Psalm 4 help you lie down and sleep in peace?
+2. What does Psalm 23 mean to you in your current season?
+
 ### So what for my faith?
 
 Peaceful sleep is an act of faith: I can lie down because I know who God is and who I am in him. Psalm 23 reminds me that the Shepherd’s care leads somewhere better than green pastures: to his own house forever.
@@ -418,6 +438,11 @@ Gal 3:29 · 1 Cor 10:1 · Gen 4:26 · Exod 3:14–15 · Exod 6:2–3 · 1 Chr 16
 4. What did Gunkel’s form criticism contribute, and what discoveries weakened its dating?
 5. How does 1 Chronicles 16:4 support the main types of psalms?
 6. What are the three motifs of a praise psalm, and why is praise fitting?
+
+### For discussion
+
+1. How does knowing the different approaches to the Psalms help you read them better?
+2. Which approach is most helpful to you?
 
 ### So what for my faith?
 
@@ -498,6 +523,11 @@ Ps 117 · Ps 47:1 · Ps 134:1–2 · Ps 29:1–2 · Ps 106:48 · Exod 15:20–21
 5. What is the difference between incommunicable and communicable attributes? Give examples.
 6. What does Exodus 34:6–7 reveal about God’s glory?
 
+### For discussion
+
+1. Hymns call for praise and then give reasons. What reasons do you have to praise God today?
+2. How can you make your praise more specific?
+
 ### So what for my faith?
 
 Praise is not a performance but the overflow of a life that loves God. I can join the psalmists in telling others specifically what God has done for me, and in praising him not to get something but simply because of who he is.
@@ -576,6 +606,11 @@ Rom 1:20 · Exod 33:12–16 · Gen 50:24–25 · Ruth 3:10 · Deut 4:39 · 1 Cor
 5. How did Hebrew poets use pagan chaos myths, and why?
 6. How does the biblical view of history differ from pagan religion?
 
+### For discussion
+
+1. How do the hymns teach theology through praise?
+2. What does God's loyal love (hesed) mean to you?
+
 ### So what for my faith?
 
 God’s hesed means he helps the helpless, and I am one of them. I cannot rescue myself, but he has bound himself to me in love. The same God who tames the raging sea can bring order to the chaos in my life.
@@ -649,6 +684,11 @@ Ps 100 · Gen 1:1–2 · Rev 21:1; 22:5 · Ps 48:1–2 · Ps 137 · Ps 139 · Ps
 4. What does the word “shout” (rua’) suggest about the mood of worship?
 5. How do the nations come to “know” that I AM is God?
 6. How does the NT redefine the people, law, land, and king of God’s nation?
+
+### For discussion
+
+1. Psalm 100 calls all the earth to serve the Lord with gladness. What would glad service look like for you?
+2. How does knowing you belong to God shape your worship?
 
 ### So what for my faith?
 
@@ -724,6 +764,11 @@ Ps 8 · Ps 1–7 · Ps 14 · Ps 149 · John 12:20–23 · John 1:29 · Luke 19:3
 4. How can “the mouth of children and nursing infants” defeat God’s enemies?
 5. What do the words enosh, “mindful,” and “care” (paqad) tell us about God’s view of humanity?
 6. How does Hebrews 2 apply Psalm 8 to Jesus?
+
+### For discussion
+
+1. Psalm 8 marvels at God's care for humans. What makes you marvel at God's care?
+2. How does Hebrews apply Psalm 8 to Jesus?
 
 ### So what for my faith?
 
@@ -801,6 +846,11 @@ Ps 92 · Ps 100 · 1 Chr 16:4 · Luke 24:44 · Ps 22:1 · Isa 29:15 · Rom 11:33
 4. Why do the wicked prosper, according to vv. 6–7, and why can’t fools see it?
 5. What is the significance of comparing the righteous to palm trees and cedars “planted in the house of I AM”?
 6. What do “upright” and “my Rock” say about God in v. 15?
+
+### For discussion
+
+1. How does Psalm 92 answer the problem of the prospering wicked?
+2. What does it mean to flourish like a palm tree in God's house?
 
 ### So what for my faith?
 
@@ -880,6 +930,11 @@ Ps 3–7 · Ps 13 · Ps 18:32–44 · Ps 22 · Ps 25:11, 18 · Ps 26 · Ps 28:2 
 5. Name the motifs of a petition psalm and the three sub-motifs of the lament.
 6. How do many petition psalms end, and what explains the shift?
 
+### For discussion
+
+1. Petition psalms are honest cries for help. What is your honest cry to God today?
+2. How do lament psalms move from complaint to trust?
+
 ### So what for my faith?
 
 Trouble does not mean God has abandoned me; it is the normal path where faith is formed. I can bring honest complaint, confession, or protest to God, but I should keep praying until confidence in who he is and what he has done turns my lament into praise.
@@ -957,6 +1012,11 @@ Ps 137 · Ps 6:8 · Ps 7:8–9 · Ps 8:2 · Ps 35:27–28 · Ps 58:10–11 · Ps
 5. What does Jer 18 teach about the conditional nature of these curses?
 6. Why did Jesus stop reading Isa 61 before “the day of vengeance,” and what does that mean for how the church prays?
 
+### For discussion
+
+1. How can the imprecatory psalms be prayers of faith?
+2. How do they help you hand over real wrongs to God instead of taking revenge?
+
 ### So what for my faith?
 
 I don’t have to pretend evil is fine; God shares my outrage at injustice, and I can tell him so. But I don’t take revenge. I hand judgment to God, ask him to restrain evil, and pray first that my enemies will be saved, because this is still the day of his favor.
@@ -1028,6 +1088,11 @@ Ps 3 · Ps 1–2 · Ps 4 · Ps 88 · 2 Sam 11–18 · 2 Sam 15:7–37 · 2 Sam 1
 5. Why is “I lay down and slept” such a striking statement of faith?
 6. How did the church read Ps 3 in light of Christ?
 
+### For discussion
+
+1. How did David find peace while fleeing from his own son?
+2. What helps you sleep in faith when you feel rejected?
+
 ### So what for my faith?
 
 When many say “God won’t help you,” I can answer with who God is and who I am in him. I can do what lies in my hands, then lie down and sleep, trusting that deliverance belongs to the Lord, just as Jesus entrusted himself to the Father in death and rose again.
@@ -1098,6 +1163,11 @@ Ps 22 · Ps 14 · Ps 53 · Ps 110 · Matt 27:39–46 · Mark 15:34 · Luke 23:34
 4. How does the psalmist’s confidence develop from the fathers to himself?
 5. Which details of Ps 22 match the crucifixion rather than David’s life?
 6. How does the praise section move outward, and how did this happen in history?
+
+### For discussion
+
+1. Jesus prayed Psalm 22 on the cross. How does that deepen your understanding of His suffering?
+2. How does the psalm move from abandonment to praise?
 
 ### So what for my faith?
 
@@ -1182,6 +1252,11 @@ Ps 51 · 2 Sam 11–12 · 2 Sam 12:9, 13, 24–25 · Num 35:16 · Deut 22:22 · 
 5. What role does the Spirit play in vv. 10–12?
 6. Why does David say God does not delight in sacrifice, and what does he offer instead?
 
+### For discussion
+
+1. Psalm 51 shows that God's grace is greater than our sin. What sin do you need to bring honestly to God?
+2. What does a broken and contrite heart look like?
+
 ### So what for my faith?
 
 No sin is too great for God’s grace when I truly confess and forsake it. I can stop replaying my failures, ask God to wash me and give me a willing spirit, make restitution where I can, and then use my story to point other sinners to his mercy.
@@ -1262,6 +1337,11 @@ Ps 44 · Rom 8:35–37 · Ps 73:1–3 · Ps 51 · Josh 24:12 · Matt 27:39–44 
 5. Why is the repeated “you” in the lament significant?
 6. How does the NT use Ps 44:22, and what truths sustain believers in this kind of suffering?
 
+### For discussion
+
+1. Psalm 44 is the prayer of faithful people who suffer anyway. How do you pray when faithfulness seems to go unrewarded?
+2. How does Romans 8 use this psalm?
+
 ### So what for my faith?
 
 Faithfulness does not guarantee comfort; sometimes it brings shame and loss. When God seems asleep, I can still recall his past deeds, confess that he is sovereign, tell him honestly how it feels, and appeal to his unfailing love, walking in the company of Christ, the apostles, and the martyrs.
@@ -1341,6 +1421,11 @@ Ps 91 · Ps 139 · Ps 44 · Rom 8:36 · 2 Kgs 19:35 · 1 Sam 6:4–5 · Luke 4:9
 5. Describe the four stanzas of Psalm 139 and the attribute of God in each.
 6. Why does David end Psalm 139 by asking God to search him?
 
+### For discussion
+
+1. How does Psalm 91 speak of God's protection without promising an easy life?
+2. What comfort does Psalm 139 give you about being fully known?
+
 ### So what for my faith?
 
 I can live in God’s presence as my refuge, knowing that King Jesus is untouchable and has already trampled the serpent. And because God knows me completely, I don’t need to hide; I can ask him daily to search my heart and lead me in his way.
@@ -1418,6 +1503,11 @@ Ps 73 · Ps 93 · Ps 47:8 · Ps 96:10 · Ps 97:1 · Ps 99:1 · Ps 42–43 · Ps 
 5. What are the main weaknesses of the theory?
 6. How does Ps 73 show the sanctuary resolving a crisis of faith?
 
+### For discussion
+
+1. How did temple worship shape the Psalms?
+2. How can the Psalms shape your church's worship?
+
 ### So what for my faith?
 
 Worship is not just private feeling; God meets his people through shared forms, symbols, and words. When the success of the wicked unsettles me, I need to come back into God’s presence with his people, where I see the end of the story and can say, “Whom have I in heaven but you?”
@@ -1492,6 +1582,11 @@ Ps 73 · Ps 15 · Ps 46 · Ps 48 · Ps 84 · Ps 122 · Ps 50 · Ps 26:6–8 · P
 4. What does comparing Zion to Zaphon in Ps 48 claim?
 5. How did David expand the Mosaic cultus?
 6. What does Ps 15 require of those who would dwell on God’s holy hill?
+
+### For discussion
+
+1. In Psalm 73 Asaph's crisis is resolved in God's presence. How has worship helped you see things clearly?
+2. What does Psalm 15 say about who may dwell with God?
 
 ### So what for my faith?
 
@@ -1572,6 +1667,11 @@ Ps 2 · Ps 1 · Acts 4:25–28 · Acts 13:33 · Heb 1:5 · 2 Sam 7:12–14 · 1 
 5. In what senses is Jesus the Son of God?
 6. What response does the psalm demand of rulers and of all people?
 
+### For discussion
+
+1. Psalm 2 shows God laughing at the rebellion of nations. How does that comfort you?
+2. How is Jesus the King of Psalm 2?
+
 ### So what for my faith?
 
 The world’s rebellion against God is real but doomed; the true King already reigns. Since I am an heir with him, I can ask boldly, serve him with reverent joy, love and pray for those who oppose him, and find my blessing in taking refuge in the Son.
@@ -1647,6 +1747,11 @@ Ps 110 · Matt 22:41–46 · Mark 14:61–64 · Acts 2:30–36 · Heb 1:13 · He
 4. What do “sit,” “right hand,” and “footstool” signify?
 5. Why is the oath of v. 4 different from an ordinary prophecy?
 6. How does the “volunteer army” of v. 3 apply to the church?
+
+### For discussion
+
+1. Why is Psalm 110 the psalm most quoted in the New Testament?
+2. What does it mean that Christ reigns now as King and Priest?
 
 ### So what for my faith?
 
@@ -1728,6 +1833,11 @@ Ps 49 · Ps 42:5, 11; 43:5 · Ps 2 · Ps 23 · Ps 24:7–10 · Ps 100 · Ps 51:1
 5. What is the pivot in 1 Kgs 1–11, and what does it reveal about Solomon?
 6. How does Ps 24:7–10 use intercalation and ancient imagery?
 
+### For discussion
+
+1. How can paying attention to a psalm's structure help you understand its message?
+2. Which psalm's structure stood out to you?
+
 ### So what for my faith?
 
 Noticing how Scripture is crafted slows me down and helps me hear what God is actually saying. Psalm 49 asks me what gives me security and significance; wealth will stay behind, but God can ransom me from the grave and take me to himself.
@@ -1803,6 +1913,11 @@ Gen 3:15 · Gen 49:10 · 2 Sam 7:12–16 · 2 Kgs 11 · Ps 2 · Ps 22 · Ps 41:9
 4. How does the NT picture the overlap of this age and the age to come?
 5. What is the difference between a type and a direct prophecy? Give an example of each.
 6. Name and describe the four kinds of messianic psalms.
+
+### For discussion
+
+1. How do the Psalms point to Jesus?
+2. Which messianic psalm means most to you?
 
 ### So what for my faith?
 
@@ -1881,6 +1996,11 @@ Ps 16 · Acts 2:25–32 · Acts 13:34–37 · 2 Sam 23:2 · 1 Sam 2:1–10 · Ps
 5. How does the psalmist face death in vv. 9–11?
 6. What evidence shows that shachat in v. 10 means “corruption” rather than “pit”?
 
+### For discussion
+
+1. David trusted God even with his body in death. How does Psalm 16 give you hope beyond the grave?
+2. How did Peter use Psalm 16 at Pentecost?
+
 ### So what for my faith?
 
 If God is my portion, I already have the best inheritance, and no loss can take it. I can face death the way David did and Jesus did, entrusting even my body to God, because Christ’s resurrection guarantees that the path of life leads to joy in his presence forever.
@@ -1958,6 +2078,11 @@ Ps 19 · Ps 1 · Ps 119 · Ps 37 · Ps 49 · Ps 73 · Ps 78 · Pss 15–24 · De
 5. Why does Waltke translate zedim in v. 13 as “the insolent”?
 6. What logic connects the heavens (vv. 1–6) with the Torah (vv. 7–14)?
 
+### For discussion
+
+1. What do the wisdom psalms teach about living God's way?
+2. How do creation and Scripture both reveal God?
+
 ### So what for my faith?
 
 I only ever see part of the picture, so trusting my own judgment alone can lead me badly astray. God sees everything, so his word is more precious than gold and safer than my instincts. I can ask him to cleanse my hidden faults, keep me from arrogant influences, and make my words and thoughts pleasing to him.
@@ -2024,6 +2149,11 @@ Ps 19 · John 1:1–3 · Rom 1:20 · Job 28 · Prov 30:1–5 · Ruth 4:15 · Ps 
 4. What rewards does the law bring, and how does “the simple” differ from its meaning in Proverbs?
 5. What are the two petitions of vv. 12–13, and what do they reveal about the psalmist?
 6. Why is Psalm 19 not a legalistic prayer?
+
+### For discussion
+
+1. Psalm 19 praises God's word as more precious than gold. How do you value Scripture?
+2. What hidden faults do you need God to reveal?
 
 ### So what for my faith?
 
@@ -2107,6 +2237,11 @@ Ps 1–2 · Ps 3:5 · Ps 4:8 · Ps 7:17 · Ps 14 · Ps 53 · Ps 41:13 · Ps 72 �
 4. Name several techniques the editors used to group psalms.
 5. How are the five books marked off?
 6. Trace the story told by the five books from David to the coming King.
+
+### For discussion
+
+1. How does the shape of the five books of Psalms tell a story?
+2. How does knowing that shape help you read the Psalter as a whole?
 
 ### So what for my faith?
 

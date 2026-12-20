@@ -89,6 +89,11 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 5. In which section of the Hebrew Bible is the Song found, and what is that section about?
 6. Which two Pauline texts show that the Old Testament was written for Christians?
 
+### For discussion
+
+1. Why might God have included a book of love poetry in Scripture?
+2. How have you been taught to read the Song of Songs?
+
 ### So what for my faith?
 
 If the Song is as much God’s Word as Romans, I can’t skip it because it feels awkward. I want to come to it expecting the same thing I expect from the Gospels: that God will search my heart, give me life, and build hope and endurance in me.
@@ -178,6 +183,11 @@ Song 1:1, 7 · Song 2:8–3:5 · Song 3:5–11 · Song 5:9 · Song 6:8–9, 13 �
 5. State the five-part message of Song 8:6–10.
 6. Who are the two men in the Song, and who are the daughters of Jerusalem?
 7. In what three ways is the Song “feminist” wisdom literature?
+
+### For discussion
+
+1. What lesson does the Song's climax teach about love?
+2. How does reading the Song as wisdom change how you view it?
 
 ### So what for my faith?
 
@@ -270,6 +280,11 @@ Gen 1:26–28, 31 · Gen 2:7–8, 18–25 · Gen 3:16 · Gen 6–9 · Gen 19 · 
 5. What is the cultural mandate, and how is marriage tied to it?
 6. How do the flood and Sodom accounts show the seriousness of corrupting marriage?
 
+### For discussion
+
+1. How does Genesis 1–2 show marriage as very good?
+2. What does marriage picture about God's purposes?
+
 ### So what for my faith?
 
 Marriage isn’t the problem; I am, a sinner who needs grace every day. And whether married or single, my deepest longing is meant to be met only in Christ, the Bridegroom. That frees me to love without demanding that a person satisfy me completely, and it calls me to live so that others glimpse God’s love through how I love.
@@ -352,6 +367,11 @@ Song 1:2–4 · Song 2:5, 8–9 · Song 3:6–11 · Song 5:1, 7–8 · Song 6:8�
 6. Who are the daughters of Jerusalem, and what evidence supports this?
 7. How do Deut 17 and 1 Kgs 10–11 together portray Solomon?
 
+### For discussion
+
+1. What does it mean that the Song is love poetry? How should that shape the way we read it?
+2. Why is it important to read poetry as poetry?
+
 ### So what for my faith?
 
 The woman faces her test in a palace, surrounded by luxury and everyone urging her to say yes. My wilderness may look comfortable too. Wisdom didn’t keep Solomon faithful; only a heart that keeps choosing God’s way, one decision at a time, does.
@@ -427,6 +447,11 @@ Song 1:2–17 · Song 2:1–7, 8–17 · Song 3:1–5, 6–11 · Song 4:1–5:1 
 5. How many times does Solomon try to win her, and how does she answer?
 6. What is significant about the woman “coming up from the wilderness” in 8:5?
 
+### For discussion
+
+1. What does the refrain "do not arouse or awaken love until it pleases" teach?
+2. How does this apply to dating and relationships today?
+
 ### So what for my faith?
 
 The woman repeats her vow (“my beloved is mine and I am his”) every time the pressure rises. Faithfulness isn’t one decision but a promise I keep renewing, out loud, each time I’m tempted to trade it for something shinier.
@@ -496,6 +521,11 @@ Song 1:1 · Song 3:9 · Song 8:6–10 · Prov 1:1 · Prov 22:17–24:22 · Eccl 
 5. How does Van Pelt answer it?
 6. How do the superscription and the closing wisdom lesson together guide interpretation?
 
+### For discussion
+
+1. Why is it called the "Song of Songs"?
+2. How does knowing who wrote it help us read it?
+
 ### So what for my faith?
 
 Solomon’s best song is about the marriage he never had. That humbles me: knowing what is right is not the same as living it. I want to receive this book not just as information but as a warning and an invitation, from someone who learned the cost of folly the hard way.
@@ -563,6 +593,11 @@ Song 1:2–4 · Song 5:1 · Song 2:7 · Song 8:6–10 · 1 Kgs 11:3 · Gen 2:24
 4. What does “your name is oil poured out” mean?
 5. What would being brought into the king’s chambers mean for a harem virgin?
 6. Why must we read the harem’s words as a lie in the Song’s larger context?
+
+### For discussion
+
+1. How does the harem try to draw the woman in?
+2. What attractive offers today pull people away from faithful love?
 
 ### So what for my faith?
 
@@ -633,6 +668,11 @@ Song 1:5–8 · Song 3:1–4 · Song 6:8–9 · Song 8:11–12 · Song 2:15 · E
 5. What is the wordplay in the word “why” in 1:7?
 6. How might the harem’s reply in 1:8 be read, and what does it reveal about the woman?
 
+### For discussion
+
+1. The woman feels unfit for harem life. How can feeling out of place be a sign of faithfulness?
+2. Where do you feel out of step with your culture's values?
+
 ### So what for my faith?
 
 She doesn’t hide her rough hands or pretend to fit in; she simply says, “This isn’t who I am, and he is who I love.” I want that kind of honest, settled loyalty, the kind that names what my soul truly loves when the pressure is on to become someone else.
@@ -702,6 +742,11 @@ Song 1:9–17 · Song 2:16 · Esth 2:12 · Eccl 2:4–11 · 1 Kgs 7:1–12 · 1 
 4. How should we handle images like “your eyes are doves”?
 5. What contrast frames 1:12 and 1:16–17?
 6. How can we tell who is speaking in 1:15?
+
+### For discussion
+
+1. The harem offers jewelry and luxury. What riches tempt people to compromise?
+2. How does the woman resist?
 
 ### So what for my faith?
 
@@ -776,6 +821,11 @@ Song 2:1–7 · Song 3:5 · Song 7:8 · Song 8:3–5 · Gen 1:28 · Gen 15:9–1
 5. Why is the curse itself left unspoken?
 6. What wordplay lies behind “the gazelles” and “the does of the field”?
 
+### For discussion
+
+1. How does the woman combine desire with resolve?
+2. What does faithful longing look like?
+
 ### So what for my faith?
 
 Longing doesn’t have to turn into compromise. She aches for her beloved, yet she calls on God himself to guard her from settling for less. When I feel the pull of loneliness, I can bring that longing to God and ask him to strengthen my “no” to what isn’t his best.
@@ -844,6 +894,11 @@ Song 2:7–14 · Song 3:5–6 · Song 8:4–5, 11 · Eccl 2:4–6 · Gen 1:28 ·
 5. What is the double meaning of *zamir* in 2:12, and why does it matter?
 6. What does “my dove in the clefts of the rock” say about the woman’s situation?
 
+### For discussion
+
+1. What do you notice about how the shepherd is described?
+2. What makes his love different from Solomon's offers?
+
 ### So what for my faith?
 
 The shepherd can’t break down the wall; he can only call. God often works that way with me: he invites, he calls me to “arise and come away,” and I must respond. The season of new life is offered, but I have to step out of the place that keeps me hidden.
@@ -908,6 +963,11 @@ Song 2:8–17 · Song 6:3 · Song 7:10 · Song 8:5 · Judg 15:4–5 · Gen 3:8 �
 4. Why does she send the beloved away?
 5. What are the two meanings of *yom* in 2:17, and how do both fit?
 6. How does Van Pelt read Gen 3:8 in light of this word?
+
+### For discussion
+
+1. What are the "little foxes" that threaten love?
+2. What small things can damage a relationship if left unchecked?
 
 ### So what for my faith?
 
@@ -980,6 +1040,11 @@ Song 1:7 · Song 3:1–5 · Song 5:2–7 · Song 6:8–9 · Song 8:2 · Ps 103:1
 5. What approach to sexuality does Van Pelt draw from this passage?
 6. How does 3:5 function in the structure of the Song?
 
+### For discussion
+
+1. What does the woman's searching dream reveal about her heart?
+2. What does it mean to seek "the one my soul loves"?
+
 ### So what for my faith?
 
 The woman doesn’t fight temptation by trying not to want anything; she fights it by wanting the right thing more. I can guard my heart the same way, by treasuring God’s good gifts so deeply that the cheap counterfeits lose their pull.
@@ -1049,6 +1114,11 @@ Song 3:6–11 · Song 6:8–9 · Song 8:5 · Eccl 2:8 · 1 Kgs 10:10 · 2 Sam 23
 5. What double meaning does *ahavah* carry in 3:10?
 6. How does Van Pelt interpret the “crown” and “wedding” in 3:11?
 
+### For discussion
+
+1. How is Solomon's showy arrival meant to impress?
+2. How do you resist the pull of power and wealth?
+
 ### So what for my faith?
 
 Temptation arrives with a lot of perfume. Solomon’s display is overwhelming but empty, built for his pleasure, not her good. I need to look past the glitter and ask what a thing is really for, and who it is really serving.
@@ -1114,6 +1184,11 @@ Song 1:5–6, 10–11 · Song 2:16–17 · Song 4:1–7 · Song 6:8 · 1 Kgs 11:
 4. Why is the mention of her breasts a turning point?
 5. How does Solomon’s use of “until the day breathes” differ from hers?
 6. Why would “there is no flaw in you” be such a strong temptation?
+
+### For discussion
+
+1. How does flattery tempt us?
+2. How can you tell genuine love from flattery?
 
 ### So what for my faith?
 
@@ -1186,6 +1261,11 @@ Song 1:2–4 · Song 4:8–5:1 · Prov 5:15–20 · Prov 7 · Esth 2:12 · Deut 
 5. Why is 5:1 an illicit invitation rather than a celebration of marriage?
 6. How do Deut 17 and 1 Kgs 11 frame Solomon’s invitation?
 
+### For discussion
+
+1. Solomon moves from flattery to invitation. How does temptation escalate?
+2. What helps you stand firm when pressure increases?
+
 ### So what for my faith?
 
 She answers a king’s long, glittering speech with one short sentence: my garden is for my beloved. I don’t need to out-argue temptation; I need to know whom I belong to and say so plainly.
@@ -1256,6 +1336,11 @@ Song 3:1–5 · Song 4:1–5:1 · Song 5:2–9 · Song 2:5 · Judg 3:24 · Gen 2
 5. What happens just as she opens to her beloved, and what does it express?
 6. How does the oath in 5:8 differ from those in 2:7 and 3:5, and why does 5:9 imply two men?
 
+### For discussion
+
+1. How does the woman's second dream show her loyalty?
+2. How do we stay loyal when we feel overwhelmed?
+
 ### So what for my faith?
 
 Her heart was so set on her beloved that even her dreams said no to the king. That is the goal of sanctification: not just willpower in the daylight, but desires reshaped deep down, so that what God calls good becomes what I truly long for.
@@ -1319,6 +1404,11 @@ Song 5:9–16 · Song 4:1–7 · Dan 2:31–33 · Rev 1:13–16 · John 14:2–3
 4. What does Van Pelt mean by calling her description “eschatological”?
 5. Why does he say love is not blind but “sees better”?
 6. How does her portrait answer Solomon’s offer?
+
+### For discussion
+
+1. Why is her beloved better than Solomon in her eyes?
+2. What makes Christ more worthy of your love than anything the world offers?
 
 ### So what for my faith?
 
@@ -1389,6 +1479,11 @@ Song 6:1–10 · Song 4:1–3 · Song 2:16 · 1 Kgs 11:3 · 1 Kgs 3:1 · 1 Kgs 1
 5. What is the difference between queens and concubines?
 6. Why are the sun and moon given unusual names in 6:10?
 
+### For discussion
+
+1. "I am my beloved's and my beloved is mine." What does that mutual belonging mean?
+2. How does it describe a faithful marriage?
+
 ### So what for my faith?
 
 “You’re the special one” is still one of the oldest lines in the world. Her steady loyalty made the whole harem uneasy. When I hold firmly to what God says is good, my faithfulness may unsettle others, and that’s all right.
@@ -1454,6 +1549,11 @@ Song 6:4–13 · Song 7:1–9 · Song 4:5 · 1 Kgs 11:3 · Prov 26:4–5 · Gen 
 4. In which direction does the third description of her move, and what is its purpose?
 5. What is the difference between words that give and words that get?
 6. What is dittography, and where does it appear in this passage?
+
+### For discussion
+
+1. How does the woman leave the harem?
+2. What steps can you take to walk away from temptation?
 
 ### So what for my faith?
 
@@ -1521,6 +1621,11 @@ Song 1:2 · Song 2:6–7, 17 · Song 3:4 · Song 7:8–8:4 · Gen 2:8 · Gen 3:1
 4. What does “I have laid up for you” tell us after Solomon’s palm-tree speech?
 5. Why does she wish he were “like a brother”?
 6. How does the oath in 8:4 differ from 2:7 and 3:5, and why does it matter?
+
+### For discussion
+
+1. How does the woman's final rejection of Solomon show faithful love?
+2. What does it look like to keep choosing faithfulness?
 
 ### So what for my faith?
 
@@ -1598,6 +1703,11 @@ Song 1:6 · Song 3:6 · Song 8:5–14 · Gen 2:24 · Gen 16 · Prov 1–9 · Pro
 4. What does the “little sister” passage teach about the purpose of the Song?
 5. How does the woman reject Solomon in 8:11–12?
 6. Why is intimacy described as a spectrum, and why does that matter?
+
+### For discussion
+
+1. What is the Song's final lesson about love's strength?
+2. How does the love of Christ for His church fulfill the Song's vision?
 
 ### So what for my faith?
 

@@ -67,6 +67,11 @@ Ps 4:4–8 · Eph 4:26 · Ps 21:7 · Isa 26:3 · Phil 4:6–7 · Judg 4:19; 5:25
 5. How do John 19 and Matthew 21 illustrate the “B adds to A” view?
 6. Describe the three scenes of Psalm 23 and the shift in who is addressed.
 
+## For discussion
+
+1. How can Psalm 4 help you lie down and sleep in peace?
+2. What does Psalm 23 mean to you in your current season?
+
 ## So what for my faith?
 
 Peaceful sleep is an act of faith: I can lie down because I know who God is and who I am in him. Psalm 23 reminds me that the Shepherd’s care leads somewhere better than green pastures: to his own house forever.

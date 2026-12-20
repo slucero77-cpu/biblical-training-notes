@@ -56,6 +56,11 @@ Jeremiah 17:5–8 · Psalm 92:12 · 1 Samuel 23:29–24:2 · Habakkuk 3:19 · Ps
 5. How does Hosea 2 turn the Valley of Achor into a door of hope?
 6. Which leadership hand-offs happened at the Jordan near Jericho, and why does that matter for Jesus’s baptism?
 
+## For discussion
+
+1. Springs in the dry Rift Valley give Scripture its picture of living water. How has God refreshed you in a dry season?
+2. What does Ezekiel's river flowing into the Dead Sea promise about God's power to bring life?
+
 ## So what for my faith?
 
 Living water does nothing for me if I only admire it from a distance; I have to step into it. And God may not move me to an easier place, but he gives me feet fit for the cliffs I’m on. When I feel led into a wilderness, Hosea reminds me God may be wooing me back, turning my valley of trouble into a door of hope.

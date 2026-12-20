@@ -65,6 +65,11 @@ Genesis 37:1–36 · Genesis 38:1–30 · Genesis 39:1–23 · Psalm 51:4 · Mat
 5. Why does Joseph call adultery a sin against God rather than against Potiphar?
 6. What does Joseph’s imprisonment teach about faithfulness and suffering?
 
+## For discussion
+
+1. Can God keep His promises in spite of family dysfunction? How does Joseph's story answer that?
+2. Where do you need to trust God with a messy family situation?
+
 ## So what for my faith?
 
 It’s tempting to think bad parenting or my own past foolishness has disqualified me. Joseph’s story says God isn’t stopped by either. What kept Joseph steady was believing that the Lord was with him even when everything looked wrong, and that conviction made him trustworthy and able to say no to sin. Faithfulness may cost me, but God’s story isn’t over.

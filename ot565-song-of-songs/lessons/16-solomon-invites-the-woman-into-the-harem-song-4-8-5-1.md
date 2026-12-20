@@ -58,6 +58,11 @@ Song 1:2–4 · Song 4:8–5:1 · Prov 5:15–20 · Prov 7 · Esth 2:12 · Deut 
 5. Why is 5:1 an illicit invitation rather than a celebration of marriage?
 6. How do Deut 17 and 1 Kgs 11 frame Solomon’s invitation?
 
+## For discussion
+
+1. Solomon moves from flattery to invitation. How does temptation escalate?
+2. What helps you stand firm when pressure increases?
+
 ## So what for my faith?
 
 She answers a king’s long, glittering speech with one short sentence: my garden is for my beloved. I don’t need to out-argue temptation; I need to know whom I belong to and say so plainly.

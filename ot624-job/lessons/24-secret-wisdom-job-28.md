@@ -61,6 +61,11 @@ Job 28:1–28 · Job 9:5–10 · Prov 1:7 · Prov 1:20–33 · Prov 6:6–8 · P
 5. How does 1 Corinthians 1 illustrate type 3 wisdom?
 6. How does the closing line “The fear of the Lord, that is wisdom” fit a poem about hidden wisdom?
 
+## For discussion
+
+1. Job 28 says true wisdom is found only in fearing the Lord. Where are you searching for wisdom?
+2. How does this poem reset the whole book?
+
 ## So what for my faith?
 
 There are questions about my life that I cannot dig my way to answering, no matter how hard I try. God has not asked me to solve them; he has asked me to keep fearing him and turning from evil while I wait for him to show what he is doing.

@@ -4,7 +4,7 @@ Dr. Duane A. Garrett · BiblicalTraining.org (OT624) · Institute Elective cours
 
 A study guide to Dr. Duane A. Garrett’s 40-lesson course on the Book of Job. Job is the Old Testament’s great wrestling match with the problem of evil. Garrett walks through the prologue, the three cycles of debate, the wisdom poem, Elihu, and God’s speeches, arguing that Job is truly righteous, that the friends’ rigid retribution theology slides into the night spirit’s nihilism, and that God answers Job by showing he manages chaos and will himself defeat Behemoth and Leviathan, a hidden wisdom finally revealed at the cross.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

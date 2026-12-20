@@ -74,6 +74,11 @@ Prov 3:13–35 · Job 5:17 · Matt 5:3–12 · Gen 2:9 · Gen 3:22–24 · Gal 6
 5. List the neighbor obligations in 3:27–31.
 6. Describe how the seductress in Prov 7 persuades the youth, and what lie lies underneath.
 
+## For discussion
+
+1. Why is wisdom worth more than wealth?
+2. What does it mean that God used wisdom to create the world?
+
 ## So what for my faith?
 
 The same wisdom God used to make the world is offered to me, and it’s worth more than anything money buys. It shows up in ordinary kindness: helping my neighbor today rather than tomorrow. And when temptation sounds smooth, I need to remember where that road ends.

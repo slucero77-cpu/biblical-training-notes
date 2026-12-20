@@ -93,6 +93,11 @@ Psalm 1 · Malachi 2 · Isaiah 1–5 · Isaiah 6 · Isaiah 36–40 · 1 Kings 18
 5. Why is context so important for reading the Bible?
 6. Give three structural relationships and an example of each.
 
+### For discussion
+
+1. Why is it important to start with what the text says before deciding what we believe it means?
+2. Which step of inductive study (observe, interpret, apply) do you most often skip?
+
 ### So what for my faith?
 
 I often come to the Bible looking for support for what I already believe. Oswalt asks me to slow down, really look, and let the text correct me. God wants a relationship, not just right answers, so reading in context is a way of listening to him on his terms.
@@ -157,6 +162,11 @@ Genesis 2:4 · Genesis 5:1 · Genesis 6:9 · Genesis 10:1, 32 · Genesis 11:1–
 4. Describe the two movements, general to particular and particular to general.
 5. What is the problem in Genesis 1–11, and where does it climax?
 6. Why does Oswalt say only Jesus is the hero of the Bible?
+
+### For discussion
+
+1. Genesis is built around real people and their families. How does that show God working through ordinary lives?
+2. Why might genealogies matter more than we usually think?
 
 ### So what for my faith?
 
@@ -235,6 +245,11 @@ Genesis 1:1–2:3 · Genesis 1:2 · Genesis 1:21 · Genesis 1:26–28 · Genesis
 4. Describe the parallel between days 1–3 and days 4–6.
 5. What does creation by speech reveal about God and about us?
 6. What does it mean that humans are made in God’s image and given dominion?
+
+### For discussion
+
+1. Genesis 1–11 says humanity's problem is refusing to trust God. Where do you see that problem today?
+2. How does Genesis 12 begin God's answer to that problem?
 
 ### So what for my faith?
 
@@ -321,6 +336,11 @@ Genesis 2:4–25 · Genesis 2:9 · Genesis 2:18–23 · Genesis 3:1–19 · Exod
 5. Why does Oswalt call the serpent a provocateur rather than the cause of the fall?
 6. How is the curse related to blessing, and where does it fall for the man and the woman?
 
+### For discussion
+
+1. Why does it matter that the fall happened to real people in a real place?
+2. What does the serpent's strategy teach you about temptation?
+
 ### So what for my faith?
 
 The original temptation is still my daily one: to decide for myself what is good for me. Oswalt’s picture of the person stepping off a rooftop reminds me that God’s commands aren’t arbitrary limits but descriptions of how I’m made. Trust means letting God remain God, especially where I’m most tempted to define “good” on my own terms.
@@ -401,6 +421,11 @@ Genesis 3:1–13 · Genesis 4:1–26 · Genesis 4:7 · Genesis 4:23–24 · Exod
 5. What does God’s warning to Cain in Genesis 4:7 teach about sin?
 6. How does Genesis 4 end on a note of hope?
 
+### For discussion
+
+1. Sin starts with doubting God's goodness. Where are you tempted to doubt that God is good to you?
+2. How do shame and blame still show up when we sin?
+
 ### So what for my faith?
 
 So much of my sin starts with a quiet suspicion that God isn’t really for me. Cain’s story shows where that leads: comparison, rivalry, and the need to be right. When I trust that God will meet my needs, I can bless someone who gets ahead of me instead of resenting them, and listen to his voice as a child listens to a loving father.
@@ -480,6 +505,11 @@ Genesis 5:1–32 · Genesis 6:1–8 · Genesis 6:5 · Genesis 6:9–13 · Genesi
 5. Why does the flood fail to solve the human problem?
 6. What does “make a name for ourselves” reveal about the builders of Babel?
 
+### For discussion
+
+1. How does the flood show both God's judgment and His mercy?
+2. What does Noah's obedience teach about living faithfully in a corrupt culture?
+
 ### So what for my faith?
 
 I’m tempted to think the world would be fixed if we just got rid of the bad people, or if I could just stop doing bad things. Genesis says the problem goes deeper, into the heart that wants its own way. That drives me to the only real solution: a God who changes hearts, not just behavior.
@@ -555,6 +585,11 @@ Genesis 10:22 · Genesis 11:10–32 · Genesis 12:1–20 · Genesis 13:1–18 ·
 4. What does Abram’s handling of Lot show about trust?
 5. Why was Abram’s belief credited to him as righteousness?
 6. What is significant about God alone passing between the pieces in Genesis 15?
+
+### For discussion
+
+1. Why would God choose one childless couple to solve a worldwide problem?
+2. What does that choice say about how God works through weakness?
 
 ### So what for my faith?
 
@@ -636,6 +671,11 @@ Genesis 11:31–32 · Genesis 12:1–9 · Genesis 12:10–20 · Genesis 13:1–1
 5. Why might the narrator mention the Canaanites and Perizzites in 13:7?
 6. When does God renew his promise in chapter 13, and why is the timing important?
 
+### For discussion
+
+1. God asked Abram to leave his whole support system. What "support system" might God be asking you to trust Him beyond?
+2. How does Abram's faith show up in ordinary decisions like the one with Lot?
+
 ### So what for my faith?
 
 Abram’s question is mine: who supplies my needs? When I’m blessed, I’m tempted to credit my hard work; when I’m squeezed, I’m tempted to grab. Gratitude and open hands are the signs of trust. I want to be the kind of person who can let someone else choose first because I know God is enough.
@@ -711,6 +751,11 @@ Genesis 14:1–24 · Genesis 15:1–21 · Genesis 15:6 · Genesis 15:16 · Psalm
 4. Why did Abram refuse the king of Sodom’s offer?
 5. What does the Hebrew word behind “believed” in Genesis 15:6 mean?
 6. Why did God delay giving the land for 400 years?
+
+### For discussion
+
+1. Why did Abram refuse the king of Sodom's reward?
+2. What does it mean to you that God is your shield and great reward?
 
 ### So what for my faith?
 
@@ -790,6 +835,11 @@ Genesis 5:24 · Genesis 16:1–16 · Genesis 17:1–27 · Deuteronomy 10:16 · J
 5. Why was circumcision placed where it was, according to Oswalt?
 6. How does the Old Testament itself point beyond physical circumcision?
 
+### For discussion
+
+1. Abram and Sarai tried to fulfill God's promise their own way. Where have you tried to "help" God?
+2. How does God's patience with Abraham encourage you?
+
 ### So what for my faith?
 
 Thirteen years after his biggest mistake, Abram hears not a lecture but an invitation: walk with me and become whole. God hasn’t kicked me off the road either. My failures don’t disqualify me; he can build the next step out of them. The mark he wants most isn’t on my body but on my heart.
@@ -865,6 +915,11 @@ Genesis 18:1–33 · Genesis 18:14 · Genesis 18:19 · Genesis 19:1–38 · Gene
 4. What does Abraham’s intercession reveal about God’s character?
 5. List the effects of “settling in Sodom” on Lot and his family.
 6. What does Abraham’s lie to Abimelech teach about grace and temptation?
+
+### For discussion
+
+1. God called Abraham to do what is right and just. How does faith show itself in justice?
+2. What does Abraham's prayer for Sodom teach about intercession?
 
 ### So what for my faith?
 
@@ -942,6 +997,11 @@ Genesis 21:1–34 · Genesis 22:1–19 · Genesis 23:1–20 · Genesis 24:1–67
 5. Why does Genesis 23 give so much space to buying a burial cave?
 6. What two qualities of God does the servant celebrate in Genesis 24, and what do they mean?
 
+### For discussion
+
+1. What does the test of Isaac teach about trusting God with what we love most?
+2. How does Genesis 22 point forward to the cross?
+
 ### So what for my faith?
 
 The hardest question in this lesson is whether I want God or just what God gives. Anything I hold tighter than him will eventually hurt me and be hurt by me. Placing what I love in his hands isn’t losing it; it’s letting his love make it safe. And when grief comes, he can turn even that into a down payment on his promises.
@@ -1017,6 +1077,11 @@ Genesis 25:19–34 · Genesis 26 · Genesis 27:1–45 · Genesis 28:10–22 · G
 4. Describe Jacob’s false views of God, self, and sin.
 5. What does the staircase at Bethel teach about God?
 6. How does Jacob respond at Bethel, and how does God handle it?
+
+### For discussion
+
+1. Jacob was a self-reliant deceiver. Where do you see some of Jacob in yourself?
+2. Why does God choose people who need transformation rather than people who are already good?
 
 ### So what for my faith?
 
@@ -1094,6 +1159,11 @@ Genesis 29:1–30 · Genesis 29:31–30:24 · Genesis 30:25–43 · Genesis 31:1
 5. Why might the divine figure be called “a man,” according to Oswalt?
 6. What evidence shows Jacob has changed when he meets Esau?
 
+### For discussion
+
+1. God kept His promises to Jacob in spite of Jacob's failures. How have you seen God's faithfulness despite your own?
+2. What does Jacob learn from being deceived by Laban?
+
 ### So what for my faith?
 
 God often lets us run out of schemes before he changes us. Jacob had to be left alone in the dark before he would cling to God instead of grabbing at people. If I’m limping from a struggle, that limp might be a gift: a daily reminder that I can’t, but he can.
@@ -1167,6 +1237,11 @@ Genesis 32:30 · Genesis 33:1–20 · Genesis 34:1–31 · Genesis 35:1–29 · 
 4. What happens to God’s people when they “settle in Canaan”?
 5. What three things does Jacob tell his household to do before going to Bethel?
 6. What changes once transformation is realized in chapter 35?
+
+### For discussion
+
+1. What changed in Jacob after meeting God? Why is transformation gradual?
+2. Which fruit of transformation (courage, humility, generosity) do you most want to see in your life?
 
 ### So what for my faith?
 
@@ -1247,6 +1322,11 @@ Genesis 35:27–29 · Genesis 36:1–43 · Genesis 37:1–11 · Genesis 45:1–8
 5. How does the Joseph narrative show both continuity and continuation with the earlier stories?
 6. What question does the Joseph story raise at a deeper level?
 
+### For discussion
+
+1. Why was Peniel the turning point in Jacob's life?
+2. Have you had a "wrestling with God" moment? What came out of it?
+
 ### So what for my faith?
 
 I can trust God when life is going well; Joseph’s story asks whether I’ll trust him when it isn’t. God’s provision may be himself rather than better circumstances. And the reminder that I don’t have to defend or justify myself is freeing: I can let God be my defender.
@@ -1325,6 +1405,11 @@ Genesis 37:1–36 · Genesis 38:1–30 · Genesis 39:1–23 · Psalm 51:4 · Mat
 5. Why does Joseph call adultery a sin against God rather than against Potiphar?
 6. What does Joseph’s imprisonment teach about faithfulness and suffering?
 
+### For discussion
+
+1. Can God keep His promises in spite of family dysfunction? How does Joseph's story answer that?
+2. Where do you need to trust God with a messy family situation?
+
 ### So what for my faith?
 
 It’s tempting to think bad parenting or my own past foolishness has disqualified me. Joseph’s story says God isn’t stopped by either. What kept Joseph steady was believing that the Lord was with him even when everything looked wrong, and that conviction made him trustworthy and able to say no to sin. Faithfulness may cost me, but God’s story isn’t over.
@@ -1398,6 +1483,11 @@ Genesis 39:20–23 · Genesis 40:1–23 · Genesis 41:1–57 · Genesis 41:38 ·
 5. How does the Joseph–Daniel parallel function as an inclusio?
 6. How does Oswalt’s “general” illustration explain God’s sovereignty and human choice?
 
+### For discussion
+
+1. Joseph never gave up on God in prison. How can you stay faithful when you feel forgotten?
+2. What does Joseph's integrity with Potiphar's wife teach you?
+
 ### So what for my faith?
 
 Joseph’s circumstances kept getting worse, but his spirit didn’t. Because his future was in God’s hands, he was free from self-pity and free to notice others. I want that same freedom: to trust that God is with me in the pit, and to let his Spirit make me humble, trustworthy, and caring, even toward people who have wronged me.
@@ -1469,6 +1559,11 @@ Genesis 42:1–38 · Genesis 43:1–34 · Genesis 44:1–34 · Genesis 45:1–15
 4. Explain “You meant evil against me, but God meant it for good.”
 5. How does Oswalt distinguish providence from determinism?
 6. What does Joseph’s request about his bones express?
+
+### For discussion
+
+1. Joseph's tests were meant to bring his brothers to repentance. How can love be firm?
+2. How does Judah's offer to take Benjamin's place show real change?
 
 ### So what for my faith?
 
@@ -1544,6 +1639,11 @@ Genesis 39:2–23 · Genesis 41:38 · Genesis 43:23 · Genesis 46:1–4 · Genes
 4. Why is it significant that Jacob blesses Pharaoh?
 5. Trace the development of covenant through Genesis.
 6. How does Genesis end, and how does that ending answer the problem of chapters 1–11?
+
+### For discussion
+
+1. "You meant it for evil, but God meant it for good." Where have you seen this in your life?
+2. How does Joseph's forgiveness challenge you?
 
 ### So what for my faith?
 

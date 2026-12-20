@@ -64,6 +64,11 @@ Prov 22:4 · Exod 14:31 · Jer 9:23–24 · Prov 28:11 · Prov 26:12, 16 · Prov
 5. How do 18:10 and 18:11 contrast true and false security?
 6. What does Deut 8 warn about prosperity?
 
+## For discussion
+
+1. How can wealth tempt us to make money our god?
+2. Where might money be competing for your trust?
+
 ## So what for my faith?
 
 I need to ask honestly what I’m depending on for security and significance. Money is a good gift but a terrible god. When I’m comfortable, that’s exactly when I need to remember that God gave me the ability to earn it, and run to him as my real tower.

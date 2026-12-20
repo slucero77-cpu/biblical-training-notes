@@ -66,6 +66,11 @@ Judges 4–5 · Judges 7:1–8 · 1 Samuel 11 · 1 Samuel 28 · 1 Samuel 31 · 1
 5. What Elisha stories does Jesus echo in this region?
 6. Why did the men of Jabesh-gilead risk rescuing Saul’s body?
 
+## For discussion
+
+1. Why did so many battles take place in the Jezreel Valley?
+2. What does this valley's history teach about God's control over the nations?
+
 ## So what for my faith?
 
 Where Baal, the storm god, should have won, the Lord sent the fire and then the rain, and the chariots that seemed unstoppable got stuck in mud. God is Lord over the very things I’m tempted to trust or fear. And like Jesus looking across this valley, I can learn God’s character by remembering what he has done before.

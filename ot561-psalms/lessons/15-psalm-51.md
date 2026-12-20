@@ -70,6 +70,11 @@ Ps 51 · 2 Sam 11–12 · 2 Sam 12:9, 13, 24–25 · Num 35:16 · Deut 22:22 · 
 5. What role does the Spirit play in vv. 10–12?
 6. Why does David say God does not delight in sacrifice, and what does he offer instead?
 
+## For discussion
+
+1. Psalm 51 shows that God's grace is greater than our sin. What sin do you need to bring honestly to God?
+2. What does a broken and contrite heart look like?
+
 ## So what for my faith?
 
 No sin is too great for God’s grace when I truly confess and forsake it. I can stop replaying my failures, ask God to wash me and give me a willing spirit, make restitution where I can, and then use my story to point other sinners to his mercy.

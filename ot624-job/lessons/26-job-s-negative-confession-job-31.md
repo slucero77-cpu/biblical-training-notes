@@ -68,6 +68,11 @@ Job 31:1–40 · Job 22:6–9, 24–25 · Gen 1:27 · Matt 5:28 · Matt 6:19–2
 5. What does “raising my hand against the fatherless” in court refer to?
 6. Why does Garrett insist Job’s negative confession is true and important for reading the book?
 
+## For discussion
+
+1. Job's oaths in chapter 31 cover even hidden sins like lust. What does integrity of heart look like for you?
+2. Which of Job's commitments challenges you most?
+
 ## So what for my faith?
 
 Job’s integrity reached into hidden places: his eyes, his attitude toward enemies, how he treated people with no power. Real righteousness is not just avoiding public scandal; it is living before a God who sees every step, and treating every person as made by the same Creator.

@@ -68,6 +68,11 @@ Ps 1:1–6 · Job 5:17–18 · Matt 5:3–12 · John 14:6 · Pss 15, 24 · Ps 36
 5. Explain the progressive hardening in verse 1.
 6. Why did the psalmist find the law to be life while Paul found it brought death?
 
+## For discussion
+
+1. Psalm 1 contrasts two ways of life. Which path describes your habits this week?
+2. What does it look like to delight in God's instruction?
+
 ## So what for my faith?
 
 What I let into my mind day after day shapes the way I walk. Sin that once shocked me can slowly become normal. Psalm 1 calls me to delight in God’s Word and to stay rooted near that stream, depending on God like a child.

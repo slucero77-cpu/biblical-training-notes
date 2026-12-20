@@ -74,6 +74,11 @@ Prov 31:1–31 · Ruth 3:11 · 1 Pet 3:6 · Jer 25:10 · Job 18:6 · Job 29:8 ·
 5. What is at the center of the chiasm in vv. 20–27, and why does it matter?
 6. Why is she ultimately praised?
 
+## For discussion
+
+1. What qualities of the valiant wife stand out to you?
+2. How does Proverbs 31 honor work and generosity?
+
 ## So what for my faith?
 
 The ideal woman in Proverbs is strong, enterprising, generous and wise, and her deepest beauty is the fear of the LORD. Whoever I am, I can aim for that same mix of hard work, open-handedness and godliness, and be quick to praise it in others.

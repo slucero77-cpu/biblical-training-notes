@@ -63,6 +63,11 @@ Genesis 18:1–33 · Genesis 18:14 · Genesis 18:19 · Genesis 19:1–38 · Gene
 5. List the effects of “settling in Sodom” on Lot and his family.
 6. What does Abraham’s lie to Abimelech teach about grace and temptation?
 
+## For discussion
+
+1. God called Abraham to do what is right and just. How does faith show itself in justice?
+2. What does Abraham's prayer for Sodom teach about intercession?
+
 ## So what for my faith?
 
 God didn’t choose Abraham just to save him but to make him a partner in blessing the world. That changes how I think about my own faith: it’s not only about my forgiveness, it’s about God reshaping my character so I can live his design and invite others into it. And Abraham’s slip reminds me to know my weak spot and stay under God’s hand.

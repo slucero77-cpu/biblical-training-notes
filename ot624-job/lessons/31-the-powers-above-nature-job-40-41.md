@@ -61,6 +61,11 @@ Job 40:6–14 · Job 24:1–12 · Job 21:7–13 · Ps 101:1–8 · Gen 18:22–2
 5. How does Abraham’s plea in Genesis 18 connect to Job’s complaint?
 6. What is God really asking Job in 40:7–14, according to Garrett?
 
+## For discussion
+
+1. God, not Job, rules justice in the world. How does that free you from having to fix everything?
+2. Where do you need to trust God's justice right now?
+
 ## So what for my faith?
 
 I often wonder why God doesn’t just wipe out evil right now. God’s challenge to Job reminds me that true justice for the whole world takes more than power; it takes a wisdom I don’t have. I can cry out for justice and still trust the Judge of all the earth to do right in his way and time.

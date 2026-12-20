@@ -66,6 +66,11 @@ Ps 90 · Ps 137 · Ps 44:22 · Rom 8:36 · Ps 22:1 · Ps 23 · Ps 88 · 2 Tim 3:
 5. Describe alternating, chiastic, and concentric structures, with Waltke’s water images.
 6. What distinguishes the psalmists’ complaints from Job’s, according to Waltke?
 
+## For discussion
+
+1. Which psalm has meant the most to you, and why?
+2. How can the Psalms train you to pray?
+
 ## So what for my faith?
 
 The Psalms give me words for every mood, from anguish to joy, and they teach me to speak to God, not just about him. Studying them should lead me back into prayer, with a humble heart that depends on God the way the psalmists did.

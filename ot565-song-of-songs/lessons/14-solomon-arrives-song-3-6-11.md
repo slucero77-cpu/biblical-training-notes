@@ -56,6 +56,11 @@ Song 3:6–11 · Song 6:8–9 · Song 8:5 · Eccl 2:8 · 1 Kgs 10:10 · 2 Sam 23
 5. What double meaning does *ahavah* carry in 3:10?
 6. How does Van Pelt interpret the “crown” and “wedding” in 3:11?
 
+## For discussion
+
+1. How is Solomon's showy arrival meant to impress?
+2. How do you resist the pull of power and wealth?
+
 ## So what for my faith?
 
 Temptation arrives with a lot of perfume. Solomon’s display is overwhelming but empty, built for his pleasure, not her good. I need to look past the glitter and ask what a thing is really for, and who it is really serving.

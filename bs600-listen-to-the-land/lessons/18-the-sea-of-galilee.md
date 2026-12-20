@@ -64,6 +64,11 @@
 5. Why did Jesus say “tell no one” in Galilee but “go tell everyone” in the Decapolis?
 6. How did Jesus use the local horizon in Matthew 5 and Luke 14?
 
+## For discussion
+
+1. Capernaum stood where different worldviews met. Where in your life do worldviews meet, and how can you shine there?
+2. How does knowing the lake's geography deepen the storm stories?
+
 ## So what for my faith?
 
 Jesus gathered fishermen, a tax collector and a Zealot and taught them to live together. I’m called to that same kind of community with people I’d never naturally choose. And Jesus pointed at real things, salt, a city, a tower, to say what my life should look like; I can let ordinary sights around me preach too.

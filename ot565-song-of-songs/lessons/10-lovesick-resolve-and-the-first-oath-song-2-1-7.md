@@ -60,6 +60,11 @@ Song 2:1–7 · Song 3:5 · Song 7:8 · Song 8:3–5 · Gen 1:28 · Gen 15:9–1
 5. Why is the curse itself left unspoken?
 6. What wordplay lies behind “the gazelles” and “the does of the field”?
 
+## For discussion
+
+1. How does the woman combine desire with resolve?
+2. What does faithful longing look like?
+
 ## So what for my faith?
 
 Longing doesn’t have to turn into compromise. She aches for her beloved, yet she calls on God himself to guard her from settling for less. When I feel the pull of loneliness, I can bring that longing to God and ask him to strengthen my “no” to what isn’t his best.

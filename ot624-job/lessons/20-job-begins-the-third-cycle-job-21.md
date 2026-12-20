@@ -54,6 +54,11 @@ Job 21 · Psalm 73:3–14 · Jeremiah 12:1 · Ecclesiastes 9:2–3
 5. What point does Job make about death in 21:23–26?
 6. How does Job answer the friends’ appeal to the elders?
 
+## For discussion
+
+1. Job's personal hope is settled, but the problem of evil in the world remains. How do you live with unanswered questions?
+2. Why do the wicked sometimes prosper?
+
 ## So what for my faith?
 
 Job refused to pretend that life is fair. Neither should I. Many who ignore God do fine, and many who love him suffer. Faith does not mean denying that; it means bringing it honestly to God and waiting for his answer, as the psalmist did when he entered God’s sanctuary and saw the end (Ps 73:17).

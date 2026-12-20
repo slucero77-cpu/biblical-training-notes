@@ -62,6 +62,11 @@ Ps 8 · Ps 1–7 · Ps 14 · Ps 149 · John 12:20–23 · John 1:29 · Luke 19:3
 5. What do the words enosh, “mindful,” and “care” (paqad) tell us about God’s view of humanity?
 6. How does Hebrews 2 apply Psalm 8 to Jesus?
 
+## For discussion
+
+1. Psalm 8 marvels at God's care for humans. What makes you marvel at God's care?
+2. How does Hebrews apply Psalm 8 to Jesus?
+
 ## So what for my faith?
 
 Under an immense sky I am tiny, yet God remembers me and has crowned me to serve under him. My strength against evil is not force or revenge but childlike dependence expressed in prayer and praise, and I can rule well only as Jesus, the true Son of Man, rules through me.

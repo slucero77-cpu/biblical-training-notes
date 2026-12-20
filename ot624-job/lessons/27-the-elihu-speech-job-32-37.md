@@ -59,6 +59,11 @@ Job 32:1–22 · Job 33:1–33 · Job 34:6–13 · Job 36:4–17 · Job 4:2–9 
 5. What evidence suggests the book deliberately sidelines Elihu?
 6. According to Garrett, why are the Elihu speeches in the book at all?
 
+## For discussion
+
+1. Elihu claims to have the answers. Why are young, confident voices sometimes wrong and sometimes helpful?
+2. What, if anything, does Elihu add to the conversation?
+
 ## So what for my faith?
 
 When someone is suffering, it is tempting to rush in with my explanation, sure I can fix what others missed. Elihu warns me that many words and confident answers can simply repeat the same mistakes. Sometimes faithfulness means being quiet and waiting for God to speak.

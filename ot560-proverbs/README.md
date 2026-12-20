@@ -4,7 +4,7 @@ Dr. Bruce K. Waltke · BiblicalTraining.org (OT560) · Institute Elective course
 
 Study notes on Dr. Bruce K. Waltke’s 27-lesson Institute elective on Proverbs. Waltke reads Proverbs as a carefully composed book: a prologue of parental lectures and Woman Wisdom’s speeches (chs. 1–9), then Solomon’s proverbs and other collections, whose meaning deepens when read in clusters and as a whole. He then works topically through money, speech, marriage, parenting and politics, and closes with the book’s theology and its fulfillment in Christ.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

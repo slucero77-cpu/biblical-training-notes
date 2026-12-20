@@ -59,6 +59,11 @@ Job 29:1–25 · Job 30:1–31 · Job 22:6–9 · Job 9:5–10 · Ps 1:3 · Ps 2
 5. What does Job mean by “God binds me like the neck of my garment”?
 6. What is the significance of Job calling himself a brother of jackals and companion of owls?
 
+## For discussion
+
+1. Job remembers walking with God in better days. How do memories of God's past goodness affect you in hard times?
+2. What does Job's former life teach about using blessing well?
+
 ## So what for my faith?
 
 Job missed God more than his wealth, and even his reputation. When I lose things, it is worth asking what I grieve most. A season when God feels distant is painful, but longing for him is itself a sign of real faith.

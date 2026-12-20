@@ -4,7 +4,7 @@ Dr. Cyndi Parker · BiblicalTraining.org (BS600) · Institute Elective course ·
 
 This guide follows Dr. Cyndi Parker’s 21 lectures on biblical geography. Parker teaches us to “listen to the land”: its rocks and soil, rain and seasons, roads and valleys. Region by region, she circles the land from the Transjordan through the Negev, Judah, Jerusalem, Benjamin and the Shephelah, then north through Samaria and Galilee to Dan and Caesarea Philippi, showing how geography explains the stories of the Old Testament and the life and teaching of Jesus.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

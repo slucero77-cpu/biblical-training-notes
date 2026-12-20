@@ -62,6 +62,11 @@ Job 41:1–34 · Job 1:6–12 · Job 2:1–7 · Ps 74:12–15 · Ps 104:26 · Is
 5. What does Leviathan represent in Isaiah 27:1 and its context?
 6. Why does Garrett identify Leviathan in Job with Satan?
 
+## For discussion
+
+1. Leviathan pictures a supernatural force of chaos. How does Revelation pick up this image?
+2. How does knowing God rules over evil powers encourage you?
+
 ## So what for my faith?
 
 The evil behind the world’s suffering is stronger than any human weapon, and I cannot defeat it. But the book of Job does not leave Satan’s challenge hanging. God himself takes on Leviathan, and my hope rests on the One who alone can slay the dragon.

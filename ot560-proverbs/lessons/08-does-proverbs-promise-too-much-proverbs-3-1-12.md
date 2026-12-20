@@ -62,6 +62,11 @@ Prov 3:1–12 · Job 1:8 · Job 4:3–6 · Job 22:5–9 · Job 42:7 · 2 Tim 3:1
 5. How does Prov 12:28 point to life beyond death?
 6. What do “all your heart,” “all your ways” and “lean not on your own understanding” add up to?
 
+## For discussion
+
+1. Does Proverbs promise too much? How do you understand its promises of life and prosperity?
+2. How can these promises hold true even when life is hard?
+
 ## So what for my faith?
 
 God’s promises are sure, but they are measured by the end, not by how this week goes. When the righteous suffer, I can still trust that life, not death, has the last word, because Christ rose.

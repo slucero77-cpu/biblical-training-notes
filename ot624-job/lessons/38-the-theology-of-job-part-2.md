@@ -57,6 +57,11 @@ Job 28:28 · Dan 7–8 · Prov 24:19–20 · Rev 6:9–11 · 1 Cor 1:18–25 · 
 5. What does Revelation 6:9–11 teach about waiting and perseverance?
 6. How does Ephesians 3 connect to the hidden wisdom of Job 28 and Behemoth?
 
+## For discussion
+
+1. How does a hidden heavenly struggle help explain suffering on earth?
+2. How does this book point to Christ's victory?
+
 ## So what for my faith?
 
 When evil seems to be winning, I am only seeing the earthly side of the story. Like the souls under the altar, I may have to wait a little longer, but my faithful endurance matters to God, and his hidden wisdom has already been revealed at the cross.

@@ -53,6 +53,11 @@ Joshua 10:42 · Judges 1–3 · Judges 2:7–19 · Judges 13–16 · Judges 17�
 5. What does the closing line of Judges, “everyone did as he saw fit,” mean?
 6. What lessons does the book of Ruth teach, and why is its genealogy significant?
 
+## For discussion
+
+1. Where do you see the cycle of Judges (sin, trouble, crying out, rescue) in your own life?
+2. How does Ruth show God's faithfulness in an ordinary family during dark times?
+
 ## So what for my faith?
 
 Judges warns me how quickly a generation, a church or a person can drift once the fire of revival fades, so faithfulness has to be renewed, not assumed. Ruth reminds me I do not have to follow the culture downhill; ordinary kindness and obedience in one small town mattered to God’s plan. And Jesus’ family tree tells me no past is too broken for God to redeem.

@@ -49,6 +49,11 @@ Job 1–2 · Job 3 · Job 4–27 · Job 28:28 · Job 29–31 · Job 32–37 · J
 5. Why does God say Job spoke rightly?
 6. How does the book point beyond this life?
 
+## For discussion
+
+1. Job's friends assumed people always get what they deserve. Where do you hear that idea today?
+2. How does God's answer to Job comfort you in suffering without explaining everything?
+
 ## So what for my faith?
 
 When suffering comes, I may never learn why, and neither did Job. What I can know is that God is in charge and knows what he is doing. I should be slow to tell a hurting person that their pain must be punishment for sin. And I can be honest with God about how unfair life feels, as long as I do not turn away from him, because the best is yet to come.

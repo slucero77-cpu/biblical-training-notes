@@ -69,6 +69,11 @@ Prov 20:15 · Prov 10:6–14 · Prov 11:30 · Prov 13:14 · Prov 18:20–21 · P
 5. What does each letter of “gentle BREATH” stand for?
 6. What are the four sources of good speech?
 
+## For discussion
+
+1. Which kind of words come most easily to you: words that heal or words that wound?
+2. How can you use your words to bless someone this week?
+
 ## So what for my faith?
 
 My words can heal or wound, and I usually feel the effects myself too. I want to answer gently, stop gossip with me, think before I speak, and aim to love rather than to win the argument.

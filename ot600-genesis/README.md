@@ -4,7 +4,7 @@ Dr. John N. Oswalt · BiblicalTraining.org (OT600) · Institute Elective course 
 
 This guide follows Dr. John N. Oswalt’s 20 lectures on Genesis, taught as a model of inductive Bible study. Oswalt reads Genesis as one story: chapters 1–11 show the human problem (refusing to trust God and insisting on supplying our own needs), and chapters 12–50 show God’s solution in three lives, Abraham, Jacob and Joseph, who learn to trust, believe and obey.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

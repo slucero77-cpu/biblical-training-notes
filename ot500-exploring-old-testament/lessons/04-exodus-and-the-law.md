@@ -58,6 +58,11 @@ Exodus 3:4 · Exodus 4:10 · Exodus 12:38 · Exodus 18 · Exodus 19–23 · Exod
 5. What is paradigmatic law, and how did an Israelite judge use it?
 6. What does it mean that Exodus is “bifid”?
 
+## For discussion
+
+1. God rescued Israel before giving the law. How does that order shape your obedience?
+2. What does the tabernacle tell you about God's desire to live among His people?
+
 ## So what for my faith?
 
 When God calls “Moses, Moses,” he speaks as a close friend. He also saw Israel’s long suffering in Egypt and acted in his time. That tells me God notices my hardships and calls me by name. And because his commands are paradigms, I cannot excuse myself on a technicality; I am meant to ask what the principle requires and live it out wisely.

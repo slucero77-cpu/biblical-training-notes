@@ -66,6 +66,11 @@ Ps 117 · Ps 47:1 · Ps 134:1–2 · Ps 29:1–2 · Ps 106:48 · Exod 15:20–21
 5. What is the difference between incommunicable and communicable attributes? Give examples.
 6. What does Exodus 34:6–7 reveal about God’s glory?
 
+## For discussion
+
+1. Hymns call for praise and then give reasons. What reasons do you have to praise God today?
+2. How can you make your praise more specific?
+
 ## So what for my faith?
 
 Praise is not a performance but the overflow of a life that loves God. I can join the psalmists in telling others specifically what God has done for me, and in praising him not to get something but simply because of who he is.

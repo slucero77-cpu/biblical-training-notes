@@ -66,6 +66,11 @@ Ps 2 · Ps 1 · Acts 4:25–28 · Acts 13:33 · Heb 1:5 · 2 Sam 7:12–14 · 1 
 5. In what senses is Jesus the Son of God?
 6. What response does the psalm demand of rulers and of all people?
 
+## For discussion
+
+1. Psalm 2 shows God laughing at the rebellion of nations. How does that comfort you?
+2. How is Jesus the King of Psalm 2?
+
 ## So what for my faith?
 
 The world’s rebellion against God is real but doomed; the true King already reigns. Since I am an heir with him, I can ask boldly, serve him with reverent joy, love and pray for those who oppose him, and find my blessing in taking refuge in the Son.

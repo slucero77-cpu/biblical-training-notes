@@ -85,6 +85,11 @@ Acts 6:4 (the ministry of the Word)
 5. Why should every Christian ministry have the Bible at its center?
 6. What kinds of reference tools does the lecturer recommend for finding answers?
 
+### For discussion
+
+1. Have you ever read the whole Old Testament? What has helped or hindered you?
+2. Why do Christians need the Old Testament to understand Jesus?
+
 ### So what for my faith?
 
 God chose to reveal himself through real events in real history, and he gave us a book so we could know them. If I cannot place David or say anything about Haggai, part of what God gave me to build my confidence is still unopened. This course is a chance to read the whole Old Testament, not just favorite passages, and to learn it in a way I can pass on to someone else.
@@ -155,6 +160,11 @@ Genesis 1:1–2:3 · Genesis 1:14–19 · Genesis 1:26–28 · Genesis 2:4 · Ge
 5. What does the “knowledge of good and evil” mean, and why was it forbidden?
 6. In what sense did Adam and Eve die on the day they ate?
 
+### For discussion
+
+1. What does Genesis teach about the goodness of God's creation and what went wrong?
+2. How do the "origin stories" of Genesis help explain your own world?
+
 ### So what for my faith?
 
 Being made in God’s image means my life has a job description: to represent God and do his will on earth as it is done in heaven. That gives every person, including me, real dignity. Genesis also reminds me that God rests and wants me to rest; refusing a Sabbath is not extra devotion. And since God worked through liars and schemers in Genesis, I cannot say I am too flawed for him to use.
@@ -217,6 +227,11 @@ Genesis 2:18–23 · Genesis 6:1–8 · Genesis 9:20–27 · Genesis 11:27–32 
 4. Why is the so-called “curse of Ham” a misreading?
 5. What does the change of pace between Genesis 1–11 and 12–24 tell us about the book’s purpose?
 6. What did God mean when he said the sin of the Amorites had not yet reached its full measure?
+
+### For discussion
+
+1. How does Genesis present man and woman as equal partners?
+2. Which misread passage in Genesis surprised you most, and why?
 
 ### So what for my faith?
 
@@ -289,6 +304,11 @@ Exodus 3:4 · Exodus 4:10 · Exodus 12:38 · Exodus 18 · Exodus 19–23 · Exod
 5. What is paradigmatic law, and how did an Israelite judge use it?
 6. What does it mean that Exodus is “bifid”?
 
+### For discussion
+
+1. God rescued Israel before giving the law. How does that order shape your obedience?
+2. What does the tabernacle tell you about God's desire to live among His people?
+
 ### So what for my faith?
 
 When God calls “Moses, Moses,” he speaks as a close friend. He also saw Israel’s long suffering in Egypt and acted in his time. That tells me God notices my hardships and calls me by name. And because his commands are paradigms, I cannot excuse myself on a technicality; I am meant to ask what the principle requires and live it out wisely.
@@ -350,6 +370,11 @@ Exodus 20:1–17 · Exodus 25:16 · Leviticus 19:18 · Deuteronomy 4:26 · Deute
 4. What does it mean to call covenant “extended kinship”?
 5. Explain the hierarchy of 2, 10 and 601 commandments. Which carry into the New Covenant?
 6. What is the biggest difference between the Old and New Covenants?
+
+### For discussion
+
+1. How does seeing the law as a covenant of family belonging change how you view it?
+2. How do the two great commandments sum up the whole law?
 
 ### So what for my faith?
 
@@ -416,6 +441,11 @@ Exodus 20:5–6 · Genesis 4:24 · Job 33:14 · Proverbs 6:16 · Proverbs 30:15�
 5. Why did Israel wander for forty years in Numbers?
 6. Why is Deuteronomy so important, and how is it structured?
 
+### For discussion
+
+1. God wants to bless thousands of generations. How does that encourage you about your family's future?
+2. What does Israel's wilderness failure teach about trusting God?
+
 ### So what for my faith?
 
 God’s warning about the “third and fourth generation” turns out to be a promise: his heart is to bless thousands of generations. And loving him and my neighbor is not about working up a feeling; it is about loyal, practical action. I can obey the great commandments today, even on days my emotions lag behind.
@@ -480,6 +510,11 @@ Genesis 2:24 · Genesis 15:16 · Numbers 27:1–11 · Numbers 35 · Deuteronomy 
 4. What were the cities of refuge for, and how do they show God as a “culture buster”?
 5. Why did Joshua call the people to renew the covenant, and what did he mean by “you are not able to serve the Lord”?
 6. What was the real spiritual danger facing Joshua’s generation?
+
+### For discussion
+
+1. Israel received a land they did not earn. What have you received from God that you did not earn?
+2. What does Joshua teach about faithfulness in a new season?
 
 ### So what for my faith?
 
@@ -546,6 +581,11 @@ Deuteronomy 20 · Joshua 6–9 · Joshua 8:30–35 · Judges 5:20 · 1 Samuel 14
 5. Why did thirty-six deaths at Ai cause such panic?
 6. How does the holy war theme reach its climax in Revelation?
 
+### For discussion
+
+1. How was the conquest a unique act of God's judgment, not a model for today?
+2. What does the sin at Ai teach about hidden disobedience?
+
 ### So what for my faith?
 
 In spiritual battles I am not the hero; God is. My part is to stand behind him, trust him, and obey fully. Ai warns me that “small” hidden disobedience is not small; it can put me on the wrong side. And Revelation promises that God’s war ends with the defeat of all evil, even death.
@@ -611,6 +651,11 @@ Joshua 10:42 · Judges 1–3 · Judges 2:7–19 · Judges 13–16 · Judges 17�
 4. Why do only six judges get full stories?
 5. What does the closing line of Judges, “everyone did as he saw fit,” mean?
 6. What lessons does the book of Ruth teach, and why is its genealogy significant?
+
+### For discussion
+
+1. Where do you see the cycle of Judges (sin, trouble, crying out, rescue) in your own life?
+2. How does Ruth show God's faithfulness in an ordinary family during dark times?
 
 ### So what for my faith?
 
@@ -682,6 +727,11 @@ Judges warns me how quickly a generation, a church or a person can drift once th
 5. Why did Israel need not just a king but a good king?
 6. How does the book’s structure show a transition like a relay race?
 
+### For discussion
+
+1. Why did Israel's demand for a king reveal a problem in their hearts?
+2. How do 1 and 2 Samuel point forward to a better King?
+
 ### So what for my faith?
 
 God’s choice of David was not a reward for good character; David was gifted but deeply flawed. God works through imperfect people to keep his promises, and that gives me hope. At the same time, David’s sin brought lasting pain to his family, so grace is no excuse for carelessness. When I read a Bible story, I want to ask how it fits the whole story of redemption that leads to Jesus.
@@ -743,6 +793,11 @@ God’s choice of David was not a reward for good character; David was gifted bu
 4. What did redemption of the firstborn involve, and how did Hannah’s action differ?
 5. Which covenant elements appear in Samuel’s farewell speech?
 6. How is the Lord’s Supper a covenant renewal?
+
+### For discussion
+
+1. David was deeply flawed yet a man after God's heart. What made the difference?
+2. What can you learn from the contrast between Saul and David?
 
 ### So what for my faith?
 
@@ -812,6 +867,11 @@ Exodus 17:8–16 · Exodus 30:11–16 · Deuteronomy 17:14–20 · Deuteronomy 2
 5. Why was David’s census sinful, and how did God bring good out of it?
 6. In what ways did Solomon break the law of the king in Deuteronomy 17?
 
+### For discussion
+
+1. Why did Saul's "partial obedience" cost him so much?
+2. Where might ambition push you beyond what God allows?
+
 ### So what for my faith?
 
 God is more pleased by obedience than by impressive religious activity. Saul offered sacrifices while ignoring a clear command; I can do the same with busy service that covers up disobedience. Solomon’s story warns that even great gifts and blessings do not protect me if my priorities drift toward myself. And the temple standing on the site of David’s failure shows that God can build something good where I have failed.
@@ -877,6 +937,11 @@ Psalm 1 · Psalm 3 · Psalm 12 · Psalm 22 · Psalm 23 · Psalm 110 · Psalm 119
 5. What is biblical wisdom, and how do wisdom psalms teach it?
 6. Why should we be cautious about the historical notes in psalm headings?
 
+### For discussion
+
+1. Which type of psalm fits your life right now: lament, thanksgiving, praise, or trust?
+2. How could knowing the psalm types help you pray them?
+
 ### So what for my faith?
 
 No matter what I am facing, the psalmists have been there, or worse, and they invite me to put my own trouble in the blank and bring it to God. Even when I am pleading for help, I can also trust, expect rescue and praise him. And when he answers, I should come back with thanks and tell others what he did.
@@ -933,6 +998,11 @@ Proverbs 1:7 · Proverbs 1–9 · Proverbs 10:1 · Proverbs 13:17 · Proverbs 22
 4. In what sense are proverbs “puzzles,” and why does that help?
 5. How does context change the meaning of “prostitute” in Proverbs versus the prophets?
 6. What qualities does Proverbs 31 commend in choosing a spouse?
+
+### For discussion
+
+1. Why does Proverbs begin with the fear of the Lord?
+2. Which proverb has helped you make a wise choice?
 
 ### So what for my faith?
 
@@ -995,6 +1065,11 @@ Job 1–2 · Job 3 · Job 4–27 · Job 28:28 · Job 29–31 · Job 32–37 · J
 4. How does God answer Job, and what does he leave unsaid?
 5. Why does God say Job spoke rightly?
 6. How does the book point beyond this life?
+
+### For discussion
+
+1. Job's friends assumed people always get what they deserve. Where do you hear that idea today?
+2. How does God's answer to Job comfort you in suffering without explaining everything?
 
 ### So what for my faith?
 
@@ -1059,6 +1134,11 @@ Ecclesiastes 1–6 · Ecclesiastes 3:1–8 · Ecclesiastes 12:13–14 · Matthew
 4. What is the conclusion of Ecclesiastes, and why does it change everything?
 5. What storyline does the lecturer see in the Song of Songs?
 6. Name four lessons about true love from the Song of Songs.
+
+### For discussion
+
+1. How does Ecclesiastes show the emptiness of life without God?
+2. What does Song of Songs teach about the goodness of married love?
 
 ### So what for my faith?
 
@@ -1125,6 +1205,11 @@ Deuteronomy 28–32 · Amos 1–2 · Isaiah 1:2 · Isaiah 20 · Ezekiel 4–5 ·
 5. How did Amos’s list of foreign nations catch his audience off guard?
 6. Name four of Hosea’s major themes.
 
+### For discussion
+
+1. The prophets enforced the covenant God had already made. How does that change how you read them?
+2. What prophetic warning do you think the church most needs to hear today?
+
 ### So what for my faith?
 
 The prophets remind me that God’s warnings are not arbitrary; they grow out of promises he already made. When I read a prophet, I can ask what covenant promise or warning lies behind the words, and trust that the same God who disciplines also restores.
@@ -1185,6 +1270,11 @@ Amos 1–2 · Amos 5:21–24 · Amos 7:14–15 · Amos 9:11–15 · Acts 15:16�
 4. What does Hosea 14 ask Israel to bring to God?
 5. Name the four “actions” of Jonah.
 6. What is the main lesson of God’s final question to Jonah?
+
+### For discussion
+
+1. Which picture of God moves you most: Amos's justice, Hosea's faithful love, or Jonah's mercy?
+2. Are there people you, like Jonah, would rather not see God bless?
 
 ### So what for my faith?
 
@@ -1247,6 +1337,11 @@ Amos asks whether my worship is matched by justice in how I treat people. Hosea 
 4. Name two purposes of miracles in Elijah’s and Elisha’s ministries.
 5. What happened to the northern kingdom in 722 BC, and how does it relate to the Samaritans?
 6. Which three kings stand out in 2 Kings 18–25, and how?
+
+### For discussion
+
+1. What do Elijah and Elisha teach about God's power in a time of widespread idolatry?
+2. How did Israel's slide into idolatry happen little by little?
 
 ### So what for my faith?
 
@@ -1316,6 +1411,11 @@ The world’s empires seemed to be running history, but 2 Kings shows God workin
 4. Why did Syria and Israel attack Judah, and how did Ahaz respond?
 5. Why does Isaiah 9 single out Zebulun and Naphtali?
 6. Name four emphases of Chronicles and why they suited its first readers.
+
+### For discussion
+
+1. Even in Israel's darkest moments, God kept a remnant. How does that encourage you today?
+2. What causes spiritual instability in a nation or a church?
 
 ### So what for my faith?
 
@@ -1397,6 +1497,11 @@ Ahaz was tempted to trust alliances instead of God, and so am I when I lean on m
 5. What is the structure of Micah?
 6. Against whom is Nahum directed, and how can we date it?
 
+### For discussion
+
+1. How does Isaiah move from judgment to hope?
+2. Which promise in Isaiah do you hold onto most?
+
 ### So what for my faith?
 
 Isaiah shows that rescue depends on God’s opportunity, not my resources. When I feel cornered, I can remember the God who named Cyrus in advance and sent his Servant to carry my sin. I’m also challenged to keep personal holiness and justice for others together.
@@ -1461,6 +1566,11 @@ Isaiah shows that rescue depends on God’s opportunity, not my resources. When 
 4. What was Josiah’s big mistake, and what was its result?
 5. Why did empires practice exile?
 6. Why is the ending of 2 Kings significant, and how has it been confirmed?
+
+### For discussion
+
+1. Josiah's revival began with the rediscovered law. What role does Scripture play in renewal today?
+2. Why could even a great revival not stop Judah's fall?
 
 ### So what for my faith?
 
@@ -1529,6 +1639,11 @@ Jeremiah 1:4–10 · Jeremiah 28 · Jeremiah 29:4–14 · Jeremiah 36 · Jeremia
 5. Name the four sources of opposition Jeremiah faced.
 6. What are the four elements of the funeral lament form?
 
+### For discussion
+
+1. Jeremiah spoke unpopular truth for over forty years. Where do you need courage to say hard things in love?
+2. How does the promise of a new covenant give you hope?
+
 ### So what for my faith?
 
 Jeremiah 29:11 is often quoted, but it was given to people facing seventy hard years. God’s good plans don’t always mean quick relief. I can settle in, seek the good of where I am, and keep seeking him with my whole heart. Like Jeremiah, I need to live for God’s approval more than people’s.
@@ -1595,6 +1710,11 @@ Joel 2:11 · Joel 2:28–32 · Joel 3:1–16 · Acts 2:16–21 · Matthew 11:11 
 5. Why was Habakkuk 2:4 important to Paul and Luther?
 6. How does Zephaniah connect to Josiah’s revival?
 
+### For discussion
+
+1. What is the Day of the Lord, and why is it both fearful and hopeful?
+2. How does Habakkuk teach us to trust God when we don't understand His ways?
+
 ### So what for my faith?
 
 Habakkuk gives me permission to bring honest questions to God, and an answer for times when the world seems to be getting worse: live by faith, and rejoice in the Lord even when the fields are empty. Joel reminds me that God’s Spirit is given to every believer, so no one is too young, too old or too ordinary to be used by him.
@@ -1659,6 +1779,11 @@ Lamentations 1–5 · Lamentations 3:21–24 · 2 Chronicles 35:25 · Psalms 44,
 4. Describe the acrostic pattern across the five chapters and what it conveys.
 5. What stands at the center of the book’s chiastic structure?
 6. Why do so many exilic and post-exilic prophecies carry dates?
+
+### For discussion
+
+1. How can lament be an act of faith rather than a loss of faith?
+2. What would it look like to lament honestly before God in a hard season?
 
 ### So what for my faith?
 
@@ -1725,6 +1850,11 @@ Ezekiel 1 · Ezekiel 3:17 · Ezekiel 8–11 · Ezekiel 18 · Ezekiel 26–32 · 
 4. What is distinctive about Ezekiel’s oracles against foreign nations?
 5. How do Ezekiel’s pictures of the future land, city and temple differ from the historical ones, and why?
 6. Why should we not read prophetic descriptions of restoration in a purely material way?
+
+### For discussion
+
+1. How did Ezekiel's vision of God's glory leaving and returning give hope to the exiles?
+2. Where do you need God to breathe new life into dry bones?
 
 ### So what for my faith?
 
@@ -1802,6 +1932,11 @@ Daniel 2 · Daniel 5 · Daniel 7–12 · Esther 2 · Esther 4:14 · Esther 8:8�
 5. What is the significance of God’s name not appearing in Esther?
 6. Why did many exiles not return, and what did Isaiah 40–66 urge them to do?
 
+### For discussion
+
+1. How do Daniel and Esther show God's care for His people under foreign rule?
+2. How can you remain faithful as a minority in your culture?
+
 ### So what for my faith?
 
 Daniel reminds me that the powers of this world are temporary and Christ’s kingdom is forever. Esther shows that God stays faithful even to people who have drifted. Isaiah challenges me not to settle for comfort when God is calling me home to wholehearted worship.
@@ -1861,6 +1996,11 @@ Daniel reminds me that the powers of this world are temporary and Christ’s kin
 4. How did Persia’s policy toward conquered peoples differ from Assyria’s and Babylon’s?
 5. Why would a pagan king like Cyrus support rebuilding Yahweh’s temple?
 6. Which post-exilic books were written before the temple was rebuilt, and which after?
+
+### For discussion
+
+1. Why was rebuilding the temple such an important question after the exile?
+2. How did God work through a pagan king like Cyrus?
 
 ### So what for my faith?
 
@@ -1935,6 +2075,11 @@ Haggai 1:2–11 · Haggai 2:6–9 · Haggai 2:10–19 · Haggai 2:20–23 · Ezr
 5. How does Zechariah differ from Haggai?
 6. Explain the vision of the four horns and four workers.
 
+### For discussion
+
+1. Haggai called the people to put God first. Where have your priorities slipped?
+2. How do Zechariah's visions encourage a discouraged people?
+
 ### So what for my faith?
 
 Haggai asks me whether I’m busy with my own house while God’s work waits. Zechariah encourages me that God can restore and use people who failed before, and that his work goes forward “not by might, nor by power, but by my Spirit.”
@@ -2008,6 +2153,11 @@ Malachi 1:2–5 · Malachi 1:6–14 · Malachi 2:13–16 · Malachi 3:1 · Malac
 4. What does “I have loved Jacob, but Esau I have hated” mean in context?
 5. Why did the priests of Malachi’s day accept blemished animals?
 6. What were Nehemiah’s main accomplishments, and why was intermarriage a problem?
+
+### For discussion
+
+1. The Old Testament ends with restoration only begun. How does that set the stage for Jesus?
+2. What does Malachi's rebuke of careless worship say to you?
 
 ### So what for my faith?
 

@@ -58,6 +58,11 @@ Job 38:1–38 · Job 3:3–9 · Job 40:3–5 · Job 42:1–6 · Job 1:9
 5. Explain the image of the earth taking shape “like clay under a seal.”
 6. What point does God make by describing dangerous places and forces like hail, lightning, and the deep?
 
+## For discussion
+
+1. God answers Job by pointing to creation. How does creation show God's wisdom and order?
+2. Why is God's answer not a put-down?
+
 ## So what for my faith?
 
 When life feels chaotic, I see only a small piece of the world. God’s answer to Job reminds me that the One who holds back the sea and brings the dawn every morning is managing far more chaos than I can see, and he uses even frightening forces to sustain life.

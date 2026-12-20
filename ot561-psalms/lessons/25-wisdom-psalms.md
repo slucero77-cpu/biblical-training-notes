@@ -64,6 +64,11 @@ Ps 19 · Ps 1 · Ps 119 · Ps 37 · Ps 49 · Ps 73 · Ps 78 · Pss 15–24 · De
 5. Why does Waltke translate zedim in v. 13 as “the insolent”?
 6. What logic connects the heavens (vv. 1–6) with the Torah (vv. 7–14)?
 
+## For discussion
+
+1. What do the wisdom psalms teach about living God's way?
+2. How do creation and Scripture both reveal God?
+
 ## So what for my faith?
 
 I only ever see part of the picture, so trusting my own judgment alone can lead me badly astray. God sees everything, so his word is more precious than gold and safer than my instincts. I can ask him to cleanse my hidden faults, keep me from arrogant influences, and make my words and thoughts pleasing to him.

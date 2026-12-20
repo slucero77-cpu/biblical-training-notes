@@ -78,6 +78,11 @@
 5. How does the sage’s way of receiving revelation differ from Moses’ and the prophets’?
 6. Why is Proverbs not “natural theology,” even though it draws lessons from ordinary life?
 
+## For discussion
+
+1. Why must we read Proverbs with tools that fit its nature?
+2. How do divine and human authorship both matter for reading Proverbs?
+
 ## So what for my faith?
 
 I can’t read Proverbs well with my head alone. Before I study, I should come in the fear of the LORD, read slowly, pray the text back to God, and let him change me, not just inform me.

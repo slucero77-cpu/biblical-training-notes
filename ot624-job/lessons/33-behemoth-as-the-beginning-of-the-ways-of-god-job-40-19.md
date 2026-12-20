@@ -62,6 +62,11 @@ Job 40:19 · Gen 1:1–2 · Gen 1:24–25 · Prov 8:22–31 · Col 1:16 · Rev 1
 5. How is the beast of Revelation 13 similar to Behemoth?
 6. How does Garrett use Mao’s China to illustrate the beast?
 
+## For discussion
+
+1. What does it mean that God made even Behemoth, and so rules over it?
+2. Where do you see God's sovereignty over powers that seem out of control?
+
 ## So what for my faith?
 
 Whenever a government or leader demands the loyalty that belongs to God, I am seeing the old pattern of the beast. I need not be surprised or despair. From the beginning God has faced down chaos, and he still holds the sword against every power that sets itself in his place.

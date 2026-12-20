@@ -51,6 +51,11 @@ Joshua 9 · Joshua 10:1–15 · Judges 20:16 · 1 Chronicles 12:1–2 · 1 Samue
 5. How did Joshua use geography to win at Gibeon?
 6. What did Asa gain by moving the fortifications from Ramah to Geba and Mizpah?
 
+## For discussion
+
+1. Benjamin was small but strategic. How can God use small things in important ways?
+2. What crossroads moments have you faced in your walk with God?
+
 ## So what for my faith?
 
 Small places can matter most. Benjamin was tiny, yet everything passed through it. God often works through what looks small. The Gibeonites also remind me that panic leads to deception; better to come to God honestly and ask for mercy than to try to manage my fears with tricks.

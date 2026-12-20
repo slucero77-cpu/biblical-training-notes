@@ -55,6 +55,11 @@ Prov 16:10–15 · Prov 16:5–7 · Prov 15:30 · Matt 6:10 · 2 Cor 3:18
 5. How does the unit find its fulfillment in Christ?
 6. Summarize the three teachings of 15:30–16:15.
 
+## For discussion
+
+1. How should a ruler reflect God's justice?
+2. Pray for those who lead in your community. What would you ask God for them?
+
 ## So what for my faith?
 
 Jesus is the King whose verdicts are always just and whose favor is life, like spring rain. I want to delight in what he delights in, speaking honestly and doing right, as one being shaped into his likeness.

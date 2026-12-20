@@ -66,6 +66,11 @@ Ps 91 · Ps 139 · Ps 44 · Rom 8:36 · 2 Kgs 19:35 · 1 Sam 6:4–5 · Luke 4:9
 5. Describe the four stanzas of Psalm 139 and the attribute of God in each.
 6. Why does David end Psalm 139 by asking God to search him?
 
+## For discussion
+
+1. How does Psalm 91 speak of God's protection without promising an easy life?
+2. What comfort does Psalm 139 give you about being fully known?
+
 ## So what for my faith?
 
 I can live in God’s presence as my refuge, knowing that King Jesus is untouchable and has already trampled the serpent. And because God knows me completely, I don’t need to hide; I can ask him daily to search my heart and lead me in his way.

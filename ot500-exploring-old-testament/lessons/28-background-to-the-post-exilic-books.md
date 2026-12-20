@@ -47,6 +47,11 @@
 5. Why would a pagan king like Cyrus support rebuilding Yahweh’s temple?
 6. Which post-exilic books were written before the temple was rebuilt, and which after?
 
+## For discussion
+
+1. Why was rebuilding the temple such an important question after the exile?
+2. How did God work through a pagan king like Cyrus?
+
 ## So what for my faith?
 
 If I belong to Christ, I am part of God’s temple. The question for me is the one Ezra, Nehemiah and Malachi asked: will I honor God’s presence or neglect it? I can also take comfort that God works out his plans even through leaders who don’t share my faith.

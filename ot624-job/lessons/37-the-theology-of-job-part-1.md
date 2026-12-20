@@ -57,6 +57,11 @@ Job 1:9 · Job 29:2–5 · Job 19:25–27 · Exod 3:6 · Matt 22:31–32 · Jer 
 5. How do Jeremiah 7 and Matthew 9 illustrate misdirected orthodoxy?
 6. What do Job’s prayers and honesty show, in contrast to the three friends?
 
+## For discussion
+
+1. What does Job gain through suffering? Is God Himself enough for you?
+2. How can suffering be redemptive?
+
 ## So what for my faith?
 
 It is possible to believe all the right things and still not know God, and that kind of faith turns harsh and fragile. Job’s way is better: hold to the truth, pray honestly, face hard facts, and let my hope rest on God himself rather than on a formula.

@@ -67,6 +67,11 @@ Genesis 3:1–13 · Genesis 4:1–26 · Genesis 4:7 · Genesis 4:23–24 · Exod
 5. What does God’s warning to Cain in Genesis 4:7 teach about sin?
 6. How does Genesis 4 end on a note of hope?
 
+## For discussion
+
+1. Sin starts with doubting God's goodness. Where are you tempted to doubt that God is good to you?
+2. How do shame and blame still show up when we sin?
+
 ## So what for my faith?
 
 So much of my sin starts with a quiet suspicion that God isn’t really for me. Cain’s story shows where that leads: comparison, rivalry, and the need to be right. When I trust that God will meet my needs, I can bless someone who gets ahead of me instead of resenting them, and listen to his voice as a child listens to a loving father.

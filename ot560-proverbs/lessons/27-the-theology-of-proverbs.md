@@ -72,6 +72,11 @@ Ps 18:30 · Prov 30:4–5 · Deut 17:18–20 · John 1:1 · Col 1:17 · Num 23:1
 5. How does Proverbs relate to Egyptian wisdom such as Amenemope?
 6. In what ways is Christ “greater than Solomon”?
 
+## For discussion
+
+1. How is Proverbs tied to Israel's covenant faith even though it rarely mentions it?
+2. How does Christ fulfill the wisdom of Proverbs?
+
 ## So what for my faith?
 
 The God of Proverbs is the same I AM who met Moses and came near in Jesus. When I don’t understand my own path, I can rest like a weaned child, trusting the One who knows everything, and look to Christ, who brings to full light the life that Proverbs only glimpsed.

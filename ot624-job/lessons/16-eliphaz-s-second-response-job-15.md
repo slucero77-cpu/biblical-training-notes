@@ -49,6 +49,11 @@ Job 15 · Job 9:20 · Job 4:17–19 · Proverbs 1:10–19 · Proverbs 7:24–27
 5. How does the poem in 15:20–35 portray Job?
 6. What warning does Eliphaz’s progression give us?
 
+## For discussion
+
+1. Eliphaz mixes truth with accusation. How can we tell godly rebuke from false accusation?
+2. How do you respond when you are wrongly accused?
+
 ## So what for my faith?
 
 Eliphaz shows how a good person can slide into cruelty while defending the faith. Truth mixed with a little poison is still poison. When I disagree with someone about doctrine, I want to check not only whether I am right, but whether I am becoming harsh, suspicious and quick to accuse. Love is part of orthodoxy too.

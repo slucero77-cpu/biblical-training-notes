@@ -61,6 +61,11 @@ Prov 4:1–27 · Ps 1:1, 6 · Matt 13:45–46 · 1 Cor 1:30 · 1 Sam 25:36–38 
 5. What is the epiphora in 4:10–19, and how does it escalate?
 6. Why is the heart central in 4:20–27, and how do we guard it?
 
+## For discussion
+
+1. "Get wisdom, whatever it costs." What has gaining wisdom cost you?
+2. What heritage of wisdom do you want to pass on?
+
 ## So what for my faith?
 
 Wisdom starts with a decision: get it, whatever it costs. Then it’s a daily walk, guarding what goes into my heart through my eyes and ears, and letting the light grow brighter step by step.

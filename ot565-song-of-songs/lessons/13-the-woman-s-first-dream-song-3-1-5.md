@@ -58,6 +58,11 @@ Song 1:7 · Song 3:1–5 · Song 5:2–7 · Song 6:8–9 · Song 8:2 · Ps 103:1
 5. What approach to sexuality does Van Pelt draw from this passage?
 6. How does 3:5 function in the structure of the Song?
 
+## For discussion
+
+1. What does the woman's searching dream reveal about her heart?
+2. What does it mean to seek "the one my soul loves"?
+
 ## So what for my faith?
 
 The woman doesn’t fight temptation by trying not to want anything; she fights it by wanting the right thing more. I can guard my heart the same way, by treasuring God’s good gifts so deeply that the cheap counterfeits lose their pull.

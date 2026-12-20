@@ -55,6 +55,11 @@ Song 2:7–14 · Song 3:5–6 · Song 8:4–5, 11 · Eccl 2:4–6 · Gen 1:28 ·
 5. What is the double meaning of *zamir* in 2:12, and why does it matter?
 6. What does “my dove in the clefts of the rock” say about the woman’s situation?
 
+## For discussion
+
+1. What do you notice about how the shepherd is described?
+2. What makes his love different from Solomon's offers?
+
 ## So what for my faith?
 
 The shepherd can’t break down the wall; he can only call. God often works that way with me: he invites, he calls me to “arise and come away,” and I must respond. The season of new life is offered, but I have to step out of the place that keeps me hidden.

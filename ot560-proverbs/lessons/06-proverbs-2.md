@@ -67,6 +67,11 @@ Prov 2:1–22 · Prov 22:4 · Prov 28:13 · Heb 11:6 · Prov 8:22–25 · Ps 51:
 5. How does James’s teaching on wisdom fit Proverbs?
 6. Why can the parent’s words be trusted to produce the knowledge of God (2:6)?
 
+## For discussion
+
+1. Proverbs 2 says we must search for wisdom like hidden treasure. How diligently do you seek it?
+2. What practices help you store up God's words?
+
 ## So what for my faith?
 
 Growing in wisdom isn’t passive. I need to accept God’s word, memorize it, really pay attention when it’s read, pray for wisdom, and dig into it like treasure. And I should pray mainly for God to change my character, not just to guide my choices.

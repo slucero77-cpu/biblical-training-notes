@@ -46,6 +46,11 @@ Job 8 · Psalm 1:1–3 · Jeremiah 17:5–8
 5. How does Bildad use the image of the well-watered plant, and where else does it appear?
 6. What is the main flaw in Bildad’s conclusion?
 
+## For discussion
+
+1. Bildad says Job's children died for their sins. Why is that so cruel?
+2. What is wrong with assuming that suffering always means punishment?
+
 ## So what for my faith?
 
 I value what earlier generations of believers learned, and I should. But tradition can become a weapon if I use it to avoid listening. Bildad was so sure of his framework that he could tell a grieving father his children deserved to die. I want to hold truth firmly and still have room for compassion and for questions I cannot answer yet.

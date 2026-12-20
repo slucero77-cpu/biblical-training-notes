@@ -57,6 +57,11 @@ Song 3:1–5 · Song 4:1–5:1 · Song 5:2–9 · Song 2:5 · Judg 3:24 · Gen 2
 5. What happens just as she opens to her beloved, and what does it express?
 6. How does the oath in 5:8 differ from those in 2:7 and 3:5, and why does 5:9 imply two men?
 
+## For discussion
+
+1. How does the woman's second dream show her loyalty?
+2. How do we stay loyal when we feel overwhelmed?
+
 ## So what for my faith?
 
 Her heart was so set on her beloved that even her dreams said no to the king. That is the goal of sanctification: not just willpower in the daylight, but desires reshaped deep down, so that what God calls good becomes what I truly long for.

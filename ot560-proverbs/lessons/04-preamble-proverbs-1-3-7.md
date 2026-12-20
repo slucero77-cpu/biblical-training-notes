@@ -76,6 +76,11 @@ Prov 1:2–7 · Prov 1:8–19 · 1 Sam 17 · Lev 19:17–18 · Prov 19:27 · 1 K
 5. What was the turning point in Solomon’s life, according to the chiasm of 1 Kings?
 6. In what two senses is “the fear of the LORD” used, and how do fear and love fit together?
 
+## For discussion
+
+1. The heart of wisdom is moral: righteousness, justice and equity. How does that change your view of being "wise"?
+2. Where do you need wisdom to do what is right this week?
+
 ## So what for my faith?
 
 Wisdom isn’t mainly cleverness; its center is doing right by others. I’m also challenged to keep God’s house ahead of my own, and to stay teachable when someone loves me enough to correct me.

@@ -59,6 +59,11 @@ Genesis 41:50–52 · Genesis 37:25 · Joshua 3:16 · Joshua 17:14–18 · 1 Kin
 5. How did Caesarea change trade patterns?
 6. Why is the house of Joseph more open to the outside than Judah?
 
+## For discussion
+
+1. How did geography shape where the great international road ran, and why does that matter for Israel's mission?
+2. What does Elijah's contest on Mount Carmel teach about choosing whom to serve?
+
 ## So what for my faith?
 
 Naaman nearly missed healing because the Jordan looked too muddy and ordinary. I can do the same when God works through humble means. Herod could build a harbor in the sea to make a name for himself, but everything he built is in ruins; what lasts is obedience to God’s word, however plain it looks.

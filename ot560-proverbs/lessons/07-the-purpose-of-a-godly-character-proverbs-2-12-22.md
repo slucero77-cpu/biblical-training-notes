@@ -66,6 +66,11 @@ Prov 2:5–22 · Prov 4:18–19 · Rom 1:18, 32 · Prov 3:1–12 · Ruth 1:8 · 
 5. Define hesed and explain why it is paired with emet.
 6. What does it mean to “honor the LORD with your wealth”?
 
+## For discussion
+
+1. How does godly character protect us from evil?
+2. What does discretion look like in your daily choices?
+
 ## So what for my faith?
 
 I can trust God’s protection and also the character he builds in me. When life doesn’t match the promises, that’s not a broken contract; the proverbs show God’s normal way, and his discipline is a father bringing me back to where he can bless me.

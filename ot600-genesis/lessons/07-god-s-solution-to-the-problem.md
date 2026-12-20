@@ -63,6 +63,11 @@ Genesis 10:22 · Genesis 11:10–32 · Genesis 12:1–20 · Genesis 13:1–18 ·
 5. Why was Abram’s belief credited to him as righteousness?
 6. What is significant about God alone passing between the pieces in Genesis 15?
 
+## For discussion
+
+1. Why would God choose one childless couple to solve a worldwide problem?
+2. What does that choice say about how God works through weakness?
+
 ## So what for my faith?
 
 God meets Abram right where his desires are and asks to be the one who supplies them. The question for me is whether I’ll first ask, “God, how do you want to do this?” or rush to solve it myself like the Hagar plan. If I trust him, I don’t have to grasp; like Abram with Lot, I can let others choose first.

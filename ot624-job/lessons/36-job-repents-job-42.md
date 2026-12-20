@@ -73,6 +73,11 @@ Job 42:1–17 · Job 38:2 · Job 9:2–13 · Job 4:18–21 · Job 30:19 · Job 1
 5. What was Job’s former opinion about “dust and ashes,” and what is his new one?
 6. What does the epilogue show about the friends, Job’s vindication, and his lasting pain?
 
+## For discussion
+
+1. Job does not repent of sin but rethinks his view of God and humanity. What changed in him?
+2. How has meeting God changed your perspective on suffering?
+
 ## So what for my faith?
 
 God is not indifferent to frail, dust-and-ashes people like me; he cares enough to confront evil himself. Some losses leave scars that do not fully go away, but even that lasting pain can keep me close to the God whose grace is enough.

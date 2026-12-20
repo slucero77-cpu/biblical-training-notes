@@ -62,6 +62,11 @@ Prov 1:1, 7, 8 · Prov 3:5–6 · Prov 4:7 · Prov 10:2 · Prov 30:1 · Prov 31:
 5. Who is the “simple” (peti), and why is the book written for such a person?
 6. What makes the theology and form of Proverbs distinctive?
 
+## For discussion
+
+1. Proverbs is a curriculum for the young. What wisdom do you wish you had learned earlier?
+2. Who taught you wisdom when you were young?
+
 ## So what for my faith?
 
 Being open to everything and committed to nothing is not neutral; it leaves me defenseless. Proverbs invites me to commit to God’s way and to learn the everyday skills of loving God and neighbor, including choosing to give up my own advantage for someone else’s good.

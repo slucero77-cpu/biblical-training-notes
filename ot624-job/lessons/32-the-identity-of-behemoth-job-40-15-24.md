@@ -60,6 +60,11 @@ Job 40:15–24 · Dan 2:31–45 · Dan 7:2–8 · Dan 8:3–8 · Eph 6:12 · Col
 5. What does Behemoth represent in Job, according to Garrett?
 6. What is the point of the question “Can anyone capture it?”
 
+## For discussion
+
+1. If Behemoth represents the powers of this world, what does God's control over it mean for you?
+2. How does this reading change your view of the book?
+
 ## So what for my faith?
 
 I cannot fix the world’s systems of power and oppression, and no political movement will bring utopia. That is sobering, but it is not hopeless: God made even Behemoth and can approach it with his sword. My hope for justice rests on him.

@@ -54,6 +54,11 @@ Jeremiah 1:4–10 · Jeremiah 28 · Jeremiah 29:4–14 · Jeremiah 36 · Jeremia
 5. Name the four sources of opposition Jeremiah faced.
 6. What are the four elements of the funeral lament form?
 
+## For discussion
+
+1. Jeremiah spoke unpopular truth for over forty years. Where do you need courage to say hard things in love?
+2. How does the promise of a new covenant give you hope?
+
 ## So what for my faith?
 
 Jeremiah 29:11 is often quoted, but it was given to people facing seventy hard years. God’s good plans don’t always mean quick relief. I can settle in, seek the good of where I am, and keep seeking him with my whole heart. Like Jeremiah, I need to live for God’s approval more than people’s.

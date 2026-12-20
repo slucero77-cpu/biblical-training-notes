@@ -52,6 +52,11 @@ Song 2:8–17 · Song 6:3 · Song 7:10 · Song 8:5 · Judg 15:4–5 · Gen 3:8 �
 5. What are the two meanings of *yom* in 2:17, and how do both fit?
 6. How does Van Pelt read Gen 3:8 in light of this word?
 
+## For discussion
+
+1. What are the "little foxes" that threaten love?
+2. What small things can damage a relationship if left unchecked?
+
 ## So what for my faith?
 
 She calls her ordeal a storm, and she knows storms pass. When I’m in a hard season, I can hold on to the same three things she does: name the danger honestly, renew my promise of loyalty, and wait in hope for the day the shadows flee.

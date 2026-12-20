@@ -67,6 +67,11 @@ Genesis 11:31–32 · Genesis 12:1–9 · Genesis 12:10–20 · Genesis 13:1–1
 5. Why might the narrator mention the Canaanites and Perizzites in 13:7?
 6. When does God renew his promise in chapter 13, and why is the timing important?
 
+## For discussion
+
+1. God asked Abram to leave his whole support system. What "support system" might God be asking you to trust Him beyond?
+2. How does Abram's faith show up in ordinary decisions like the one with Lot?
+
 ## So what for my faith?
 
 Abram’s question is mine: who supplies my needs? When I’m blessed, I’m tempted to credit my hard work; when I’m squeezed, I’m tempted to grab. Gratitude and open hands are the signs of trust. I want to be the kind of person who can let someone else choose first because I know God is enough.

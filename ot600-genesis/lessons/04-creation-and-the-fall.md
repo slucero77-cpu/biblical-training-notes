@@ -72,6 +72,11 @@ Genesis 2:4–25 · Genesis 2:9 · Genesis 2:18–23 · Genesis 3:1–19 · Exod
 5. Why does Oswalt call the serpent a provocateur rather than the cause of the fall?
 6. How is the curse related to blessing, and where does it fall for the man and the woman?
 
+## For discussion
+
+1. Why does it matter that the fall happened to real people in a real place?
+2. What does the serpent's strategy teach you about temptation?
+
 ## So what for my faith?
 
 The original temptation is still my daily one: to decide for myself what is good for me. Oswalt’s picture of the person stepping off a rooftop reminds me that God’s commands aren’t arbitrary limits but descriptions of how I’m made. Trust means letting God remain God, especially where I’m most tempted to define “good” on my own terms.

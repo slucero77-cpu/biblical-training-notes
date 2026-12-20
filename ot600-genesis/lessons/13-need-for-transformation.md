@@ -63,6 +63,11 @@ Genesis 25:19–34 · Genesis 26 · Genesis 27:1–45 · Genesis 28:10–22 · G
 5. What does the staircase at Bethel teach about God?
 6. How does Jacob respond at Bethel, and how does God handle it?
 
+## For discussion
+
+1. Jacob was a self-reliant deceiver. Where do you see some of Jacob in yourself?
+2. Why does God choose people who need transformation rather than people who are already good?
+
 ## So what for my faith?
 
 Like Jacob, I can believe in God and still live as if everything depends on me. God met Jacob not with a lecture but with grace and promises, and he meets me the same way. Waiting on the Lord isn’t passivity; it’s the daily walk of trusting him when my own schemes would be faster.

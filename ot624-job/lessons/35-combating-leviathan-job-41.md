@@ -67,6 +67,11 @@ Job 41:1–12 · Job 3:8 · Job 11:3 · Job 1:9 · Job 28:28 · Isa 16:6 · Isa 
 5. Why doesn’t God simply eliminate all evil immediately?
 6. How does Revelation 12 answer what God leaves unsaid in Job?
 
+## For discussion
+
+1. God is not impressed by Leviathan's boasts. What evil powers seem impressive to you?
+2. How does God's confidence give you courage?
+
 ## So what for my faith?
 
 Satan’s boasting is loud, but God is not impressed and not afraid. At the cross, God did what Job could never imagine and threw down the accuser. When guilt or fear accuses me, I can answer with the blood of the Lamb.

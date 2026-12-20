@@ -60,6 +60,11 @@ Genesis 39:20–23 · Genesis 40:1–23 · Genesis 41:1–57 · Genesis 41:38 ·
 5. How does the Joseph–Daniel parallel function as an inclusio?
 6. How does Oswalt’s “general” illustration explain God’s sovereignty and human choice?
 
+## For discussion
+
+1. Joseph never gave up on God in prison. How can you stay faithful when you feel forgotten?
+2. What does Joseph's integrity with Potiphar's wife teach you?
+
 ## So what for my faith?
 
 Joseph’s circumstances kept getting worse, but his spirit didn’t. Because his future was in God’s hands, he was free from self-pity and free to notice others. I want that same freedom: to trust that God is with me in the pit, and to let his Spirit make me humble, trustworthy, and caring, even toward people who have wronged me.

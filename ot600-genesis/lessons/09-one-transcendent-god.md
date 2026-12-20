@@ -63,6 +63,11 @@ Genesis 14:1–24 · Genesis 15:1–21 · Genesis 15:6 · Genesis 15:16 · Psalm
 5. What does the Hebrew word behind “believed” in Genesis 15:6 mean?
 6. Why did God delay giving the land for 400 years?
 
+## For discussion
+
+1. Why did Abram refuse the king of Sodom's reward?
+2. What does it mean to you that God is your shield and great reward?
+
 ## So what for my faith?
 
 Abram could tell God how he really felt and still believe him. I don’t have to hide my doubts; I can bring my complaints to God the way the psalmists did and still end in praise. And like Abram with the king of Sodom, I want my life to make it clear that God, not the world, is the one who provides for me.

@@ -63,6 +63,11 @@ Deut 17:8–12, 18–20 · 1 Kgs 2:1–4 · Rom 13:8–10 · Prov 10:12 · Prov 
 5. List several marks of a good ruler in Proverbs.
 6. How do the wise gain political influence?
 
+## For discussion
+
+1. What does Proverbs say makes for good government?
+2. How can you pray for your nation's leaders?
+
 ## So what for my faith?
 
 The small daily choices Proverbs talks about (kindness to an enemy, honoring my spouse, guarding someone’s reputation) are the “windows” that keep a whole community healthy. Whatever influence I have, I want to use it with principle, humility and trust that God has the final say.

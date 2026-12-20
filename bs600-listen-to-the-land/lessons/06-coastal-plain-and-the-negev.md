@@ -54,6 +54,11 @@
 5. Why was Solomon’s control of the Negev so valuable?
 6. What does “streams in the Negev” mean in Psalm 126?
 
+## For discussion
+
+1. The coastal plain was contested land. Where in your life do you feel pressure from the surrounding culture?
+2. How do the Negev's dry places help you understand times of spiritual dryness?
+
 ## So what for my faith?
 
 Israel tried to use the ark to force God’s hand and lost it. I can treat church, prayer or Scripture the same way, as tools to get what I want. God is not a charm. And like streams in the Negev, he can turn a dry season into sudden life, so I keep sowing even in tears.

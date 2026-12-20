@@ -62,6 +62,11 @@ Ps 4:1–8 · Ps 49:2 · Ps 62:9 · Ps 85:12 · Jer 5:24–25 · 1 Kgs 8:35–36
 5. What is the difference between Elohim and Yahweh?
 6. How did David know he was king, and how did Jesus show who he was?
 
+## For discussion
+
+1. Psalm 4 is the prayer of a king whose men are losing faith. Where are people around you losing heart?
+2. How can trust in God steady you when others doubt?
+
 ## So what for my faith?
 
 When the rain doesn’t come and prayers seem unanswered, I am tempted to look for another god, whether money, approval, or control. Psalm 4 calls me to remember that God has set me apart, to trust him in the delay, and to lie down in peace.

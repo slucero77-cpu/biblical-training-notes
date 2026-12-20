@@ -63,6 +63,11 @@ Genesis 29:1–30 · Genesis 29:31–30:24 · Genesis 30:25–43 · Genesis 31:1
 5. Why might the divine figure be called “a man,” according to Oswalt?
 6. What evidence shows Jacob has changed when he meets Esau?
 
+## For discussion
+
+1. God kept His promises to Jacob in spite of Jacob's failures. How have you seen God's faithfulness despite your own?
+2. What does Jacob learn from being deceived by Laban?
+
 ## So what for my faith?
 
 God often lets us run out of schemes before he changes us. Jacob had to be left alone in the dark before he would cling to God instead of grabbing at people. If I’m limping from a struggle, that limp might be a gift: a daily reminder that I can’t, but he can.

@@ -46,6 +46,11 @@ Job 1–2 · Job 3 · Job 29–31 · Job 38–42
 5. Why should parallels with pagan literature not trouble believers?
 6. What does Job do that the other texts do not?
 
+## For discussion
+
+1. How is Job both like and unlike other ancient laments about suffering?
+2. What makes the Bible's answer to suffering unique?
+
 ## So what for my faith?
 
 People in every culture have cried, “Why is this happening to me?” Their gods stayed silent. The God of Job speaks. When I suffer, I am not left to guess at the mood of an unknown power; I can bring my questions to a God who answers and who, in the end, has shown his heart in Christ.

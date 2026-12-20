@@ -59,6 +59,11 @@ Genesis 42:1–38 · Genesis 43:1–34 · Genesis 44:1–34 · Genesis 45:1–15
 5. How does Oswalt distinguish providence from determinism?
 6. What does Joseph’s request about his bones express?
 
+## For discussion
+
+1. Joseph's tests were meant to bring his brothers to repentance. How can love be firm?
+2. How does Judah's offer to take Benjamin's place show real change?
+
 ## So what for my faith?
 
 Joseph could forgive because he knew he had never been in his brothers’ hands. When I believe God holds my life, I don’t need to get even with people who hurt me. And like Joseph’s coffin waiting in Egypt, my life can point forward to what God has promised, even when I won’t see it fulfilled in my lifetime.

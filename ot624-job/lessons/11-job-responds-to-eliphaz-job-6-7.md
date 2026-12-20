@@ -58,6 +58,11 @@ Job 6–7 · Psalm 8 · Psalm 13:1 · Psalm 104:9
 5. What does Job mean by “Am I the sea, or the monster of the deep?”
 6. How does Job turn Psalm 8 upside down?
 
+## For discussion
+
+1. Job says his friends' words are tasteless. What do suffering people actually need from friends?
+2. When has a friend's presence helped you more than their words?
+
 ## So what for my faith?
 
 Job shows me that honest, raw prayer is still prayer. The friends talked about God; Job talked to God. When I am hurting and confused, I do not have to clean up my words before bringing them to him. And when friends are suffering, I can be the stream that still has water, not the one that dries up.

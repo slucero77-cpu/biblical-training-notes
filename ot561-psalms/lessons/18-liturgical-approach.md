@@ -64,6 +64,11 @@ Ps 73 · Ps 93 · Ps 47:8 · Ps 96:10 · Ps 97:1 · Ps 99:1 · Ps 42–43 · Ps 
 5. What are the main weaknesses of the theory?
 6. How does Ps 73 show the sanctuary resolving a crisis of faith?
 
+## For discussion
+
+1. How did temple worship shape the Psalms?
+2. How can the Psalms shape your church's worship?
+
 ## So what for my faith?
 
 Worship is not just private feeling; God meets his people through shared forms, symbols, and words. When the success of the wicked unsettles me, I need to come back into God’s presence with his people, where I see the end of the story and can say, “Whom have I in heaven but you?”

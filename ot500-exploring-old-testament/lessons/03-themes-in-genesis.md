@@ -50,6 +50,11 @@ Genesis 2:18–23 · Genesis 6:1–8 · Genesis 9:20–27 · Genesis 11:27–32 
 5. What does the change of pace between Genesis 1–11 and 12–24 tell us about the book’s purpose?
 6. What did God mean when he said the sin of the Amorites had not yet reached its full measure?
 
+## For discussion
+
+1. How does Genesis present man and woman as equal partners?
+2. Which misread passage in Genesis surprised you most, and why?
+
 ## So what for my faith?
 
 God is patient, but he is not indifferent to evil. He waited four generations before judging the Amorites, and he still waits today, but the flood shows he will not tolerate sin forever. That should make me grateful for his patience and serious about repentance. It should also make me quick to reject any teaching, like the “curse of Ham,” that uses the Bible to look down on others.

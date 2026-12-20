@@ -61,6 +61,11 @@ Malachi 1:2–5 · Malachi 1:6–14 · Malachi 2:13–16 · Malachi 3:1 · Malac
 5. Why did the priests of Malachi’s day accept blemished animals?
 6. What were Nehemiah’s main accomplishments, and why was intermarriage a problem?
 
+## For discussion
+
+1. The Old Testament ends with restoration only begun. How does that set the stage for Jesus?
+2. What does Malachi's rebuke of careless worship say to you?
+
 ## So what for my faith?
 
 Malachi’s questions still fit: Do I give God my best or my leftovers? Do I honor my commitments? Do I give generously? The Old Testament ends looking ahead, and I live in the last days it anticipated, with the Messiah come and the Spirit given, so I can be faithful with confidence.

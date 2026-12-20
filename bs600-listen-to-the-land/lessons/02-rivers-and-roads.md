@@ -64,6 +64,11 @@ Genesis 12:1–3 · Genesis 12:10 · Genesis 37:12–28 · Judges 1:19, 27 · 1 
 5. Name the four north-south zones and the two east-west corridors.
 6. How did the difference between local and international roads shape Joseph’s story and Solomon’s wealth?
 
+## For discussion
+
+1. Israel's land had no great river, so it depended on rain from God. Where are you tempted to rely on your own "river" instead of God?
+2. How did the roads through Israel put God's people on the world's stage?
+
 ## So what for my faith?
 
 God placed his people where the world passed through, not where they could rule it. My calling is similar: to live God’s way where others can see it, so that his reputation travels with them. Influence, not domination, is the shape of his kingdom.

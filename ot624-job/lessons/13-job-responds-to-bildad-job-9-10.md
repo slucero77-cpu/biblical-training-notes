@@ -52,6 +52,11 @@ Job 9–10 · Psalm 8 · Psalm 139:1–16 · Exodus 32:12 · Genesis 1:31 · Gen
 5. Why does Job ask, “Do you have eyes of flesh?” How does this point to Christ?
 6. How does Job use Psalm 139 and the creation story in chapter 10?
 
+## For discussion
+
+1. Job never doubts God's power; it is what frightens him. How can God's power be both comforting and frightening?
+2. What does Job's longing for a mediator point toward?
+
 ## So what for my faith?
 
 Job longed for someone who could stand with God and also know human weakness. I have that person in Jesus. He is the mediator between God and humanity, and he has felt hunger, pain and grief. When I feel God is distant or harsh, I can come through the one who knows exactly what it is like to be me.

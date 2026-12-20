@@ -60,6 +60,11 @@ Job 12–14 · Luke 1:46–55 · Mark 12:18–27 · Daniel 12:2 · 1 Corinthians
 5. How does Job contrast a tree and a human being?
 6. Why does Garrett say taking death seriously is important, and what is the Bible’s answer to death?
 
+## For discussion
+
+1. Job insists that the world is full of injustice. Why does honesty about that matter for faith?
+2. How does Job keep faith while facing hard facts?
+
 ## So what for my faith?
 
 “Though he slay me, yet I will hope in him.” Job did not have all the answers, but he held on to God himself. My hope is not that death is unreal or that every hardship makes sense now. It is that the God who made me will call me, and I will answer, because he longs for the work of his hands.

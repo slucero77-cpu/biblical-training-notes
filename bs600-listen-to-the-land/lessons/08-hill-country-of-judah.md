@@ -52,6 +52,11 @@ Isaiah 5:1–7 · Psalm 80:8–15 · John 15:1–8 · Genesis 23 · Genesis 35:2
 5. How does Bethlehem’s location help explain the book of Ruth?
 6. What does Amos’s job description reveal about life in Tekoa?
 
+## For discussion
+
+1. Israel saw itself as God's vine. What does it mean for you to be fruitful in Christ?
+2. How does the vineyard imagery in Isaiah 5 and John 15 speak to you?
+
 ## So what for my faith?
 
 God has done everything for his vineyard, and he looks for fruit: justice and righteousness, not just religious activity. I can only bear that fruit by staying joined to Jesus, the true vine, and accepting the vinedresser’s pruning. And like Bethlehem, God’s biggest work often comes from the small places at the edge.

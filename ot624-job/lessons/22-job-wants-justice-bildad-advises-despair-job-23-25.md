@@ -57,6 +57,11 @@ Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Rut
 5. What partial answer to the problem of delayed judgment does Garrett offer?
 6. What are the three main failings of the friends’ theology?
 
+## For discussion
+
+1. Job longs to meet God face to face. When has God seemed hidden from you?
+2. How did you keep seeking Him in that time?
+
 ## So what for my faith?
 
 Job felt God had become a terror. Many believers have felt the same. The answer is not to pretend God is small or that evil isn’t real, but to find the mediator who reconciles me to God. Because of Christ, the God who sees everything is not my terror but my Father, and I can face the world’s injustice honestly while waiting for his final judgment.

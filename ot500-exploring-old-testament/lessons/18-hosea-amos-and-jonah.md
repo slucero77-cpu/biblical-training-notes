@@ -48,6 +48,11 @@ Amos 1–2 · Amos 5:21–24 · Amos 7:14–15 · Amos 9:11–15 · Acts 15:16�
 5. Name the four “actions” of Jonah.
 6. What is the main lesson of God’s final question to Jonah?
 
+## For discussion
+
+1. Which picture of God moves you most: Amos's justice, Hosea's faithful love, or Jonah's mercy?
+2. Are there people you, like Jonah, would rather not see God bless?
+
 ## So what for my faith?
 
 Amos asks whether my worship is matched by justice in how I treat people. Hosea shows me that God’s love pursues me even when I wander. Jonah confronts me when I want God’s mercy for myself but not for people I dislike.

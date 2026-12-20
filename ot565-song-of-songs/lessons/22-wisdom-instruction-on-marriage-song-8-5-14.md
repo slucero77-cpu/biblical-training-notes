@@ -64,6 +64,11 @@ Song 1:6 · Song 3:6 · Song 8:5–14 · Gen 2:24 · Gen 16 · Prov 1–9 · Pro
 5. How does the woman reject Solomon in 8:11–12?
 6. Why is intimacy described as a spectrum, and why does that matter?
 
+## For discussion
+
+1. What is the Song's final lesson about love's strength?
+2. How does the love of Christ for His church fulfill the Song's vision?
+
 ## So what for my faith?
 
 The Song ends not with a rule but with a woman who kept her vineyard and walked out of the wilderness arm in arm with her beloved. I want to be that kind of person: committed and warm, saying a clear no to what destroys and a wholehearted yes to the good God has given, and passing that wisdom on to the next generation.

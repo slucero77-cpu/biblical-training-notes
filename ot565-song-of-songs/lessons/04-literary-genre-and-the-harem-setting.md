@@ -69,6 +69,11 @@ Song 1:2–4 · Song 2:5, 8–9 · Song 3:6–11 · Song 5:1, 7–8 · Song 6:8�
 6. Who are the daughters of Jerusalem, and what evidence supports this?
 7. How do Deut 17 and 1 Kgs 10–11 together portray Solomon?
 
+## For discussion
+
+1. What does it mean that the Song is love poetry? How should that shape the way we read it?
+2. Why is it important to read poetry as poetry?
+
 ## So what for my faith?
 
 The woman faces her test in a palace, surrounded by luxury and everyone urging her to say yes. My wilderness may look comfortable too. Wisdom didn’t keep Solomon faithful; only a heart that keeps choosing God’s way, one decision at a time, does.

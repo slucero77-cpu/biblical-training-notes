@@ -63,6 +63,11 @@ Deuteronomy 8:7–10 · Deuteronomy 11:9–15 · Exodus 3:8 · Genesis 1:31 · 1
 5. What contrast does Deuteronomy 11 draw between Egypt and the promised land?
 6. Why does Parker prefer the name “the land between”?
 
+## For discussion
+
+1. What does "a land flowing with milk and honey" tell you about the variety of God's gifts?
+2. How did the land's rocks and soil shape the way people lived and worked?
+
 ## So what for my faith?
 
 The land God chose was not the easy one. Whether I’m in a barren season or a fruitful one, I’m called to depend on him: to see his hand when there’s nothing else, and not to forget him when life is good.

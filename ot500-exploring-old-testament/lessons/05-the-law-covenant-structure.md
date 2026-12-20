@@ -49,6 +49,11 @@ Exodus 20:1–17 · Exodus 25:16 · Leviticus 19:18 · Deuteronomy 4:26 · Deute
 5. Explain the hierarchy of 2, 10 and 601 commandments. Which carry into the New Covenant?
 6. What is the biggest difference between the Old and New Covenants?
 
+## For discussion
+
+1. How does seeing the law as a covenant of family belonging change how you view it?
+2. How do the two great commandments sum up the whole law?
+
 ## So what for my faith?
 
 God did not hand Israel a list of rules and walk away; he rescued them first and then invited them into a family relationship. The same is true for me: grace comes first, and obedience is how I live as part of his family. The two great commandments and the Ten Commandments still guide me, and the Holy Spirit now writes them on my heart.

@@ -53,6 +53,11 @@ Job 4–5 · Hebrews 12:5–6 · Psalm 23:4 · Psalm 37:25 · 2 Corinthians 11:2
 5. What is true in 5:8–26, and what is wrong with it in Job’s case?
 6. How do Eliphaz’s predictions come true ironically?
 
+## For discussion
+
+1. Eliphaz says much that is true but applies it wrongly. How can true ideas become hurtful when misapplied?
+2. How can you comfort a suffering friend without blaming them?
+
 ## So what for my faith?
 
 Eliphaz said many true things in the wrong way at the wrong time. I can do the same when I use Scripture to explain someone else’s pain. God does discipline those he loves, but he also lets the righteous walk through dark valleys. My job is not to diagnose a friend’s suffering but to walk with them in it.

@@ -47,6 +47,11 @@ Psalm 23 · 1 Samuel 16:11 · 1 Samuel 17:34–35
 5. How did Robinson and Smith identify biblical sites?
 6. What can archaeology do for Bible study, and what can it not do?
 
+## For discussion
+
+1. How does picturing the actual place help a Bible story come alive for you?
+2. What place in your own life has shaped your faith?
+
 ## So what for my faith?
 
 If the Lord is my shepherd in a dangerous land, then I need him every day, not just to get me somewhere comfortable. Reading the Bible with the right pictures in mind can deepen my trust and remind me to get up and follow him daily.

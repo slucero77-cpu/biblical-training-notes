@@ -56,6 +56,11 @@ Song 1:5–8 · Song 3:1–4 · Song 6:8–9 · Song 8:11–12 · Song 2:15 · E
 5. What is the wordplay in the word “why” in 1:7?
 6. How might the harem’s reply in 1:8 be read, and what does it reveal about the woman?
 
+## For discussion
+
+1. The woman feels unfit for harem life. How can feeling out of place be a sign of faithfulness?
+2. Where do you feel out of step with your culture's values?
+
 ## So what for my faith?
 
 She doesn’t hide her rough hands or pretend to fit in; she simply says, “This isn’t who I am, and he is who I love.” I want that kind of honest, settled loyalty, the kind that names what my soul truly loves when the pressure is on to become someone else.

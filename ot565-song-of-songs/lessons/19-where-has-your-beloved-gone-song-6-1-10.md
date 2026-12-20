@@ -56,6 +56,11 @@ Song 6:1–10 · Song 4:1–3 · Song 2:16 · 1 Kgs 11:3 · 1 Kgs 3:1 · 1 Kgs 1
 5. What is the difference between queens and concubines?
 6. Why are the sun and moon given unusual names in 6:10?
 
+## For discussion
+
+1. "I am my beloved's and my beloved is mine." What does that mutual belonging mean?
+2. How does it describe a faithful marriage?
+
 ## So what for my faith?
 
 “You’re the special one” is still one of the oldest lines in the world. Her steady loyalty made the whole harem uneasy. When I hold firmly to what God says is good, my faithfulness may unsettle others, and that’s all right.

@@ -55,6 +55,11 @@ Job 19 · Job 9:33 · Job 16:19 · Isaiah 44:6 · Isaiah 48:12 · Isaiah 9:6–7
 5. How does 19:25–27 bring together Job’s earlier hopes?
 6. How does messianic hope in Job differ from the rest of the Old Testament?
 
+## For discussion
+
+1. "I know that my Redeemer lives." How does Job 19 point to Christ?
+2. Where do you need to hold on to that hope today?
+
 ## So what for my faith?
 
 Job’s greatest words came at his lowest point. When everything was gone, he said, “I know that my Redeemer lives,” and that I will see God for myself, not as a stranger. I know that Redeemer by name. Whatever I lose, Jesus has already risen against the dust, and my hope is to see him face to face.

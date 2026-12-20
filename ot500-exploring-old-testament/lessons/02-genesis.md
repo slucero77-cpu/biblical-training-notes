@@ -57,6 +57,11 @@ Genesis 1:1–2:3 · Genesis 1:14–19 · Genesis 1:26–28 · Genesis 2:4 · Ge
 5. What does the “knowledge of good and evil” mean, and why was it forbidden?
 6. In what sense did Adam and Eve die on the day they ate?
 
+## For discussion
+
+1. What does Genesis teach about the goodness of God's creation and what went wrong?
+2. How do the "origin stories" of Genesis help explain your own world?
+
 ## So what for my faith?
 
 Being made in God’s image means my life has a job description: to represent God and do his will on earth as it is done in heaven. That gives every person, including me, real dignity. Genesis also reminds me that God rests and wants me to rest; refusing a Sabbath is not extra devotion. And since God worked through liars and schemers in Genesis, I cannot say I am too flawed for him to use.

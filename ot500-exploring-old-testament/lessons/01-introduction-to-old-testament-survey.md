@@ -44,6 +44,11 @@ Acts 6:4 (the ministry of the Word)
 5. Why should every Christian ministry have the Bible at its center?
 6. What kinds of reference tools does the lecturer recommend for finding answers?
 
+## For discussion
+
+1. Have you ever read the whole Old Testament? What has helped or hindered you?
+2. Why do Christians need the Old Testament to understand Jesus?
+
 ## So what for my faith?
 
 God chose to reveal himself through real events in real history, and he gave us a book so we could know them. If I cannot place David or say anything about Haggai, part of what God gave me to build my confidence is still unopened. This course is a chance to read the whole Old Testament, not just favorite passages, and to learn it in a way I can pass on to someone else.

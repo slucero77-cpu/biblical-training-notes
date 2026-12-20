@@ -62,6 +62,11 @@ Joshua 19:10–39 · Judges 5:21 · 2 Kings 15:29 · Isaiah 7:14 · Isaiah 9:1�
 5. Why did Isaiah call the region “Galilee of the Gentiles”?
 6. What new challenge did Alexander’s empire bring to the Jewish people?
 
+## For discussion
+
+1. Galilee was rich and open to the nations. Why might Jesus have chosen to minister there?
+2. How can open crossroads be opportunities for the gospel?
+
 ## So what for my faith?
 
 Galilee’s abundance came with constant pressure from outside cultures. My life has a lot of open roads too, and I have to choose what I let shape me. Yet the darkest places were promised the first light: God’s light came first to the region that had suffered first and longest.

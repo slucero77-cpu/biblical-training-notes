@@ -53,6 +53,11 @@ Song 1:5–6, 10–11 · Song 2:16–17 · Song 4:1–7 · Song 6:8 · 1 Kgs 11:
 5. How does Solomon’s use of “until the day breathes” differ from hers?
 6. Why would “there is no flaw in you” be such a strong temptation?
 
+## For discussion
+
+1. How does flattery tempt us?
+2. How can you tell genuine love from flattery?
+
 ## So what for my faith?
 
 Flattery is powerful because it answers my insecurities. The woman thought she was unfit, and the king said she was flawless. I need to find my worth in God’s word over me, so that I’m not for sale to whoever tells me what I long to hear.

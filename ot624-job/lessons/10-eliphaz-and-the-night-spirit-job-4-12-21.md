@@ -60,6 +60,11 @@ Job 4:12–21 · Job 15:14–16 · Job 20:2–3 · Job 22:3 · Job 25:2–6 · 1
 5. How is the spirit’s message like Satan’s in the prologue?
 6. Where do the friends echo the night spirit later in the book?
 
+## For discussion
+
+1. Why should we be cautious about treating private experiences as revelation?
+2. How do you test spiritual experiences against Scripture?
+
 ## So what for my faith?
 
 Not every “spiritual” voice speaks for God. A message that leaves me feeling worthless, says God despises me, or tells me goodness is pointless does not come from him. Scripture says I am a sinner, but also that God made me, loves me and calls me to real holiness. I want to test what I hear against that.

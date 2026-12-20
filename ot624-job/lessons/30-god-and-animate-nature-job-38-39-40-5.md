@@ -65,6 +65,11 @@ Job 38:39–41 · Job 39:1–30 · Job 40:3–5 · Job 4:10–11 · Job 4:17–1
 5. How does God’s speech answer the theology of the night spirit?
 6. Why does Garrett think Job’s reply in 40:3–5 is more than being overwhelmed by power?
 
+## For discussion
+
+1. What do the wild animals teach about God's care for a world we don't control?
+2. How does God's care for animals reassure you about His care for you?
+
 ## So what for my faith?
 
 When the news makes the world seem out of control, I can remember that God has been feeding lions and guarding fawns since creation. Chaos is not new to him. My part is to trust the One who manages it, even when the pattern is beyond me.

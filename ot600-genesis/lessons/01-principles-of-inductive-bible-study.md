@@ -62,6 +62,11 @@ Psalm 1 · Malachi 2 · Isaiah 1–5 · Isaiah 6 · Isaiah 36–40 · 1 Kings 18
 5. Why is context so important for reading the Bible?
 6. Give three structural relationships and an example of each.
 
+## For discussion
+
+1. Why is it important to start with what the text says before deciding what we believe it means?
+2. Which step of inductive study (observe, interpret, apply) do you most often skip?
+
 ## So what for my faith?
 
 I often come to the Bible looking for support for what I already believe. Oswalt asks me to slow down, really look, and let the text correct me. God wants a relationship, not just right answers, so reading in context is a way of listening to him on his terms.

@@ -54,6 +54,11 @@ Job 1–3 · Job 7:17–21 · Job 28 · Job 42:7–17 · Genesis 1–3 · Psalm 
 5. Why is chapter 28 the pivot of the book?
 6. How does Garrett answer those who think the prologue, epilogue and Elihu speeches were added later?
 
+## For discussion
+
+1. How does the careful structure of Job help us follow its argument?
+2. Why might it be fitting that Job's author is unknown?
+
 ## So what for my faith?
 
 At the very center of Job stands a poem saying true wisdom is beyond human reach. That is humbling, and freeing. I do not have to figure out every hard thing before I trust God; the path to understanding starts by admitting that his wisdom is greater than mine.

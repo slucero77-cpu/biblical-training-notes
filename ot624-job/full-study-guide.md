@@ -106,6 +106,11 @@ Job 1–2 · Job 38–42 · Psalm 4 · Exodus 35:30–35 · 1 Corinthians 1:21�
 5. What are the five essentials for reading Job rightly?
 6. What are the three levels of wisdom, and which does Job lead us toward?
 
+### For discussion
+
+1. Why do you think God included a whole book about the suffering of a righteous man?
+2. What questions about suffering have you wrestled with?
+
 ### So what for my faith?
 
 It is tempting to explain every hardship as punishment, in my own life or someone else’s. Job warns me against that easy answer. When I hurt, I can pray the Psalms; when I wrestle with the evil in the world, I can trust that God’s wisdom is deeper than my explanations, and that it is seen most fully at the cross.
@@ -173,6 +178,11 @@ Job 1–3 · Job 7:17–21 · Job 28 · Job 42:7–17 · Genesis 1–3 · Psalm 
 5. Why is chapter 28 the pivot of the book?
 6. How does Garrett answer those who think the prologue, epilogue and Elihu speeches were added later?
 
+### For discussion
+
+1. How does the careful structure of Job help us follow its argument?
+2. Why might it be fitting that Job's author is unknown?
+
 ### So what for my faith?
 
 At the very center of Job stands a poem saying true wisdom is beyond human reach. That is humbling, and freeing. I do not have to figure out every hard thing before I trust God; the path to understanding starts by admitting that his wisdom is greater than mine.
@@ -231,6 +241,11 @@ Job 1–2 · Job 3 · Job 29–31 · Job 38–42
 4. What are the three main differences between Job and these texts?
 5. Why should parallels with pagan literature not trouble believers?
 6. What does Job do that the other texts do not?
+
+### For discussion
+
+1. How is Job both like and unlike other ancient laments about suffering?
+2. What makes the Bible's answer to suffering unique?
 
 ### So what for my faith?
 
@@ -294,6 +309,11 @@ Job 3 · Job 4:12–16 · Job 5:2, 9–16, 19 · Job 21:17–21 · Job 28 · Psa
 5. What is a numerical saying? Give an example.
 6. What is reflective questioning, and how does Job’s use differ from Ecclesiastes’?
 
+### For discussion
+
+1. Job is wisdom for people facing harder questions than Proverbs answers. When have simple rules not seemed to fit your experience?
+2. How do Proverbs and Job work together?
+
 ### So what for my faith?
 
 The Bible gives me more than simple rules. It also gives me laments, hard questions and honest struggle. I do not have to pretend that life fits neatly into easy formulas. God’s word has room for my questions, and it meets me in them.
@@ -354,6 +374,11 @@ Job 1:1–3, 13–17 · Job 2:11 · Job 32:2 · Genesis 11:28 · Jeremiah 25:20�
 4. Why does the lack of historical setting not hinder interpreting Job?
 5. What are the four theories for Job’s difficult Hebrew, and what is Garrett’s view?
 6. What does Job’s spelling suggest about its date, and why is the Septuagint shorter?
+
+### For discussion
+
+1. Why might the book leave Job's time and place vague?
+2. How does that vagueness make Job's story speak to every reader?
 
 ### So what for my faith?
 
@@ -425,6 +450,11 @@ Job 1–2 · Job 3:3–9 · Job 28:25–28 · Job 40:15–41:34 · Daniel 7:1–
 5. How does Job’s curse on his birth echo the undoing of creation?
 6. What four lessons does Garrett draw from these parallels?
 
+### For discussion
+
+1. What is happening in heaven that Job cannot see? How does that change how you view your own trials?
+2. How does Job share themes with Daniel and Revelation?
+
 ### So what for my faith?
 
 What I see around me is not the whole story. Behind the suffering of God’s people is a real conflict with evil, and God alone will bring the final answer. Like Job and the saints in Revelation, I am called to hold on, to keep fearing the Lord, and to wait for him to act.
@@ -490,6 +520,11 @@ Job 1–2 · Zechariah 3:1–2 · Exodus 21:24 · Matthew 23:2–3
 5. Why does Garrett say the test is over by the end of chapter 2?
 6. How do the three friends begin, and how are they like the Pharisees?
 
+### For discussion
+
+1. Job worshiped after losing everything. How is that possible?
+2. Do you serve God for His gifts or for Himself?
+
 ### So what for my faith?
 
 Job’s friends were sincere, Bible-believing people who wound up wounding a suffering friend. Being right about doctrine is not enough if I apply it carelessly. When someone near me is suffering, my first calling may be to sit with them in silence, not to explain their pain.
@@ -553,6 +588,11 @@ Job 3 · Genesis 1:1–19 · Ecclesiastes 6:3–5
 4. Why does the collapse of retribution theology explain Job’s radical words?
 5. What does Job say about the grave in 3:11–19, and how does it compare with Ecclesiastes 6:3?
 6. Why is Job’s misery more than physical?
+
+### For discussion
+
+1. Job curses the day of his birth. Is it all right to bring our deepest pain to God in strong words?
+2. What does Job 3 teach about honest lament?
 
 ### So what for my faith?
 
@@ -619,6 +659,11 @@ Job 4–5 · Hebrews 12:5–6 · Psalm 23:4 · Psalm 37:25 · 2 Corinthians 11:2
 4. What alternative reading of 5:7 does Garrett suggest?
 5. What is true in 5:8–26, and what is wrong with it in Job’s case?
 6. How do Eliphaz’s predictions come true ironically?
+
+### For discussion
+
+1. Eliphaz says much that is true but applies it wrongly. How can true ideas become hurtful when misapplied?
+2. How can you comfort a suffering friend without blaming them?
 
 ### So what for my faith?
 
@@ -693,6 +738,11 @@ Job 4:12–21 · Job 15:14–16 · Job 20:2–3 · Job 22:3 · Job 25:2–6 · 1
 5. How is the spirit’s message like Satan’s in the prologue?
 6. Where do the friends echo the night spirit later in the book?
 
+### For discussion
+
+1. Why should we be cautious about treating private experiences as revelation?
+2. How do you test spiritual experiences against Scripture?
+
 ### So what for my faith?
 
 Not every “spiritual” voice speaks for God. A message that leaves me feeling worthless, says God despises me, or tells me goodness is pointless does not come from him. Scripture says I am a sinner, but also that God made me, loves me and calls me to real holiness. I want to test what I hear against that.
@@ -764,6 +814,11 @@ Job 6–7 · Psalm 8 · Psalm 13:1 · Psalm 104:9
 5. What does Job mean by “Am I the sea, or the monster of the deep?”
 6. How does Job turn Psalm 8 upside down?
 
+### For discussion
+
+1. Job says his friends' words are tasteless. What do suffering people actually need from friends?
+2. When has a friend's presence helped you more than their words?
+
 ### So what for my faith?
 
 Job shows me that honest, raw prayer is still prayer. The friends talked about God; Job talked to God. When I am hurting and confused, I do not have to clean up my words before bringing them to him. And when friends are suffering, I can be the stream that still has water, not the one that dries up.
@@ -822,6 +877,11 @@ Job 8 · Psalm 1:1–3 · Jeremiah 17:5–8
 4. What do the images of papyrus and the spider’s web teach?
 5. How does Bildad use the image of the well-watered plant, and where else does it appear?
 6. What is the main flaw in Bildad’s conclusion?
+
+### For discussion
+
+1. Bildad says Job's children died for their sins. Why is that so cruel?
+2. What is wrong with assuming that suffering always means punishment?
 
 ### So what for my faith?
 
@@ -888,6 +948,11 @@ Job 9–10 · Psalm 8 · Psalm 139:1–16 · Exodus 32:12 · Genesis 1:31 · Gen
 5. Why does Job ask, “Do you have eyes of flesh?” How does this point to Christ?
 6. How does Job use Psalm 139 and the creation story in chapter 10?
 
+### For discussion
+
+1. Job never doubts God's power; it is what frightens him. How can God's power be both comforting and frightening?
+2. What does Job's longing for a mediator point toward?
+
 ### So what for my faith?
 
 Job longed for someone who could stand with God and also know human weakness. I have that person in Jesus. He is the mediator between God and humanity, and he has felt hunger, pain and grief. When I feel God is distant or harsh, I can come through the one who knows exactly what it is like to be me.
@@ -949,6 +1014,11 @@ Job 11 · Job 6:5 · Job 39:5–8 · Jeremiah 13:23
 4. How does God’s description of the wild donkey contrast with Zophar’s view?
 5. How does the friends’ tone change across the first cycle?
 6. What are the four main lessons of the first cycle?
+
+### For discussion
+
+1. Why is Zophar's anger so unhelpful?
+2. How do you respond when someone's pain makes you uncomfortable?
 
 ### So what for my faith?
 
@@ -1023,6 +1093,11 @@ Job 12–14 · Luke 1:46–55 · Mark 12:18–27 · Daniel 12:2 · 1 Corinthians
 5. How does Job contrast a tree and a human being?
 6. Why does Garrett say taking death seriously is important, and what is the Bible’s answer to death?
 
+### For discussion
+
+1. Job insists that the world is full of injustice. Why does honesty about that matter for faith?
+2. How does Job keep faith while facing hard facts?
+
 ### So what for my faith?
 
 “Though he slay me, yet I will hope in him.” Job did not have all the answers, but he held on to God himself. My hope is not that death is unreal or that every hardship makes sense now. It is that the God who made me will call me, and I will answer, because he longs for the work of his hands.
@@ -1084,6 +1159,11 @@ Job 15 · Job 9:20 · Job 4:17–19 · Proverbs 1:10–19 · Proverbs 7:24–27
 4. How does Garrett define heresy, and what example does he give?
 5. How does the poem in 15:20–35 portray Job?
 6. What warning does Eliphaz’s progression give us?
+
+### For discussion
+
+1. Eliphaz mixes truth with accusation. How can we tell godly rebuke from false accusation?
+2. How do you respond when you are wrongly accused?
 
 ### So what for my faith?
 
@@ -1155,6 +1235,11 @@ Job 16–18 · Job 9:33 · Genesis 4:10 · Hosea 14:9 · Hebrews 7:25 · 1 John 
 5. What does Job confess in 16:19–21, and how is it fulfilled in Christ?
 6. How does Bildad’s portrait of the wicked man point at Job?
 
+### For discussion
+
+1. "My witness is in heaven." What does that confession mean for Job, and for you?
+2. How does Job's hope grow even as his suffering continues?
+
 ### So what for my faith?
 
 Job, abandoned by friends, said, “My witness is in heaven.” I can say that with even more confidence: Jesus is my advocate with the Father. When people misunderstand me or accuse me falsely, I do not have to win every argument. I have someone on high who speaks for me.
@@ -1223,6 +1308,11 @@ Job 19 · Job 9:33 · Job 16:19 · Isaiah 44:6 · Isaiah 48:12 · Isaiah 9:6–7
 5. How does 19:25–27 bring together Job’s earlier hopes?
 6. How does messianic hope in Job differ from the rest of the Old Testament?
 
+### For discussion
+
+1. "I know that my Redeemer lives." How does Job 19 point to Christ?
+2. Where do you need to hold on to that hope today?
+
 ### So what for my faith?
 
 Job’s greatest words came at his lowest point. When everything was gone, he said, “I know that my Redeemer lives,” and that I will see God for myself, not as a stranger. I know that Redeemer by name. Whatever I lose, Jesus has already risen against the dust, and my hope is to see him face to face.
@@ -1280,6 +1370,11 @@ Job 20 · Job 16:13 · Job 19:25 · Psalm 37:10, 35–36 · Habakkuk 2:5–17 ·
 4. How does Zophar use Job’s own words against him?
 5. How does 20:11 respond to Job’s confession in 19:25?
 6. What warning does Garrett draw from Zophar’s speech?
+
+### For discussion
+
+1. Zophar's teaching sounds orthodox but is aimed wrongly. How can sound doctrine be misused?
+2. How do we keep our theology from becoming a weapon?
 
 ### So what for my faith?
 
@@ -1348,6 +1443,11 @@ Job 21 · Psalm 73:3–14 · Jeremiah 12:1 · Ecclesiastes 9:2–3
 5. What point does Job make about death in 21:23–26?
 6. How does Job answer the friends’ appeal to the elders?
 
+### For discussion
+
+1. Job's personal hope is settled, but the problem of evil in the world remains. How do you live with unanswered questions?
+2. Why do the wicked sometimes prosper?
+
 ### So what for my faith?
 
 Job refused to pretend that life is fair. Neither should I. Many who ignore God do fine, and many who love him suffer. Faith does not mean denying that; it means bringing it honestly to God and waiting for his answer, as the psalmist did when he entered God’s sanctuary and saw the end (Ps 73:17).
@@ -1410,6 +1510,11 @@ Job 22 · Job 21:14–16 · Job 7:19 · Job 10:6, 14 · Job 14:3, 6 · Job 1:16 
 4. How does Job’s actual speech contradict the claim that he thinks God doesn’t see?
 5. How does Eliphaz twist Job’s words from chapter 21?
 6. What is the irony in Eliphaz’s final promise about intercession?
+
+### For discussion
+
+1. Eliphaz invents sins to fit his theory. When are we tempted to make facts fit our assumptions?
+2. What does this teach about humility in counseling others?
 
 ### So what for my faith?
 
@@ -1480,6 +1585,11 @@ Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Rut
 4. List several kinds of injustice Job describes in chapter 24.
 5. What partial answer to the problem of delayed judgment does Garrett offer?
 6. What are the three main failings of the friends’ theology?
+
+### For discussion
+
+1. Job longs to meet God face to face. When has God seemed hidden from you?
+2. How did you keep seeking Him in that time?
 
 ### So what for my faith?
 
@@ -1553,6 +1663,11 @@ Job 26:2–14 · Job 27:1–23 · Job 25:1–6 · Ps 23:5 · Rev 20:13
 4. How do some scholars rearrange chs. 26–27, and why does Garrett reject this?
 5. Why does Job’s agreement with the friends’ theology create his crisis rather than solve it?
 6. Describe the two journeys traced through the three cycles of speeches.
+
+### For discussion
+
+1. Why does Job refuse to make a false confession?
+2. How does integrity matter even in suffering?
 
 ### So what for my faith?
 
@@ -1628,6 +1743,11 @@ Job 28:1–28 · Job 9:5–10 · Prov 1:7 · Prov 1:20–33 · Prov 6:6–8 · P
 5. How does 1 Corinthians 1 illustrate type 3 wisdom?
 6. How does the closing line “The fear of the Lord, that is wisdom” fit a poem about hidden wisdom?
 
+### For discussion
+
+1. Job 28 says true wisdom is found only in fearing the Lord. Where are you searching for wisdom?
+2. How does this poem reset the whole book?
+
 ### So what for my faith?
 
 There are questions about my life that I cannot dig my way to answering, no matter how hard I try. God has not asked me to solve them; he has asked me to keep fearing him and turning from evil while I wait for him to show what he is doing.
@@ -1699,6 +1819,11 @@ Job 29:1–25 · Job 30:1–31 · Job 22:6–9 · Job 9:5–10 · Ps 1:3 · Ps 2
 4. Why does Job describe society’s outcasts at such length in 30:1–8?
 5. What does Job mean by “God binds me like the neck of my garment”?
 6. What is the significance of Job calling himself a brother of jackals and companion of owls?
+
+### For discussion
+
+1. Job remembers walking with God in better days. How do memories of God's past goodness affect you in hard times?
+2. What does Job's former life teach about using blessing well?
 
 ### So what for my faith?
 
@@ -1781,6 +1906,11 @@ Job 31:1–40 · Job 22:6–9, 24–25 · Gen 1:27 · Matt 5:28 · Matt 6:19–2
 5. What does “raising my hand against the fatherless” in court refer to?
 6. Why does Garrett insist Job’s negative confession is true and important for reading the book?
 
+### For discussion
+
+1. Job's oaths in chapter 31 cover even hidden sins like lust. What does integrity of heart look like for you?
+2. Which of Job's commitments challenges you most?
+
 ### So what for my faith?
 
 Job’s integrity reached into hidden places: his eyes, his attitude toward enemies, how he treated people with no power. Real righteousness is not just avoiding public scandal; it is living before a God who sees every step, and treating every person as made by the same Creator.
@@ -1853,6 +1983,11 @@ Job 32:1–22 · Job 33:1–33 · Job 34:6–13 · Job 36:4–17 · Job 4:2–9 
 5. What evidence suggests the book deliberately sidelines Elihu?
 6. According to Garrett, why are the Elihu speeches in the book at all?
 
+### For discussion
+
+1. Elihu claims to have the answers. Why are young, confident voices sometimes wrong and sometimes helpful?
+2. What, if anything, does Elihu add to the conversation?
+
 ### So what for my faith?
 
 When someone is suffering, it is tempting to rush in with my explanation, sure I can fix what others missed. Elihu warns me that many words and confident answers can simply repeat the same mistakes. Sometimes faithfulness means being quiet and waiting for God to speak.
@@ -1924,6 +2059,11 @@ Job 38:1–38 · Job 3:3–9 · Job 40:3–5 · Job 42:1–6 · Job 1:9
 5. Explain the image of the earth taking shape “like clay under a seal.”
 6. What point does God make by describing dangerous places and forces like hail, lightning, and the deep?
 
+### For discussion
+
+1. God answers Job by pointing to creation. How does creation show God's wisdom and order?
+2. Why is God's answer not a put-down?
+
 ### So what for my faith?
 
 When life feels chaotic, I see only a small piece of the world. God’s answer to Job reminds me that the One who holds back the sea and brings the dawn every morning is managing far more chaos than I can see, and he uses even frightening forces to sustain life.
@@ -1990,6 +2130,11 @@ Job 38:25–27 · Gen 1:26–28
 4. What is maat, and who was responsible for maintaining it?
 5. How did Job and his friends view violent creatures like lions?
 6. Why is it striking that God sends rain on a land where no one lives?
+
+### For discussion
+
+1. Ancient people saw wild nature as chaos. How does that change the way you hear God's speech?
+2. Where do you see chaos that only God can control?
 
 ### So what for my faith?
 
@@ -2069,6 +2214,11 @@ Job 38:39–41 · Job 39:1–30 · Job 40:3–5 · Job 4:10–11 · Job 4:17–1
 5. How does God’s speech answer the theology of the night spirit?
 6. Why does Garrett think Job’s reply in 40:3–5 is more than being overwhelmed by power?
 
+### For discussion
+
+1. What do the wild animals teach about God's care for a world we don't control?
+2. How does God's care for animals reassure you about His care for you?
+
 ### So what for my faith?
 
 When the news makes the world seem out of control, I can remember that God has been feeding lions and guarding fawns since creation. Chaos is not new to him. My part is to trust the One who manages it, even when the pattern is beyond me.
@@ -2143,6 +2293,11 @@ Job 40:6–14 · Job 24:1–12 · Job 21:7–13 · Ps 101:1–8 · Gen 18:22–2
 5. How does Abraham’s plea in Genesis 18 connect to Job’s complaint?
 6. What is God really asking Job in 40:7–14, according to Garrett?
 
+### For discussion
+
+1. God, not Job, rules justice in the world. How does that free you from having to fix everything?
+2. Where do you need to trust God's justice right now?
+
 ### So what for my faith?
 
 I often wonder why God doesn’t just wipe out evil right now. God’s challenge to Job reminds me that true justice for the whole world takes more than power; it takes a wisdom I don’t have. I can cry out for justice and still trust the Judge of all the earth to do right in his way and time.
@@ -2215,6 +2370,11 @@ Job 40:15–24 · Dan 2:31–45 · Dan 7:2–8 · Dan 8:3–8 · Eph 6:12 · Col
 4. Give two reasons Daniel uses composite animals for empires.
 5. What does Behemoth represent in Job, according to Garrett?
 6. What is the point of the question “Can anyone capture it?”
+
+### For discussion
+
+1. If Behemoth represents the powers of this world, what does God's control over it mean for you?
+2. How does this reading change your view of the book?
 
 ### So what for my faith?
 
@@ -2291,6 +2451,11 @@ Job 40:19 · Gen 1:1–2 · Gen 1:24–25 · Prov 8:22–31 · Col 1:16 · Rev 1
 5. How is the beast of Revelation 13 similar to Behemoth?
 6. How does Garrett use Mao’s China to illustrate the beast?
 
+### For discussion
+
+1. What does it mean that God made even Behemoth, and so rules over it?
+2. Where do you see God's sovereignty over powers that seem out of control?
+
 ### So what for my faith?
 
 Whenever a government or leader demands the loyalty that belongs to God, I am seeing the old pattern of the beast. I need not be surprised or despair. From the beginning God has faced down chaos, and he still holds the sword against every power that sets itself in his place.
@@ -2365,6 +2530,11 @@ Job 41:1–34 · Job 1:6–12 · Job 2:1–7 · Ps 74:12–15 · Ps 104:26 · Is
 4. What does Ugaritic literature say about Lotan, and why does it matter?
 5. What does Leviathan represent in Isaiah 27:1 and its context?
 6. Why does Garrett identify Leviathan in Job with Satan?
+
+### For discussion
+
+1. Leviathan pictures a supernatural force of chaos. How does Revelation pick up this image?
+2. How does knowing God rules over evil powers encourage you?
 
 ### So what for my faith?
 
@@ -2445,6 +2615,11 @@ Job 41:1–12 · Job 3:8 · Job 11:3 · Job 1:9 · Job 28:28 · Isa 16:6 · Isa 
 4. How does God’s attitude toward Leviathan differ from his attitude toward wild animals?
 5. Why doesn’t God simply eliminate all evil immediately?
 6. How does Revelation 12 answer what God leaves unsaid in Job?
+
+### For discussion
+
+1. God is not impressed by Leviathan's boasts. What evil powers seem impressive to you?
+2. How does God's confidence give you courage?
 
 ### So what for my faith?
 
@@ -2532,6 +2707,11 @@ Job 42:1–17 · Job 38:2 · Job 9:2–13 · Job 4:18–21 · Job 30:19 · Job 1
 5. What was Job’s former opinion about “dust and ashes,” and what is his new one?
 6. What does the epilogue show about the friends, Job’s vindication, and his lasting pain?
 
+### For discussion
+
+1. Job does not repent of sin but rethinks his view of God and humanity. What changed in him?
+2. How has meeting God changed your perspective on suffering?
+
 ### So what for my faith?
 
 God is not indifferent to frail, dust-and-ashes people like me; he cares enough to confront evil himself. Some losses leave scars that do not fully go away, but even that lasting pain can keep me close to the God whose grace is enough.
@@ -2602,6 +2782,11 @@ Job 1:9 · Job 29:2–5 · Job 19:25–27 · Exod 3:6 · Matt 22:31–32 · Jer 
 5. How do Jeremiah 7 and Matthew 9 illustrate misdirected orthodoxy?
 6. What do Job’s prayers and honesty show, in contrast to the three friends?
 
+### For discussion
+
+1. What does Job gain through suffering? Is God Himself enough for you?
+2. How can suffering be redemptive?
+
 ### So what for my faith?
 
 It is possible to believe all the right things and still not know God, and that kind of faith turns harsh and fragile. Job’s way is better: hold to the truth, pray honestly, face hard facts, and let my hope rest on God himself rather than on a formula.
@@ -2671,6 +2856,11 @@ Job 28:28 · Dan 7–8 · Prov 24:19–20 · Rev 6:9–11 · 1 Cor 1:18–25 · 
 4. How does Job expand on Proverbs 24:19–20?
 5. What does Revelation 6:9–11 teach about waiting and perseverance?
 6. How does Ephesians 3 connect to the hidden wisdom of Job 28 and Behemoth?
+
+### For discussion
+
+1. How does a hidden heavenly struggle help explain suffering on earth?
+2. How does this book point to Christ's victory?
 
 ### So what for my faith?
 
@@ -2748,6 +2938,11 @@ Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 
 5. What two qualifications must a true mediator have, and why?
 6. Why is it significant that Jesus called himself the Son of Man?
 
+### For discussion
+
+1. How did suffering shape Job's character in ways abundance could not?
+2. Where has God used hardship to shape you?
+
 ### So what for my faith?
 
 I might wish to serve God from a place of strength where everything works and I always have the answer. But Job and Jesus show that suffering and weakness are where real compassion grows. My pain can make me more human, and more like Christ, in how I serve others.
@@ -2811,6 +3006,11 @@ Job 1:9 · Luke 14:12–14 · Matt 19:29 · 2 Tim 4:1–8 · Job 42:10–17
 4. How does Paul’s testimony in 2 Timothy 4 combine suffering and reward?
 5. What is Garrett’s answer to Satan’s question?
 6. What does Job ultimately learn about his reward?
+
+### For discussion
+
+1. Does anyone serve God "for nothing"? How is your devotion mixed with self-interest?
+2. What would it look like to love God for who He is?
 
 ### So what for my faith?
 

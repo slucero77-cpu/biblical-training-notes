@@ -53,6 +53,11 @@ Luke 9:51 · Luke 19:28–44 · Exodus 19:16–19 · Exodus 32:28 · Leviticus 2
 5. How could 3,000 people be baptized in one day, and what does the number recall?
 6. What did the first church have to work out as the gospel went beyond the land?
 
+## For discussion
+
+1. How does reading Pentecost with the calendar enrich your understanding of it?
+2. The gospel goes out from the land to the nations. What is your part in that mission?
+
 ## So what for my faith?
 
 The Spirit came the way God came at Sinai, and the same God who once gave the law now writes it on hearts. The gospel moved out to people who knew nothing of Israel’s story, including me. I’m a guest invited into that story, so I want to learn its land and history and keep my faith anchored in what Jesus did in Jerusalem.

@@ -66,6 +66,11 @@ Gal 3:29 · 1 Cor 10:1 · Gen 4:26 · Exod 3:14–15 · Exod 6:2–3 · 1 Chr 16
 5. How does 1 Chronicles 16:4 support the main types of psalms?
 6. What are the three motifs of a praise psalm, and why is praise fitting?
 
+## For discussion
+
+1. How does knowing the different approaches to the Psalms help you read them better?
+2. Which approach is most helpful to you?
+
 ## So what for my faith?
 
 How I approach the Bible shapes what I can see in it. If I trust my reason above God’s revelation, I will read the Psalms as mere ancient poems. Coming as a worshiper, I find a God worth praising, and praise becomes not a duty but the natural response to seeing him.

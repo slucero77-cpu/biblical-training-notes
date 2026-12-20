@@ -63,6 +63,11 @@ Genesis 21:1–34 · Genesis 22:1–19 · Genesis 23:1–20 · Genesis 24:1–67
 5. Why does Genesis 23 give so much space to buying a burial cave?
 6. What two qualities of God does the servant celebrate in Genesis 24, and what do they mean?
 
+## For discussion
+
+1. What does the test of Isaac teach about trusting God with what we love most?
+2. How does Genesis 22 point forward to the cross?
+
 ## So what for my faith?
 
 The hardest question in this lesson is whether I want God or just what God gives. Anything I hold tighter than him will eventually hurt me and be hurt by me. Placing what I love in his hands isn’t losing it; it’s letting his love make it safe. And when grief comes, he can turn even that into a down payment on his promises.

@@ -54,6 +54,11 @@ Song 1:2 · Song 2:6–7, 17 · Song 3:4 · Song 7:8–8:4 · Gen 2:8 · Gen 3:1
 5. Why does she wish he were “like a brother”?
 6. How does the oath in 8:4 differ from 2:7 and 3:5, and why does it matter?
 
+## For discussion
+
+1. How does the woman's final rejection of Solomon show faithful love?
+2. What does it look like to keep choosing faithfulness?
+
 ## So what for my faith?
 
 Sin twisted desire in Genesis 3, but God can turn it right again. Desire itself isn’t the enemy; misdirected desire is. I want my longings pointed where God designed them, so that what I give, I give freely and faithfully.

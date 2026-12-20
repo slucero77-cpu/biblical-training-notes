@@ -55,6 +55,11 @@ Job 1–2 · Job 38–42 · Psalm 4 · Exodus 35:30–35 · 1 Corinthians 1:21�
 5. What are the five essentials for reading Job rightly?
 6. What are the three levels of wisdom, and which does Job lead us toward?
 
+## For discussion
+
+1. Why do you think God included a whole book about the suffering of a righteous man?
+2. What questions about suffering have you wrestled with?
+
 ## So what for my faith?
 
 It is tempting to explain every hardship as punishment, in my own life or someone else’s. Job warns me against that easy answer. When I hurt, I can pray the Psalms; when I wrestle with the evil in the world, I can trust that God’s wisdom is deeper than my explanations, and that it is seen most fully at the cross.

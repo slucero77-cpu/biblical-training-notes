@@ -58,6 +58,11 @@
 5. Why does the Samaritan argument for Gerizim make sense from the Pentateuch alone?
 6. What does John 4 reveal when read with this background?
 
+## For discussion
+
+1. How does the history of Samaria explain the tension between Jews and Samaritans?
+2. How does Jesus' welcome of Samaritans challenge your prejudices?
+
 ## So what for my faith?
 
 Centuries of hurt divided Jews and Samaritans, each sure they were God’s true people. Jesus walked straight into that divide, sat down with a hurting woman, and offered living water. I’m called to cross the lines my group draws, and to see people whose pain makes them avoid others, as Jesus did.

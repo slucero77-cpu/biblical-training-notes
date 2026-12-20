@@ -4,7 +4,7 @@ Dr. Douglas Stuart · BiblicalTraining.org (OT500) · Institute Elective course 
 
 This guide follows Dr. Douglas Stuart’s 30 lectures surveying the whole Old Testament, from Genesis to Malachi, Ezra and Nehemiah. Stuart moves through the books in roughly historical order, focusing on what each book says and its big themes, and on how to read, teach and apply the Old Testament today: the covenant, holy war, the kings, the Psalms and wisdom books, the prophets, the exile and the return.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

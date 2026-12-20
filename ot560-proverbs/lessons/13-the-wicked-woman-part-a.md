@@ -63,6 +63,11 @@ Prov 4:20–23 · 1 Sam 25:37–38 · Matt 15:18–19 · Prov 7:10–27 · Prov 
 5. Why is adultery worse than prostitution or theft in 6:26–35?
 6. What losses does adultery bring in one’s own community (5:11–14)?
 
+## For discussion
+
+1. Why is the seductress such a central warning in Proverbs?
+2. What guards your heart against temptation?
+
 ## So what for my faith?
 
 Sexual sin promises pleasure but costs everything. The practical defense is simple: guard what I look at, deal with temptation immediately by confessing it, and make my faith visible so people know where I stand.
