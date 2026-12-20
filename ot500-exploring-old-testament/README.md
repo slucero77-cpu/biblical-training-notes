@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Syllabus](https://ot500.biblicaltraining.org/OT_Survey_Stuart_syllabus.pdf) · [Lecture Notes](https://ot500.biblicaltraining.org/OT_Survey-Lecture_Notes.pdf) · [Student Guide](https://ot500.biblicaltraining.org/Student%27s_Guide_Old_Testament_Survey_Stuart_Students_Guide_PDF_Download.pdf)
 
 ## Unit 1: Introduction and the Pentateuch
 

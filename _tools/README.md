@@ -14,3 +14,8 @@ Core vs Elective (Dec 19, 2026, Steven's request): the root README has "## Insti
 Course bylines say "Institute Core course" or "Institute Elective course": for electives, put
 ["@Steven Lucero","Institute Elective course · <date>"] in the cfg "replace" list, and list the course under
 "### Elective courses" (replace the "Coming next" line with the first one).
+
+Course downloads (Dec 20, 2026, Steven's request): free PDFs listed under "Class Resources" on a course page are linked
+in that course's README as one bullet "- Course downloads (free, from BiblicalTraining.org): [Title](url) · ..." right
+after the "Whole guide" bullet. build_app.py reads it into c.dl and the app shows it on the course page. Find them in the
+course page HTML ("field_downloads" or <a> links ending .pdf/.zip). Not every course has any.

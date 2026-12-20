@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Outlines](https://th504.biblicaltraining.org/TH504_Syst_Theol_2_Ware.pdf) · [Sample Syllabus](https://th504.biblicaltraining.org/Systematic_Theology_II-Ware_sample_syllabus-BT.pdf)
 
 ## Unit 1: The person of Christ
 

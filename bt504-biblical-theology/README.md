@@ -9,6 +9,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Notebook](https://bt504.biblicaltraining.org/Notebook_Survey_Bib_Theology-Schreiner.pdf)
 
 ## Unit 1: What biblical theology is
 

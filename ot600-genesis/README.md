@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Inductive Bible Study Guidelines](https://ot600.biblicaltraining.org/Genesis_Inductive_Bible_Study-BT-Oswalt.pdf) · [Class Notes](https://ot600.biblicaltraining.org/GENESIS_INDUCTIVE_BIBLE_STUDY_PPT-BT-Oswalt.pdf)
 
 ## Unit 1: Method and survey
 

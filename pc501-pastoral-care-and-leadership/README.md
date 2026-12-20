@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Memorial Instructions Form](https://pc501.biblicaltraining.org/Memorial_Instructions_pastoral_care-Johnson.pdf) · [Student Guide](https://s3.amazonaws.com/pc501.biblicaltraining.org/Pastoral+Care+and+Leadership+Student+Guide.pdf)
 
 ## Unit 1: Foundations and self-care
 

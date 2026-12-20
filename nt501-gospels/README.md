@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Class Outline](https://nt501.biblicaltraining.org/NT_Survey_Notes-Stein-1.pdf) · [Student Guide](https://s3.amazonaws.com/nt501.biblicaltraining.org/New+Testament+Survey+Gospels+Student+Guide.pdf)
 
 ## Unit 1: Where the Gospels came from and how to study them
 

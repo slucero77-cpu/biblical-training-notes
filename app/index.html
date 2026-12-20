@@ -61,6 +61,7 @@ h2.grp+p.meta{margin:-4px 4px 12px}
 .gh .gv{margin-left:auto;color:var(--g);font-size:18px;transition:transform .2s}
 .gh[aria-expanded=true] .gv{transform:rotate(90deg)}
 .gb[hidden]{display:none}
+.dl{margin:0 0 16px}
 .inst{margin:6px 0 14px;padding-bottom:10px;border-bottom:2px solid var(--rule)}
 .inst .it{font:700 34px/1.1 Georgia,'Times New Roman',serif;color:var(--ink);letter-spacing:-.01em}
 .inst .im{margin:6px 0 0}
@@ -179,6 +180,7 @@ function courseView(c){
  if(c.intro)h+='<p style="margin-bottom:14px">'+c.intro+'</p>';
  var next=null;for(var i=0;i<c.lessons.length;i++)if(!st.done[c.id+':'+c.lessons[i].n]){next=c.lessons[i];break}
  h+='<div class="row2">'+(next?'<a class="btn pri" href="#/c/'+c.id+'/'+next.n+'">'+(doneCount(c)?'Next: Lesson ':'Start: Lesson ')+next.n+'</a>':'')+'<a class="btn" href="#/c/'+c.id+'/glossary">Glossary</a></div>';
+ if(c.dl&&c.dl.length)h+='<div class="dl"><div class="unit" style="margin-top:4px">Course downloads</div><p class="meta" style="margin:0 2px 8px">Free handouts from BiblicalTraining.org (opens the file).</p><div class="refs">'+c.dl.map(function(d){return '<a href="'+esc(d[1])+'" target="_blank" rel="noopener">⬇ '+esc(d[0])+'</a>'}).join('')+'</div></div>';
  h+='<p class="swh sans">Swipe left for the glossary ›</p>';
  c.units.forEach(function(u){
   h+='<div class="unit">'+esc(u.name)+'</div><ul class="ls">';

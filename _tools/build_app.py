@@ -110,6 +110,10 @@ def parse_course(folder):
     for ln in readme[3:]:
         if ln.strip() and not ln.startswith('-') and not ln.startswith('#'):
             intro = ln.strip(); break
+    dl = []
+    for ln in readme:
+        if ln.startswith('- Course downloads'):
+            dl = [[t, u] for t, u in re.findall(r'\[([^\]]+)\]\((https?://[^)]+)\)', ln)]
     units, cur, lessons = [], None, []
     for ln in readme:
         m = re.match(r'^## (.*)$', ln)
@@ -130,7 +134,7 @@ def parse_course(folder):
             gl.append([inline(m.group(1).rstrip(':')), inline(m.group(2)), nums])
     lessons.sort(key=lambda l: l['n'])
     return {'id': code.lower(), 'folder': folder, 'title': title, 'teacher': teacher,
-            'intro': inline(intro), 'units': units, 'lessons': lessons, 'gloss': gl}
+            'intro': inline(intro), 'dl': dl, 'units': units, 'lessons': lessons, 'gloss': gl}
 
 root = open(os.path.join(repo, 'README.md'), encoding='utf-8').read()
 cats, cat = {}, 'core'

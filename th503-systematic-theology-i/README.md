@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Class Outline](https://th503.biblicaltraining.org/Systematic_Theology_I_Outline-Ware_BT.pdf) · [Sample Syllabus](https://th503.biblicaltraining.org/Systematic_Theology_I-Ware_sample_syllabus-BT.pdf) · [Angels Handout](https://th503.biblicaltraining.org/TH503_Angels.pdf)
 
 ## Unit 1: Prolegomena and method
 

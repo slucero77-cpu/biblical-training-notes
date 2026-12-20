@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Covenantal Structure Charts](https://ot501.biblicaltraining.org/Covenantal_Structure_Bible.pdf) · [Student Guide](https://s3.amazonaws.com/ot501.biblicaltraining.org/Survey+of+the+Old+Testament+Student+Guide.pdf) · [Lesson Handouts (ZIP)](https://ot501.biblicaltraining.org/Handouts_Survey_OT_VanPelt.zip) · [Psalms Listed by Type](https://ot501.biblicaltraining.org/ot501_Psalms_listed_by_type.pdf) · [Song of Songs Essay](https://ot501.biblicaltraining.org/Lesson_31_Essay_Song_of_Songs.pdf) · [Bibliography](https://ot501.biblicaltraining.org/BIBLIOGRAPHY_OT_Survey.pdf)
 
 ## Unit 1: The big picture of the Old Testament
 

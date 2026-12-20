@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Outline Notes](https://ot561.biblicaltraining.org/Psalms_Outline_Notes-Waltke.pdf) · [Psalms Passages](https://ot561.biblicaltraining.org/Psalms_Passages_by_Lecture-Waltke.pdf)
 
 ## Unit 1: Introduction, Psalm 1, Psalm 4 and Psalm 23
 

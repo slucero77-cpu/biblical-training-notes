@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Maclaren Sermon on Christian Mysticism from 1901](https://sf502.biblicaltraining.org/Maclaren-Evangelical_Mysticism_Sermon_1901.pdf)
 
 ## Unit 1: Receiving before serving
 

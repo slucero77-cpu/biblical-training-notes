@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Covenantal Structure of the Bible](https://ot565.biblicaltraining.org/Covenantal_Structure_Bible.pdf)
 
 ## Unit 1: Introduction, marriage and the Song's setting
 

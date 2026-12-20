@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Student Guide](https://bs600.biblicaltraining.org/Student_Guide_Listen_Land-Parker.pdf)
 
 ## Unit 1: Foundations
 

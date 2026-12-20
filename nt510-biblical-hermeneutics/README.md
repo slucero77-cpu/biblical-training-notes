@@ -6,6 +6,7 @@ This guide follows Dr. Stein’s 37 lectures on how to interpret the Bible: how 
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Lecture Notes](https://nt510.biblicaltraining.org/Hermeneutics-Lecture_Notes.pdf) · [Student Guide](https://s3.amazonaws.com/nt510.biblicaltraining.org/Biblical+Hermeneutics+Student+Guide.pdf) · [Full Transcripts](https://nt510.biblicaltraining.org/Biblical_Hermeneutics_Stein_BT_nt510.pdf)
 
 ## Unit 1: The English Bible and translation
 

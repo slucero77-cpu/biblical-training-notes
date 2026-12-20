@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Student Guide](https://ot624.biblicaltraining.org/The_Book_of_Job-download.pdf)
 
 ## Unit 1: Introduction and background
 

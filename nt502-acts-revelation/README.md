@@ -8,6 +8,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)
+- Course downloads (free, from BiblicalTraining.org): [Lecture Notes](https://nt502.biblicaltraining.org/Acts_to_Revelation_Outline-Stein.pdf) · [Student Guide](https://nt502.biblicaltraining.org/Acts_to_Revelation-Stein.pdf)
 
 ## Unit 1: Acts and Paul's early journeys
 
