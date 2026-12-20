@@ -52,18 +52,19 @@ Gen 1:1–2:3 · Gen 49:1, 8–10 · Rom 1:3 · Isa 46:10 · Col 1:16 · 2 Kings
 
 ## Review questions
 
-1. In what sense is Genesis both protological and eschatological?
-2. What is the toledot structure of Genesis?
-3. What does “the heavens and the earth” refer to in Genesis 1:1?
-4. How do days 1–3 relate to days 4–6?
-5. Why is day six highlighted, and what is significant about day seven?
-6. What evidence suggests “heavenly days” differ from earthly days?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Genesis 1:1 and Colossians 1:16 say God made everything in heaven and on earth. How should that shape the way you pray and live?
-2. What does day six teach about the dignity of every person, male and female, and the sacredness of marriage?
-3. Genesis looks ahead to God's final purposes. Where do you see creation pointing toward the new creation?
+1. What is the English translation of the Hebrew title of this book? Why does Miles describe it as the, “most covenantal book in the Bible?”
+2. What is the example that Miles gives to illustrate that the book of Genesis is eschatological? How is this fulfilled in the Old Testament and New Testament and also point to a future fulfillment in the last days? What aspects of God’s character does this demonstrate? How does this make a difference in the way you relate to him and live your life each day?
+3. What does God create in the first verse of Genesis? How is this related to Colossians 1: 16? How does this make a difference in the way you pray and live?
+4. What is unique about each day of creation? According to the chart, which days are linked and what is the link between them?
+5. What is the “dominion language” that is used throughout the process of creation? How is it applied to each kingdom?
+6. What is the eschatological purpose of the account of creation?
+7. What was unique and important about day 6 of creation? What does this teach you about the uniqueness of humans in creation, the diversity of genders and the sacredness of marriage?
+8. How does the structure of the creation account support the covenant model of the canon? How does the parallel construction support the inspiration of Scripture?
+9. What literary devices are used in the Hebrew language to emphasize the importance of the sixth and seventh days of creation?
+10. What are some verses that contrast heavenly days to earthly days? How does this affect your understanding of the days of creation described in Genesis and God’s role in the process?
+11. What explanation does Miles give to explain some apparent contradictions in the order of some parts of creation? Do you agree? Why or why not?
 
 ## So what for my faith?
 
@@ -71,12 +72,19 @@ God made the world to be ruled by his image bearers and to end in his rest. Adam
 
 ## Answer key
 
-1. It tells of the beginning (“in the beginning”) and points ahead to the last days (Gen 49:1), including the coming King from Judah.
-2. A creation prologue (1:1–2:3) followed by sections introduced by “these are the generations of,” tracing the elect and non-elect lines.
-3. The two realms God created: the invisible and the visible.
-4. Days 1–3 form the realms by separation; days 4–6 fill them with rulers, day 1 with day 4, day 2 with day 5, day 3 with day 6.
-5. Day six has two creative acts, humanity in God’s image, “very good” and the definite article; day seven has no evening and morning, showing the rest still to be entered through Christ.
-6. Deut 11:21 and Ps 89:29 speak of “the days of heaven upon the earth,” and Ps 90:4 shows God’s time differs from ours.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Bereshit, “in the beginning.” It contains more covenants than any other book: the covenant of works, the promise of Genesis 3:15, the covenants with Noah (6:18 and 9) and with Abraham (12, 15, 17, 22).
+2. Jacob’s blessing “in the last days” (Gen 49:1, 8–10): the scepter will not depart from Judah. It is fulfilled in David, then in Christ the Son of David, and finally in his return. God declares the end from the beginning (Isa 46:10). (The rest is personal reflection.)
+3. “The heavens and the earth”: two kingdoms, invisible and visible, which matches Colossians 1:16 (“things in heaven and on earth, visible and invisible”). Compare Elisha’s servant seeing the heavenly army (2 Kings 6). (The last part is personal reflection.)
+4. Days 1–3 fix the earth’s formlessness by separating (light/dark, waters above/below, sea/land and plants): kingdoms. Days 4–6 fill its emptiness with rulers (sun, moon and stars; birds and fish; animals and humans). Day 1 pairs with Day 4, Day 2 with Day 5, and Day 3 with Day 6; Days 3 and 6 each have two creative acts. Day 7 is God’s Sabbath rest as King.
+5. The sun and moon “rule” the day and night, and humanity is given “dominion” over fish, birds, animals and the earth (Gen 1:16–18, 26–28). Each filled realm has rulers over the kingdom formed for it, under God the King.
+6. Sabbath rest: creation moves toward the seventh day, God’s royal rest. Day seven has no “evening and morning,” and only Christ has entered that rest; in him we share it.
+7. It has two creative acts, is called “very good,” and humanity is made male and female in God’s image and given dominion (1:26–31). (The rest is personal reflection.)
+8. It has the same eight-part shape as the canon, so the shape of the covenant world matches the shape of the covenant word. Such parallel design points to one divine author.
+9. Day six is the only day before day seven with the definite article (“the sixth day”) and has two creative acts and “very good”; day seven lacks the “evening and morning” formula.
+10. Deuteronomy 11:21 and Psalm 89:29 (literally “like the days of heaven upon the earth”) and Psalm 90:4 (a thousand years as a day). Genesis 1 may describe heavenly days from God’s perspective; Van Pelt holds the framework view, while noting the literary design stands whatever view is held. (The rest is personal reflection.)
+11. Light before the sun, plants before the sun, and animals before man in Genesis 1 but man first in Genesis 2. He reads Genesis 1 as thematic (topical) and Genesis 2 as chronological. (Agreeing is personal reflection.)
 
 ---
 

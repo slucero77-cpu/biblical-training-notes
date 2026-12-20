@@ -73,22 +73,23 @@ Job 1:1–2:13 · Job 3 · Job 6:4 · Job 9:22–23 · Job 13:15 · Job 19:25–
 
 ## Review questions
 
-1. What evidence points to a patriarchal setting for Job?
-2. What does the reader know that Job and his friends do not?
-3. What is theodicy, and does Job answer the “why” question?
-4. Why is Job suffering, according to the prologue?
-5. What was the friends’ mistake?
-6. Name three statements of hope Job makes during the debate.
-7. What is the answer of the wisdom poem in chapter 28?
-8. What is the point of God’s second speech?
-9. What detail in the epilogue hints at resurrection?
-10. How does Job point to Christ?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job's friends did best when they sat with him in silence. Who is suffering near you, and how could you simply be present with them?
-2. Think of a time you felt God had let you down. How do God's speeches in Job 38–41 change the way you see that time?
-3. How is Job's suffering and restoration a picture of Christ's, and how is Jesus better than Job?
+1. What are two major themes in Job? Which two kinds of Psalms deal with these issues?
+2. What are the clues in the book of Job that it took place in the patriarchal era?
+3. What does, “theodicy” mean? Even though Job does not answer the question of why there is suffering, what is the message of Job about how you should respond to suffering?
+4. What is Miles’ definition of biblical wisdom literature? What is an example in your life of something you have learned from one of the first six books of the Writings that have helped you avoid unnecessary suffering in your life?
+5. What was Job’s response when he found out that he had lost his possessions and his children? Think of a recent situation in your life where you have experienced loss. Were you able to respond as Job did? Why or why not?
+6. What do Job’s three friends do when they first sat with him? What does that teach you about how you can be an encouragement to someone who is suffering? Who is someone that you are aware of that you could be present for them in a difficult time?
+7. What was the reason for Job’s suffering? How is this similar to what Jesus did when he was beaten and crucified?
+8. What are four themes of Job’s speeches? What can you learn from each one about how God works and your relationship to him.?
+9. What is the theme of Job chapter 28? What does the text say is the answer to the question that is posed?
+10. Why is Elihu upset with Job and Job’s friends?
+11. What is God’s question to Job in Job 40:1? What is Job’s response? If you read Job chapters 38 and 39, and then God asked you the question in 40:1, what would you say?
+12. What question does God ask Job in 40:8? What is the purpose of God’s second speech in 40:6-41:34? How does Job respond?
+13. What is a situation in your life where you felt like God abandoned you or let you down? How has the message of the book of Job changed the way you view God and encouraged you in your relationship to him?
+14. In what ways is Job restored at the end of the book? Why doesn’t he get double the number of children?
+15. In what ways is Job’s suffering and restoration a picture of the suffering and restoration of Jesus? How is Jesus even better than Job in suffering and restoration?
 
 ## So what for my faith?
 
@@ -96,16 +97,23 @@ I may never learn why something painful happens, and Job shows that knowing why 
 
 ## Answer key
 
-1. Wealth counted in livestock; Job serves as family priest; his long life and death notice resemble Abraham’s.
-2. The heavenly scene that started the trial, and that Job will be vindicated at the end.
-3. The question of how a good and sovereign God allows innocent suffering. No; God never tells Job why. The book teaches how to respond.
-4. Because he is blameless; his faithfulness vindicates God’s worth against the accuser’s charge.
-5. They spoke true principles but applied them wrongly, assuming Job’s suffering proved he had sinned.
-6. “Though he slay me, I will hope in him”; “I know that my Redeemer lives”; “I shall come out as gold.”
-7. “The fear of the Lord, that is wisdom, and to turn away from evil is understanding” (28:28).
-8. To show that God, not Job, governs the moral order of a wicked world; Job cannot condemn God to justify himself.
-9. His livestock is doubled, but he receives the same number of children as before, as if the first ten are not lost forever.
-10. Like Job, Jesus suffered innocently and was mocked; he suffered for others and was vindicated by resurrection, and his people will share a far greater restoration.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Job deals with human tragedy and suffering, and with how to respond to them (theodicy). The two kinds of psalms that deal with these issues are lament psalms (spoken in the midst of suffering) and thanksgiving psalms (spoken after coming through it).
+2. Job’s wealth is measured in livestock rather than silver and gold; Job acts as the priest for his family, offering sacrifices for his children (impossible once Israel’s priesthood was set up); and he lives a very long life (140 more years) and dies “old and full of days,” like Abraham.
+3. Theodicy is the question of how God can be both good and sovereign when the innocent suffer and the wicked prosper. Job does not explain why we suffer; it teaches us how to respond: keep trusting and worshiping God, bring our complaint honestly to him, and rest in who God is rather than demanding his reasons. (The last part is personal reflection.)
+4. Biblical wisdom teaches God’s people how to live in God’s world according to God’s truth, revealed in creation and in Scripture; much of it helps us avoid needless, self-inflicted suffering. (The second part is personal reflection.)
+5. He tore his robe, shaved his head, fell to the ground and worshiped: “The LORD gave, and the LORD has taken away; blessed be the name of the LORD” (1:21). In all this he did not sin or charge God with wrong (1:22). (The second part is personal reflection.)
+6. They sat silently with him on the ground for seven days and nights, because they saw how great his suffering was (2:11–13). This was their best moment: being present, without explanations, is often the greatest encouragement to someone who suffers. (The last part is personal reflection.)
+7. Job suffered not because he sinned but because he was righteous: God pointed him out, and the accuser claimed Job loved God only for his gifts. Job’s suffering vindicated God’s worth. Likewise Jesus, the truly innocent one, suffered and was crucified, not for his own sin, and his suffering vindicated God and now silences every accusation against us (Rom 8:1, 33–34).
+8. (1) Job longs for a hearing before God to present his integrity, yet despairs that he could ever win such a case; (2) he insists he is innocent while feeling that God is hunting and attacking him (6:4; 9:22–23); (3) he sees that God’s ways are more complex than the friends’ simple rule that the righteous prosper and the wicked suffer; (4) amid despair he voices flashes of hope and trust: “Though he slay me, I will hope in him” (13:15), “I know that my Redeemer lives” (19:25), “I shall come out as gold” (23:10). (The lessons for you are personal reflection.)
+9. Chapter 28 asks where wisdom can be found (28:12, 20): people can mine the depths of the earth but cannot find wisdom by their own skill. The answer: “The fear of the Lord, that is wisdom, and to turn away from evil is understanding” (28:28).
+10. He was angry at Job because Job justified himself rather than God, and angry at the three friends because they had found no answer and yet condemned Job (32:1–5).
+11. God asks whether the faultfinder will contend with the Almighty and whether the one who argues with God will answer him (40:2). Job replies that he is of small account, cannot answer, and lays his hand on his mouth (40:3–5). (The last part is personal reflection.)
+12. “Will you even put me in the wrong? Will you condemn me that you may be in the right?” (40:8). The second speech shows that God, not Job, rules the moral order of the world: Job could not govern the wicked or tame the great creatures (Behemoth and Leviathan) that God controls. Job responds that he had heard of God, but now his eye sees him, so he repents in dust and ashes (42:5–6).
+13. (Personal reflection; no set answer.)
+14. God rebukes the three friends and has Job pray for them; he gives Job twice the livestock he had before; family and friends comfort him; he has seven sons and three daughters, whose beauty is noted and who receive an inheritance; and he lives 140 more years. He receives the same number of children, not double, hinting that the children he lost were not lost forever.
+15. Like Job, Jesus was innocent, suffered terribly, was mocked (Matt 27:43) and was vindicated by God. Jesus is better: he suffered on behalf of others, not just as a test, and was vindicated by resurrection (Isa 53:10). And the restoration he brings us will far exceed Job’s, when God wipes away every tear (Rev 21:4).
 
 ---
 

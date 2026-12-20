@@ -62,19 +62,17 @@ Jer 1:2–3 · Jer 1:4–19 · Exod 3 · Jer 16:1–4 · Jer 36:1–32 · Deut 3
 
 ## Review questions
 
-1. Why was Jeremiah forbidden to marry?
-2. Give at least four ways Jeremiah parallels Moses.
-3. In what sense does Jeremiah reverse Moses’ work?
-4. What does Jeremiah 36 show about how the book was written?
-5. What sits at the center of the book’s chiastic structure?
-6. What does the Hebrew word *rîb* tell us about Jeremiah’s oracles?
-7. List the four main promises of the new covenant in Jer 31:31–34.
-8. What are the three stages of Jeremiah’s ministry?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Jeremiah's message cost him marriage, friends and comfort. What has faithfulness to God cost you, and what has it given?
-2. Read the New Covenant promise in Jeremiah 31:31–34. Which of its four elements do you most need to rest in today?
+1. What is Jeremiah’s marital status? What prophetic significance does this have?
+2. In what ways is Jeremiah a, “second Moses” figure? In what ways does God reverse the work of Moses through Jeremiah?
+3. What are the 5 main sections in Jeremiah? How are they arranged in a chiasm?
+4. What are some examples from Jeremiah chapter 2 of what the people of Israel had done to cause Jeremiah to bring a covenant lawsuit against them?
+5. With the destruction of the temple, Jerusalem and the monarchy, what has come to an end? In the Book of Consolation, what does God tell Jeremiah he will establish with his people when they return?
+6. What is the main message of the Book of Consolation in Jeremiah 30:3? When this happens and God raises up a Davidic king, how does this point to Jesus (30:9)?
+7. What are four elements of the New Covenant? (31:31-34) How are each of these fulfilled in Jesus?
+8. What is the content of Jeremiah’s message in each of the three stages of his ministry?
+9. What are the different ways God uses and responds to, “the nations” for his purposes?
 
 ## So what for my faith?
 
@@ -82,14 +80,17 @@ The new covenant is not a better rulebook; it is God changing my heart and forge
 
 ## Answer key
 
-1. His singleness pictured the Lord’s “divorce” from unfaithful Israel as the Mosaic covenant ended.
-2. Levites; similar calls; objections about speaking; promise of God’s presence; 40-year ministries; opposition; first edition destroyed; historical appendix.
-3. Moses brought Israel out of Egypt into covenant; Jeremiah announced the covenant’s curse and was taken back into Egypt.
-4. Jeremiah dictated to Baruch; Jehoiakim burned the scroll; a second, expanded edition was written.
-5. The Book of Consolation (chs. 30–33), with the new covenant promise.
-6. They are legal charges in God’s covenant lawsuit against his people.
-7. Israel and Judah renewed and reunited; the law written on the heart; all know the Lord; sins forgiven and remembered no more (and the covenant is unbreakable).
-8. About 626–597 lawsuit and call to repent; 597–586 inevitable curse; 586 message of redemption and hope.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He was forbidden to marry (Jer 16). His singleness pictured the Lord’s broken marriage with Israel and the coming judgment.
+2. Both were Levites, had similar calls and objected that they could not speak, were promised God’s presence, ministered about 40 years, faced opposition, saw the first edition of their writing destroyed (the tablets; Jehoiakim burning the scroll) and have books ending with a historical appendix. But Moses led the people out of Egypt into covenant, while Jeremiah prosecutes that covenant to its end and is taken back to Egypt.
+3. Oracles against Judah (2–25) and oracles against the nations (46–51) frame the book; biographical sections of conflict with the false prophets of “peace” and the final days of the kingdom come next; and the Book of Consolation (30–33) sits at the center.
+4. God brings his lawsuit (“I still contend with you,” 2:9) because they forsook him, the fountain of living waters, and dug broken cisterns; they exchanged their God for idols and went after the Baals.
+5. The Mosaic covenant (the theocracy in the land). God promises a new covenant (31:31–34).
+6. God will restore the fortunes of Israel and Judah and bring them back to the land (30:3). They will serve the Lord and “David their king” (30:9), fulfilled when the Lord himself becomes the Davidic King in Jesus.
+7. Israel and Judah reunited; the law written on the heart; all will know the Lord; and sins forgiven and remembered no more. Jesus inaugurates it in his blood (Luke 22:20), gives the Spirit who writes the law on the heart, gathers one people, and forgives sin once for all.
+8. About 626–597 BC: the lawsuit and calls to repent. 597–586: the curses are now unavoidable (surrender to Babylon). 586 and after: in the worst disaster of Israel’s history, a message of hope.
+9. God uses them as tools of his wrath against his people, judges them for how they treated his people, and still includes them in the blessing promised to Abraham (Gen 12:3).
 
 ---
 

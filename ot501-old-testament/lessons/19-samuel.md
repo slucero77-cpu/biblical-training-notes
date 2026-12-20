@@ -53,12 +53,19 @@
 
 ## Review questions
 
-1. What was wrong with Israel’s request for a king?
-2. Which two songs frame Samuel, and what do they share?
-3. What are the qualifications, restrictions and duties of a king in Deuteronomy 17?
-4. What does “a man after his own heart” most likely mean?
-5. What did God promise in the Davidic covenant?
-6. How do the apostles apply the Davidic covenant to Jesus?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. In Judges, when it says, “In those days there was no king in Israel; every person did what was right in their own eyes,” why is this not a reference to the fact that there was not a monarchy in place at the time? How is this confirmed in 1 Samuel 8:4-8?
+2. What are the two poems that “bookend” the book of Samuel? Why are they appropriate for introducing and concluding the content of the book?
+3. What are the two primary metaphors that Hannah uses in her song? What is the significance of each one? Why is it significant that David uses the same metaphors in his poem?
+4. In David and Solomon, the man of war precedes the man of peace? How is this typologically related to the first and second coming of Jesus?
+5. What are the promises that God makes to the patriarchs regarding kingship in Genesis 17 and Genesis 49?
+6. What promises does God make about kingship in Israel in Balaam’s oracle in Numbers 24:7?
+7. What qualifications, restrictions and duties that God makes for kingship in Deuteronomy 17:14-20? What were God’s purposes in each of the restrictions and duties that he set up as guidelines for kings of Israel? How could you apply these biblical principles in your life today?
+8. What lesson can you learn about kingship from the book of Judges? What is the only way to get true continuity in leadership?
+9. In what ways did the request of the people of Israel for a king in 1 Samuel 8 indicate that they were rejecting Yahweh?
+10. What were two major tragedies in David’s reign and how did God turn them into something good? What has God done in your life to redeem a tragedy by making something out of it that is a blessing?
+11. What caused Solomon’s heart to turn away from the Lord? What refrain in 1 Kings 11 from the book of Judges describes this? Is there an area in your life where you are not living by faith? What does God want you to do about it?
 
 ## From the course handouts
 
@@ -72,24 +79,25 @@ David's life (1 Sam 16–1 Kings 2) is arranged as a mirror:
 - **C′** David's kingdom established again, with David's song and last words (2 Sam 22–24)
 - **A′** Solomon anointed by David (1 Kings 1:1–2:11)
 
-## For discussion
-
-1. David's reign had real tragedies that God turned into blessing. Where has God redeemed a painful chapter in your life?
-2. Solomon's heart was turned away by his foreign wives (1 Kings 11). Is there an area where your loyalty to God is being slowly divided?
-3. The man of war (David) came before the man of peace (Solomon). How does that pattern point to Christ's first and second comings?
-
 ## So what for my faith?
 
 David kept his throne not because he was better than Saul but because God chose him and bound himself by covenant. My security rests the same way on God’s choice and promise in Christ, the Son of David, not on my performance. Reading Scripture daily is a royal calling.
 
 ## Answer key
 
-1. They wanted a king “like all the nations” to fight for them, rejecting Yahweh as their King and warrior.
-2. Hannah’s song (1 Sam 2) and David’s song (2 Sam 22); both are thanksgiving songs exalting the LORD’s anointed and his horn, with God as the rock.
-3. Chosen by God and an Israelite; not too many horses, wives or silver and gold; copy, read and obey the law.
-4. A man chosen according to God’s own will, contrasted with Saul, the people’s choice.
-5. A great name, a place and rest for Israel, a dynasty, an eternal throne and kingdom, and a father-son relationship with steadfast love that will not be removed.
-6. David died, but Jesus, his descendant, was raised and enthroned at God’s right hand, bringing forgiveness.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. It means Israel had rejected Yahweh as their King, not just that there was no monarchy. In 1 Samuel 8:4–8 the people ask for a king “like all the nations,” and God tells Samuel, “they have rejected me from being king over them.”
+2. Hannah’s song (1 Sam 2) and David’s songs (2 Sam 22–23). Both celebrate the LORD’s anointed king and his “horn,” framing a book about God establishing kingship.
+3. The rock (God as Israel’s secure refuge) and the horn (strength and victory, as for the LORD’s anointed). David uses both (the rock five times in 2 Samuel 22), showing that what Hannah anticipated is fulfilled in David’s kingship.
+4. David, the man of war, came before Solomon, the man of peace. In Christ the order is reversed: he came first as the suffering servant (peace) and will return as the conquering King.
+5. “Kings shall come from you” (Gen 17:6, 16), and the scepter will not depart from Judah (Gen 49:10).
+6. Israel’s king will be higher than Agag and his kingdom exalted.
+7. He must be chosen by God and be an Israelite. He must not multiply horses, wives or gold, so that he depends on the LORD rather than military power, foreign alliances or wealth. He must copy the law and read and obey it daily. (The application is personal reflection.)
+8. Temporary deliverers left Israel to fall apart when each died; only a dynasty, a lasting line of kings chosen by God, gives true continuity.
+9. They wanted a king “like all the nations” to fight their battles, instead of trusting Yahweh as their King and Deliverer; God says, “they have rejected me.”
+10. His adultery with Bathsheba (which led to murder) and his census. From the first came Solomon, the heir; from the second came the threshing floor that became the temple site. (The last part is personal reflection.)
+11. His many foreign wives turned his heart to other gods (1 Kings 11). The refrain is that he “did what was evil in the sight of the LORD,” as in Judges. (The rest is personal reflection.)
 
 ---
 

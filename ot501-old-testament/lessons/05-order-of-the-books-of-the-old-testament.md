@@ -44,16 +44,14 @@ Acts 28:23 · Luke 24:44 · Gen 1:1–2 · Luke 11:49–51 · Matt 23:35 · Gen 
 
 ## Review questions
 
-1. What does the Lego illustration teach about the Bible’s structure?
-2. What are the three sections of the Hebrew Bible, and what are they called in Hebrew?
-3. How does the English order differ from the Hebrew order?
-4. What does “from Abel to Zechariah” tell us about Jesus’ Bible?
-5. What does Sirach’s prologue contribute to the case?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God brings order out of chaos in creation. Where is he doing that in your life right now?
-2. How might paying attention to the order of the books change the way you read a familiar one?
+1. Give some examples that demonstrates that an essential part of God’s character is to form things from chaos to cosmos. Give some practical examples of how you do that in your daily life. Give an example of how God is doing that in your personal life.
+2. Why is the description of the Old Testament as the, “Law and the Prophets” a hint at a three-fold division? Why does Miles say that it reflects the covenantal structure of the Christian canon?
+3. Why is understanding the order of the books of the Old Testament important in determining context and meaning? Why does Freedman think that this was done purposefully?
+4. Why is the Hebrew Bible referred to as the Tanak? How did Jesus refer to the Scriptures in Luke 24:44? Why is that significant?
+5. What are the differences in the order of the books for the Hebrew Bible and English Bible? How does Jesus confirm this in Luke 11:49-51?
+6. What are two extra-biblical writings that Miles refers to that confirm the order of books in the Hebrew Bible and what do they say about them?
 
 ## So what for my faith?
 
@@ -61,11 +59,14 @@ God is a God of order who brings cosmos out of chaos, even in how he gave his wo
 
 ## Answer key
 
-1. Position determines function: the same books arranged differently can be read differently, so the arrangement matters.
-2. Law (Torah), Prophets (Nevi’im) and Writings (Ketuvim), together the Tanakh.
-3. The English order groups by genre and chronology in four parts; the Hebrew has three covenantal sections, with Former and Latter Prophets and with Ruth, Daniel and Chronicles among the Writings.
-4. It ran from Genesis to Chronicles in canonical order, the first martyr to the last.
-5. It shows the threefold division existed and was already an old tradition by about 132 BC.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Creation (from “formless and void” to an ordered world), the flood and the ark, Israel’s ordered camp around the tabernacle, the temple, and the measured New Jerusalem. (The rest is personal reflection.)
+2. “Law and Prophets” is shorthand for a canon that also had a third part, the Writings (Luke 24:44 names “the Psalms”). That original threefold order still exists today, and it mirrors the covenant: Law (the covenant), Prophets (covenant history) and Writings (covenant life).
+3. “Position equals function”: as with Lego pieces, where a book is placed shapes how it is read, and the whole Bible is the context of every part. Freedman sees deliberate symmetry, usually in pairs, in the Hebrew Bible; such symmetry must come from conscious planning, so the selection and arrangement of the books were intentional.
+4. Tanakh is an acronym of its three parts: Torah (Law), Nevi’im (Prophets) and Ketuvim (Writings). Jesus spoke of “the Law of Moses, the Prophets and the Psalms,” naming the third part by its first book, so he recognized the threefold Hebrew canon and said all of it was about him.
+5. The English order goes Law, History, Poetry, Prophets, by genre and chronology; the Hebrew order goes Law, Prophets (Former and Latter) and Writings, ending with Chronicles. “From the blood of Abel to the blood of Zechariah” runs from the first martyr (Genesis 4) to the last (2 Chronicles 24), so Jesus’ Bible ran from Genesis to Chronicles.
+6. The prologue to Sirach (about 132 BC), which three times names “the Law, the Prophets and the other books” as an old tradition; and the Babylonian Talmud (Bava Batra 14b–15a), which discusses the order and authors of the books.
 
 ---
 

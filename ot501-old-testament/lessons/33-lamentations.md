@@ -61,21 +61,16 @@
 
 ## Review questions
 
-1. What do the English and Hebrew titles of Lamentations mean?
-2. Why is Jeremiah traditionally linked with the book?
-3. Describe the acrostic structure of chapters 1–5.
-4. Why would a book about chaos be so tightly ordered?
-5. What does Lam 2:17 teach about who caused Jerusalem’s fall?
-6. Who is the “man” of chapter 3, and how does he relate to Job?
-7. How might Lam 3:22 be translated, and what principle does it express?
-8. What hope appears in chapter 5?
-9. How does the New Testament complete Lamentations’ hope?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. In Lamentations 3, the sufferer finds hope in God's mercies that are new every morning. What grief do you need to bring to God in honest lament?
-2. Jerusalem's fall was God keeping his covenant word, not proof of weakness. How does that change the way you think about God's discipline?
-3. How is the hope of the gospel even greater than the restoration Jerusalem longed for?
+1. What are some of the reasons that Jeremiah may have written Lamentations?
+2. What is an acrostic? Where do you find acrostics in Lamentations? What is the point to this structure in Lamentations?
+3. In what way was Jerusalem’s destruction and exile an act of covenant faithfulness by God and not evidence that he was too weak to protect Jerusalem from her enemies? How is this similar to the death of Jesus on the cross?
+4. What is the subject of the lament in chapter 3? In what ways is this person’s situation similar to Job’s experience? What is the message in Lamentations 3 that can help you endure suffering that you experience in this world?
+5. In what ways does the poem in chapter 4 describe the conditions for people living in a city that is besieged? What caused this to happen? In what area of your life is there sin that you need to confess and repent of?
+6. What are the passages in chapter 5 that focus on hope? In what is their hope?
+7. What is the message of Lamentations that points to the hope of the gospel? In what ways is the promise of the gospel even better than what Jerusalem had been?
+8. What causes situations in the Old Testament where God brings judgment? What are instances of God postponing judgment or providing a remnant to survive judgment? How is Christ’s death evidence of God’s love and mercy? In what ways is the final judgment more severe than the accounts of judgment in the Old Testament? How does this help you personally to understand God’s character and be motivated to worship him?
 
 ## So what for my faith?
 
@@ -83,15 +78,16 @@ Lamentations gives me permission to grieve honestly and tell God how bad things 
 
 ## Answer key
 
-1. English: “laments” (funeral songs). Hebrew: *Eikhah*, “How!”
-2. 2 Chronicles 35:25 says he composed laments, and he witnessed Jerusalem’s fall.
-3. Chs. 1, 2 and 4 are 22-verse acrostics (ch. 1 perfect, chs. 2 and 4 with two letters reversed; ch. 4 shorter); ch. 3 is a triple acrostic; ch. 5 has 22 verses but no acrostic.
-4. The ordered form reassures readers that God remains in control and can bring order out of chaos.
-5. The LORD himself did it, carrying out the covenant curses he had promised; it was not a sign of weakness.
-6. A representative righteous sufferer within the judged nation, the remnant; he shares about 13 features with Job.
-7. “It is the LORD’s steadfast love that we are not cut off”; the existence of a remnant is proof of God’s mercy.
-8. Confession of sin, confidence that the LORD reigns forever, and a plea for restoration.
-9. It points to the heavenly city God builds and the new Jerusalem, where mourning ends (Heb 11:10; 13:14; Rev 21:4).
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The book is anonymous, but tradition credits Jeremiah: he lived through and prophesied Jerusalem’s fall in 586 BC, and he is the only person the Bible says composed laments (qinot) for King Josiah, which were preserved in a written lament tradition (2 Chr 35:25). He had the skill and the occasion; that is why English Bibles place Lamentations right after Jeremiah.
+2. An acrostic is a poem whose lines or verses begin with the successive letters of the Hebrew alphabet. Chapter 1 is a 22-verse acrostic; chapter 2 is an acrostic with two letters (ayin and pe) reversed; chapter 3 is a triple acrostic (three verses per letter, 66 verses); chapter 4 is an acrostic with shorter verses; chapter 5 has 22 verses but no acrostic. The point: a book about radical disorder is one of the most ordered works in the OT, showing that God is still in control and can bring order out of chaos.
+3. God himself brought the destruction: “The LORD has done what he purposed; he has carried out his word, which he commanded long ago” (2:17), the covenant curses of Deuteronomy 28–31. He was faithful to his covenant word and just in punishing sin; he could easily have saved the city (as he saved Israel with Gideon’s 300). Likewise the cross was not Satan’s victory or God’s weakness but God’s planned act of justice and covenant faithfulness.
+4. The lament is spoken by “the man who has seen affliction” (3:1), a righteous sufferer representing the faithful remnant swept up in the nation’s judgment. Like Job, he feels God has attacked and walled him in (Peter Lee notes about 13 parallels with Job). The message: “The steadfast love of the LORD never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness” (3:22–23); it is good to wait quietly for the Lord (3:25–26). (The last part is personal reflection.)
+5. The city is cut off and starving: children beg for bread, nobles once dressed in purple lie on ash heaps, and compassionate women boil their own children for food (4:4–5, 10). This happened because of the sins of the people, prophets and priests (4:6, 13), the curse of the covenant fulfilled. (The last part is personal reflection.)
+6. “But you, O LORD, reign forever; your throne endures to all generations” (5:19), and “Restore us to yourself, O LORD, that we may be restored! Renew our days as of old” (5:21). Their hope is in the Lord himself: David’s crown has fallen, but God’s throne stands, and only he can restore them.
+7. Lamentations is a book only for a fallen world; God’s people wait in hope for restoration. The gospel promises more than “our days as of old”: a city with foundations designed and built by God (Heb 11:10; 13:14), the new Jerusalem where God will wipe away every tear and there will be no more mourning (Rev 21:4).
+8. Judgment comes because of sin and the covenant’s curses; such judgments are previews of the final judgment meant to lead to repentance. God postpones judgment (e.g. Nineveh in Jonah, 120 years before the flood) and preserves a remnant (Noah, Lot, the exiles; Lam 3:22). He reveals himself as merciful, gracious, slow to anger, yet not clearing the guilty (Exod 34:6–7), and gave sacrifices and finally his own Son, who bore judgment so those in him pass through it. The final judgment will be more severe because it is eternal and complete, which makes the delay of judgment itself mercy. (The last part is personal reflection.)
 
 ---
 

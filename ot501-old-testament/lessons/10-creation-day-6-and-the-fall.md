@@ -54,18 +54,14 @@ Gen 2:4–25 · Gen 3:1–24 · Gen 15:12 · Jonah 1:5 · Rev 21–22 · Gen 6:1
 
 ## Review questions
 
-1. What is the “crisis of shrubbery” in Genesis 2, and how is it solved?
-2. Why is the one-flesh marriage covenant unique among the acts of creation?
-3. How does Genesis 3:15 imply a delay of judgment?
-4. Why does God curse the ground rather than the man?
-5. What does Adam’s naming of Eve show?
-6. What pattern links corruption of marriage with judgment?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Marriage is the one act of creation that brings things together rather than separating them. How can a good marriage, or any faithful covenant relationship, picture what God is doing in the world?
-2. The serpent reversed the created order. Where do you see that same reversal of God's order in temptation today?
-3. Adam named his wife Eve, “mother of the living,” right after the curse. What does that tell you about faith in God's promise?
+1. In the creation narrative, what is the only thing that God said was not good? What did he do about it initially? Why wasn’t this sufficient? What did God do to ultimately solve the problem?
+2. Describe how the acts of creation involve separation. What is the one aspect of creation that involves coming together? In what way is this a picture of the eternal state? How can a good marriage be practical evangelistic tool?
+3. When God created humans in chapter 1, what was the cultural mandate he gave them? Why is the marriage covenant necessary to accomplish this? Why is it significant that marriage was established before sin entered the world?
+4. How did the serpent reverse the order of creation? How did God restore the order that he had established?
+5. What does the name, “Eve” mean? Why is it significant that Adam chooses this name?
+6. When God comes to Adam and Eve after they have sinned in 3:8, what translation does Miles suggest rather than, “the cool of the day?” Why? How does that affect the description of the setting where God pronounces judgment on the serpent, Adam and Eve?
 
 ## So what for my faith?
 
@@ -73,12 +69,14 @@ My marriage, or my longing for one, is meant to point beyond itself to Christ an
 
 ## Answer key
 
-1. Nothing grew because there was no rain and no man to cultivate; God sends mist and forms the man, then plants a garden with rivers.
-2. Everything else was created by separation; marriage is the first thing joined together, picturing the final union of heaven and earth.
-3. If the woman will have offspring, she and Adam do not die that day; judgment waits until the seed comes.
-4. Cursing the man would leave him without hope of redemption; instead his work becomes painful toil.
-5. Faith that God’s promise of a seed who brings life is true.
-6. Gen 6, Ham’s sin and Sodom all show corruption of marriage just before judgment.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. That the man was alone. He brought the animals to Adam to name, but no suitable helper was found. God put Adam into a deep sleep, built the woman from his rib and brought her to him, and the two became one flesh in marriage.
+2. God creates by dividing: light from dark, waters above from below, sea from land, even the woman from the man. Marriage is the first thing that comes back together, “one flesh,” picturing the final reuniting of heaven and earth (Rev 21–22). (The last part is personal reflection.)
+3. To be fruitful, multiply, fill the earth and rule it (Gen 1:28). It takes a husband and wife to fill the earth, so marriage is the means of fulfilling the mandate. Because it was instituted before the fall, it belongs to God’s good design, and corrupting marriage corrupts the creation mandate.
+4. God made man, then woman, then animals, with humans ruling the animals; the serpent (an animal) led the woman, who gave to the man. God reversed that in judgment, addressing the serpent, then the woman, then the man (3:14–19).
+5. “Mother of all living.” Naming her this after the curse of death was Adam’s first response of faith in the promise that the woman’s seed would come (3:15).
+6. “In the wind of the storm,” a storm theophany, playing on yom. God comes in judgment, not for an evening walk, so the sentencing of the serpent, the woman and the man takes place in a fearful storm.
 
 ---
 

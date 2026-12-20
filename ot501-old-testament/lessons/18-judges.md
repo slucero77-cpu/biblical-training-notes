@@ -52,13 +52,25 @@ Judg 1–3 · Judg 2:10–19 · Judg 3:7–31 · Judg 4–5 · Judg 6–8 · Jud
 
 ## Review questions
 
-1. Why are the judges called “judges”?
-2. Summarize the structure of the book in one sentence.
-3. What does Judges 2 teach about how to evaluate the judges?
-4. How does Hebrews 11 challenge negative readings of the judges?
-5. What are the seven steps of the judge cycle?
-6. What arguments support Van Pelt’s reading of Jephthah’s vow?
-7. How does Samson foreshadow John the Baptist and Jesus?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. What was the job of the judges? How did they function differently than judges in today’s court system?
+2. What is the content of the book of Judges? Why is the number of Judges significant?
+3. The book of Judges took place between the lives of what two biblical characters? What is the earliest event mentioned and the latest dateable event recorded in Judges?
+4. What is the purpose of the book of Judges? How is this different from the book of Joshua?
+5. What is Miles’ opinion about the way the Judges are portrayed in the book of Judges? How is this different from the “modern consensus?” What examples does Miles give for his view of the Judges? Do you agree? Why or why not?
+6. What other passages in the Bible and extra-biblical literature describe the judges and their conduct? What is the assessment of each one?
+7. What does Miles mean when he refers to the, “symmetry” in the outline of the content in Judges? What is a chiasm? How does this outline fit the pattern of a chiasm?
+8. Which Judge narratives does Miles describe as, “double narratives?” What characteristics of these narratives are doubled?
+9. What is significant about the account of the judge Othniel?
+10. How many parts are there to most of the judge narratives? What are they?
+11. What are the three qualities of a judge? How is that consistent with the life and ministry of Jesus?
+12. In what ways were Deborah and Barak’s deliverance from Israel similar to God’s deliverance of Israel from the Red Sea?
+13. In what ways was Gideon’s calling and actions as a judge similar to what Moses did?
+14. Why does Miles say that Jephthah’s vow is not rash and that he didn’t kill his daughter?
+15. What person in the New Testament has their birth narrative patterned after Samson? What are the similarities in their births and what they did in their lives? In what ways are Samson’s actions honorable and consistent with what the Spirit is directing him to do?
+16. How many birth narratives are there in the Bible? Whose births do they describe? What do they have in common? Why is Jesus the climax of these birth narratives?
+17. What are some examples from the lives of the judges that show that they are witnesses of what is to come?
 
 ## From the course handouts
 
@@ -68,25 +80,31 @@ The handout's outline of Judges is symmetrical, with the introduction and conclu
 2. **The judges (3:7–16:31):** first three major judges, Othniel, Ehud and Deborah/Barak (with Shamgar, a minor judge); then the second three major judges, Gideon, Jephthah and Samson, with Abimelech as an "anti-judge" and the minor judges Tola, Jair, Ibzan, Elon and Abdon.
 3. **Conclusion (17–21):** the crisis of faith (idolatry, 17–19) and the crisis of inheritance (the tribe of Benjamin, 20–21), in reverse order.
 
-## For discussion
-
-1. Van Pelt sees the judges as faithful “witnesses,” not just flawed heroes. How does that change the way you read their stories?
-2. How does each judge, in one way or another, point ahead to Jesus the true Deliverer?
-3. The birth narratives of the Bible (Isaac, Samson, Samuel, John and others) all lead to Jesus. What do they teach about God's way of bringing salvation?
-
 ## So what for my faith?
 
 The judges remind me that God saves through people who are weak and afraid but willing, and that every rescue was temporary until the true Judge came. I’m not the hero of these stories; I’m the one needing rescue, and I can fix my eyes on Jesus, who won his greatest victory in his death.
 
 ## Answer key
 
-1. They were God’s officials who brought his judgment on Israel’s enemies and delivered his people.
-2. Two introductions, two conclusions, twelve judges (six major, six minor) and one anti-judge.
-3. They were raised up by God, set apart from the unfaithful people, empowered by his presence, and gave rest while they lived.
-4. It commends Gideon, Barak, Samson and Jephthah by name for their faith.
-5. Israel does evil; God sells them to oppressors; they cry out; God raises a judge; God delivers; the land has rest; the judge dies.
-6. The Spirit was on him when he vowed; she weeps for her virginity; the text adds that “she never knew a man”; death is never mentioned; offerings can be figurative.
-7. Both had announced births and lifelong Nazirite vows and began a work finished by another; Samson’s greatest victory came in his death, like Jesus.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. They were officials of God’s covenant, raised up to bring judgment on Israel’s enemies and deliver his people. Only Deborah acts as a court judge.
+2. Israel’s repeated idolatry and God’s repeated rescue through Spirit-empowered judges. There are twelve judges (six major, six minor) plus one anti-judge, Abimelech: twelve, like the tribes.
+3. Between Joshua and Samuel. The earliest event is Joshua’s death (chs. 1 and 2); the latest datable reference is “the captivity of the land” (18:30), the exile of 722 BC.
+4. To document Israel’s unfaithfulness after Joshua’s generation (Josh 24:31 vs. Judg 2:10–12), to prepare for kingship (“there was no king in Israel”) and to favor Judah (David) over Benjamin (Saul). Joshua shows God’s faithfulness in giving the land; Judges shows Israel’s faithlessness in it.
+5. He sees them positively, as faithful though flawed deliverers and types of Christ, not as moral failures (Ehud a deceiver, Barak a coward, Gideon a doubter, Jephthah a child-killer, Samson a womanizer). Judges 2 says the LORD raised them up, was with them by his Spirit and saved Israel through them. (Agreeing is personal reflection.)
+6. 1 Samuel 12:11 (Samuel names them as deliverers God sent); Sirach 46:11–12 (their hearts were never disloyal); Hebrews 11:32–40 (Gideon, Barak, Samson and Jephthah commended for faith).
+7. The book is a mirror (chiasm, A-B-C-B’-A’): Intro A (crisis of inheritance), Intro B (crisis of faith), two panels of three major judges, Conclusion B (crisis of faith: Dan’s idolatry) and Conclusion A (crisis of inheritance: Benjamin nearly destroyed).
+8. Deborah/Barak and Samson, like creation days 3 and 6. Deborah/Barak has two deliverers, two enemy leaders (Jabin and Sisera) and two accounts (narrative and song); Samson has two periods of 20 years (ministry at Timnah, then Gaza).
+9. It is the paradigm judge story (3:7–11) that shows the full cycle.
+10. Seven: Israel does evil; Yahweh sells them to oppressors; Israel cries out; Yahweh raises up a judge; Yahweh delivers; the land has rest; the judge dies.
+11. The judge judges Israel’s enemies, saves God’s people and has the Spirit of the LORD. Jesus judges, saves and is anointed with the Spirit without measure.
+12. It is a second exodus: enemy chariots, God’s victory through water, and a victory song, as at the Red Sea.
+13. Like Moses, he was called while in hiding, protested, asked for signs and was promised God’s presence; he was “clothed” by the Spirit, led a small band to victory, and refused kingship: “the LORD will rule over you.”
+14. He made the vow under the Spirit’s influence, so it was not rash. The text stresses his daughter’s virginity four times and never mentions her death, so she was devoted to lifelong virgin service.
+15. John the Baptist. Both births were announced by an angel to a barren mother, both were lifelong Nazirites, and both were forerunners (of David and of Jesus). Samson’s Gaza visit was reconnaissance and his taking of the gates claimed the enemy’s city (Gen 22:17); his greatest victory came in his death.
+16. Seven: Isaac, Jacob and Esau, the patriarchs, Samson, Samuel, John and Jesus. They are births by God’s intervention that bring a promised deliverer; only Jesus is both the promised seed and the Savior.
+17. Samson won his greatest victory in his death; Jephthah gave up his only child; Gideon lost all 70 sons. Each points ahead to Jesus.
 
 ---
 

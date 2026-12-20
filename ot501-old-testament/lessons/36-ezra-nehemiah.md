@@ -69,21 +69,18 @@ Ezra 1:1 · 2 Chr 36:21–23 · Neh 12:23 · Ezra 2 · Neh 7 · Ezra 4:7–6:18 
 
 ## Review questions
 
-1. Why are Ezra and Nehemiah treated as one book?
-2. Why does Ezra–Nehemiah come before Chronicles in the Hebrew Bible?
-3. Give the key dates from 538 to 445 BC.
-4. Summarize the structure of the book (return, build, reform).
-5. What are the Aramaic sections, and what do they mostly contain?
-6. What is Ezra’s threefold commitment in Ezra 7:10?
-7. Why were Ezra and Nehemiah so concerned about mixed marriages, Sabbath and tithes?
-8. Name Nehemiah’s three reforms.
-9. What is the point of all the gates, walls and foundations?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Ezra set his heart to study the Law, to do it and to teach it (Ezra 7:10). Which of the three do you most need to grow in?
-2. Nehemiah's reforms dealt with real problems among God's people. Where do you see similar problems today, and how could you be part of the solution?
-3. Ezra-Nehemiah shows people can't build heaven on earth. How does that point you to the city God himself will build (Revelation 21–22)?
+1. What is the difference in the order of Ezra-Nehemiah in the English Bible and Hebrew Bible? What are the reasons for the difference?
+2. What are the arguments for and against Ezra being the author of Ezra-Nehemiah? Do you think Ezra was the author? Why or why not?
+3. How did Ezra’s background prepare and qualify him for his role in the return from exile? How does Ezra 7:10 summarize the elements that were important for him to prepare for and accomplish his responsibilities?
+4. What reform did Ezra institute? Why was this a problem for the people returning from exile? Why was Ezra concerned that this was happening? What instances in the Old Testament of God’s judgment were there that were precipitated by people of Israel intermarrying and honoring the marriage covenant?
+5. What was Nehemiah’s position in Persia? Why was this an important position? What commission did Nehemiah receive from the Persian king?
+6. What was Nehemiah’s first reform? Why was it necessary? In what ways do you see these same problems evident today? What is the Lord calling you to do to be a positive influence in these areas?
+7. What was the second reform of Nehemiah? What steps did they take to accomplish it?
+8. What was the third reform of Nehemiah? What steps did they take to accomplish it?
+9. What four words are found often in Ezra-Nehemiah and also in Revelation chapters 21 and 22?
+10. Why is Ezra-Nehemiah a good example of the inability of people to build heaven on earth? What are examples in the Old Testament of other unsuccessful attempts of people to do this? How does this make a difference in the way you share about God to others in the context of the attempts that people are still making to build heaven on earth?
 
 ## So what for my faith?
 
@@ -91,15 +88,18 @@ Ezra’s pattern of study, do and teach is a good one for my own Bible reading. 
 
 ## Answer key
 
-1. Hebrew manuscripts always join them, with one set of scribal notes at the end of Nehemiah.
-2. Chronicles ends by repeating Cyrus’s decree, signaling that the return recorded in Ezra–Nehemiah was not the true, final return.
-3. 538 Cyrus’s decree; 536 Zerubbabel’s return; 520–516 temple rebuilt and dedicated; 458 Ezra returns; 445 Nehemiah returns and rebuilds the wall.
-4. Return and temple (Ezra 1–6); Ezra’s reforms (Ezra 7–10); Nehemiah’s return and wall (Neh 1–7); covenant renewal (Neh 8–10); resettlement and reforms (Neh 11–13).
-5. Ezra 4:8–6:18 and 7:12–26; mostly copies of official letters and records.
-6. To study the law, to do it, and to teach it.
-7. These were the very sins (idolatry through foreign marriages, neglect of Sabbath and release years, neglect of the temple) that had led to exile.
-8. Economic justice (Neh 5); covenant pledge on marriages, Sabbath and temple support (Neh 10); purging the temple, restoring tithes, enforcing the Sabbath and confronting mixed marriages (Neh 13).
-9. They show a human attempt to rebuild God’s city, which falls short and points to the true city of Revelation 21–22.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. In English Bibles Ezra and Nehemiah come after Chronicles, as two books, in historical order. In the Hebrew Bible Ezra–Nehemiah is one book and comes before Chronicles, which is last, even though Chronicles was already known (Neh 12:23). Ezra opens with Cyrus’s decree (538 BC) and the return; Chronicles then ends with that same decree (2 Chr 36:23), as if to say this return was not the real one. The true return still lies ahead, fulfilled in Jesus’ “exodus” (Luke 9:31).
+2. For: the Talmud credits Ezra (with Chronicles); he was a skilled scribe, possibly the final editor of the OT; long sections are in Ezra’s first person. Against or qualifying: large parts are Nehemiah’s first-person memoirs and official records, and some propose a single “Chronicler” or several authors who arranged these memoirs and lists (e.g. the repeated list of returnees in Ezra 2 and Neh 7). (Your view is personal reflection.)
+3. He was a priest whose line is traced 16 generations to Aaron (Ezra 7:1–5) and a scribe “skilled in the Law of Moses” (7:6), with the king’s backing. Ezra 7:10: he “had set his heart to study the Law of the LORD, and to do it and to teach his statutes and rules in Israel”: study, do, teach.
+4. He confronted mixed marriages: returned Israelites, including priests and Levites, had married women of the surrounding peoples (Ezra 9–10), and about 111 offenders put away their foreign wives. The issue was idolatry, not ethnicity: these marriages mixed the “holy seed” (9:2) and repeated the sins that caused the exile (the peoples listed echo Exod 34:11; Deut 7:1). Examples of judgment: Israel’s men joining the women of Moab and Baal of Peor (Num 25); Solomon’s foreign wives turning his heart to other gods, leading to the divided kingdom (1 Kings 11); Ahab and Jezebel’s Baal worship.
+5. He was cupbearer to the Persian king (Artaxerxes), a highly trusted position close to the king, giving him access and influence. He was sent with a civil (not religious) commission, as governor, to rebuild the walls of Jerusalem, with letters and timber from the king.
+6. His first reform (Neh 5) ended debt abuse: wealthy Jews were charging interest, seizing their poorer brothers’ fields and enslaving their children during famine and taxation. He required them to stop taking interest, return the land, and he modeled honest government by not taking the governor’s food allowance. (The rest is personal reflection.)
+7. A covenant pledge (Neh 10) after the reading of the law and confession: the people signed a written commitment not to intermarry with the peoples of the land, to keep the Sabbath and the seventh-year release of land and debts (neglect of which lay behind the 70 years of exile, 2 Chr 36:21), to pay the temple tax, bring wood offerings, firstfruits and tithes, and “not neglect the house of our God.”
+8. Further reforms (Neh 13) when Nehemiah returned: he threw Tobiah’s goods out of the temple storeroom that Eliashib the priest had given him and restored it; restored the Levites’ and singers’ portions so they could return from the fields; stopped Sabbath trading by shutting the city gates and warning the merchants; and confronted mixed marriages, even in the high priest’s family.
+9. Gate, wall, foundation and city.
+10. The returned exiles rebuilt the temple, walls and city and reformed their lives, yet no Davidic king returned, God’s glory never filled the temple, and the people kept falling back into sin; the temple fell again in AD 70. Earlier failed attempts: Eden lost, the tower of Babel, and Israel’s theocracy under the kings ending in exile. Only God’s city, the new Jerusalem whose builder is God (Heb 11:10; Rev 21–22), will last. (The last part is personal reflection.)
 
 ---
 

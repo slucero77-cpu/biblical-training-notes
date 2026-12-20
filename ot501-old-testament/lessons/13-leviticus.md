@@ -53,18 +53,15 @@ Lev 1–7 · Lev 8–10 · Lev 11–15 · Lev 16:16, 21–22, 30 · Lev 18 · Le
 
 ## Review questions
 
-1. What is the main purpose of Leviticus?
-2. Name the five offerings and one feature of each.
-3. What happened on the Day of Atonement, and why is it central to the book?
-4. According to Hebrews 9–10, why were the old sacrifices insufficient?
-5. What does Leviticus 19 teach about neighbors and strangers?
-6. How does Jesus reverse the direction of uncleanness?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The Day of Atonement shows how costly it is to come into God's presence. How does Hebrews help you value what Jesus did as our high priest?
-2. Leviticus 19 tells Israel to love both their neighbor and the foreigner. Who are the “neighbors” and “foreigners” God is putting in front of you?
-3. Jesus touched the unclean and made them clean. Where has God done that kind of reversal in your life?
+1. Why does Miles describe the book of Leviticus has having, “narrative focus?” How is this different from Genesis and Exodus?
+2. What are the five types of offerings in the sacrificial system? How would you describe each one? What are the two purposes that all of them have in common?
+3. What family were the priests from? Who were Nadab and Abihu? Why were they consumed with fire? How is this consistent with God’s character?
+4. How often is the Day of Atonement observed? What is the high priest allowed to do? What is the purpose of this observance? What does this teach you about what it takes to come into God’s presence and live in relationship with him? How does Hebrews chapters 9 and 10 mean when it says that the sacrificial system of the Mosaic covenant is a shadow of this to come? How does fulfill this system by becoming the perfect sacrifice?
+5. In Leviticus 19:18 and 19:34, who are the two groups of people that the people of Israel were commanded to love as their neighbor? How were they supposed to treat them? Who are some people that God wants you to demonstrate love to during this next week? What will you do that they will see as loving?
+6. In what ways does the book of Hebrews show that Leviticus points to Jesus as the ultimate fulfillment of the sacrificial system and the Mosaic Law?
+7. What are some of the instances that Jesus healed people by touching them? How would people at that time see this as a reversal of the Mosaic Law? What is something that has God done in your life that is unexpected.
 
 ## So what for my faith?
 
@@ -72,12 +69,15 @@ I can draw near to God with confidence because my great High Priest has entered 
 
 ## Answer key
 
-1. To promote the holiness of God’s people so a holy God can dwell among them.
-2. Burnt (wholly burned, substitution); grain (a gift, partly for priests); peace (a shared covenant meal); sin (purification from defilement); guilt (restitution plus 20%).
-3. The high priest entered the Holy of Holies, purified the sanctuary with one goat’s blood and sent the scapegoat away bearing sins; it is the center of the book’s chiastic structure.
-4. They were copies and shadows that had to be repeated and could not cleanse the conscience; Christ’s single sacrifice does.
-5. No vengeance or grudges; love your neighbor and even the foreigner as yourself, remembering you were strangers in Egypt.
-6. Normally the unclean defiled the clean; Jesus touched the unclean and made them clean.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The story does not move forward: Israel stays about one year at Sinai (Exodus 19 to Numbers 10), and the book is almost all law with very little narrative, unlike the journeying stories of Genesis and Exodus.
+2. Burnt offering (olah, wholly burned; the worshiper lays hands on the animal as a substitute); grain offering (minchah, a gift, partly burned and the rest for the priests); peace or fellowship offering (shelamim, a shared covenant meal of rejoicing); sin or purification offering (restores ritual purity after defilement); guilt or reparation offering (for violating holy things, with restitution plus 20%). Together they atone for sin and make fellowship with God possible.
+3. Aaron’s family. Nadab and Abihu, Aaron’s sons, offered “strange fire” the Lord had not commanded and were consumed. God is holy and must be approached only as he commands.
+4. Once a year. The high priest alone may enter the Holy of Holies, with blood. Two goats: one is sacrificed to purify the sanctuary, and the scapegoat carries the people’s sins into the wilderness; the purpose is cleansing (16:16, 30). Hebrews 9–10: the earthly tent is a copy and shadow, and animal blood cannot cleanse the conscience; Christ entered heaven itself once for all with his own blood. (The middle part is personal reflection.)
+5. Fellow Israelites (19:18: no vengeance or grudges) and strangers living among them (19:34: love them as yourself, for you were strangers in Egypt). (The rest is personal reflection.)
+6. Jesus is the true and better high priest (Heb 4:14–16; 7:26–28) and the once-for-all sacrifice; the tabernacle and animal blood were copies and shadows of the heavenly reality (Heb 9–10).
+7. He touched lepers and the unclean, and the woman with the flow of blood touched him (Matt 11:5; Mark 5:24–29). Under the law, touching the unclean made you unclean; instead his touch made them clean. (The last part is personal reflection.)
 
 ---
 

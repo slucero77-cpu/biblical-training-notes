@@ -52,18 +52,18 @@ Exod 1:1 · Exod 3:1–15 · Exod 4:22–23 · Exod 14–15 · Exod 17:1–7 · 
 
 ## Review questions
 
-1. What are the three sections of Exodus and how is Yahweh enthroned in each?
-2. What is God’s answer to Moses’ objection in Exodus 3:12, and why does it matter?
-3. How does Van Pelt explain the meaning of the divine name?
-4. What happened at Massah and Meribah, and how does Paul interpret it?
-5. How does Exodus 34:6–7 reconcile mercy and judgment?
-6. Name three ways Jesus is “true and better” in Exodus.
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The Red Sea and the plagues show God's power to save. In what present situation do they give you hope and confidence?
-2. God's name, Yahweh, is a promise that he will be with his people. How does Jesus, Immanuel, fulfill that promise for you?
-3. At Massah-Meribah the people tested God, and yet the rock was struck to give them water. How does that picture Christ?
+1. What is the main biblical theme in the book of Exodus? How is this a contrast from Genesis 3? How is this theme continued throughout the Bible? Why is this important in your relationship to God and how you live each day?
+2. What is the theme of the first 15 chapters in Exodus? What events illustrate this theme? In what situation in your life do these events give you hope and confidence in God’s power and love for you?
+3. What are the parallels of the testing in the wilderness of the people of Israel and the Sinai covenant to events at the beginning of the ministry of Jesus? How were they different?
+4. What does, “theophanic presence” mean? When does it occur in the book of Exodus? How does this emphasize each of the three themes in Exodus?
+5. How did God call Moses? How did Moses respond? What was God’s proposed solution? What did Moses do? How is this similar to God’s call of Gideon in Judges chapter 6?
+6. How does that call of Moses typify the ministry of Moses?
+7. Why is God’s name a promise of his immanence not a statement about his transcendence? What are some examples from the Pentateuch? In what way is Jesus the ultimate expression of this? What does this mean about your relationship to him and how you will live your life today?
+8. At the Masseh-Meribah even in Exodus 17, how were the people impugning the nature of God’s name? What does Miles mean about the imagery in this passage that, “the Lord was struck so his people could live?” How is Jesus an example of this metaphor?
+9. In Exodus 34:6-7, what does God say his name means in application?
+10. What is the difference between the imagery of the, “rock of salvation” and the, “rock of refuge?” How is Jesus the fulfillment of both of these?
 
 ## So what for my faith?
 
@@ -71,12 +71,18 @@ God’s very name is a promise: “I will be with you.” When I feel unqualifie
 
 ## Answer key
 
-1. 1:1–15:21, warrior King over the Red Sea; 15:22–24:18, covenant King over Sinai; 25–40, God enthroned in the tabernacle.
-2. “I will be with you.” God’s presence, not Moses’ ability, accomplishes the mission; this explains the divine name.
-3. Based on *ehyeh* in context, “I will be (with you)”: the name is the promise of God’s presence, fulfilled in Immanuel.
-4. Israel put God on trial; God stood on the rock and took the blow, and water flowed. Paul says the rock was Christ.
-5. God forgives yet does not clear the guilty by taking the judgment on himself.
-6. True and better Moses, Israel and tabernacle.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The divine presence: God coming to dwell among his people. In Genesis 3 that presence was lost when humanity was driven from Eden; in Exodus it returns in the tabernacle, and it continues to Immanuel and the New Jerusalem. (The last part is personal reflection.)
+2. Yahweh enthroned over the Red Sea as Israel’s warrior King: Moses’ birth and call, the plagues, Passover, the exodus and the Song of the Sea. (The last part is personal reflection.)
+3. Israel was tested in the wilderness and failed, then received the covenant at Sinai. Jesus, after his baptism, was tested 40 days in the wilderness and passed, then taught from the mountain. Israel failed where Jesus, the true Son, succeeded.
+4. God physically present in fire, smoke and cloud. Sections one and three climax in a display of his theophanic glory (the Red Sea; the glory filling the tabernacle), and section two is dominated by his presence on Mount Sinai, so his presence marks him as warrior King, covenant King and indwelling God.
+5. God appeared in a burning bush and sent him to Pharaoh. Moses protested his inadequacy, and God answered, “I will be with you” (3:12). Moses kept raising objections, and God gave him signs and Aaron. Gideon likewise protests his weakness and is promised, “I will be with you.”
+6. The bush that burned without being consumed previews Sinai, where God appears in fire on the mountain and it is not consumed; the call pictures the ministry.
+7. Ehyeh means “I will be,” used in the Pentateuch and Joshua for God being present with someone; “I am who I am” can mean “I will be [with you].” Jesus is Immanuel, “God with us” (Matt 1:21–23). In Deuteronomy God makes his name dwell in the chosen place. (The last part is personal reflection.)
+8. They brought a legal case against Moses and asked, “Is the LORD among us or not?”, doubting the very promise of his name. God stood on the rock and Moses struck it with the staff of judgment, so God took the blow and water flowed. “That rock was Christ” (1 Cor 10:4), struck in judgment so his people might live.
+9. Merciful and gracious, slow to anger, abounding in steadfast love and faithfulness, forgiving iniquity, yet by no means clearing the guilty. He reconciles mercy and justice by bearing the judgment himself.
+10. The rock of salvation is the rock struck at Massah so water could flow (Exod 17); the rock of refuge is the cleft where Moses was hidden as God’s glory passed (Exod 33). Christ was struck for us, and we are hidden in him (union with Christ).
 
 ---
 

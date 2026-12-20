@@ -48,18 +48,19 @@ Gen 5:28–29 · Gen 6:1–4, 18 · Gen 9:1–17 · Gen 11:1–9 · Gen 12:1–3
 
 ## Review questions
 
-1. What are the three views of the “sons of God” in Genesis 6?
-2. What new provisions are given in the covenant of Genesis 9?
-3. What is significant about who passes through the pieces in Genesis 15?
-4. Why is circumcision a fitting covenant sign?
-5. How does Genesis 22 preview the gospel?
-6. How does Genesis 50:20 summarize Genesis and the Bible?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God passed between the pieces alone while Abraham slept (Genesis 15). What does that teach about who keeps the covenant?
-2. God provided a ram in place of Isaac. How does that scene help you understand what God did for you in Christ?
-3. Joseph said God meant for good what his brothers meant for evil (Genesis 50:20). Where have you seen God do that in your own story?
+1. In what ways does Noah function as a prophetic covenant mediator?
+2. What are the three basic views that explain the sons of God and the daughters of man?
+3. In what way is the Flood a suspension of common grace? When did God re-institute common grace? What were the terms? Who was it with? Why is it universal and nonredemptive?
+4. What are the covenant signs of God’s covenant with Noah in Genesis 9?
+5. What are the elements of the promise that God gives Abraham in Genesis 12:1-3? What is a way that each of these have been fulfilled already? What is a way that this will be fulfilled in the future?
+6. Later covenants begin with, “I am Yahweh, the God that brought you out of the land of Egypt.” What did God say as the prologue to the covenant with Abraham?
+7. How were animals involved in making a covenant? What does God do to make the covenant when Abraham is in a deep sleep? Why is it shocking that Abraham doesn’t participate? What are the symbols that indicate that it’s God? What is the significance of the metaphor of the shield? Besides your salvation, how has God been a shield to you in your life?
+8. What is the sign of the Abrahamic covenant? What are two reasons for this sign?
+9. What was the cost to Abraham of the covenant? How did God provide to preserve Isaac? How is this similar to what Jesus did?
+10. Why was it significant that Jacob gave Joseph a coat? Why did it make Reuben mad? Why did Joseph give clothing to his brothers when they came to Egypt to get food?
+11. What is the verse that Miles identifies as the theme of the Joseph narrative? How is this similar to the theme of Genesis and the theme of the Bible?
 
 ## So what for my faith?
 
@@ -67,12 +68,19 @@ God is my shield: he took the curse I deserved so his promise to me cannot fail.
 
 ## Answer key
 
-1. The line of Seth marrying the line of Cain; tyrant kings taking harems; or heavenly beings corrupting humanity.
-2. Renewed command to fill the earth; meat allowed but not blood; capital punishment for murder; a universal covenant signed by the rainbow.
-3. Only God passes through, taking the self-curse on himself; Abraham does not, so fulfillment rests on God alone.
-4. It is a self-curse of being cut off for unbelief, on the organ through which the covenant line is produced.
-5. God provides a substitute so the son of promise lives, and Abraham trusts in resurrection.
-6. Human sin meant for evil is turned by God into salvation for many, supremely in Jesus’ death.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Like a second Adam, he carries the promise forward: Lamech hoped he would bring relief from the cursed ground (Gen 5:28–29), and God made a covenant with him to preserve the seed line through the flood (6:18) and renewed common grace through him (Gen 9). He is a type of Christ.
+2. The godly line of Seth marrying the line of Cain; tyrant kings taking harems; or heavenly beings corrupting the human line to destroy the promised seed (Nephilim).
+3. In the flood God brought final-style judgment, destroying the world and saving only a remnant, so the delay of judgment was set aside. He restored it in Genesis 9 with Noah, his sons and every living creature: fill the earth, eat meat but not blood, and punish murder with death because humans bear God’s image. It is universal (all creation) and non-redemptive (it preserves the world but does not save).
+4. The rainbow.
+5. Land, descendants (a great nation), a great name and blessing, and blessing to all nations through him. Partly fulfilled in Israel’s growth and the land under Joshua and David; fulfilled in Christ, the seed through whom the nations are blessed; finally fulfilled in the new creation. (Examples are partly personal reflection.)
+6. “Fear not, Abram, I am your shield; your reward shall be very great” (Gen 15:1).
+7. Animals were cut in two and the parties walked between the pieces, calling down that fate on themselves if they broke the covenant. While Abraham slept, God alone passed between the pieces as a smoking fire pot and flaming torch, taking the curse on himself: a unilateral covenant of grant, fulfilled at the cross. “Shield” presents God as his protector. (The last part is personal reflection.)
+8. Circumcision. It is a self-curse (“cut off” without faith), and it is on the organ of procreation, because the covenant concerns the promised seed.
+9. God asked for Isaac, the son of promise (Gen 22). Abraham trusted that God could raise him (Heb 11:19), and God provided a ram as a substitute: “the LORD will provide.” It pictures penal substitution; God the Father did not spare his own Son.
+10. Clothing symbolized inheritance, so the coat marked Joseph as heir, as if firstborn, which angered Reuben, the actual firstborn. When he forgave his brothers, Joseph gave them clothing to show they shared the inheritance with him.
+11. “You meant evil against me, but God meant it for good” (Gen 50:20). God turns catastrophe into salvation throughout Genesis and the Bible, supremely when Jesus was handed over to death and that became the means of salvation.
 
 ---
 

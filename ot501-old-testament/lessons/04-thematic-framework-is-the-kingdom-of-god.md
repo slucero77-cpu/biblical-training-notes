@@ -51,18 +51,22 @@ Matt 4:17 · Matt 10:7 · Acts 1:3 · Acts 8:12 · Col 1:16 · John 17:4 · Eph 
 
 ## Review questions
 
-1. How does Jesus’ use of “kingdom of God” show it is the Bible’s framework?
-2. What is the covenant of redemption, and what texts support it?
-3. What did the covenant of works require of Adam?
-4. How do the two Noahic covenants differ?
-5. How do the Mosaic and new covenants each fulfill the Abrahamic covenant?
-6. How do baptism and the Lord’s Supper parallel circumcision and the Sabbath?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. If every person is in covenant with God, either in Adam or in Christ, what difference does that make to how you live each day?
-2. Why does it matter that the covenant of grace is one covenant with several administrations rather than separate, unrelated deals?
-3. Where do you see God's common grace at work in the world around you this week?
+1. What are some of the examples that Miles gives to show that the Kingdom of God is the over-arching theme of the Bible? How does this help you understand the connection between the Old Testament and the New Testament?
+2. How does Miles describe the covenant of redemption? When was it inaugurated? What are the roles of each member of the covenant? What are some examples from the Old Testament and the New Testament that show how they fulfilled their roles in the covenant?
+3. Who was the covenant of works between? What were the terms? Were the terms fulfilled? What was the result?
+4. Who was the covenant of grace between? What were the terms? What was the result?
+5. What does Miles mean when he says that, “Every person in humanity is in covenant with God.” What is the difference in how you live in each covenant and the final result of each one?
+6. What were the signs of the covenant of works? When was each one given and what was the significance of each one?
+7. What does Miles mean when he says that there are different, “administrations” in the covenant of grace? Why is it significant that there is one covenant with different administrations rather than separate covenants?
+8. What are the characteristics of the first Noahic covenant in Genesis chapter 6? Why is it significant to the covenant of grace that God preserves humans by saving Noah and his family?
+9. What is common grace? How is it different from the covenant of grace? Why does Miles consider the Flood as an event where common grace was suspended?
+10. What chapter in Genesis is the second Noahic covenant found? What are the characteristics of this covenant? When does it end? What is the symbolism of the rainbow?
+11. What are the characteristics of the Abrahamic covenant? What are the two stages of fulfillment? How does each stage fulfill the covenant? What are the signs of the covenant?
+12. What are the characteristics of the Mosaic covenant? What part of the Bible is it found in? What are the two signs of this covenant? How do they work together? Since there is an principle of works involved, why does that make it complicated? What are the parallels of the Mosaic covenant to the covenant with Adam? Is it possible to gain eternal life by fulfilling the Mosaic covenant? Why or why not?
+13. What are the characteristics of the Davidic covenant? What did the Davidic covenant establish?
+14. What are the documents of the New covenant? How are the signs of the New covenant parallel to signs of the Mosaic covenant in the Old Testament? How is the principle of works part of each of the covenants?
 
 ## So what for my faith?
 
@@ -70,12 +74,22 @@ Every person is either in Adam or in Christ. My hope rests on a covenant made be
 
 ## Answer key
 
-1. It summarizes his preaching, his disciples’ mission and his 40 days of teaching after the resurrection, assuming hearers already knew it from the Old Testament.
-2. An eternal agreement in which the Father elects, the Son redeems and the Spirit applies salvation; John 17:4, Eph 1:4 and 1 Pet 1:20.
-3. To fill and rule the earth, to work and keep the garden, and not to eat from the tree of the knowledge of good and evil.
-4. Noah 1.0 is bilateral and redemptive, preserving the seed through the flood; Noah 2.0 is unilateral, universal and non-redemptive, restoring common grace.
-5. The Mosaic covenant is the temporary, typological shadow; the new covenant is the eternal substance in Christ.
-6. Baptism marks entrance into the covenant community like circumcision; the Lord’s Supper is a regular reminder like the weekly Sabbath.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The kingdom of God/heaven is named 98 times in the New Testament (84 in the Gospels); Jesus announced it and spent his 40 days after the resurrection speaking about it (Acts 1:3). John Bright and Walther Eichrodt both say the kingdom binds the two testaments together, from creation to the New Jerusalem. (The second part is personal reflection.)
+2. A pre-temporal agreement between the Father and the Son (pactum salutis), made “before the foundation of the world” (Eph 1:3–6; 1 Pet 1:18–20; John 17:4). The Father elects a people, the Son earns their salvation as mediator by perfect obedience and his substitutionary death, and the Spirit applies the Son’s work through the means of grace.
+3. Between God and Adam as federal head: fill and rule the earth, work and keep the garden, and do not eat from the tree of the knowledge of good and evil (Gen 1:27–28; 2:15–17). Adam broke it, bringing the curse of sin and death on all who are “in Adam” (Hos 6:7; Rom 5:12–14).
+4. Between God and Christ, the second Adam, for his people; begun at Genesis 3:15. Christ obeyed the law and took the curses on himself, so those “in Christ” receive his blessings (double imputation).
+5. Everyone is either “in Adam” (under the covenant of works and its curse) or “in Christ” (under the covenant of grace and its blessing); no one is outside covenant with God. (The second part is partly personal reflection.)
+6. Van Pelt suggests possible signs: the Sabbath (rooted in creation), the tree of life, or the sun, moon and stars, which Genesis 1 calls “signs.”
+7. The one covenant of grace, begun at Genesis 3:15, is administered through Noah, Abraham, Moses, David and the new covenant, each building on the last. Because it is one covenant, salvation is by grace in every era and the whole Bible tells one story toward Christ.
+8. Genesis 6:18: bilateral and redemptive. God preserves the seed of the woman through the flood so the promise of Genesis 3:15 stays intact, while common grace is suspended; the ark is a theocracy.
+9. A delay of final judgment in which the righteous and the wicked live together (Meredith Kline). The covenant of grace saves; common grace only preserves the world. At the flood God brought judgment and saved only those in the ark, so common grace was suspended.
+10. Genesis 9:8–17: unilateral, universal and non-redemptive; it restores common grace and lasts until the final judgment. The rainbow is the sign of God’s promise never again to destroy the earth by a flood.
+11. Unilateral (God binds himself): land, descendants and blessing (Gen 12, 15, 17, 22). It is fulfilled first in the temporary, typological Mosaic covenant (shadow), then in the eternal new covenant (substance), at Christ’s first and second comings. Its sign is circumcision.
+12. Exodus–Deuteronomy. It is an administration of grace that contains a principle of works. Its signs are circumcision (entrance) and the Sabbath (regular reminder). The works principle sets blessings and curses for Israel in the land (Deut 27–28), alongside grace. Israel is a new Adam in a new garden who breaks the covenant and is exiled. It cannot give eternal life, only long life in the land; Abraham looked for a better city (Heb 11:8–10).
+13. Unilateral (2 Samuel 7). It establishes the eschatological, messianic kingship of Yahweh through David’s line, anticipated in Genesis 17:6, 49:10 and Deuteronomy 17.
+14. Its documents are the Gospels: Matthew, Mark, Luke and John. Baptism parallels circumcision as the entrance sign, and the Lord’s Supper parallels the Sabbath as the regular reminder. In each covenant the works principle is ultimately fulfilled by Christ’s perfect obedience for his people.
 
 ---
 

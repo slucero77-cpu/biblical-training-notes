@@ -45,11 +45,14 @@ Ruth 1:1 · Ruth 3:11 · Ruth 4:17–22 · Prov 31:10–31 · Gen 2:18 · Isa 1�
 
 ## Review questions
 
-1. What organizes the English Old Testament, and where did that order come from?
-2. What three covenantal categories organize the Hebrew Bible?
-3. Name the three locations of Ruth and the reason for each.
-4. How does the principle of exposition and illustration explain the order of Psalms–Job and Proverbs–Ruth?
-5. What do Esther and Daniel have in common?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. What criteria was used to arrange the order of the books in the English Old Testament? Why was Jerome instrumental in popularizing this order? What three reasons does Miles give for NOT using this arrangement?
+2. What criteria was used to arrange the order of the books in the Hebrew Old Testament? What are the three main categories that Miles uses?
+3. What are the three places that the book of Ruth has “lived” in the order of the Old Testament canon? What was the reason for each of them? Why does Miles think that the best place is for Ruth is the order in the Hebrew Bible?
+4. What is the order of the Writings in the Hebrew Bible? How does the content of each book and the order reflect the covenant structure? How will it help you to know what to look for as you read each one?
+5. What connection does Miles make between Proverbs 31 and Genesis 2? In what ways is the book of Ruth a practical example? How is the message of Song of Songs similar to the message of Proverbs 31 and the book of Ruth?
+6. What did the, “Canonicler” do? Who was it? Does it make a difference in determining the inspiration of the Old Testament to know who this was? Why or why not?
 
 ## From the course handouts
 
@@ -62,22 +65,20 @@ The course handout sets the two arrangements side by side:
 | **Poetry:** Job, Psalms, Proverbs, Ecclesiastes, Song of Songs | **Prophets (Latter):** Isaiah, Jeremiah, Ezekiel, the Twelve |
 | **Prophets:** Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, the twelve Minor Prophets | **Writings:** Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes, Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles |
 
-## For discussion
-
-1. Ruth, Proverbs 31 and the Song of Songs sit side by side in the Hebrew order. How does reading them together shape your view of character and marriage?
-2. Does it matter who arranged the books of the Old Testament? Why or why not?
-
 ## So what for my faith?
 
 Life between God’s promise and its fulfillment includes suffering, which is why so many psalms are laments. I can bring my grief to God in worship, and I can learn from Ruth that true excellence is about faithfulness to the Lord, not background.
 
 ## Answer key
 
-1. Genre for the large divisions, with chronology and authorship inside them; it came through Josephus’s groupings and Jerome’s Latin Vulgate.
-2. Covenant (Law), covenant history (Prophets) and covenant life (Writings).
-3. After Judges for chronology; before Psalms because its genealogy leads to David; after Proverbs because Ruth illustrates the excellent wife of Proverbs 31.
-4. Each book gives a teaching (the theology of suffering in Psalms; wisdom and the excellent wife in Proverbs) and the next shows it lived out (Job; Ruth).
-5. Both are faithful exiles who rise to prominence, are endangered, risk their lives and by God’s help save his people.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Genre (Law, History, Poetry, Prophets), then chronology and authorship. Jerome’s Latin Vulgate (about AD 400), following the Greek grouping Josephus describes, fixed that order for about 1,100 years, and Reformation translators kept it. Van Pelt prefers the Hebrew order because the English one is a later, modern genre-based arrangement and not the original; the Hebrew order is the one Jesus knew (Luke 24:44; 11:51); and it carries covenantal meaning the English order hides.
+2. By covenant: Law = the covenant; Prophets = covenant history; Writings = covenant life.
+3. After Judges (English Bible), for chronology (“in the days when the judges ruled”); before Psalms (Talmud, Bava Batra 14b), because its genealogy leads to David, the Psalter’s main author; after Proverbs (modern Hebrew Bible), because Ruth is the only woman called an “excellent wife” (eshet chayil), illustrating Proverbs 31. Van Pelt favors this last placement because it pairs exposition with illustration.
+4. Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes (life in the land with God), then Lamentations, Esther, Daniel, Ezra–Nehemiah, Chronicles (life in exile and return). They show covenant life, each teaching paired with an illustration: Psalms (lament and praise) with Job (the innocent sufferer), Proverbs (wisdom and the excellent wife) with Ruth. (The last part is personal reflection.)
+5. In Genesis 2 the one thing “not good” is the man alone, and only the creation of the woman and marriage make day six “very good”; since wisdom is rooted in creation, choosing a spouse is a man’s wisest decision, and Proverbs ends with the excellent wife. Ruth is that excellent wife in real life, a Moabite who joins herself to Yahweh. Song of Songs is the counterpart for young women about marriage.
+6. The final editor (“canonicler” or redactor) who put the Hebrew Bible in its final order, probably around Ezra’s time; we do not know who it was. It does not matter for inspiration, because an inspired editor (updating script, adding “to this day” notes) does not undercut inspiration.
 
 ---
 
