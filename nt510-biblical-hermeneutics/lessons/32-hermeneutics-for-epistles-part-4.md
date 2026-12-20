@@ -55,6 +55,11 @@ Romans 13:1–7 · Mark 12:17 · Acts 15:23 · James 1:1 · Romans 1:1–15 · R
 5. Why is Romans 1:1–7 so long?
 6. What is significant about Galatians 1:6?
 
+## For discussion
+
+1. Paul skips his usual thanksgiving in Galatians. What does that tell us about his concern in Galatians 1:6–9?
+2. How should we apply Romans 13 on governing authorities wisely in our own setting?
+
 ## So what for my faith?
 
 God has given government for our good, so respect, taxes and honor are part of my obedience to him. Yet my ultimate loyalty is to God, and no ruler can demand what he forbids. I also notice how Paul nearly always begins with thanks for fellow believers. That’s a good habit for my own prayers and letters.

@@ -64,6 +64,11 @@ Matthew 7:7–8 · Luke 6:27–28 · Matthew 6:9–10 · Matthew 7:17–18 · Lu
 5. How can you tell that an expression is an idiom?
 6. What does “Jacob I loved, Esau I hated” mean, and which passages show it?
 
+## For discussion
+
+1. How does seeing the parallelism in Hebrew poetry help you understand what a verse is emphasizing?
+2. What idioms in your own language would confuse a reader 2,000 years from now? How does that help you read biblical idioms?
+
 ## So what for my faith?
 
 Jesus doesn’t ask me to feel warm toward my enemies first; he asks me to do them good, bless them and pray for them. And when he says to “hate” my family, he is asking for first place in my heart. Nothing, not even those I love most, should outrank him.

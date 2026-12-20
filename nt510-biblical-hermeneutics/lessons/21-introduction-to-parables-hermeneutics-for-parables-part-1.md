@@ -63,6 +63,11 @@ Luke 10:25–37 · Luke 4:23 · 1 Thessalonians 5:23 · John 10:8 · Mark 4:1–
 5. What were Cassian’s four senses of “Jerusalem”?
 6. What made Calvin’s interpretation of the Good Samaritan so remarkable?
 
+## For discussion
+
+1. Why did Jesus teach so often in parables? What do parables do that straightforward teaching cannot?
+2. How should we look for the main point of a parable rather than finding meaning in every detail?
+
 ## So what for my faith?
 
 It’s easy to make the Bible say what I want, especially when the result sounds spiritual. Calvin’s warning is for me too: God’s word deserves enough respect that I listen for what he actually said. I’d rather find one true point Jesus made than ten clever ones he never intended.

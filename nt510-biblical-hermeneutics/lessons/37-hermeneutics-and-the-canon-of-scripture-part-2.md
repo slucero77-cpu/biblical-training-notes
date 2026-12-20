@@ -59,6 +59,11 @@
 5. How would you answer someone who says Paul never thought he was writing Scripture?
 6. Why is removing 1 John 5:7 not “taking away” from the Bible?
 
+## For discussion
+
+1. How do Protestants and Catholics differ on the source of authority in interpreting Scripture?
+2. Why does it matter that Scripture is the final authority for faith and life? Where do you see that tested today?
+
 ## So what for my faith?
 
 The authority of my Bible does not rest on a church vote but on God, who spoke through his apostles and watched over their words. When I read Paul or John, I am not reading old advice I may take or leave; I am hearing what the apostles meant to be obeyed in every church, including mine.

@@ -53,6 +53,11 @@ John 21:2 · Exodus 20:14 · 1 Corinthians 6:9 · John 8:11 · Psalm 119:161 · 
 5. How does Matthew 1:25 show theological bias in translation?
 6. Why is “Which translation has the highest Christology?” the wrong question?
 
+## For discussion
+
+1. Which translation do you use most, and why? Would a second translation help your study?
+2. How can comparing versions help you notice what the original text is actually saying?
+
 ## So what for my faith?
 
 I should choose Bibles for accuracy and clarity, not because they support what I already believe. God’s word doesn’t need my help. I can let it speak plainly and trust that the truth about Christ is there.

@@ -53,6 +53,11 @@ Matthew 25:31–46 · Matthew 23:8 · Matthew 28:10 · Matthew 12:46–50 · Mat
 5. How do we know Luke meant the rich man and Lazarus as a parable?
 6. What is the main point of the rich man and Lazarus?
 
+## For discussion
+
+1. How does Matthew 25:31–46 shape the way you think about caring for "the least of these"?
+2. What safeguards help us interpret a parable's details the way Jesus intended?
+
 ## So what for my faith?
 
 How I treat Christ’s people, especially those who carry his message, is how I treat Christ. Do I welcome, support and pray for missionaries and pastors? And I don’t need a sign from heaven. God has already spoken in his word; a willing heart will find enough there.

@@ -60,6 +60,11 @@ Luke 10:25–37 · 1 Kings 12:1–20 · 2 Kings 17:5–41 · John 4:9 · John 8:
 5. How would Jesus’ audience have reacted to a Samaritan hero, and why?
 6. What is the “twist” between the lawyer’s question and Jesus’ question?
 
+## For discussion
+
+1. How does the Good Samaritan's answer to "Who is my neighbor?" challenge you today?
+2. Why is it a mistake to turn every detail of a parable into a hidden symbol?
+
 ## So what for my faith?
 
 The question isn’t “Who deserves my love?” but “Will I be a neighbor to whoever is in need?” This parable asks me who I quietly look down on, and whether I’d let that person be the hero. Love that crosses lines of race, religion and politics is what Jesus asks of me.

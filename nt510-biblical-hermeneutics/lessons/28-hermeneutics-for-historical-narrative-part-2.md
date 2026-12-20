@@ -58,6 +58,11 @@ Mark 6:30–44 · Daniel 7:13–14 · Mark 5:1–20 · 1 Kings 15:5 · 1 Kings 2
 5. How does Acts 1:8 explain the structure of Acts?
 6. What repeated patterns reveal the message of Judges?
 
+## For discussion
+
+1. How does an author's own comments in a narrative help us find the lesson he wanted readers to draw?
+2. How would you respond to someone who says the Gospels cannot be historical because they contain miracles?
+
 ## So what for my faith?
 
 When I read a Bible story, I should ask not just “What can I learn from this event?” but “Why did the inspired writer tell me this?” Judges also shows the danger of everyone doing what is right in their own eyes, then and now. I need a King, and I have one in Jesus, the Son of David.

@@ -2,7 +2,7 @@
 
 Dr. Robert Stein · BiblicalTraining.org (NT510) · Institute Core course · Dec 19, 2026
 
-This guide follows Dr. Stein’s 37 lectures on how to interpret the Bible: how the English Bible came to be, the goal of interpretation and the roles of author, text and reader, and then the rules for each kind of biblical writing (prophecy, poetry, exaggeration, parables, narrative, letters, covenant and psalms), ending with the canon. Each lesson has a big idea, an outline, key terms, Scripture references, review questions, a personal application and an answer key.
+This guide follows Dr. Stein’s 37 lectures on how to interpret the Bible: how the English Bible came to be, the goal of interpretation and the roles of author, text and reader, and then the rules for each kind of biblical writing (prophecy, poetry, exaggeration, parables, narrative, letters, covenant and psalms), ending with the canon. Each lesson has a big idea, an outline, key terms, Scripture references, review questions, "For discussion" questions, a personal application and an answer key.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

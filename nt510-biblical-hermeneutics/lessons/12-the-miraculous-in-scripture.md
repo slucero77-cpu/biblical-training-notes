@@ -58,6 +58,11 @@ Joshua 6 · Mark 6:30–44 · Mark 8:1–10 · Matthew 14:22–33 · Deuteronomy
 5. According to Borowitz, what really divides traditionalists and liberals?
 6. What presupposition in Bultmann’s historical method decides the outcome in advance?
 
+## For discussion
+
+1. How do a person's assumptions about whether miracles can happen shape how they read the Gospels?
+2. What presuppositions do you bring to the Bible? Which ones are healthy, and which might need to be examined?
+
 ## So what for my faith?
 
 I bring beliefs to every page I read. Believing that God is living and active does not make me less honest; it means I am open to what the text actually claims. When friends doubt the miracles, I can gently ask what would ever convince them, and pray that God would open their minds as well as their hearts.

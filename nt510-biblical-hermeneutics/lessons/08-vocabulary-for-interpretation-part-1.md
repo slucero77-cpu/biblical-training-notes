@@ -50,6 +50,11 @@ Exodus 21:23–25 · Exodus 21:28–30 · Deuteronomy 22:8 · Deuteronomy 6:6–
 5. How might the command about the holy kiss be obeyed in a culture where kissing is not a greeting?
 6. Why can’t a reader claim Acts 1:8 as a personal call to a specific country?
 
+## For discussion
+
+1. Which of the interpretation terms in this lesson was most new to you? How will it change the way you read?
+2. Why is it important to separate what a word can mean from what it means in a particular sentence?
+
 ## So what for my faith?
 
 God’s word is not frozen in the ancient world. When I find the author’s principle, I can trust it reaches my own setting: my home, my habits, my worship. But I also need humility, because not every idea I connect to a verse is what God said. Ask: does this fit what the author was willing to teach?

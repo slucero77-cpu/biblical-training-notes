@@ -50,6 +50,11 @@ Jonah 3:4, 10 · Jonah 4:2 · Jeremiah 18:5–11 · Micah 3:12 · Jeremiah 26:16
 5. Name three other passages using cosmic language for historical judgments.
 6. What is literal and what is figurative in prophetic cosmic language?
 
+## For discussion
+
+1. How should we read prophecies of judgment that seem to come with conditions attached?
+2. Why do the prophets so often use vivid, larger-than-life language? What were they trying to make their hearers feel?
+
 ## So what for my faith?
 
 God’s warnings are acts of mercy. He announces judgment so that people will turn and live. That should humble me when I’m tempted, like Jonah, to want God’s enemies punished. And it gives me hope: it is never too late to repent, because the God who rules the stars is quick to show mercy.

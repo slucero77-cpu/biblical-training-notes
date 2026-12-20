@@ -56,6 +56,11 @@ Matthew 7:3–5 · Matthew 6:2–6, 9 · Matthew 23:23–24 · Luke 14:26 · Mar
 5. What is Jesus’ point in “Do not swear at all”?
 6. How should we apply “Give to everyone who begs from you”?
 
+## For discussion
+
+1. Why did Jesus sometimes use exaggerated language? What would be lost if He had spoken only in plain statements?
+2. What clues help us tell when a saying is meant as overstatement rather than as literal instruction?
+
 ## So what for my faith?
 
 Jesus’ bold sayings are meant to stop me in my tracks. I’m quick to see my neighbor’s speck and slow to see my own log. I should be someone whose plain yes means yes, and whose generosity is real even if it sometimes gets taken advantage of.

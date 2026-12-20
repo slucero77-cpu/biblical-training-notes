@@ -51,6 +51,11 @@
 5. What does Mark 9:31–32 show about the disciples’ “not understanding”?
 6. What is the point of the John Stott story?
 
+## For discussion
+
+1. What does the Holy Spirit do when we read Scripture, and what does He not do?
+2. Can an unbeliever understand what a Bible passage says? What is missing if they do not welcome it?
+
 ## So what for my faith?
 
 Knowing the Bible is not the same as bowing to it. I may grasp every verse and still hold back my heart. I need the Spirit to move me from “I see what it says” to “Yes, Lord.” I can also pray for unbelieving friends who know the Gospel well: what they need is not more facts but a changed heart.

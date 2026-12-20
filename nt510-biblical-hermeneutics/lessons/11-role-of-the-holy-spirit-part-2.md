@@ -57,6 +57,11 @@ Romans 1 · Romans 4:1–5 · Ephesians 5:18 · Acts 1:8 · Psalm 14:1 · Matthe
 5. What is the point of the mammon exercise?
 6. What changed for Stein about John 3:16 that spring day?
 
+## For discussion
+
+1. Why is the Spirit's help needed most for accepting and applying the truth, rather than for discovering new information?
+2. How can you pray before reading Scripture so that you receive its message, not just study it?
+
 ## So what for my faith?
 
 When I open my Bible, I can use good tools to learn what it means, and I should. But I also need to pray, “Lord, show me what this means for me, and help me obey.” The goal is not just to know that God loves the world, but to know that he loves me, and to let go of the “mammon” that competes for my heart.

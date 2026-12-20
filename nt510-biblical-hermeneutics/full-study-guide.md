@@ -106,6 +106,11 @@ Acts 7:60
 4. Name two ways Tyndale’s New Testament revealed his Lutheran sympathies.
 5. What two firsts belong to Miles Coverdale?
 
+### For discussion
+
+1. What do you hope to gain from studying how to interpret the Bible, and why does it matter for your walk with God?
+2. Why is it helpful to use precise terms (like meaning, significance, genre) when we talk about understanding Scripture?
+
 ### So what for my faith?
 
 People died so I could read the Bible in my own language, and I often leave it closed. Tyndale’s last prayer was for the king who was killing him. I want to treasure the Bible I own and to pray for those who oppose the gospel, not curse them.
@@ -183,6 +188,11 @@ Genesis 3:7 · Revelation 13:18 · Revelation 14:8 · Revelation 16:14
 5. Why was the Douay-Rheims translated from the Vulgate?
 6. What concern does Stein raise about today’s many English translations?
 
+### For discussion
+
+1. How does knowing the long, costly history of the English Bible change the way you value the Bible on your shelf?
+2. Many people gave their lives so others could read Scripture in their own language. What does that suggest about how often you should read it?
+
 ### So what for my faith?
 
 The Bible I read stands on a long line of faithful translators. I should be grateful for good translations rather than suspicious of every new one, and I can support work that brings Scripture to people who still have none.
@@ -251,6 +261,11 @@ Matthew 1:18–25 · Isaiah 53:7 · 1 John 5:6–8 · Revelation 22:18–19 · J
 4. Give two reasons 1 John 5:7 is not considered original.
 5. How should a pastor handle disputed passages with a congregation?
 
+### For discussion
+
+1. Have you ever compared two Bible translations and noticed a real difference? What did you learn from it?
+2. What are the strengths and weaknesses of a word-for-word translation compared with a thought-for-thought one?
+
 ### So what for my faith?
 
 God’s word comes to me through careful, honest work on the manuscripts. I don’t have to fear textual questions. I can trust that faithful scholars are guarding the Bible from additions as well as losses, and I can speak about these issues with humility.
@@ -315,6 +330,11 @@ John 21:2 · Exodus 20:14 · 1 Corinthians 6:9 · John 8:11 · Psalm 119:161 · 
 4. What makes a translation “universal”?
 5. How does Matthew 1:25 show theological bias in translation?
 6. Why is “Which translation has the highest Christology?” the wrong question?
+
+### For discussion
+
+1. Which translation do you use most, and why? Would a second translation help your study?
+2. How can comparing versions help you notice what the original text is actually saying?
 
 ### So what for my faith?
 
@@ -388,6 +408,11 @@ Isaiah 53:7 · Mark 8:34 · Luke 13:18–21 · Luke 15:3–10 · Luke 1:11–38 
 5. Why is Stein cautious about study Bibles and footnotes?
 6. Name two translation differences in Galatians 3:23–28.
 
+### For discussion
+
+1. How does belief in the inerrancy of the original writings relate to the translations we read today?
+2. Why can we trust our translations even though no translation is perfect?
+
 ### So what for my faith?
 
 My confidence rests on what God said through the biblical authors, not on one English version. I can use different translations for different purposes, and I should hold study-Bible notes loosely: they are helpful human opinions, not Scripture.
@@ -459,6 +484,11 @@ Luke 24:27 · Acts 14:12 · Galatians 3
 4. Give two everyday examples that show we assume author-centered meaning.
 5. What is the intentional fallacy, and how does Stein answer it?
 6. Why is radical historicism overstated?
+
+### For discussion
+
+1. Who determines what a text means: the author, the reader, or the text itself? Why does the answer matter so much?
+2. Have you ever heard someone say, "What this verse means to me is..."? How would you respond gently but clearly?
 
 ### So what for my faith?
 
@@ -534,6 +564,11 @@ Ephesians 5:18 · Matthew 5:21–48 · Mark 9:43–47 · John 2:19–21 · Mark 
 5. How does subject matter differ from meaning in Mark’s story of the storm?
 6. Who determines implications, and who determines significance?
 
+### For discussion
+
+1. What is the difference between a passage's meaning, its implications, and its significance for you?
+2. Think of a familiar verse. What did the author mean, and what new implication might it have in your own situation?
+
 ### So what for my faith?
 
 I can’t escape a command by finding a case Scripture didn’t name, like the boy who bought the game at Walmart. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.
@@ -596,6 +631,11 @@ Exodus 21:23–25 · Exodus 21:28–30 · Deuteronomy 22:8 · Deuteronomy 6:6–
 4. What principle does “eye for an eye” teach, and why is it not a call to revenge?
 5. How might the command about the holy kiss be obeyed in a culture where kissing is not a greeting?
 6. Why can’t a reader claim Acts 1:8 as a personal call to a specific country?
+
+### For discussion
+
+1. Which of the interpretation terms in this lesson was most new to you? How will it change the way you read?
+2. Why is it important to separate what a word can mean from what it means in a particular sentence?
 
 ### So what for my faith?
 
@@ -676,6 +716,11 @@ Judges 13–16 · 2 Corinthians 5:14 · John 2:19–21 · 1 Thessalonians · 2 T
 5. What is the difference between norms of language and norms of utterance, and which tool helps with each?
 6. Why does Stein prefer “should have understood” to “would have understood”?
 
+### For discussion
+
+1. How can knowing the right vocabulary keep a Bible study group from talking past each other?
+2. Pick one term from this lesson and explain it in your own words to someone who has never studied hermeneutics.
+
 ### So what for my faith?
 
 I can know what God’s word says and still say no to it. Significance is my part: the place where study turns into obedience. I also don’t need to guess at Paul’s moods. God gave me the text, and that is enough to understand and obey.
@@ -739,6 +784,11 @@ I can know what God’s word says and still say no to it. Significance is my par
 4. What does “folly” mean in 1 Corinthians 2:14, and how does Paul’s use of the word elsewhere show this?
 5. What does Mark 9:31–32 show about the disciples’ “not understanding”?
 6. What is the point of the John Stott story?
+
+### For discussion
+
+1. What does the Holy Spirit do when we read Scripture, and what does He not do?
+2. Can an unbeliever understand what a Bible passage says? What is missing if they do not welcome it?
 
 ### So what for my faith?
 
@@ -809,6 +859,11 @@ Romans 1 · Romans 4:1–5 · Ephesians 5:18 · Acts 1:8 · Psalm 14:1 · Matthe
 4. What are Luther’s external and internal clarity?
 5. What is the point of the mammon exercise?
 6. What changed for Stein about John 3:16 that spring day?
+
+### For discussion
+
+1. Why is the Spirit's help needed most for accepting and applying the truth, rather than for discovering new information?
+2. How can you pray before reading Scripture so that you receive its message, not just study it?
 
 ### So what for my faith?
 
@@ -881,6 +936,11 @@ Joshua 6 · Mark 6:30–44 · Mark 8:1–10 · Matthew 14:22–33 · Deuteronomy
 5. According to Borowitz, what really divides traditionalists and liberals?
 6. What presupposition in Bultmann’s historical method decides the outcome in advance?
 
+### For discussion
+
+1. How do a person's assumptions about whether miracles can happen shape how they read the Gospels?
+2. What presuppositions do you bring to the Bible? Which ones are healthy, and which might need to be examined?
+
 ### So what for my faith?
 
 I bring beliefs to every page I read. Believing that God is living and active does not make me less honest; it means I am open to what the text actually claims. When friends doubt the miracles, I can gently ask what would ever convince them, and pray that God would open their minds as well as their hearts.
@@ -950,6 +1010,11 @@ Proverbs 3:9–10 · Proverbs 10:3–4 · Proverbs 13:21 · Proverbs 15:1 · Pro
 5. How do biblical proverbs differ from proverbs of other cultures?
 6. What was the mistake of Job’s friends?
 
+### For discussion
+
+1. Why does recognizing the genre of a passage matter before we try to interpret it?
+2. Proverbs state general truths, not guaranteed promises. How does that help when a proverb does not seem to come true in your life?
+
 ### So what for my faith?
 
 Proverbs give me wise patterns for life, not formulas that force God’s hand. I can work hard, speak gently and train my children well, trusting that these usually bear fruit, while leaving outcomes to God. And when a friend is hurting, I should be slow to quote a proverb at them as if their pain proves their sin.
@@ -1012,6 +1077,11 @@ Jonah 3:4, 10 · Jonah 4:2 · Jeremiah 18:5–11 · Micah 3:12 · Jeremiah 26:16
 4. What is Isaiah 13 actually about, and how do we know?
 5. Name three other passages using cosmic language for historical judgments.
 6. What is literal and what is figurative in prophetic cosmic language?
+
+### For discussion
+
+1. How should we read prophecies of judgment that seem to come with conditions attached?
+2. Why do the prophets so often use vivid, larger-than-life language? What were they trying to make their hearers feel?
 
 ### So what for my faith?
 
@@ -1081,6 +1151,11 @@ Isaiah 11:1–9 · Isaiah 35:1–2, 8–10 · Isaiah 65:25 · Revelation 21:1–
 5. What does “release to the captives” mean in Luke 4:18, and how do we know?
 6. How does Stein explain Matthew’s use of Hosea 11:1?
 
+### For discussion
+
+1. When prophets describe the sun darkening or stars falling, what might this cosmic language be meant to convey?
+2. How do passages like Isaiah 65 and Revelation 21 give you hope for the future God has promised?
+
 ### So what for my faith?
 
 When life feels unsafe, Revelation gives me a picture to hold: walls no enemy can breach, gates that never need closing, God’s people at peace. The point is not a timetable but a promise: God wins. And Jesus’ “release to the captives” is for me too: freedom from the guilt of my sin.
@@ -1149,6 +1224,11 @@ Acts 2:16–21 · 2 Chronicles 7:14 · Psalm 22:1 · Isaiah 7:14 · Mark 13:1–
 5. What was the original “desolating sacrilege”?
 6. What about Christ’s return is certain, whatever the imagery?
 
+### For discussion
+
+1. Can a prophecy carry a fuller meaning than its human author understood? How would you guard that idea from abuse?
+2. How does Mark 13 mix near events and far events, and how should that shape the way we talk about the end times?
+
 ### So what for my faith?
 
 Wars and headlines are not a countdown clock; Jesus said not to be alarmed. My job is to stay faithful, endure and share the Gospel. I may not know how literal the trumpet is, but I know the One who is coming. When he does, no one will miss it.
@@ -1215,6 +1295,11 @@ Judges 4–5 · Exodus 14–15 · Isaiah 55:12 · Colossians 1:15–20 · 1 Cori
 4. How can the Egyptians be “consumed like stubble” when they drowned?
 5. Why shouldn’t Colossians 1:20 or 1 Corinthians 15:22 be read as teaching universalism?
 6. Why does David call Saul and Jonathan “swifter than eagles”?
+
+### For discussion
+
+1. Why do poets use images and "poetic license"? How should we read a poetic passage differently from a list of facts?
+2. Which psalm or poetic passage has spoken to you most deeply, and how did its imagery help?
 
 ### So what for my faith?
 
@@ -1293,6 +1378,11 @@ Matthew 7:7–8 · Luke 6:27–28 · Matthew 6:9–10 · Matthew 7:17–18 · Lu
 5. How can you tell that an expression is an idiom?
 6. What does “Jacob I loved, Esau I hated” mean, and which passages show it?
 
+### For discussion
+
+1. How does seeing the parallelism in Hebrew poetry help you understand what a verse is emphasizing?
+2. What idioms in your own language would confuse a reader 2,000 years from now? How does that help you read biblical idioms?
+
 ### So what for my faith?
 
 Jesus doesn’t ask me to feel warm toward my enemies first; he asks me to do them good, bless them and pray for them. And when he says to “hate” my family, he is asking for first place in my heart. Nothing, not even those I love most, should outrank him.
@@ -1362,6 +1452,11 @@ Matthew 7:3–5 · Matthew 6:2–6, 9 · Matthew 23:23–24 · Luke 14:26 · Mar
 5. What is Jesus’ point in “Do not swear at all”?
 6. How should we apply “Give to everyone who begs from you”?
 
+### For discussion
+
+1. Why did Jesus sometimes use exaggerated language? What would be lost if He had spoken only in plain statements?
+2. What clues help us tell when a saying is meant as overstatement rather than as literal instruction?
+
 ### So what for my faith?
 
 Jesus’ bold sayings are meant to stop me in my tracks. I’m quick to see my neighbor’s speck and slow to see my own log. I should be someone whose plain yes means yes, and whose generosity is real even if it sometimes gets taken advantage of.
@@ -1428,6 +1523,11 @@ Luke 14:26 · Matthew 10:34–37 · Mark 10:11–12 · Luke 16:18 · Matthew 5:3
 4. Why didn’t Jesus list exceptions to “Ask and it will be given you”?
 5. Why wouldn’t plucking out an eye accomplish Jesus’ goal?
 6. Why is recognizing exaggeration not the end of interpreting it?
+
+### For discussion
+
+1. Think of Jesus' command to cut off your hand or pluck out your eye. What is the real point He wants us to feel?
+2. How can we take Jesus' hard sayings seriously without reading them in a wooden, literal way?
 
 ### So what for my faith?
 
@@ -1505,6 +1605,11 @@ Luke 10:25–37 · Luke 4:23 · 1 Thessalonians 5:23 · John 10:8 · Mark 4:1–
 5. What were Cassian’s four senses of “Jerusalem”?
 6. What made Calvin’s interpretation of the Good Samaritan so remarkable?
 
+### For discussion
+
+1. Why did Jesus teach so often in parables? What do parables do that straightforward teaching cannot?
+2. How should we look for the main point of a parable rather than finding meaning in every detail?
+
 ### So what for my faith?
 
 It’s easy to make the Bible say what I want, especially when the result sounds spiritual. Calvin’s warning is for me too: God’s word deserves enough respect that I listen for what he actually said. I’d rather find one true point Jesus made than ten clever ones he never intended.
@@ -1578,6 +1683,11 @@ Luke 10:25–37 · 1 Kings 12:1–20 · 2 Kings 17:5–41 · John 4:9 · John 8:
 5. How would Jesus’ audience have reacted to a Samaritan hero, and why?
 6. What is the “twist” between the lawyer’s question and Jesus’ question?
 
+### For discussion
+
+1. How does the Good Samaritan's answer to "Who is my neighbor?" challenge you today?
+2. Why is it a mistake to turn every detail of a parable into a hidden symbol?
+
 ### So what for my faith?
 
 The question isn’t “Who deserves my love?” but “Will I be a neighbor to whoever is in need?” This parable asks me who I quietly look down on, and whether I’d let that person be the hero. Love that crosses lines of race, religion and politics is what Jesus asks of me.
@@ -1646,6 +1756,11 @@ Matthew 13:44–46 · Matthew 25:1–13 · Luke 16:1–9 · Hebrews 9:27 · Luke
 4. How do Luke and Matthew describe the sheep differently, and what does each emphasize?
 5. How can Matthew apply the parable differently without contradicting Jesus?
 6. How does Stein define inerrancy?
+
+### For discussion
+
+1. Parables often place their emphasis at the end. Where does the stress fall in the parable of the workers in the vineyard?
+2. How does the generosity of the landowner challenge our sense of what is fair with God?
 
 ### So what for my faith?
 
@@ -1717,6 +1832,11 @@ Matthew 20:1–16 · Luke 15:1–2, 11–32 · Luke 18:2 · Mark 12:29–31 · M
 5. Name two vivid details in the picture part of the prodigal son.
 6. Why can’t Tertullian’s allegory be Jesus’ meaning?
 
+### For discussion
+
+1. What did Jesus' first hearers understand when they heard the parable of the tenants in the vineyard?
+2. How does knowing the original setting of a parable keep us from reading our own ideas into it?
+
 ### So what for my faith?
 
 Can I rejoice when someone who lived far from God is welcomed home, or do I keep score? These parables expose the older brother in me. God’s generosity is not unfair to me; it is the only reason I’m in the house at all. The party is going on, and the Father is inviting me in.
@@ -1785,6 +1905,11 @@ Isaiah 5:1–7 · Mark 12:1–12 · Matthew 21:33–46 · Luke 20:9–19 · Psal
 5. Who were the God-fearers, and why did many become Christians?
 6. What do the two sendings in the great banquet represent?
 
+### For discussion
+
+1. When is it right to see allegory in a parable, and when does it go too far?
+2. How does the story of the rich man and Lazarus (Luke 16) speak to how we use our wealth now?
+
 ### So what for my faith?
 
 God has been patient with his people for generations, sending messenger after messenger, and finally his Son. The great banquet is ready and the invitation is open, even to people like me from the “roads and lanes.” The only tragedy is making excuses. Today is the day to come in.
@@ -1851,6 +1976,11 @@ Matthew 25:31–46 · Matthew 23:8 · Matthew 28:10 · Matthew 12:46–50 · Mat
 5. How do we know Luke meant the rich man and Lazarus as a parable?
 6. What is the main point of the rich man and Lazarus?
 
+### For discussion
+
+1. How does Matthew 25:31–46 shape the way you think about caring for "the least of these"?
+2. What safeguards help us interpret a parable's details the way Jesus intended?
+
 ### So what for my faith?
 
 How I treat Christ’s people, especially those who carry his message, is how I treat Christ. Do I welcome, support and pray for missionaries and pastors? And I don’t need a sign from heaven. God has already spoken in his word; a willing heart will find enough there.
@@ -1916,6 +2046,11 @@ Exodus 1–15 · Mark 2:1–12 · 2 Kings 6:1–7 · 1 Corinthians 15:12–19
 4. Why did skeptics still need to find the Bible “meaningful”?
 5. What two stages of interpretation emerged, and how does Stein evaluate them?
 6. Where did 18th- and 19th-century scholars look for meaning, and where did they not look?
+
+### For discussion
+
+1. What is the author of a biblical narrative trying to teach through the events he chose to record?
+2. Is everything described in a narrative meant to be copied? How do we tell description from instruction?
 
 ### So what for my faith?
 
@@ -1988,6 +2123,11 @@ Mark 6:30–44 · Daniel 7:13–14 · Mark 5:1–20 · 1 Kings 15:5 · 1 Kings 2
 5. How does Acts 1:8 explain the structure of Acts?
 6. What repeated patterns reveal the message of Judges?
 
+### For discussion
+
+1. How does an author's own comments in a narrative help us find the lesson he wanted readers to draw?
+2. How would you respond to someone who says the Gospels cannot be historical because they contain miracles?
+
 ### So what for my faith?
 
 When I read a Bible story, I should ask not just “What can I learn from this event?” but “Why did the inspired writer tell me this?” Judges also shows the danger of everyone doing what is right in their own eyes, then and now. I need a King, and I have one in Jesus, the Son of David.
@@ -2058,6 +2198,11 @@ Romans 4 · Ephesians 2:8 · 1 Corinthians 15:1–5 · Romans 1:13 · James 2:2 
 5. How did ancient Greeks and Jews normally drink wine?
 6. What does Revelation 14:10 suggest about normal wine?
 
+### For discussion
+
+1. Why is it important to read a letter as a whole and not just as a collection of separate verses?
+2. What does it mean that a letter was written to a real situation, and how do we apply it to ours?
+
 ### So what for my faith?
 
 Good Bible study takes patience: looking up how words were really used instead of repeating clever “root meanings.” Stein’s study of wine also shows grace and wisdom together. I can make careful personal choices for the sake of my family and witness without making my conviction everyone’s rule.
@@ -2125,6 +2270,11 @@ Philippians 1:29 · Philippians 2:12–13 · Romans 15:18 · 2 Corinthians 12:12
 5. What kind of faith does James say cannot save?
 6. How do James’s “works” differ from the “works” Paul rejects?
 
+### For discussion
+
+1. How does understanding what words could mean in that time differ from understanding what Paul meant in this sentence?
+2. Philippians 1:29 speaks of suffering as a gift. How does that change the way you view hardship?
+
 ### So what for my faith?
 
 Suffering for Christ is not just something to endure; it is a gift of grace. And saving faith is not checking a box that God exists (even demons do that). It is trust that works itself out in love: feeding the hungry, clothing the poor, serving others. Real faith always shows.
@@ -2188,6 +2338,11 @@ Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13 · Titus 3:5
 4. What does “this” in Ephesians 2:8 refer to, and how do we know?
 5. What does the present imperative in Romans 12:2 suggest?
 6. How does Philippians 2:13 relate to 2:12?
+
+### For discussion
+
+1. In Ephesians 2:8–9, what does "this" refer to, and why does the grammar matter for our understanding of grace?
+2. How does studying a verse's grammar carefully deepen rather than dry out your faith?
 
 ### So what for my faith?
 
@@ -2257,6 +2412,11 @@ Romans 13:1–7 · Mark 12:17 · Acts 15:23 · James 1:1 · Romans 1:1–15 · R
 5. Why is Romans 1:1–7 so long?
 6. What is significant about Galatians 1:6?
 
+### For discussion
+
+1. Paul skips his usual thanksgiving in Galatians. What does that tell us about his concern in Galatians 1:6–9?
+2. How should we apply Romans 13 on governing authorities wisely in our own setting?
+
 ### So what for my faith?
 
 God has given government for our good, so respect, taxes and honor are part of my obedience to him. Yet my ultimate loyalty is to God, and no ruler can demand what he forbids. I also notice how Paul nearly always begins with thanks for fellow believers. That’s a good habit for my own prayers and letters.
@@ -2325,6 +2485,11 @@ God has given government for our good, so respect, taxes and honor are part of m
 4. What are the parts of the Sinai covenant in Exodus 20?
 5. What does the order (prologue before stipulations) teach about faith and works?
 6. What is “parallelomania”?
+
+### For discussion
+
+1. What is a covenant, and how do ancient treaties help us understand God's covenants with Israel?
+2. Why is it significant that God chose to relate to His people through covenant?
 
 ### So what for my faith?
 
@@ -2399,6 +2564,11 @@ Exod 19:8 · Exod 24:3, 7 · Josh 24:1–27 · Lev 2–6 · Deut 19:14–15 · D
 4. What are the three kinds of Old Testament law? Give an example of each.
 5. Which kinds still apply to Christians, and why?
 6. Why do Christians worship on Sunday, according to Stein?
+
+### For discussion
+
+1. How does the covenant pattern in Joshua 24 call the people to a decision? What decision does it call you to?
+2. What covenant promises of God are you holding on to right now?
 
 ### So what for my faith?
 
@@ -2478,6 +2648,11 @@ Ps 2 · Ps 13 · Ps 21 · Ps 32 · Ps 41:13 · Ps 48 · Ps 72:18–20 · Ps 84 �
 5. Name the five parts of a lament psalm and find them in Psalm 13.
 6. Why does Stein urge pastors to teach the lament psalms?
 
+### For discussion
+
+1. Psalms are prayers and songs addressed to God. How should that shape the way we read and use them?
+2. Which psalm best expresses your current season, and how could you pray it this week?
+
 ### So what for my faith?
 
 God gave me words for the times when he seems far away. I do not have to fake joy before him or think I am a failure because I am hurting. Like the psalmist, I can pour out the whole complaint and still end in trust, because I come to God in hope, not despair.
@@ -2552,6 +2727,11 @@ Col 4:16 · 1 Thess 5:27 · 2 Pet 3:15–16 · 1 Tim 5:17–18 · Deut 25:4 · L
 5. What does Tatian’s Diatessaron show about the church by AD 170?
 6. What is the difference between the homologoumena and the antilegomena?
 
+### For discussion
+
+1. How did the church come to recognize the books of the Bible? Why does it matter that the church recognized rather than created the canon?
+2. How does confidence in the canon affect your trust in what you read?
+
 ### So what for my faith?
 
 The books in my Bible were not picked by a committee late in the game. Believers recognized from the start that these writings carried the voice of Jesus and his apostles, and some were willing to die rather than hand them over. That gives me confidence to open my Bible as God’s Word and to treat it with the same seriousness.
@@ -2623,6 +2803,11 @@ The books in my Bible were not picked by a committee late in the game. Believers
 4. What is the difference between the canon being completed and being recognized?
 5. How would you answer someone who says Paul never thought he was writing Scripture?
 6. Why is removing 1 John 5:7 not “taking away” from the Bible?
+
+### For discussion
+
+1. How do Protestants and Catholics differ on the source of authority in interpreting Scripture?
+2. Why does it matter that Scripture is the final authority for faith and life? Where do you see that tested today?
 
 ### So what for my faith?
 

@@ -57,6 +57,11 @@ Matthew 20:1–16 · Luke 15:1–2, 11–32 · Luke 18:2 · Mark 12:29–31 · M
 5. Name two vivid details in the picture part of the prodigal son.
 6. Why can’t Tertullian’s allegory be Jesus’ meaning?
 
+## For discussion
+
+1. What did Jesus' first hearers understand when they heard the parable of the tenants in the vineyard?
+2. How does knowing the original setting of a parable keep us from reading our own ideas into it?
+
 ## So what for my faith?
 
 Can I rejoice when someone who lived far from God is welcomed home, or do I keep score? These parables expose the older brother in me. God’s generosity is not unfair to me; it is the only reason I’m in the house at all. The party is going on, and the Father is inviting me in.

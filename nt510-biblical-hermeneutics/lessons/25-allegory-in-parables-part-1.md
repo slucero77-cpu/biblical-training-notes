@@ -55,6 +55,11 @@ Isaiah 5:1–7 · Mark 12:1–12 · Matthew 21:33–46 · Luke 20:9–19 · Psal
 5. Who were the God-fearers, and why did many become Christians?
 6. What do the two sendings in the great banquet represent?
 
+## For discussion
+
+1. When is it right to see allegory in a parable, and when does it go too far?
+2. How does the story of the rich man and Lazarus (Luke 16) speak to how we use our wealth now?
+
 ## So what for my faith?
 
 God has been patient with his people for generations, sending messenger after messenger, and finally his Son. The great banquet is ready and the invitation is open, even to people like me from the “roads and lanes.” The only tragedy is making excuses. Today is the day to come in.

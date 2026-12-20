@@ -59,6 +59,11 @@ Isaiah 53:7 · Mark 8:34 · Luke 13:18–21 · Luke 15:3–10 · Luke 1:11–38 
 5. Why is Stein cautious about study Bibles and footnotes?
 6. Name two translation differences in Galatians 3:23–28.
 
+## For discussion
+
+1. How does belief in the inerrancy of the original writings relate to the translations we read today?
+2. Why can we trust our translations even though no translation is perfect?
+
 ## So what for my faith?
 
 My confidence rests on what God said through the biblical authors, not on one English version. I can use different translations for different purposes, and I should hold study-Bible notes loosely: they are helpful human opinions, not Scripture.

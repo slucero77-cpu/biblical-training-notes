@@ -55,6 +55,11 @@ Acts 2:16–21 · 2 Chronicles 7:14 · Psalm 22:1 · Isaiah 7:14 · Mark 13:1–
 5. What was the original “desolating sacrilege”?
 6. What about Christ’s return is certain, whatever the imagery?
 
+## For discussion
+
+1. Can a prophecy carry a fuller meaning than its human author understood? How would you guard that idea from abuse?
+2. How does Mark 13 mix near events and far events, and how should that shape the way we talk about the end times?
+
 ## So what for my faith?
 
 Wars and headlines are not a countdown clock; Jesus said not to be alarmed. My job is to stay faithful, endure and share the Gospel. I may not know how literal the trumpet is, but I know the One who is coming. When he does, no one will miss it.

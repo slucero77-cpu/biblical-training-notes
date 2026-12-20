@@ -55,6 +55,11 @@ Isaiah 11:1–9 · Isaiah 35:1–2, 8–10 · Isaiah 65:25 · Revelation 21:1–
 5. What does “release to the captives” mean in Luke 4:18, and how do we know?
 6. How does Stein explain Matthew’s use of Hosea 11:1?
 
+## For discussion
+
+1. When prophets describe the sun darkening or stars falling, what might this cosmic language be meant to convey?
+2. How do passages like Isaiah 65 and Revelation 21 give you hope for the future God has promised?
+
 ## So what for my faith?
 
 When life feels unsafe, Revelation gives me a picture to hold: walls no enemy can breach, gates that never need closing, God’s people at peace. The point is not a timetable but a promise: God wins. And Jesus’ “release to the captives” is for me too: freedom from the guilt of my sin.

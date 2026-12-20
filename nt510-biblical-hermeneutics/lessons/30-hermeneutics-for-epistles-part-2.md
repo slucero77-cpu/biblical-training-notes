@@ -54,6 +54,11 @@ Philippians 1:29 · Philippians 2:12–13 · Romans 15:18 · 2 Corinthians 12:12
 5. What kind of faith does James say cannot save?
 6. How do James’s “works” differ from the “works” Paul rejects?
 
+## For discussion
+
+1. How does understanding what words could mean in that time differ from understanding what Paul meant in this sentence?
+2. Philippians 1:29 speaks of suffering as a gift. How does that change the way you view hardship?
+
 ## So what for my faith?
 
 Suffering for Christ is not just something to endure; it is a gift of grace. And saving faith is not checking a box that God exists (even demons do that). It is trust that works itself out in love: feeding the hungry, clothing the poor, serving others. Real faith always shows.

@@ -65,6 +65,11 @@ Genesis 3:7 · Revelation 13:18 · Revelation 14:8 · Revelation 16:14
 5. Why was the Douay-Rheims translated from the Vulgate?
 6. What concern does Stein raise about today’s many English translations?
 
+## For discussion
+
+1. How does knowing the long, costly history of the English Bible change the way you value the Bible on your shelf?
+2. Many people gave their lives so others could read Scripture in their own language. What does that suggest about how often you should read it?
+
 ## So what for my faith?
 
 The Bible I read stands on a long line of faithful translators. I should be grateful for good translations rather than suspicious of every new one, and I can support work that brings Scripture to people who still have none.

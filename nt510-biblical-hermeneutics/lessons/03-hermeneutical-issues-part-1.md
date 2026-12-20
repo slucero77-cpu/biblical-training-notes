@@ -55,6 +55,11 @@ Matthew 1:18–25 · Isaiah 53:7 · 1 John 5:6–8 · Revelation 22:18–19 · J
 4. Give two reasons 1 John 5:7 is not considered original.
 5. How should a pastor handle disputed passages with a congregation?
 
+## For discussion
+
+1. Have you ever compared two Bible translations and noticed a real difference? What did you learn from it?
+2. What are the strengths and weaknesses of a word-for-word translation compared with a thought-for-thought one?
+
 ## So what for my faith?
 
 God’s word comes to me through careful, honest work on the manuscripts. I don’t have to fear textual questions. I can trust that faithful scholars are guarding the Bible from additions as well as losses, and I can speak about these issues with humility.

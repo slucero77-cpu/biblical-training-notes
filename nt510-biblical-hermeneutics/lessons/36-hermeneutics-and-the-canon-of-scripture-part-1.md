@@ -61,6 +61,11 @@ Col 4:16 · 1 Thess 5:27 · 2 Pet 3:15–16 · 1 Tim 5:17–18 · Deut 25:4 · L
 5. What does Tatian’s Diatessaron show about the church by AD 170?
 6. What is the difference between the homologoumena and the antilegomena?
 
+## For discussion
+
+1. How did the church come to recognize the books of the Bible? Why does it matter that the church recognized rather than created the canon?
+2. How does confidence in the canon affect your trust in what you read?
+
 ## So what for my faith?
 
 The books in my Bible were not picked by a committee late in the game. Believers recognized from the start that these writings carried the voice of Jesus and his apostles, and some were willing to die rather than hand them over. That gives me confidence to open my Bible as God’s Word and to treat it with the same seriousness.

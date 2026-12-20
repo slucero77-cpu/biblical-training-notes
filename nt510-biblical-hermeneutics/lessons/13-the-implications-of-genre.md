@@ -56,6 +56,11 @@ Proverbs 3:9–10 · Proverbs 10:3–4 · Proverbs 13:21 · Proverbs 15:1 · Pro
 5. How do biblical proverbs differ from proverbs of other cultures?
 6. What was the mistake of Job’s friends?
 
+## For discussion
+
+1. Why does recognizing the genre of a passage matter before we try to interpret it?
+2. Proverbs state general truths, not guaranteed promises. How does that help when a proverb does not seem to come true in your life?
+
 ## So what for my faith?
 
 Proverbs give me wise patterns for life, not formulas that force God’s hand. I can work hard, speak gently and train my children well, trusting that these usually bear fruit, while leaving outcomes to God. And when a friend is hurting, I should be slow to quote a proverb at them as if their pain proves their sin.

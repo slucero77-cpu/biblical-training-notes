@@ -57,6 +57,11 @@ Romans 4 · Ephesians 2:8 · 1 Corinthians 15:1–5 · Romans 1:13 · James 2:2 
 5. How did ancient Greeks and Jews normally drink wine?
 6. What does Revelation 14:10 suggest about normal wine?
 
+## For discussion
+
+1. Why is it important to read a letter as a whole and not just as a collection of separate verses?
+2. What does it mean that a letter was written to a real situation, and how do we apply it to ours?
+
 ## So what for my faith?
 
 Good Bible study takes patience: looking up how words were really used instead of repeating clever “root meanings.” Stein’s study of wine also shows grace and wisdom together. I can make careful personal choices for the sake of my family and witness without making my conviction everyone’s rule.

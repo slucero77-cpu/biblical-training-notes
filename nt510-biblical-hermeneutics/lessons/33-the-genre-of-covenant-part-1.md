@@ -56,6 +56,11 @@
 5. What does the order (prologue before stipulations) teach about faith and works?
 6. What is “parallelomania”?
 
+## For discussion
+
+1. What is a covenant, and how do ancient treaties help us understand God's covenants with Israel?
+2. Why is it significant that God chose to relate to His people through covenant?
+
 ## So what for my faith?
 
 God set me free before he asked anything of me. The commandments are not a ladder to climb into his favor but the way to live as someone already rescued. Every time I take the Lord’s Supper, I’m reminded that I belong to a covenant sealed with Jesus’ blood. His grace is enough.

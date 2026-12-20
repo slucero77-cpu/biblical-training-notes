@@ -54,6 +54,11 @@ Luke 14:26 · Matthew 10:34–37 · Mark 10:11–12 · Luke 16:18 · Matthew 5:3
 5. Why wouldn’t plucking out an eye accomplish Jesus’ goal?
 6. Why is recognizing exaggeration not the end of interpreting it?
 
+## For discussion
+
+1. Think of Jesus' command to cut off your hand or pluck out your eye. What is the real point He wants us to feel?
+2. How can we take Jesus' hard sayings seriously without reading them in a wooden, literal way?
+
 ## So what for my faith?
 
 When Jesus raises his voice, I should lean in. His strongest words show what he cares about most: faithful marriages, wholehearted prayer, fierce resistance to sin, and loyalty to him above all. I don’t need to explain away a hard saying; I need to feel its weight and respond.

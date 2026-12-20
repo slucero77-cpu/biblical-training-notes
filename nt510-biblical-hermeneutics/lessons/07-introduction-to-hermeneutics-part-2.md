@@ -61,6 +61,11 @@ Ephesians 5:18 · Matthew 5:21–48 · Mark 9:43–47 · John 2:19–21 · Mark 
 5. How does subject matter differ from meaning in Mark’s story of the storm?
 6. Who determines implications, and who determines significance?
 
+## For discussion
+
+1. What is the difference between a passage's meaning, its implications, and its significance for you?
+2. Think of a familiar verse. What did the author mean, and what new implication might it have in your own situation?
+
 ## So what for my faith?
 
 I can’t escape a command by finding a case Scripture didn’t name, like the boy who bought the game at Walmart. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.

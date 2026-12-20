@@ -61,6 +61,11 @@ Exod 19:8 · Exod 24:3, 7 · Josh 24:1–27 · Lev 2–6 · Deut 19:14–15 · D
 5. Which kinds still apply to Christians, and why?
 6. Why do Christians worship on Sunday, according to Stein?
 
+## For discussion
+
+1. How does the covenant pattern in Joshua 24 call the people to a decision? What decision does it call you to?
+2. What covenant promises of God are you holding on to right now?
+
 ## So what for my faith?
 
 The commands of God come after the story of what he has done. I do not obey to get into the family; I obey because I am already in it. When I fall short, I am not starting over with the Judge; I am a child going back to my Father to set things right. That frees me to take God’s moral will seriously without turning it into a ladder I have to climb.

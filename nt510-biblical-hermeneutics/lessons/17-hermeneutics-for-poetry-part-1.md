@@ -54,6 +54,11 @@ Judges 4–5 · Exodus 14–15 · Isaiah 55:12 · Colossians 1:15–20 · 1 Cori
 5. Why shouldn’t Colossians 1:20 or 1 Corinthians 15:22 be read as teaching universalism?
 6. Why does David call Saul and Jonathan “swifter than eagles”?
 
+## For discussion
+
+1. Why do poets use images and "poetic license"? How should we read a poetic passage differently from a list of facts?
+2. Which psalm or poetic passage has spoken to you most deeply, and how did its imagery help?
+
 ## So what for my faith?
 
 The songs of Scripture invite me to celebrate, not just analyze. When God delivers me, plain facts aren’t enough; I need words that shake the mountains. I can read the Psalms as true songs about a real God, and let them teach me to praise him with my whole heart.

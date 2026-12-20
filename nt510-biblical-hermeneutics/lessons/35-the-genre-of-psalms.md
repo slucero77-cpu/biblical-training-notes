@@ -65,6 +65,11 @@ Ps 2 · Ps 13 · Ps 21 · Ps 32 · Ps 41:13 · Ps 48 · Ps 72:18–20 · Ps 84 �
 5. Name the five parts of a lament psalm and find them in Psalm 13.
 6. Why does Stein urge pastors to teach the lament psalms?
 
+## For discussion
+
+1. Psalms are prayers and songs addressed to God. How should that shape the way we read and use them?
+2. Which psalm best expresses your current season, and how could you pray it this week?
+
 ## So what for my faith?
 
 God gave me words for the times when he seems far away. I do not have to fake joy before him or think I am a failure because I am hurting. Like the psalmist, I can pour out the whole complaint and still end in trust, because I come to God in hope, not despair.

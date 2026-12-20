@@ -53,6 +53,11 @@ Exodus 1–15 · Mark 2:1–12 · 2 Kings 6:1–7 · 1 Corinthians 15:12–19
 5. What two stages of interpretation emerged, and how does Stein evaluate them?
 6. Where did 18th- and 19th-century scholars look for meaning, and where did they not look?
 
+## For discussion
+
+1. What is the author of a biblical narrative trying to teach through the events he chose to record?
+2. Is everything described in a narrative meant to be copied? How do we tell description from instruction?
+
 ## So what for my faith?
 
 The Gospel stands on things that really happened. If Christ was not raised, our faith is futile (1 Cor 15:17). Each Easter I can say with joy, “Thank God it happened!” And when I read a Bible story, I want the meaning God’s inspired writer gave it, not just my own lesson from the event.

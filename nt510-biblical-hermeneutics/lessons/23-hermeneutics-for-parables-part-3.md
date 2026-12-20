@@ -56,6 +56,11 @@ Matthew 13:44–46 · Matthew 25:1–13 · Luke 16:1–9 · Hebrews 9:27 · Luke
 5. How can Matthew apply the parable differently without contradicting Jesus?
 6. How does Stein define inerrancy?
 
+## For discussion
+
+1. Parables often place their emphasis at the end. Where does the stress fall in the parable of the workers in the vineyard?
+2. How does the generosity of the landowner challenge our sense of what is fair with God?
+
 ## So what for my faith?
 
 Is God’s kingdom my greatest treasure? Am I ready to meet the Lord, and am I preparing as seriously as a shrewd businessman prepares for a crisis? And the lost sheep reminds me to go after the friend who used to come to church and has drifted, not to look down on them.

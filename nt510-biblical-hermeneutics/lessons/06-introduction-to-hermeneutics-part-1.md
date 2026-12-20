@@ -59,6 +59,11 @@ Luke 24:27 · Acts 14:12 · Galatians 3
 5. What is the intentional fallacy, and how does Stein answer it?
 6. Why is radical historicism overstated?
 
+## For discussion
+
+1. Who determines what a text means: the author, the reader, or the text itself? Why does the answer matter so much?
+2. Have you ever heard someone say, "What this verse means to me is..."? How would you respond gently but clearly?
+
 ## So what for my faith?
 
 If I read the Bible as a mirror, I will only ever hear myself. I want to read it as a window, asking what God said through Paul, Luke and the prophets, and then letting that meaning correct and shape me.

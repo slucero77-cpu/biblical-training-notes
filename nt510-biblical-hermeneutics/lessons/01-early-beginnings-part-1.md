@@ -60,6 +60,11 @@ Acts 7:60
 4. Name two ways Tyndale’s New Testament revealed his Lutheran sympathies.
 5. What two firsts belong to Miles Coverdale?
 
+## For discussion
+
+1. What do you hope to gain from studying how to interpret the Bible, and why does it matter for your walk with God?
+2. Why is it helpful to use precise terms (like meaning, significance, genre) when we talk about understanding Scripture?
+
 ## So what for my faith?
 
 People died so I could read the Bible in my own language, and I often leave it closed. Tyndale’s last prayer was for the king who was killing him. I want to treasure the Bible I own and to pray for those who oppose the gospel, not curse them.

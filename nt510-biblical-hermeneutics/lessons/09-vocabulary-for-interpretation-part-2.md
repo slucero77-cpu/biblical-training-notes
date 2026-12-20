@@ -66,6 +66,11 @@ Judges 13–16 · 2 Corinthians 5:14 · John 2:19–21 · 1 Thessalonians · 2 T
 5. What is the difference between norms of language and norms of utterance, and which tool helps with each?
 6. Why does Stein prefer “should have understood” to “would have understood”?
 
+## For discussion
+
+1. How can knowing the right vocabulary keep a Bible study group from talking past each other?
+2. Pick one term from this lesson and explain it in your own words to someone who has never studied hermeneutics.
+
 ## So what for my faith?
 
 I can know what God’s word says and still say no to it. Significance is my part: the place where study turns into obedience. I also don’t need to guess at Paul’s moods. God gave me the text, and that is enough to understand and obey.

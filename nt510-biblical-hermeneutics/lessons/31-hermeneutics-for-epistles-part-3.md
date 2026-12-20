@@ -51,6 +51,11 @@ Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13 · Titus 3:5
 5. What does the present imperative in Romans 12:2 suggest?
 6. How does Philippians 2:13 relate to 2:12?
 
+## For discussion
+
+1. In Ephesians 2:8–9, what does "this" refer to, and why does the grammar matter for our understanding of grace?
+2. How does studying a verse's grammar carefully deepen rather than dry out your faith?
+
 ## So what for my faith?
 
 My salvation rests on what Jesus did, not on how strong my faith feels today. Faith is only the hand that receives the gift. And because God is already at work in me, I can work out my salvation with confidence, while guarding my mind from the world’s constant shaping and filling it with what renews it.
