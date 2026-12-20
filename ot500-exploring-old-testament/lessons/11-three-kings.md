@@ -42,17 +42,11 @@
 
 ## Review questions
 
-1. Why could David, with all his sins, be called a man after God’s own heart?
-2. What do the names Ish-bosheth and Ish-baal reveal about Saul?
-3. How did Solomon become a syncretist, and what did it cost the nation?
-4. What did redemption of the firstborn involve, and how did Hannah’s action differ?
-5. Which covenant elements appear in Samuel’s farewell speech?
-6. How is the Lord’s Supper a covenant renewal?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. David was deeply flawed yet a man after God's heart. What made the difference?
-2. What can you learn from the contrast between Saul and David?
+1. What earned David the title “a man after God’s own heart”? And how might knowing how David earned this title comfort someone who has committed grievous sin?
+2. Which theological concept does the story of Samuel illustrate? Why is Hannah’s action an exception to the rule?
+3. What is the significance of Samuel’s speech (1 Samuel 12)? How is this applicable to Christians today?
 
 ## So what for my faith?
 
@@ -60,12 +54,11 @@ What makes me a person after God’s heart is not a spotless record but exclusiv
 
 ## Answer key
 
-1. Because, despite his sins, he always trusted the true God alone and turned to him as his only hope.
-2. Saul named his son for Baal, showing he worshiped Baal alongside Yahweh; later scribes replaced “Baal” with “shame.”
-3. His foreign wives turned his heart to their gods, and he built shrines for them; as a result, God divided the kingdom after his death.
-4. Families paid a price to buy back their firstborn from God; Hannah did not redeem Samuel but gave him to serve the Lord at the sanctuary.
-5. A review of history (preamble and prologue), stipulations, sanctions, a call to consider God’s acts (like a document clause), and implied witnesses.
-6. Jesus called the cup “the new covenant in my blood”; each time we take it, we remember his death and recommit to his covenant.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Not his morality (he was an adulterer, murderer and poor husband and father) but his absolute, exclusive faith in the true God, unlike Saul and Solomon, who hedged their bets with other gods. This comforts those who have sinned grievously: God uses sinners who trust him alone.
+2. Redemption: every firstborn belonged to God, and families normally “bought back” their firstborn with a payment. Hannah did not redeem Samuel; she gave him to serve at the sanctuary. Redemption pictures the gospel: God buys us back with a perfect substitute, Christ.
+3. Samuel’s farewell is a covenant renewal, with a historical prologue, stipulations, sanctions, a call to “consider,” and implied witnesses (compare Joshua 24 and others). For Christians, the Lord’s Supper is New Covenant renewal: “This is the new covenant in my blood.”
 
 ---
 

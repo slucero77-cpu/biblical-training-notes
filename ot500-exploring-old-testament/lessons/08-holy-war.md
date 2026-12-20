@@ -45,17 +45,10 @@ Deuteronomy 20 · Joshua 6–9 · Joshua 8:30–35 · Judges 5:20 · 1 Samuel 14
 
 ## Review questions
 
-1. List at least six characteristics of holy war.
-2. Why was there no plunder or pay in holy war?
-3. Who did the real fighting, and how does this shape Paul’s teaching on spiritual warfare?
-4. How can the total destruction of the Canaanites be understood?
-5. Why did thirty-six deaths at Ai cause such panic?
-6. How does the holy war theme reach its climax in Revelation?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How was the conquest a unique act of God's judgment, not a model for today?
-2. What does the sin at Ai teach about hidden disobedience?
+1. Which of the eleven characteristics of Holy War did you find most helpful for understanding this ancient practice? How does this particular characteristic provide some justification for holy war?
+2. How was the sin of Achan a clear violation of the holy war covenant? How might his sin inform our practice as Christian leaders?
 
 ## So what for my faith?
 
@@ -63,12 +56,10 @@ In spiritual battles I am not the hero; God is. My part is to stand behind him, 
 
 ## Answer key
 
-1. Any six of: no standing army; no pay; no plunder; only for the promised land; only at God’s call; through a prophet; Yahweh does the fighting; a religious act with self-denial; total destruction of the enemy; the violator becomes the enemy; exceptions are possible.
-2. Because the war belonged to God and was an act of judgment, not a way to get rich; everything was devoted to him.
-3. God did; Paul’s armor of God comes from Isaiah’s picture of God himself armed, so believers stand behind God who fights the spiritual powers.
-4. As God’s judgment on a thoroughly evil culture whose sin had reached its full measure, carried out by Israel as his agents.
-5. Because holy war was supposed to cost no lives; losses meant God was not with them and Israel had become the enemy.
-6. Christ rides out on a white horse to destroy evil, and finally death itself is thrown into the lake of fire.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Your choice.) The eleven characteristics include: no standing army (volunteers, with many exemptions); no pay or personal plunder (spoil belonged to the Lord); only to conquer and defend the promised land; only at God’s call through a prophet; Yahweh does the real fighting; a religious act with self-denial (fasting, sexual abstinence); total destruction of the enemy as judgment on an evil culture; the violator becomes the enemy; and exceptions for peoples outside the land (the Gibeonites). Its being God’s judgment on an evil culture, at his call, limited to the land, is a key justification.
+2. Achan took plunder that belonged to the Lord, so he himself, as violator, became “the enemy,” and Israel became liable to destruction. (Application for Christian leaders is personal reflection.)
 
 ---
 

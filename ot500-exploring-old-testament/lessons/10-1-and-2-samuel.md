@@ -50,17 +50,11 @@
 
 ## Review questions
 
-1. What is the “united monarchy,” and about how long did it last?
-2. Why is it significant that 1 and 2 Samuel are really one book?
-3. What are the three levels of biblical narrative, and how should they shape Bible study?
-4. Why might Solomon get less space than Saul or David?
-5. Why did Israel need not just a king but a good king?
-6. How does the book’s structure show a transition like a relay race?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why did Israel's demand for a king reveal a problem in their hearts?
-2. How do 1 and 2 Samuel point forward to a better King?
+1. If the bible is offering selective snapshots concerning the life of these kings, how does that change the way you read these stories?
+2. Do you agree that David is not a moral example in these books? Why or why not? How does that change the way you feel about the Davidic narratives? Or the psalms?
+3. Which of the emphases in the books of Samuel are most directly applicable to your life? And how does that emphases speak to ways in which you need to make changes in your life?
 
 ## So what for my faith?
 
@@ -68,12 +62,11 @@ God’s choice of David was not a reward for good character; David was gifted bu
 
 ## Answer key
 
-1. The reigns of Saul, David and Solomon over a united Israel; roughly 120 years.
-2. It shows the book as a whole: a bifid story moving from Saul and Samuel to David, named for Samuel even though he dies in the first half.
-3. The whole story of redemption, the large blocks about a person or period, and individual stories; study should place each story in its block and relate it to the big picture without overstating it.
-4. Because the writers selected material to teach theological themes, not to give equal space to equal time.
-5. A bad king would lead the people into sin and ruin; Deuteronomy 17 already set standards for a king who would obey God.
-6. Samuel alone, then Samuel and Saul, then Saul and David, then David alone; each leader hands off to the next.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The writers select events for teaching, not equal time (Solomon’s 40 years get 11 chapters), so read for what each story teaches within the larger narrative (the whole story of redemption, the large blocks, and the individual stories), without over-reading details. (The rest is personal reflection.)
+2. (Your view.) Dr. Stuart describes David as a brilliant soldier but often a weak husband, father and leader, whom God chose anyway; what set him apart was absolute, exclusive faith in the true God. (How this affects your reading is personal reflection.)
+3. (Personal reflection; no set answer.) Fourteen emphases include God’s plan of redemption continuing, Saul’s tragic reign, David’s rise, God’s protection, the need for a good king, the Davidic covenant, and the consequences of David’s adultery.
 
 ---
 

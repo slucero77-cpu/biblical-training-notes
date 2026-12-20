@@ -45,17 +45,10 @@ Lamentations 1–5 · Lamentations 3:21–24 · 2 Chronicles 35:25 · Psalms 44,
 
 ## Review questions
 
-1. Who may have written Lamentations, and what is certain about the author?
-2. What is a theodicy, and how is Lamentations one?
-3. Why might exiles have concluded that Yahweh had failed?
-4. Describe the acrostic pattern across the five chapters and what it conveys.
-5. What stands at the center of the book’s chiastic structure?
-6. Why do so many exilic and post-exilic prophecies carry dates?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How can lament be an act of faith rather than a loss of faith?
-2. What would it look like to lament honestly before God in a hard season?
+1. Why is Lamentations comforting to the Jewish people who experienced the destruction of Jerusalem? How can lamentations serve as a comfort to us today?
+2. What is significant about the structure of Lamentations? How should the intentional arrangement of biblical texts encourage you as you study?
 
 ## So what for my faith?
 
@@ -63,12 +56,10 @@ Lamentations gives me words for grief that don’t pretend things are fine, and 
 
 ## Answer key
 
-1. Possibly Jeremiah, as tradition says, but it is anonymous; the author was surely an eyewitness to Jerusalem’s fall in 586 BC.
-2. A vindication of God’s justice; Lamentations shows the disaster was the covenant punishment God had promised, so he had not failed.
-3. They thought of him as a national god whose job was to protect them; Judah’s defeat seemed to prove Babylon’s god was stronger.
-4. Chapters 1 and 2 are acrostic, chapter 3 is triple acrostic, chapter 4 is shorter, chapter 5 is not acrostic; it builds to a climax and fades like a tragedy, while giving grief a full, ordered expression.
-5. Chapter 3, with the declaration of God’s steadfast love and faithfulness.
-6. People were counting down Jeremiah’s seventy years toward the rebuilding of the temple.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Lamentations shows that God had not failed or been defeated by Babylon’s god; he did exactly what he had warned, so his judgment was right. It brings real grief to God in prayer, and at its center declares that because of his great love we are not consumed and his mercies are new every morning (3:21–23). (Personal reflection.) It teaches trust, assurance and comfort, not fatalism.
+2. Chapters 1, 2 and 4 are alphabetic acrostics, chapter 3 is a triple acrostic (the climax), and chapter 5 has 22 verses but no acrostic, fading out like a tragedy; the alphabet allows a full, controlled expression of grief. The book is also chiastic, with chapter 3’s turning point at the center. (Personal reflection; no set answer.)
 
 ---
 

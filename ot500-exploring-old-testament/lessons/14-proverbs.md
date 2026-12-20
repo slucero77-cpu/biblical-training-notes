@@ -37,17 +37,11 @@ Proverbs 1:7 · Proverbs 1–9 · Proverbs 10:1 · Proverbs 13:17 · Proverbs 22
 
 ## Review questions
 
-1. What are the main sections of Proverbs, and who contributed to it besides Solomon?
-2. Why could non-Israelite wisdom be included safely?
-3. Why is Proverbs especially useful for raising children and leading youth?
-4. In what sense are proverbs “puzzles,” and why does that help?
-5. How does context change the meaning of “prostitute” in Proverbs versus the prophets?
-6. What qualities does Proverbs 31 commend in choosing a spouse?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why does Proverbs begin with the fear of the Lord?
-2. Which proverb has helped you make a wise choice?
+1. Which themes of proverbs are most applicable to you currently? Are there any specific proverbs that you want to memorize and actively meditate on?
+2. Why is it important that the proverbs are puzzles? How might this change the way you read, talk about, and recite proverbs with your family or friends?
+3. Why might God find it acceptable for secular thinkers to contribute wise sayings to canonical scripture? And how does that change the way you think about secular people’s perspective on the world?
 
 ## So what for my faith?
 
@@ -55,12 +49,11 @@ Life is a constant stream of choices, and Proverbs trains me to see that many of
 
 ## Answer key
 
-1. The importance of wisdom (1–9), Solomon’s proverbs (10–22 and 25–29), words of the wise (22–24), Agur (30), Lemuel (31:1–9) and the godly woman (31:10–31). Hezekiah’s men, Agur and Lemuel also contributed.
-2. Many themes are common human wisdom, and Solomon set them within the fear of the Lord, Israel’s distinctive foundation.
-3. It teaches basic life choices (speech, work, family, humility) that apply even before a child has come to faith, while pointing to the fear of the Lord.
-4. They are short and not immediately obvious, so you must think them through; that effort makes them memorable.
-5. In Proverbs it warns against sexual immorality; in the prophets it usually describes idolatry.
-6. Character, competence, hard work, care for the family and partnership, rather than looks.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Proverbs covers shared human concerns: good speech, family, hard work versus laziness, rich and poor, pride and humility, sexual purity and choosing a spouse, all centered on “the fear of the Lord is the beginning of wisdom.” (Personal reflection; no set answer.)
+2. Proverbs are short, terse puzzles, like “a stitch in time saves nine,” that must be thought through; working them out fixes them in memory. They are generally true rules for living, not absolute promises, so they should be read and discussed that way. (Personal reflection; no set answer.)
+3. Solomon was mostly a collector, and the book includes the words of Agur and Lemuel, likely Arab kings. Stuart says God can use wise sayings from outside Israel when they are set in a God-fearing frame, since the fear of the Lord is the distinctively Israelite center. (Personal reflection.) Truth found by outsiders can be received when it fits God’s word.
 
 ---
 

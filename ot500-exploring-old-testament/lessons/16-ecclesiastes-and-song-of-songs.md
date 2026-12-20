@@ -44,17 +44,14 @@ Ecclesiastes 1–6 · Ecclesiastes 3:1–8 · Ecclesiastes 12:13–14 · Matthew
 
 ## Review questions
 
-1. What does existentialism mean by “because of death, life is absurd”?
-2. Summarize the outlook of Ecclesiastes 1–6.
-3. What is a literary foil, and how does Ecclesiastes use it?
-4. What is the conclusion of Ecclesiastes, and why does it change everything?
-5. What storyline does the lecturer see in the Song of Songs?
-6. Name four lessons about true love from the Song of Songs.
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does Ecclesiastes show the emptiness of life without God?
-2. What does Song of Songs teach about the goodness of married love?
+1. Why can the book of Ecclesiastes be classified as a literary foil? Why might it be significant that scripture entertains other perspectives for the majority of the book? How can this posture towards other perspectives inform our engagement with other systems of thought?
+2. Are there any benefits to thinking existentially? Why or why not? If yes, are there ways you can practice thinking from an existentialist, and yet Christian, point of view?
+3. How is chapter 7 of Ecclesiastes a plot twist? Based on this reading, what does God want you to feel about your life? And how can you live differently as a result?
+4. What are some of the challenges the couple in the song face prior to marriage? Are these similar or different to challenges couples face in the modern world?
+5. Why are the strange metaphors significant? How do they speak to the need for creativity in speaking romantically to your partner?
+6. Look back at the ways we can apply the Song of Songs today. Which application is most important in your life? If applicable, how can you implement this practice with your spouse?
 
 ## So what for my faith?
 
@@ -62,12 +59,14 @@ If this life were all there is, Ecclesiastes would be right: nothing would reall
 
 ## Answer key
 
-1. If death ends everything and there is no God or afterlife, then nothing we do, good or bad, has lasting meaning.
-2. Everything is meaningless: wisdom, pleasure, work, success, wealth and even long life, because death comes to all.
-3. A tempting but misleading alternative; Ecclesiastes presents life without judgment or afterlife so we feel its emptiness.
-4. “Fear God and keep his commandments, for God will bring every deed into judgment”; judgment means life is not meaningless after all.
-5. A courtship with temptations and anxious dreams, a wedding in the middle, and a honeymoon at the end.
-6. Any four of: exclusive and faithful; staying attracted to one person; acting as one flesh; sex only in marriage; preserving romance; pure and permanent.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. A foil is a tempting but misleading alternative, like the suspects in a mystery or Job’s friends. Most of Ecclesiastes shows what life looks like “if this life is all there is”: meaningless, absurd because of death. The ending (12:13–14) gives the real point: fear God, because he will judge every deed, so life matters. (Personal reflection; no set answer.)
+2. Stuart presents existentialism (no God or afterlife, life absurd because of death, live “authentically”) as the outlook Ecclesiastes depicts and then answers. Seeing life through that lens shows how empty it is without God and judgment, which sharpens why judgment and life after death give life meaning. (Personal reflection; no set answer.)
+3. The lecture does not single out chapter 7; the turn Stuart stresses comes “all of a sudden” at the end of the book (12:13–14): after everything is called meaningless, the writer concludes that God will bring every deed into judgment, so our choices do count. (Personal reflection.) God wants us to see that life has meaning down to our words, and to live in light of judgment.
+4. Before the wedding the couple face temptations and anxieties, including dream scenes of searching for the beloved. (Personal reflection; no set answer.)
+5. The strange-sounding compliments, like modern love songs, mean “I see what is beautiful and noble in you.” (Personal reflection.) They show the value of creative, specific words of affection that keep romance alive.
+6. Stuart’s applications: true love is exclusive and faithful, stays attracted to one person, acts as one flesh, keeps sex for marriage, preserves romance after the wedding, and is pure and permanent. (Personal reflection; no set answer.)
 
 ---
 

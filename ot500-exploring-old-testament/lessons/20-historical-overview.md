@@ -49,17 +49,11 @@
 
 ## Review questions
 
-1. What do the reign lengths of the northern and southern kings suggest?
-2. Give the three reasons the north was always heterodox.
-3. What was a high place?
-4. Why did Syria and Israel attack Judah, and how did Ahaz respond?
-5. Why does Isaiah 9 single out Zebulun and Naphtali?
-6. Name four emphases of Chronicles and why they suited its first readers.
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Even in Israel's darkest moments, God kept a remnant. How does that encourage you today?
-2. What causes spiritual instability in a nation or a church?
+1. Why is historical context important in reading the prophets? If this historical overview helped you have a framework how can you use that to help others read the prophets?
+2. What are the high places and why did some good kings fail to deal with them? What leadership lessons can be drawn from this failure? And how can we learn to deal with the so called high places in our lives?
+3. Why is the chronicler providing a new history on the same period as Samuel and Kings? What is the point? How can the chronicler be understood as a prophet? And how might this knowledge change the way you read chronicles?
 
 ## So what for my faith?
 
@@ -67,12 +61,11 @@ Ahaz was tempted to trust alliances instead of God, and so am I when I lean on m
 
 ## Answer key
 
-1. The north had political instability, with coups and assassinations; the south had one stable dynasty.
-2. Its kings were not from David’s line, it did not worship at the Jerusalem temple, and it worshipped idols.
-3. A local pagan shrine, usually on a hill and under a tree, where sacrifices were offered to idols.
-4. Judah refused to join their anti-Assyrian alliance; Ahaz appealed to Assyria for help.
-5. They were the first northern regions to suffer, and they are where Jesus grew up (Nazareth) and did most of his ministry (around the Sea of Galilee).
-6. Any four: temple, the south, the monarchy, theocracy, priesthood, proper worship, genealogies, rebuilding around the temple, restoration, hope of reward. They encouraged exiles rebuilding their worship and identity.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The prophets preached into specific events (the divided monarchy, the rise of classical prophecy, the Syro-Ephraimite War and Assyria’s advance), so knowing the history shows what they meant. Isaiah 9’s light for Zebulun and Naphtali, the first northern areas lost, makes sense only against that war, and its fulfillment in Jesus’ Galilean ministry is all the more striking. (Personal reflection; no set answer.)
+2. High places were small pagan hilltop shrines, often under a tree, where a local priest offered sacrifices to gods such as Baal or Asherah; sacrifice was legitimate only at the Jerusalem temple. Six of the eight good kings did well in general but did not suppress these shrines as they should have. (Personal reflection; no set answer.)
+3. Chronicles was written for the returned exiles (around 520–530 BC) who were struggling to rebuild the temple. It retells the same period with its own emphases: the temple, Judah, David and Solomon at their best, God’s rule, the priesthood, proper worship and genealogies, to encourage a community rebuilt around the temple and faith that God rewards obedience. (Personal reflection.) Like a prophet, the chronicler applies God’s past dealings to call his own generation to faithfulness; read it for its message, not just as a repeat of Kings.
 
 ---
 
