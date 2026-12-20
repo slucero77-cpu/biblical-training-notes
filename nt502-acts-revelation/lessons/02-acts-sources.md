@@ -39,16 +39,11 @@ Luke 1:1–4 · Acts 1:1 · Acts 12:12 · Acts 17:6 · Acts 21:8 · Acts 21:17 �
 
 ## Review questions
 
-1. Name three people or groups Luke could have learned from.
-2. What does Luke’s prologue claim about his method?
-3. Why is the word “politarchs” important?
-4. What does Acts 27 show about the author?
-5. What happened to William Ramsay’s original thesis?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Have you ever found something in the Bible hard to believe? How does Luke's careful use of sources affect your confidence?
-2. What hard questions about Scripture have you been reluctant to ask? How might honest study strengthen rather than weaken faith?
+1. Have you ever found something in the Bible difficult to believe? Why or why not?
+2. How does learning of Luke’s sources and credentials affect your confidence in God’s word?
+3. What questions do you have about Scripture that you may be reticent to ask? How might the story of Sir William Ramsey give you confidence to ask hard questions?
 
 ## So what for my faith?
 
@@ -56,11 +51,11 @@ The details of Acts have been tested by skeptics and held up. My faith rests on 
 
 ## Answer key
 
-1. Any three: Paul, Philip, the Jerusalem church, the Antioch church, John Mark.
-2. That he researched carefully, used eyewitness sources, and wrote an orderly account so Theophilus could know the truth.
-3. Critics said Luke invented the title; inscriptions later proved it was the real title in Thessalonica, showing first-hand accuracy.
-4. Precise first-hand knowledge of first-century sailing.
-5. He set out to prove Acts late and unreliable, and the evidence convinced him it was early, by Luke, and accurate.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. Luke was an eyewitness in the “we” sections, had personal contact with Paul, Philip, the Jerusalem church, Antioch and John Mark, and proves accurate in geography, officials’ titles (e.g. “politarchs”) and sailing. This supports confidence that Acts is a careful, reliable history. (The rest is personal reflection.)
+3. Ramsay set out to prove Acts was a late second-century work, but tracing Paul’s routes in Asia Minor convinced him that Luke was an accurate historian. Honest investigation of hard questions tends to confirm the Bible rather than undermine it. (The rest is personal reflection.)
 
 ---
 

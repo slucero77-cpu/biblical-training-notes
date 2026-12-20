@@ -45,17 +45,11 @@ Rom 3:21–4:25 · Gen 15:6 · Gen 17:9–14 · Ps 32:1–2
 
 ## Review questions
 
-1. What two senses of “law” appear in Romans 3:21?
-2. Explain the debate over “faith of Jesus Christ.”
-3. What is the difference between propitiation and expiation?
-4. How does the cross show that God is both just and the justifier?
-5. Why is boasting excluded?
-6. How does Abraham demonstrate justification by faith?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does it mean that righteousness is “reckoned” or credited to the believer?
-2. What is the difference between justification and sanctification, and why does it matter in daily life?
+1. What are the arguments for “faith in Jesus” meaning the faithfulness of Jesus? What are the arguments for it meaning Jesus as the object of faith for a believer? Which does Dr. Stein argue? Why? Do you agree?
+2. What is the significance of the word “reckon” in Paul’s argument?
+3. What’s the difference between justification and sanctification?
 
 ## So what for my faith?
 
@@ -63,12 +57,11 @@ I stand before God with a verdict of “not guilty,” not because of my record 
 
 ## Answer key
 
-1. Law as a legalistic means of earning righteousness, and the Law (with the Prophets) as Scripture.
-2. It could mean Christ’s own faithfulness (subjective) or our faith in Christ (objective); the context favors faith in Christ.
-3. Propitiation turns away God’s wrath; expiation covers or removes sin.
-4. God did not ignore sin but dealt with it in Christ’s death, so he is righteous in declaring believers righteous.
-5. Justification is by faith, which trusts another’s work, not by works one could boast about.
-6. He was counted righteous by believing (Gen 15) before circumcision (Gen 17), so as an uncircumcised man he is father of all who believe.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The Greek reads literally “faith of Jesus Christ.” For the faithfulness of Jesus (subjective genitive): we are justified through Christ’s own faith and faithful, obedient life; this is the newer, popular view. For Jesus as the object of faith (objective genitive): the whole passage is about faith in God and what he has done in Christ, not Jesus’ own faith; context speaks of “faith in his blood” and “the one who has faith in Jesus” (3:25–26). Dr. Stein argues for the objective genitive: faith in Christ. (Whether you agree is your reflection.)
+2. “Reckon” (counted, credited) is the word linking Genesis 15:6 (“Abraham believed God, and it was counted to him as righteousness”) and Psalm 32:1–2 (the blessing of the one to whom the Lord does not count sin), a rabbinic technique. It is courtroom and accounting language: righteousness is credited as a gift to those who trust God, not paid as wages earned, so justification is a status or verdict.
+3. Justification is God’s legal verdict declaring the believer righteous (“not guilty”), a status received by faith. Sanctification is the process of growing in holiness in daily life.
 
 ---
 

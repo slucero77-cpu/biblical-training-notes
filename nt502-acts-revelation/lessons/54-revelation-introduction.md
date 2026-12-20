@@ -52,18 +52,12 @@ Rev 1:1–9 · Rev 2:10 · Rev 2:13 · Rev 5:12 · Rev 22:7–10 · Dan 7–12 �
 
 ## Review questions
 
-1. What does the author say about himself, and what does tradition add?
-2. Why did Dionysius doubt that the apostle wrote Revelation?
-3. Why does a date in the mid-90s fit better than the time of Nero?
-4. List five characteristics of apocalyptic literature.
-5. How do prophecy and apocalyptic literature differ, and why is the line not sharp?
-6. Give examples of symbolic numbers, colors and figures in Revelation.
-7. Where does most of Revelation’s imagery come from?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does knowing that Revelation was written to persecuted churches help you read it?
-2. Who is the central figure of Revelation, and how does that shape the way you read the book?
+1. The apostle John probably wrote the book of Revelation during a period of widespread persecution by the Emperor Domitian, in the mid-90’s AD. How does knowing this historical context help in accurately interpreting this book?
+2. Who is the main character and primary focus of John’s vision? What role does this main character play in fulfilling the purpose of the book?
+3. What are some of the features of apocalyptic literature? Why is it important to be familiar with this genre and its interpretive rules before setting out to read and understand the book of Revelation?
+4. What questions do you have about the book of Revelation? What do you find most difficult about the book? Have these introductory lessons caused you to re-evaluate your understanding of the primary emphases found in this book? If yes, explain.
 
 ## So what for my faith?
 
@@ -71,13 +65,12 @@ Revelation was first read by Christians facing prison and death, and its message
 
 ## Answer key
 
-1. He calls himself simply John, a fellow sufferer exiled on Patmos; tradition from the mid-second century identifies him as the apostle John, son of Zebedee.
-2. Its style, vocabulary and emphases differ greatly from John’s Gospel.
-3. Nero’s persecution stayed mostly in Rome, while Revelation reflects persecution in Asia; Domitian demanded divine titles; Laodicea had recovered from its earthquake; and the church in Smyrna apparently began after Paul’s time.
-4. Any five: world divided between God and Satan; moral dualism; often pseudonymous; the end is near; written for persecution; cosmic events; fantastic symbols; angelic intervention; predictions of the end.
-5. Prophecy focuses on this-worldly political events; apocalyptic on other-worldly, end-time events. Revelation calls itself prophecy, and apocalyptic passages appear in prophetic books.
-6. Numbers: seven, twelve, four, six, three-and-a-half. Colors: purple, black, white. Figures: woman, horns, wings, eyes, trumpets, sword.
-7. From the Old Testament.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Revelation was written to churches facing persecution (John exiled on Patmos, Antipas martyred, prison and death looming) under an emperor, Domitian, who demanded to be called “Lord and God.” So the book is first a word of encouragement for suffering believers to remain faithful, and its images (the beast, Babylon) refer to realities they knew, not a puzzle chart for later readers.
+2. Jesus Christ, the slain and risen Lamb, the Lion of Judah who conquered. He alone is worthy to open the scroll and carry out God’s plan; he judges, conquers evil, returns, and dwells with his people in the new creation, so the book reveals him and assures believers that he wins.
+3. Features: a world divided between God and Satan (moral dualism); a sense that the end of the age is near; written for times of persecution (“tracts for hard times”); cosmic events; fantastic symbols, numbers and colors; angelic activity; predictions about the end; often pseudonymous (but not Revelation). Knowing the genre keeps us from reading symbols literally (locusts with scorpion tails, a lamb with seven horns) and helps us read it as its first readers would.
+4. (Personal reflection; no set answer.)
 
 ---
 

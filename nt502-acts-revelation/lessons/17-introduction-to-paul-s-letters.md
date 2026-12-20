@@ -35,16 +35,10 @@ Acts 15:23 · James 1:1 · 1 Cor 15:29 · Gal 1:6 · 2 Thess 3:17 · 1 Cor 16:20
 
 ## Review questions
 
-1. What is the difference between an epistle and a letter?
-2. Why are some passages in Paul hard for us to understand?
-3. List the five parts of the normal ancient letter.
-4. How did Paul adapt the standard greeting?
-5. What is significant about the missing thanksgiving in Galatians?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul added “grace” to the usual greeting of his day. What does that small change say about his whole message?
-2. How does knowing the form of an ancient letter help you read Paul's letters?
+1. Dr. Stein made a distinction between an epistle and a letter. Look through the NT books attributed to Paul. Which would you classify as epistles? Of the remaining books attributed to Paul, which ones include all the components of a normal form of letter? What exceptions, if any, did you note?
+2. Why do you think that it is important that Paul adds “grace” to the normal Jewish greeting?
 
 ## So what for my faith?
 
@@ -52,11 +46,10 @@ Paul’s letters were real messages to real churches he loved. When I read them,
 
 ## Answer key
 
-1. Epistles are formal and general; letters are personal and build on a prior relationship.
-2. They refer to shared experiences or knowledge between Paul and his readers that we don’t have.
-3. Salutation; thanksgiving/prayer; body; exhortation and instruction; conclusion.
-4. He added “grace” to the Jewish “peace.”
-5. It signals how upset Paul is with the Galatians.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Dr. Stein treats Romans as the most epistle-like (formal, written to a church Paul had not founded); Philemon and Philippians are the most letter-like; most of Paul’s writings mix the two. Most follow the normal letter form (salutation, thanksgiving/prayer, body, exhortation, conclusion). The clearest exception is Galatians, which has no thanksgiving. (Your own classification of the other letters is your exercise.)
+2. Secular letters said “greeting” and Jewish letters said “peace.” Paul’s “grace and peace” puts God’s undeserved favor in Christ at the front of every letter: the peace he wishes his readers flows from the grace of the gospel. (The rest is your reflection.)
 
 ---
 

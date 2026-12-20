@@ -47,18 +47,11 @@
 
 ## Review questions
 
-1. What evidence connects 1 John with the apostle John and the Gospel of John?
-2. Why does Stein reject the “Johannine school” explanation?
-3. When and where was 1 John likely written?
-4. What does 2:18–19 reveal about the readers’ situation?
-5. Who were the “antichrists,” and what did they teach about Christ?
-6. What is Docetism, and how can it appear today?
-7. What ethical error did John confront, and how was it linked to dualism?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Which error about Jesus' humanity or deity does John confront, and which form of it is most common today?
-2. What similarities do you see between John's Gospel and 1 John?
+1. What are the two extremes of Gnosticism? Which of the two extremes appear to be addressed by John? Which of the extremes seems to be most prevalent in the Church today?
+2. Dr. Stein supported the traditional view that the apostle John wrote both the Gospel of John and 1 John. What similarities do you see between the two in terms of theology, terminology, and purpose?
+3. The absence of the typical salutation would seem to indicate that this was intended as a general epistle. Where do you see evidence that this may have originated as a letter to a specific church or group of churches? In addressing the “Antichrists”, what clues does John give that these false prophets held Gnostic type beliefs of dualism?
 
 ## So what for my faith?
 
@@ -66,13 +59,11 @@ John insists that Jesus truly came in the flesh, seen, heard and touched. My fai
 
 ## Answer key
 
-1. The author claims to be an eyewitness; early church writers (Papias, Irenaeus) name John; and it closely matches the Gospel of John in style, vocabulary, theology and purpose.
-2. Followers thoroughly steeped in John’s thought and style could not be distinguished from John himself, so the theory cannot be tested.
-3. In the AD 90s, from Ephesus, when John was an old man.
-4. A group had left the community; their leaving showed they never truly belonged, and the remaining believers needed reassurance.
-5. Proto-Gnostic false teachers (linked by tradition to Cerinthus) who denied that Jesus is the Christ and that Jesus Christ came in the flesh.
-6. The teaching that Jesus only seemed to be human; today it appears when people stress Christ’s deity so much that they deny his real human limitations.
-7. Claiming fellowship with God while living in sin and denying one’s sin; since the body was seen as unimportant, some felt free to indulge it.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Gnostic dualism (spirit good, matter evil) led either to harsh asceticism (denying the body) or to libertinism (indifference to bodily sin). John addresses the second: those who claim fellowship with God while walking in darkness, or claim to have no sin (1:6–10). (Which is most prevalent today is your judgment.)
+2. Style and vocabulary (light and darkness, life, truth, love, abiding, “from the beginning,” the Word); theology (Christ come in the flesh, the eternal life with the Father, love one another); and purpose: John 20:31 (“that you may believe … and have life in his name”) parallels 1 John 5:13 (“that you may know that you have eternal life”).
+3. John knows a real community: some “went out from us, but they were not of us” (2:18–19). The antichrists denied that Jesus is the Christ and that Jesus Christ has come in the flesh (2:22–23; 4:2–3), reflecting the dualist idea that the divine Son could not truly become flesh (docetism: he only seemed human); and some claimed fellowship with God while indifferent to sin (1:6–10).
 
 ---
 

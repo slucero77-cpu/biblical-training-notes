@@ -58,18 +58,11 @@ Col 1:1–2 · Col 1:7 · Col 1:15–20 · Col 1:23 · Col 2:1 · Col 2:3 · Col
 
 ## Review questions
 
-1. What are the main arguments against Paul writing Colossians, and how does Stein answer them?
-2. Who founded the church at Colossae, and how did Paul hear about its problems?
-3. List four features of the Colossian false teaching.
-4. How did later Gnosticism view matter, Christ and salvation?
-5. What is Paul’s main answer to the Colossian danger?
-6. How is the hymn in 1:15–20 arranged, and what does it say about Christ?
-7. What does “firstborn” mean when applied to Christ?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. If you wrote a letter to the church today, what dangers would you warn about?
-2. How does Christ's sufficiency answer each of the dangers Paul names in Colossians?
+1. Paul addresses the Colossians by providing a number of warnings. Which of these warnings do you think your local church body could benefit from most? If you were writing a letter to the Church today, what dangers would you warn of?
+2. What makes Gnosticism heretical? What does it matter if Jesus had a real body or only appeared to be human? How does the idea of “special knowledge” undermine the gospel?
+3. How does Christ’s sufficiency speak to each of the dangers Paul addresses? How does Christ’s sufficiency and complete salvation speak to the proto-Gnosticism found in Colossai?
 
 ## So what for my faith?
 
@@ -77,13 +70,11 @@ The Colossians were tempted to add things to Jesus: special knowledge, rituals, 
 
 ## Answer key
 
-1. Objections: unusual vocabulary, style, an advanced Christology, the universal church, missing themes. Answers: the letter’s own claim and autograph, uniquely Pauline phrases and theology, normal letter form, strong ties to Philemon, and a quoted hymn plus special subject that explain the new words.
-2. Epaphras, probably during Paul’s ministry in Ephesus. Epaphras brought news to Paul in prison, and Tychicus carried the letter back.
-3. Any four: elemental spirits, worship of angels, festivals/new moons/Sabbaths, food laws, asceticism (“do not handle, taste, touch”), human philosophy.
-4. Matter is evil and made by a lesser god; Christ had no real body and did not truly rise; salvation is by secret knowledge that frees the soul to pass the hostile powers.
-5. Christ is all-sufficient: the fullness of deity dwells in him bodily, all wisdom is in him, he defeated the powers, and believers are already full in him.
-6. Two parallel stanzas: Christ as Lord of creation (image of God, firstborn of creation, all things made through him) and Lord of the new creation (head of the church, firstborn from the dead, reconciling all things by his cross).
-7. Supremacy and priority of rank, not that he was created; he is over all creation and first to rise from the dead.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer. Paul’s warnings concern philosophy and empty deceit, the elemental spirits and worship of angels, rules about festivals, Sabbaths and food, and harsh asceticism, 2:8–23.)
+2. Gnosticism taught that matter is evil and the creator a lesser being, denied a real incarnation and bodily resurrection, and taught salvation by secret knowledge. If Jesus only appeared to be human, he did not truly die for our sins or rise bodily, and the gospel collapses. “Special knowledge” makes salvation depend on human insight for an elite rather than on Christ’s finished work received by faith.
+3. Against philosophy and secret wisdom: all the treasures of wisdom and knowledge are in Christ (2:3). Against the powers and angel worship: he is head over every power and disarmed them at the cross (2:10, 15). Against festivals and food rules: these were a shadow, the substance is Christ (2:16–17). Against asceticism: such rules have no value against the flesh (2:20–23). Against claims to a higher fullness: the whole fullness of deity dwells in him bodily, and believers have already come to fullness in him (2:9–10). A big enough Christ needs no additions.
 
 ---
 

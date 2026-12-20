@@ -68,19 +68,12 @@ Rev 13:1–18 · Rev 14:1–20 · Rev 15:1–16:21 · Rev 17:9–14 · Rev 18 ·
 
 ## Review questions
 
-1. What does the beast from the sea represent?
-2. How does 666 point to Nero, and why use a code?
-3. Why must Babylon in chapter 17 be Rome?
-4. How does Christ defeat his enemies in 19:11–16?
-5. Describe postmillennialism, premillennialism and amillennialism.
-6. Why is Stein cautious about making the millennium a major doctrine?
-7. Why did Ethiopian Christians love Daniel and Revelation?
-8. Why is the new Jerusalem described with gold, jewels and twelves?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Whatever view of the millennium you hold, what is the main message of Revelation 20–22?
-2. Some persecuted believers love Daniel and Revelation because God wins in the end. Why is that a healthy way to read them?
+1. Chapter 20 contains a reference to a 1000 year reign of Christ. What are the three main views of this millennium period in respect to the timing of Christ’s return? Which view do you find most convincing and why? How does one’s view on the millennium affect the underlying message of Revelation?
+2. Dr. Stein recounts a story of Ethiopian believers stating that their two favorite books of the Bible are Daniel and Revelation because God wins in the end. Why is this a healthy view of Revelation? What lesson or corrective can we apply from this realization to our understanding of Revelation?
+3. Previously Dr. Stein recounts the use of numbers, colors, etc. as symbolic in Revelation. Where do we see examples of this in Revelation 13–22?
+4. In discussing the millennial issue Dr. Stein states, “it’s found once in the New Testament. I usually don’t make a once-occurrence in the New Testament” and goes on to state that it’s not found in any of Paul’s writings. How does this affect the way we argue about the millennium?
 
 ## So what for my faith?
 
@@ -88,14 +81,12 @@ I may never settle every question about the millennium, and Stein says that is a
 
 ## Answer key
 
-1. The Roman Empire acting as Satan’s servant to persecute God’s people.
-2. “Nero Caesar” in Hebrew letters adds to 666; a code avoided provoking the persecuting authorities.
-3. The city sits on seven hills, which identifies Rome; Babylon is a code name for it.
-4. By his word: the sword comes from his mouth, and he judges and conquers by speaking.
-5. Post: Christ returns after the gospel brings a golden age. Pre: Christ returns before an earthly thousand-year reign. A: the millennium is the present reign of Christ, begun at his first coming.
-6. It appears only once in Scripture, in the most symbolic book, so it shouldn’t become a divisive core doctrine; all views agree Christ will return and triumph.
-7. Because God wins in the end, which gave them hope under persecution.
-8. To convey heaven’s preciousness with the best earthly images and to show completeness and the whole people of God.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Postmillennialism: Christ returns after the gospel has won the world and a golden age has come. Premillennialism: Christ returns before an earthly thousand-year reign (dispensational forms add a restored Israel and temple). Amillennialism: the millennium is now, begun with Christ’s death and resurrection, with Satan bound in that he is defeated. (Your view is your judgment.) Dr. Stein, with Metzger, says each has difficulties but all affirm the main message: Christ will return, destroy evil and establish God’s eternal kingdom.
+2. Revelation was written to strengthen persecuted believers, and its central message is that God wins: Christ conquers, evil is judged, and God dwells with his people. This corrects reading it mainly for newspaper charts and timelines; read it for strength to endure, with praise.
+3. Examples: the beast with ten horns and seven heads (13:1); the number 666 (13:18); the 144,000 (14:1); seven bowls (16); the harlot in purple and scarlet sitting on seven hills (17:4, 9); white robes and the white horse (19:8, 11); the sword from the rider’s mouth (19:15); a thousand years (20:2); the new Jerusalem with twelve gates, 12,000 stadia, a wall of 144 cubits, and streets of gold (21:12–21).
+4. Because the thousand-year reign appears only once, in the most symbolic book of the Bible, and nowhere in Paul, we should not build major doctrine on it or let differing views divide believers who share the hope of Christ’s return.
 
 ---
 

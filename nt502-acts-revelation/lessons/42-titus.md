@@ -53,18 +53,12 @@ Titus 1:1–10 · Titus 2:11–14 · Titus 3:4–7 · Titus 3:12 · 1 Tim 3:1–
 
 ## Review questions
 
-1. Where was Paul probably when he wrote Titus, and why?
-2. How does Titus 1 show that elders and bishops are the same office?
-3. How does Titus 2:11–14 combine the “already” and the “not yet”?
-4. What is the Granville Sharp rule, and how does it apply to Titus 2:13?
-5. Give two further reasons that “our great God and Savior” refers to Jesus.
-6. Why is the Trinity a natural result of the biblical evidence?
-7. How does Stein interpret “the washing of regeneration and renewal of the Holy Spirit”?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Titus 3:5–7 links salvation with renewal by the Spirit. Where have you seen baptism over-emphasized or under-emphasized?
-2. What is the “blessed hope” of Titus 2:13, and how does it shape godly living now?
+1. Dr. Stein elaborated on Titus 3:5–7 in regards to present day misunderstandings concerning baptism. According to him, what is the primary source of confusion in regards to New Testament teaching on baptism? Where have you seen the rite of baptism over-emphasized in its role in salvation? Where have you seen baptism under-emphasized? In your own personal experience, how did baptism correlate to renewal by the Holy Spirit?
+2. What is the blessed hope that Paul refers to in 2:11–14? How is this a clear reference to the deity of Jesus? What problems does this provoke given that God is one, yet Jesus is God?
+3. How would Paul define hope? How does Paul’s definition of hope give us confidence and encouragement to continue following Christ with endurance?
+4. While the subject of false teachers is not as dominant a factor in Paul’s letter to Titus as it is in his first letter to Timothy, Paul definitely expresses his concerns to Titus. (See Titus 1:10–16 & 3:9–11) What similarities do you find with the false teachers described in 1 Timothy? What differences do you see?
 
 ## So what for my faith?
 
@@ -72,13 +66,12 @@ The next thing I am waiting for is not a new revelation or a secret event but th
 
 ## Answer key
 
-1. At or heading to Nicopolis, since he tells Titus to meet him there where he plans to winter (3:12).
-2. Paul tells Titus to appoint elders (1:5) and then gives the qualifications saying “a bishop must be blameless” (1:7).
-3. God’s grace has already appeared and trains believers to live godly lives now, while they wait for the not-yet appearing of Christ.
-4. When two nouns are joined by “and” under a single article, they refer to one entity; so “the blessed hope and appearing” is one event and “great God and Savior” is one person, Jesus Christ.
-5. In Paul’s letters “appearing” is always used of Jesus, never of the Father; and “god and savior” was a common single title in the Greek world.
-6. The New Testament, written by Jews committed to one God, also clearly calls Jesus God; holding both truths together leads to the Trinity.
-7. One preposition governs both, so they are one experience; in the early church, faith, repentance, baptism and receiving the Spirit happened together at conversion.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The confusion comes from separating baptism from the rest of conversion. In the NT, repentance, faith, confession, baptism and the gift of the Spirit happened together, so “the washing of regeneration and renewal of the Holy Spirit” (3:5) describes one experience. Over-emphasis makes baptism a magical act without faith; under-emphasis neglects what Jesus commanded. (Your own experience is personal reflection.)
+2. The blessed hope is the glorious appearing of Christ, the next event the church awaits (2:13). By the Granville Sharp rule (two nouns joined by “and” under one article refer to one thing), “our great God and Savior Jesus Christ” is one person, so Jesus is called God; Paul always uses “appearing” of Jesus, and “god and savior” was a common single title. This raises the question of how God is one (Deut 6:4) and yet Jesus is God, which the doctrine of the Trinity seeks to hold together.
+3. For Paul hope is not wishful thinking but a confident expectation grounded in God’s promise: the hope of eternal life promised by God “who never lies” (1:2) and the certain appearing of Christ. Because the outcome is certain, we can endure, living godly lives as we wait (2:11–14).
+4. (From the passages themselves.) Similar: “the circumcision party,” Jewish myths and commandments of men, empty talkers and deceivers who upset households and teach for shameful gain (1:10–16); foolish controversies, genealogies and quarrels about the law (3:9), as in 1 Timothy. Different: in Titus the problem is less developed and the response briefer; Titus is to silence and rebuke them and, after two warnings, to have nothing to do with a divisive person (3:10–11).
 
 ---
 

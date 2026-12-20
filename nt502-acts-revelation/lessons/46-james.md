@@ -55,18 +55,12 @@ Jas 1:1–27 · Jas 2:14–26 · Jas 3:1–12 · Jas 4:13 · Jas 5:1–12 · Gal
 
 ## Review questions
 
-1. Which James most likely wrote the letter, and why can the others be ruled out?
-2. What are the objections to this authorship, and what supports it?
-3. Why must the letter be dated before AD 62?
-4. How does James use the same word differently in 1:2 and 1:13, and what lesson does this teach about word meanings?
-5. What is “pure and undefiled religion” according to James?
-6. How do James and Paul use “faith” and “works” differently?
-7. Who are the “rich” condemned in 5:1–6?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. James and Paul use “faith” and “works” in different ways. How does context resolve the apparent conflict?
-2. James says true religion cares for orphans and widows and stays unstained by the world (1:27). How are you practicing it?
+1. We’ve been talking about the importance of biblical context when understanding scripture. How does Paul and James’ use of the words “works & faith” (same Greek words) bring this important principle into play?
+2. In studying the scripture how can just using a concordance to look words up and assume the words means the same thing every time, lead us to misinterpretation? Cite an example(s) from James where the same word has different meanings.
+3. How does James describe true ministry? Is James’ description of true ministry consistent with the way you live your life and seek out ministry?
+4. How does James speak about trials? Can you identify any trials in your life that proved to be growth provoking experiences? List them and reflect below.
 
 ## So what for my faith?
 
@@ -74,13 +68,12 @@ James will not let me settle for a faith that only talks. If I see a brother or 
 
 ## Answer key
 
-1. James the brother of Jesus; two of the others are too obscure to sign simply “James,” and James son of Zebedee died about AD 44, too early.
-2. Objections: slow acceptance into the canon, polished Greek, few direct references to Jesus. Support: the letter’s claim, its Jewish character, many echoes of Jesus’ teaching, and a greeting like the Jerusalem letter of Acts 15.
-3. James the brother of Jesus was martyred in AD 62.
-4. In 1:2 it means trials that build character; in 1:13 it means temptation to evil. Words have a range of meaning, and context determines which is meant.
-5. Visiting orphans and widows in their affliction and keeping oneself unstained from the world, along with bridling the tongue.
-6. For James, “faith” is mere claimed belief without action and “works” are deeds of love and trust; for Paul, “faith” is wholehearted trust in God’s grace and “works” are works of the law like circumcision.
-7. The wealthy oppressing class of that society, who cheated workers and abused the poor, not every person with money.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. James and Paul use the same words differently. James’s “faith” is a claim to faith without action, like the demons’ belief (2:19); his “works” are deeds of love and trust (feeding the hungry, Abraham offering Isaac, Rahab). Paul’s “faith” is wholehearted trust in God’s grace; his “works” are works of the law such as circumcision, Sabbath and food laws. So context determines meaning, and the apparent conflict disappears.
+2. A word’s meaning depends on its context, so assuming it means the same everywhere leads to misreading. In James the same Greek word means a character-building trial in 1:2 and a temptation to evil in 1:13; “faith” and “works” mean different things in James and Paul.
+3. Pure religion is to visit orphans and widows in their affliction, keep oneself unstained from the world, and bridle the tongue (1:26–27); concern for the poor belongs at the heart of ministry. (The rest is personal reflection.)
+4. Count it all joy when you meet trials, because the testing of faith produces steadfastness, making you mature and complete (1:2–4). (The rest is personal reflection.)
 
 ---
 

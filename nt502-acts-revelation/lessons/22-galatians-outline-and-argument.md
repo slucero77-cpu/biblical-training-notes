@@ -49,17 +49,10 @@ Gal 1:1–2:21 · Gal 3:1–4:31 · Gal 5:1–6:18 · Gen 15:6 · Gen 17:9–14 
 
 ## Review questions
 
-1. Why did Paul have to defend his apostleship in order to defend his gospel?
-2. List three facts Paul gives to show he did not receive his apostleship from the Jerusalem leaders.
-3. What did the pillars in Jerusalem recognize about Paul?
-4. How does the timing of Genesis 15 and 17 support justification by faith?
-5. What does Paul say is the purpose of the law?
-6. Why does Paul emphasize receiving the Spirit?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul shows that Abraham was justified by faith. Are you ever tempted to find comfort in your own law-keeping?
-2. If the law does not justify, what is its role in the Christian life?
+1. Why is it important that Paul’s apostleship been understand as independent? How does it affect his ministry?
+2. How does Paul make an argument for Abraham having been justified by faith? What role does the law play if not justification? Have you ever found yourself tempted to take comfort in the law? How so?
 
 ## So what for my faith?
 
@@ -67,12 +60,10 @@ Gal 1:1–2:21 · Gal 3:1–4:31 · Gal 5:1–6:18 · Gen 15:6 · Gen 17:9–14 
 
 ## Answer key
 
-1. He received his gospel and his apostleship at the same time from Christ; doubting one undermines the other.
-2. Any three: he went to Arabia, not Jerusalem, after conversion; he waited three years; he saw only Peter (fifteen days) and James; he was unknown to Judean churches for years; the leaders added nothing to him.
-3. That God had entrusted him with the gospel to the Gentiles as he had Peter to the Jews; they gave him the right hand of fellowship.
-4. Abraham was declared righteous by faith in Genesis 15, before circumcision was commanded in Genesis 17.
-5. To reveal sin and lead us to Christ; a temporary guardian until Christ came.
-6. The Spirit is God’s own seal that he has accepted a person, received by faith, not by law.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. His gospel came with his apostleship directly from Jesus Christ by revelation, not from men or the Jerusalem apostles (1:1, 11–12). If he depended on Jerusalem, his opponents could say his gospel was second-hand or incomplete. His independence means his law-free gospel to the Gentiles carries Christ’s own authority; the Jerusalem pillars added nothing to it (2:6–10).
+2. Abraham believed God and it was counted to him as righteousness (Gen 15:6) before circumcision was given (Gen 17); so the people of faith are Abraham’s children (3:6–9). The law came 430 years later and cannot annul the promise (3:15–18). The law was added because of transgressions: to reveal sin (like an X-ray), to bring a curse on all who fail to keep it, and to act as a guardian until Christ, leading us to him (3:19–25). (The last part is personal reflection.)
 
 ---
 

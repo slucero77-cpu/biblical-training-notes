@@ -43,17 +43,11 @@
 
 ## Review questions
 
-1. What prompted Paul to write 1 Thessalonians?
-2. Name the four purposes of the letter.
-3. What concern did the Thessalonians have about believers who had died?
-4. Describe the order of events in 4:16–17.
-5. Why does “we who are alive” not prove Paul expected to be alive at Christ’s return?
-6. What does 5:27 suggest about the authority of Paul’s letters?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Even when a church needed correction, Paul looked for things to praise. Who in your life needs that kind of encouragement from you?
-2. The Thessalonians imitated Paul and the Lord in the face of persecution. Whose faith are you imitating, and who might be imitating yours?
+1. Even when a church was in need of much correction, Paul almost always made it a point to search for things that he can comment and praise them about. What can you learn from this practice? Can you identify any individuals in your life that you need to implement this practice with? Why is it important?
+2. Paul praises and encourages the Thessalonian church for “being imitators of us and the Lord” in the midst of persecution. He goes on to say “we had courage in our God to declare to you the gospel of God in the midst of great opposition.” Do you lack courage to declare the gospel? Do you fear opposition to sharing the gospel? Why?
+3. Define “parousia.” What was the issue surrounding “parousia”, and how did Paul assuage the Thessalonians? How does Paul’s response provide the Thessalonians, and us, hope?
 
 ## So what for my faith?
 
@@ -61,12 +55,11 @@ I do grieve when believers die, but not like those without hope. Because Jesus d
 
 ## Answer key
 
-1. Timothy’s return with good news about the church’s faith and love.
-2. To praise them, encourage them in persecution, defend his not returning, and clarify the Lord’s coming.
-3. That they would miss out on the Lord’s return.
-4. The Lord descends with a shout, archangel’s voice and trumpet; the dead in Christ rise; then the living are caught up together with them to meet the Lord.
-5. Paul knew believers were dying and the time was unknown; “we who are alive” is simply the natural way to distinguish the living from the dead.
-6. He saw them as authoritative words to be read to the whole church.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Paul finds something to praise even in troubled churches (1:2–10; 2:13; 3:6–10). Sincere praise encourages people, builds trust, and makes correction easier to hear. (The rest is personal reflection.)
+2. (Personal reflection; no set answer.)
+3. Parousia means the coming (arrival) of Christ, his return. Some Thessalonian believers had died, and the church feared they would miss the Lord’s return. Paul assured them that as Jesus died and rose, God will bring with him those who have fallen asleep: at the Lord’s descent with a shout, the archangel’s voice and God’s trumpet, the dead in Christ will rise first, then the living will be caught up with them, “and so we will always be with the Lord” (4:13–18). So believers grieve, but not as those without hope; death cannot separate us from Christ.
 
 ---
 

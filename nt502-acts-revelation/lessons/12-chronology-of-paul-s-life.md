@@ -48,16 +48,11 @@ Acts 11:27–30 · Acts 12:20–23 · Acts 18:2 · Acts 18:12–17 · Gal 1:15�
 
 ## Review questions
 
-1. Name the four anchor events used to date Paul’s life.
-2. What chronological question does Galatians 2:1 raise?
-3. What probably happened in Arabia, and how do we know?
-4. What are Paul’s “silent years”?
-5. How does the order of names on the first journey change, and what does it signal?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul had several “silent years” before his public ministry. Have you had seasons like that, and how might God use them to prepare you?
-2. Why is it helpful to know the order of events in Paul's life when reading his letters?
+1. Paul has six to ten “silent years” that we don’t know anything about and the assumption is that nothing too great must have happened because Luke doesn’t record anything. Yet, we know that the Lord used these years to prepare Paul for future work. Have you experienced, or are you currently experiencing, silent years? How might the Lord be using or have used silent years to prepare and grow you?
+2. Why is identifying the chronology of Paul’s life and ministry a helpful exercise?
+3. How does identifying key historical events recorded in Acts help provide confidence in the truthfulness of Scripture?
 
 ## So what for my faith?
 
@@ -65,11 +60,11 @@ Paul spent years in obscurity before his great ministry. If I am in a quiet seas
 
 ## Answer key
 
-1. The famine under Claudius; the death of Herod Agrippa I; Claudius’s expulsion of Jews from Rome; Paul’s appearance before Gallio.
-2. Whether the fourteen years are counted from his conversion or added after the first three years.
-3. He likely preached; when he returned to Damascus, officials wanted to kill him, which silent meditation would not provoke.
-4. Six to ten years in Tarsus between his flight from Jerusalem and Barnabas bringing him to Antioch, with little recorded.
-5. From “Barnabas and Saul” to “Paul and his company”; Paul becomes the leader.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.)
+2. Fixed points from outside history (the famine under Claudius, Herod Agrippa I’s death in AD 44, Claudius’s expulsion of the Jews about AD 49, Gallio’s term about AD 51–52) let us build a working timeline. This helps us place Paul’s letters in their setting, relate Acts to Galatians and the other letters, and see how his ministry developed.
+3. Luke’s events (the famine, Herod’s death, Claudius’s edict, Gallio’s proconsulship) are confirmed by Josephus, Suetonius and inscriptions. Accuracy in what we can check gives confidence in what we cannot; these things were “not done in a corner” (Acts 26:26).
 
 ---
 

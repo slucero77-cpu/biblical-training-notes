@@ -47,17 +47,12 @@ Acts 8:14–17 · Acts 9:31 · Acts 10:1–48 · Acts 11:1–18 · Acts 13:16, 2
 
 ## Review questions
 
-1. What is puzzling about the Samaritans’ reception of the Spirit?
-2. Which two events does Luke tell three times, and why?
-3. Who were the God-fearers, and what kept them from full conversion?
-4. What did Peter’s vision mean, and how did he learn its meaning?
-5. What shows that Cornelius’s experience of the Spirit was his conversion?
-6. How did the Jerusalem church respond to Peter’s report?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Luke tells Cornelius's story three times. What does that emphasis teach about God's heart for the nations?
-2. What role does prayer play in Cornelius's story, and what might Luke want you to apply to your own prayer life?
+1. Why is it significant that Luke repeats the story of Cornelius three times?
+2. What is the importance of prayer in the story of Cornelius? How do we see prayer emphasized? What lesson might Luke want you to apply to your own prayer life?
+3. What does the story of Cornelius teach us about God’s character? About God’s love?
+4. What does this story teach us about missions and your role in missions?
 
 ## So what for my faith?
 
@@ -65,12 +60,12 @@ God shows no partiality. There is no group too far outside for the gospel, and n
 
 ## Answer key
 
-1. They believed and were baptized but did not receive the Spirit until the apostles came, which fits no theological system well.
-2. Paul’s conversion and Cornelius’s conversion; both were crucial to the gospel reaching the Gentiles.
-3. Gentiles drawn to Judaism’s God and ethics who attended synagogue; circumcision, food laws and divided loyalty kept them from becoming proselytes.
-4. That God had made the unclean clean, including Gentiles; the arrival of Cornelius’s men and the events in his house explained it.
-5. It came as Peter promised forgiveness to those who believe and was followed immediately by baptism.
-6. They fell silent, then praised God that he had granted repentance unto life to the Gentiles too.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Only two events are told three times in Acts: Paul’s conversion and Cornelius’s (chs. 10, 11, 15). The repetition shows its importance: God himself revealed that Gentiles can be saved and receive the Spirit without becoming Jews, the basis for the Jerusalem Council’s decision.
+2. Prayer runs through the story: Cornelius is praying when the angel comes (10:2–4, 30), and Peter is praying on the rooftop when he receives the vision (10:9). God reveals his will in prayer, a favorite theme of Luke. (The application is personal reflection.)
+3. God shows no partiality (10:34): he accepts people from every nation who fear him and gives them the same Spirit. His love reaches beyond Israel to all peoples, as he promised Abraham. (The rest is personal reflection.)
+4. The gospel is for every people; God goes ahead of his messengers (preparing Cornelius and Peter), the core message stays the same while its introduction fits the audience, and cultural barriers must not stand in God’s way (“Who was I to stand in God’s way?” 11:17). (Your role is personal reflection.)
 
 ---
 

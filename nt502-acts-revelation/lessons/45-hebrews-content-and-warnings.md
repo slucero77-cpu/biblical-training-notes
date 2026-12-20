@@ -57,18 +57,12 @@ Heb 1:1–4 · Heb 1:8 · Heb 2:1–3 · Heb 3:1–19 · Heb 4:1–13 · Heb 5:1
 
 ## Review questions
 
-1. What are the main divisions of Hebrews?
-2. List five ways Hebrews 1:1–3 shows the Son is greater than the prophets.
-3. Why should Hebrews 1:8 be translated “Your throne, O God”?
-4. How is Jesus greater than Moses?
-5. Give three ways Jesus is a better high priest.
-6. List the experiences described in Hebrews 6:4–5.
-7. How might a Calvinist and an Arminian each understand the warnings, and where do they agree?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does the supremacy of Christ give you strength to persevere?
-2. How should you respond to the warning passages in Hebrews?
+1. It is obvious that the supremacy of Christ is a major theme in Hebrews. Both the person of Christ (superior to the prophets, angels, and Moses) and the work of Christ (as the ultimate high priest and as the ultimate sacrifice) are emphasized. How does the supremacy of Christ point to the fulfillment of God’s plan of salvation?
+2. The supremacy of Christ serves as a foundation for perseverance in the face of trials as well. How do you account for the numerous warnings that are dispersed among the exhortations? Read through the warnings (2:1–3; 3:6–19; 4:1–13; 6:4–9). Would you say they are often ignored or overlooked by the modern church? Why?
+3. How do you interpret the difficult passage concerning apostasy in 6:4–9? How do Calvinists and Arminians differ in their interpretations of this passage? At what point are they in full agreement?
+4. What is the role of endurance in the Christian life?
 
 ## So what for my faith?
 
@@ -76,13 +70,12 @@ Jesus’ sacrifice is complete; there is nothing I can add to it. That is my ass
 
 ## Answer key
 
-1. Jesus is greater (1:1–4:13); Jesus is better (4:14–10:18); hold fast to Jesus (10:19–13:17); conclusion (13:18–25).
-2. Any five: he is the Son; heir of all things; creator; radiance of God’s glory and imprint of his nature; upholder of the universe; made purification for sins; seated at God’s right hand.
-3. Grammatically it is an address, and Jewish interpretation always read Psalm 45:6 as an address to God, not a statement that “God is your throne.”
-4. Moses was a faithful servant in God’s house; Jesus is the Son over the house and, as builder, deserves more honor than the house.
-5. Any three: he is sinless and needs no sacrifice for himself; he lives forever and never needs replacing; he always intercedes; he offered one sacrifice once for all.
-6. Enlightened, tasted the heavenly gift, shared in the Holy Spirit, tasted the goodness of God’s word, tasted the powers of the age to come.
-7. A Calvinist says such people were never truly saved and that the warnings are God’s means to keep the elect; an Arminian says they were saved and lost it. Both agree that those who fall away and do not return are lost.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Christ is greater than the prophets, angels and Moses through whom God spoke and acted before, and he is the better high priest who offered the final sacrifice once for all. All the earlier revelation and the priesthood and sacrifices pointed to him; in him God’s plan of salvation is completed, so nothing can be added (10:11–14).
+2. (Personal reflection; no set answer. Dr. Stein says the warnings are not mere hypotheticals and should be preached without giving false assurance.)
+3. 6:4–9 says it is impossible to restore to repentance those who were enlightened, tasted the heavenly gift, shared in the Spirit and then fell away. Calvinists see the warnings as God’s means of helping the elect persevere; Arminians see them as warning against real apostasy. Both fully agree on the fate of those who fall away. (Your interpretation is your judgment.)
+4. Endurance is the mark of genuine faith: we are Christ’s house “if we hold fast” (3:6). Believers must hold fast to Jesus, the founder and perfecter of faith, running with endurance (10:19–13:17).
 
 ---
 

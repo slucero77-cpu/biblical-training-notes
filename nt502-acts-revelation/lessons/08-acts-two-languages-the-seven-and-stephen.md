@@ -38,16 +38,11 @@ Acts 6:1–7 · Acts 7:44–53 · Isa 66:1–2 · Acts 8:1–4
 
 ## Review questions
 
-1. What was the difference between Hellenists and Hebrews in Acts 6?
-2. How did the apostles solve the widows’ complaint, and why was it wise?
-3. Why does the existence of the Hellenists matter for the reliability of the Gospel tradition?
-4. What did Stephen say that so angered his hearers?
-5. Why did the persecution after Stephen’s death leave the apostles in Jerusalem?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does the appointment of the Seven teach about handling conflict in the church?
-2. Persecution scattered the believers and spread the gospel (Acts 8:1–4). Where have you seen hardship advance God's work?
+1. What can we learn about dealing with issues/conflict in the Church from the appointment of the first deacons?
+2. Why was Stephen’s speech so enraging to the Jews? Why were the Hellenist Christians a threat?
+3. How does persecution end up advancing the gospel? How is this a testament to the faithfulness of the Church?
 
 ## So what for my faith?
 
@@ -55,11 +50,11 @@ The early church handled conflict by listening and giving responsibility to thos
 
 ## Answer key
 
-1. Language: Hellenists spoke Greek; Hebrews spoke Aramaic.
-2. They had the church choose seven Spirit-filled men, all Greek-speaking, to manage the distribution, so the aggrieved group oversaw the solution and the apostles stayed with prayer and the word.
-3. Jesus’ teaching was translated into Greek very early in Jerusalem, among bilingual eyewitnesses who could check it.
-4. He downplayed the temple and accused his hearers of resisting the Spirit and killing the Righteous One, threatening the practices that united Judaism.
-5. The persecution targeted the Hellenists who challenged the temple and the law; the apostles did not raise those issues.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. When the Hellenists complained that their widows were neglected, the apostles took it seriously, kept to prayer and the word, and had the church choose seven men full of the Spirit and wisdom; all seven had Greek names, so the group that complained was put in charge of the solution. Address complaints openly, delegate wisely, involve those affected, and keep the main ministry central; the word kept spreading (6:7).
+2. Stephen minimized the temple (“the Most High does not dwell in houses made with hands”) and charged Israel with always resisting the Spirit. First-century Jews were united more by practice (temple, Sabbath, circumcision, food laws) than by doctrine, so questioning these was deeply threatening. The Greek-speaking Hellenist believers raised these issues, so the persecution seems to have targeted them (the apostles stayed in Jerusalem, 8:1).
+3. The persecution after Stephen’s death scattered the believers, and they preached the word wherever they went, so the gospel spread into Judea and Samaria (8:1, 4), fulfilling Acts 1:8. (The last part is personal reflection.)
 
 ---
 

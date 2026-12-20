@@ -34,16 +34,10 @@ Acts 9:1–19 · Rom 7:15–19 · Phil 3:5–6 · Gal 1:13–14 · 1 Tim 1:13 ·
 
 ## Review questions
 
-1. List three psychological explanations offered for Paul’s conversion.
-2. How does Philippians 3:6 undercut the “guilt over the law” theory?
-3. How does Paul describe his attitude while persecuting the church?
-4. What does Paul’s question “Who are you, Lord?” reveal?
-5. What is the best explanation of his conversion?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Read Acts 9. Which elements of conversion are stated, and which are assumed?
-2. Paul once thought himself blameless under the law (Philippians 3:4–6). What was the first sign of real change in him?
+1. Read the story of Saul’s conversion in Acts chapter 9. Which of the conversion components are explicit in the account? Which ones are assumed or implied?
+2. According to Philippians 3:4–6; Paul considered himself blameless while under the law. After reading about his conversion, what appears to be the first focus of Saul’s repentance and the first sign that a radical change was underway?
 
 ## So what for my faith?
 
@@ -51,11 +45,10 @@ Paul was not searching for Jesus; Jesus came looking for him. Salvation is God�
 
 ## Answer key
 
-1. Any three: general guilt, a struggle to keep the law, guilt over persecution, sunstroke.
-2. Paul says he was “blameless” as to righteousness under the law; he was content, not guilt-ridden.
-3. He was zealous and confident, persecuting violently and advancing in Judaism, acting in ignorance.
-4. He had no idea he was opposing the Lord; the rebuke caught him completely by surprise.
-5. He truly met the risen Jesus on the road to Damascus.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (The lecture does not walk through this; answer from Acts 9 and the Lesson 7 paradigm.) Explicit: Saul’s baptism (9:18) and his being filled with the Holy Spirit (9:17, regeneration); his confession comes as he proclaims in the synagogues that Jesus is the Son of God (9:20). Implied: his repentance and faith, seen in his calling Jesus “Lord,” his three days of fasting and his praying (9:5–11).
+2. (From Acts 9; the lecture does not address this directly.) He had seen himself as blameless, so his repentance focused not on law-breaking but on persecuting Jesus himself (“I am Jesus, whom you are persecuting,” 9:5). The first signs of change: he fasted and prayed (9:9, 11), was baptized, and immediately proclaimed in the synagogues that Jesus is the Son of God (9:20).
 
 ---
 

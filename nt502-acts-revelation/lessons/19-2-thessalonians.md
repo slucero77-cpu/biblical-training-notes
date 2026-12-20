@@ -46,17 +46,11 @@
 
 ## Review questions
 
-1. Which seven letters do nearly all scholars accept as Paul’s?
-2. Give two arguments against Pauline authorship of 2 Thessalonians and Stein’s responses.
-3. What had shaken the Thessalonians?
-4. What three things must happen before the Day of the Lord?
-5. Why is 2:16 important for Christology?
-6. How should “if anyone is not willing to work, let him not eat” be applied?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The Thessalonians had “second coming fever” that led some to stop working. Where do you see unhealthy obsession with the end times today?
-2. How should the hope of Christ's return shape ordinary work and responsibility?
+1. In Paul’s first letter to the Thessalonians, he addresses concerns about the fate of Christians who had died before the Parousia (1 Thessalonians 1:13–18). In his second letter, Paul confronts the false belief that the day of the Lord had already come. What sort of problems did this obsession with the end times create for the Church? What examples do you see today of Christians over emphasizing eschatology? What problems can this create today?
+2. “Second Coming fever” appears to have resulted in some Thessalonians forsaking their obligation to work and the call to walk in obedience. How does Paul’s instruction regarding idleness, traditions, and authoritative writing speak to this issue? How does it speak to the Church today?
+3. How does Paul’s description of the lost suffering the punishment of eternal destruction motivate missions? Does this description bother you? Why or why not?
 
 ## So what for my faith?
 
@@ -64,12 +58,11 @@ Expecting Christ’s return should make me faithful and steady, not frantic or i
 
 ## Answer key
 
-1. Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, Philemon.
-2. Examples: contradiction with “like a thief” (but the signs are teaching they already knew, and the timing is still unknown); similar wording to 1 Thessalonians (but Paul repeats phrases in undisputed letters); the signature looks suspicious (but a forged letter was circulating, so he needed it).
-3. A vision, a report, or a forged letter claiming the Day of the Lord had already come.
-4. The rebellion, the revealing of the man of lawlessness, and the removal of the restrainer.
-5. Paul places Jesus beside God the Father as the source of comfort, a very high view of Christ from a monotheistic Jew.
-6. It applies to people who are able to work and have work available but refuse; it is not about those who cannot work.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Some were shaken and alarmed, persecution looked like the final tribulation, and some stopped working and lived off others, becoming idle and disorderly (2:2; 3:6–12). (Examples and problems today are personal reflection, such as date-setting, neglect of daily responsibilities, and anxiety or division.)
+2. Paul tells them to stand firm in the traditions (oral and written teaching) they received (2:15), to obey the instruction in his letter (3:14), and to work quietly and earn their own living: “If anyone is not willing to work, let him not eat” (3:10–12). Hope in Christ’s return does not cancel daily faithfulness; the church should stay anchored in apostolic teaching and keep working. (The application today is reflection.)
+3. Paul describes the punishment of those who do not obey the gospel as “eternal destruction, away from the presence of the Lord” (1:9). The seriousness of judgment should move us to share the gospel. (Whether this bothers you is personal reflection.)
 
 ---
 

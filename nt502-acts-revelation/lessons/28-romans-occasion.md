@@ -41,16 +41,10 @@ Rom 1:1–15 · Rom 15:14–29 · Gal 2:6–10 · Isa 52:15
 
 ## Review questions
 
-1. What is Stein’s main explanation for why Paul wrote Romans?
-2. How does the salutation support this?
-3. Why does Paul mention the resurrection in his opening?
-4. What practical reason for the letter appears in chapter 15?
-5. Why is Romans more like an “epistle” than Paul’s other letters?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does Paul's unique calling as apostle to the Gentiles help explain why he wrote Romans?
-2. How does writing to a church he had not founded shape what Paul says?
+1. Dr. Stein presented a theory for the occasion of the letter to the Romans in view of Paul’s unique view of his apostleship. How does his salutation in Romans differ from his typical salutation? How does it explain/defend his claim to be the Apostle to the Gentiles? Where do you see Paul assuming responsibility for this church? Paul was writing to a group of believers that he had not personally evangelized or previously taught. How does this affect the content of his message?
+2. Dr. Stein pointed out that Romans should not be considered as a summary of Paul’s systematic theology, as it does not cover all the major doctrines (e.g. Christology). Yet, it is a uniquely crafted statement on his theology. Most point to Romans 1:16–17 as the main theme in Romans. Based on this, what is the major doctrine that Paul addresses in this letter? Why would this be his priority over other essential doctrines?
 
 ## So what for my faith?
 
@@ -58,11 +52,10 @@ Paul felt responsible before God for people he had never met. Spiritual leadersh
 
 ## Answer key
 
-1. As the apostle to the Gentiles, he was responsible for the Gentile church in Rome, which no other apostle had founded.
-2. Its long, unusual opening establishes his apostolic calling “among all the Gentiles, including you.”
-3. Because his apostleship came from the risen Christ.
-4. He wanted their support for his mission to Spain.
-5. He had not taught them before, so he explained the gospel carefully and systematically rather than relying on shared background.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. His salutation (1:1–7) is unusually long, establishing his credentials to a church that did not know him: he is called to be an apostle and set apart for the gospel promised in the Scriptures about Christ, “declared to be the Son of God in power … by his resurrection,” through whom he received “grace and apostleship to bring about the obedience of faith … among all the nations, including you.” So his apostleship comes from the risen Christ and includes the Gentile Romans. He assumes responsibility in his thanksgiving (1:8–15, he is “under obligation” and eager to preach to them) and in 15:15–16 (“I have written … boldly … because of the grace given me … to be a minister of Christ Jesus to the Gentiles”). Since he had not taught them before, he lays out the gospel carefully and systematically.
+2. The theme (1:16–17) is the gospel as God’s power for salvation to everyone who believes, Jew and Gentile, revealing the righteousness of God by faith: justification by faith. It is his priority because this gospel defines his mission as apostle to the Gentiles and makes Jews and Gentiles one people on the same terms, the issue at stake for a mixed church he had never taught.
 
 ---
 

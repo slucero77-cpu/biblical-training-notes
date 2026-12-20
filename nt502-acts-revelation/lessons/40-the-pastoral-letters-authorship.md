@@ -50,18 +50,10 @@
 
 ## Review questions
 
-1. List four arguments against Pauline authorship of the Pastorals.
-2. How does Stein answer the argument from church organization?
-3. Why is Marcion’s omission of the Pastorals not decisive? What about P46?
-4. Which early writers knew the Pastorals?
-5. Why does Stein find the personal reminiscences so persuasive?
-6. What are the four main views of authorship?
-7. What problem does the “genuine fragments” theory face?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Which personal details in the Pastoral Letters most convince you that Paul wrote them?
-2. Why might it matter that these letters come from Paul himself?
+1. Dr. Stein pointed out a number of passages from the Pastoral Letters that are very personal in nature. After reviewing them, which would you say would offer the most credible evidence that Paul, our perhaps his secretary, actually wrote these letters; rather than a pseudo-author.
+2. Do you think that it is important that Paul wrote the pastoral epistles? Why or why not?
 
 ## So what for my faith?
 
@@ -69,13 +61,10 @@ In these letters I hear an old apostle, abandoned by some, cold, wanting his clo
 
 ## Answer key
 
-1. Any four: vocabulary, style, no place in Paul’s life as recorded in Acts, a supposed second-century heresy, developed church order, un-Pauline theology, pseudonymity was common, absence from Marcion’s canon and P46.
-2. Jewish communities such as Qumran were well organized, and the “bishop” of the Pastorals is a local leader, not the later regional monarchical bishop.
-3. Marcion rejected anything that honored the Old Testament or the law, which the Pastorals do. P46 is missing its final pages, so the Pastorals may well have been there.
-4. Clement of Rome (AD 95–96) and Polycarp (AD 110–135).
-5. They are full of specific, personal details (names, places, the cloak and parchments, Paul calling himself the chief of sinners) that no admirer would invent and that fiction of that time could not produce so convincingly.
-6. Paul wrote them; Paul wrote them with a secretary given freedom; they are not Paul’s but contain genuine Pauline fragments; they are completely pseudonymous.
-7. It cannot explain how only the personal fragments survived while the rest of those letters disappeared.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Your judgment.) Dr. Stein’s examples include: “I am the foremost of sinners” (1 Tim 1:15); Hymenaeus and Alexander (1:20); Lois and Eunice (2 Tim 1:5); Phygelus, Hermogenes and Onesiphorus (1:15–18); Demas deserting, Crescens and Titus sent off, only Luke with me, “bring Mark … the cloak … and the parchments” (4:9–13); Trophimus left sick at Miletus (4:20); Titus left in Crete and wintering at Nicopolis (Titus 1:5; 3:12). Such realistic, incidental personal detail would have been fiction far ahead of its time.
+2. (Personal reflection; no set answer. The letters claim Paul as author; if they were not his, they would be deceptive, which bears on trusting them as Scripture.)
 
 ---
 

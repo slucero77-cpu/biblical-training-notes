@@ -50,18 +50,12 @@ Rom 5:1–21 · Rom 6:1–23 · Rom 7:1–25 · Rom 8:1–39 · Rom 12:1–2 · 
 
 ## Review questions
 
-1. Why does justification by itself not determine how a believer lives, yet believers still live differently?
-2. What does “peace with God” mean in Romans 5:1?
-3. How does Stein understand “because all sinned” in 5:12?
-4. Explain the relationship between the indicative and the imperative in Romans 6.
-5. Who is the “I” in Romans 7:14–25, according to Stein, and why?
-6. How does Romans 8:4 describe the law being fulfilled?
-7. What kind of government does Romans 13 describe?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. In Romans 6 the indicative (you died with Christ) grounds the imperative (do not let sin reign). Where is God calling you to live out who you already are?
-2. How can the law act like an X-ray in the Christian life?
+1. What’s the difference between justification and conversion?
+2. What is the relationship between the indicative and the imperative? What is the indicative that Paul provides in Roman 6? What is the imperative? What sin continues to reign in your life?
+3. How does the law act as an x-ray in the Christian’s life? Do you tend to shy away from studying the Old Testament in your bible study? What benefits would studying the law provide in your life?
+4. Have you ever considered peace as the objective reality that war with God has ended? Have you experienced this peace? If not, what’s holding you back? If so, how does this motivate you toward missions?
 
 ## So what for my faith?
 
@@ -69,13 +63,12 @@ I am not just forgiven; I am made new. Because I died with Christ, I can say no 
 
 ## Answer key
 
-1. Justification is a legal verdict only, but conversion also brings new birth and the Spirit, which transform life.
-2. Objective reconciliation: the war between God and the sinner has ended.
-3. Adam’s sin brought sin into the world and influences all to sin; all die because all actually sin.
-4. The indicative (what God has done: “you died to sin”) is always the basis for the imperative (“do not let sin reign”); commands help us live out now what is already true in Christ.
-5. An idealized person under the law without the Spirit, who wants to obey but cannot; the Spirit is absent and it does not match Paul’s own self-description before conversion.
-6. Those who walk by the Spirit are actually enabled to fulfill its requirements.
-7. One that rewards good and punishes evil, acting as God’s servant.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Justification is a legal verdict: God declares the believer righteous; by itself it says nothing about how we live. Conversion is the whole experience of becoming a Christian (repentance, faith, confession, regeneration, baptism) and includes new birth and the gift of the Spirit, so the justified also receive new life and live differently.
+2. The indicative is what God has done and who we are in Christ; the imperative is how we should therefore live, and it always rests on the indicative. In Romans 6 the indicative is that we died to sin, were buried with Christ in baptism and raised to walk in newness of life (6:1–11); the imperative is “Let not sin reign in your mortal body … present yourselves to God” (6:12–14). (The last question is personal reflection.)
+3. The law is holy and good, but like an X-ray it reveals the disease (sin) without being able to heal it; it shows us our need and drives us to Christ (7:7–25). (The rest is personal reflection.)
+4. (Personal reflection; no set answer. “Peace with God” (5:1) is objective: the war between God and the justified sinner is over, whatever we feel.)
 
 ---
 

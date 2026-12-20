@@ -39,17 +39,10 @@ Acts 18:22–19:10 · Acts 20:31 · Col 4:12–16
 
 ## Review questions
 
-1. Where did Paul spend most of his time on the second and third journeys?
-2. Who were the twelve disciples in Ephesus, and what happened to them?
-3. What does Paul’s question to them reveal about how he identified a Christian?
-4. How did Paul use the hall of Tyrannus?
-5. Name three churches planted from Ephesus.
-6. Which letters did Paul write during the third journey?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The disciples of John at Ephesus received the Spirit when they believed in Jesus. Is this account descriptive or prescriptive, and how can we know we have the Spirit today?
-2. Paul's ministry in Ephesus confronted magic and idolatry. What would that kind of gospel impact look like in your community?
+1. What do you find difficult about the account of the followers of John the Baptist receiving the Holy Spirit?
+2. The account of John’s followers receiving the Holy Spirit is one of only three accounts in Acts where those who receive the Holy Spirit speak in tongues. Do you think this is descriptive or prescriptive? How do we know if we have received the Holy Spirit today?
 
 ## So what for my faith?
 
@@ -57,12 +50,10 @@ Paul’s long, patient investment in one city multiplied into a whole region of 
 
 ## Answer key
 
-1. Corinth on the second; Ephesus on the third.
-2. Followers of John the Baptist who knew only his baptism; they believed in Jesus, were baptized in his name, and received the Spirit.
-3. Receiving the Holy Spirit was the decisive sign of being a Christian.
-4. He taught there daily for two years, probably during the midday break when it was empty.
-5. Colossae, Laodicea, Hierapolis.
-6. Galatians, the Corinthian letters and Romans.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer. For example: they were called “disciples,” yet had never heard of the Holy Spirit and knew only John’s baptism; and they were rebaptized.)
+2. Dr. Stein treats it as one of the three special outpourings in Acts (with Pentecost and Cornelius), marking the gospel’s progress, rather than as a pattern every believer must repeat. (Whether it is descriptive or prescriptive is your judgment.) We know we have received the Spirit as part of conversion: by repenting, believing in Jesus and confessing him; Paul’s test question was “Did you receive the Spirit when you believed?” (19:2).
 
 ---
 

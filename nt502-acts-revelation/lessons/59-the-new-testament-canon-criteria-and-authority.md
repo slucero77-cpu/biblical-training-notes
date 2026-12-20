@@ -52,19 +52,12 @@
 
 ## Review questions
 
-1. What four factors guided the church in recognizing the canon?
-2. How are Mark, Luke and Acts connected to apostles?
-3. Why does the New Testament put the Gospels first, even though they were not written first?
-4. Explain the difference between “an authoritative collection of books” and “a collection of authoritative books.”
-5. When did Romans become authoritative, and why?
-6. How do Paul’s own statements support treating his letters as Scripture?
-7. If a lost letter of Paul were discovered, should it be added to the canon? Why or why not?
-8. When was the canon completed, and when was it recognized?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What criteria did the church use to recognize which books were Scripture?
-2. Does the church give the books their authority, or recognize the authority they already have? Why does it matter?
+1. What are the four criteria for recognition in the canon and why are they each important?
+2. Distinguish between “an authoritative collection of books” and “a collections of authoritative books.” Who argued each position? What is problematic about the former camp?
+3. Why should we understand the canon to be closed? How does the Lord’s superintendence of the writing and preservation of our Scriptures give us confidence in our canon?
+4. Why is it important to ask if our view of scripture is in harmony with the authors view of what they wrote?
 
 ## So what for my faith?
 
@@ -72,14 +65,12 @@ The Bible’s authority does not rest on a church vote but on God, who breathed 
 
 ## Answer key
 
-1. Apostolic authorship or connection; continual and widespread use in the church; agreement with the rest of Scripture; and the superintending guidance of the Holy Spirit.
-2. Mark preserves Peter’s memoirs; Luke and Acts come from Paul’s companion Luke.
-3. The arrangement is logical: the story of Jesus comes first, then Acts, the letters and Revelation.
-4. The first (Roman Catholic) means the church gave the books their authority; the second (Protestant) means the books were already authoritative from God and the church only recognized them.
-5. When Paul wrote it, because he wrote under the inspiration of the Holy Spirit.
-6. He told churches to read his letters publicly and share them, called his words a command of the Lord, and expected them to be obeyed.
-7. Stein thinks probably not; it would lack the long, widespread use of the church and the Spirit’s guidance through that history, though apostolic origin and agreement with Scripture would count in its favor.
-8. Completed when the last book was written (probably the AD 90s); recognized as a whole by about AD 400.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (1) Apostolic authorship or connection: links the book to eyewitnesses commissioned by Christ. (2) Continual use by the church, through time and across the whole Mediterranean world: shows the whole church recognized it. (3) Unity and agreement with the accepted core: true Scripture does not contradict itself. (4) The Holy Spirit’s superintendence: God, who sent his Son, saw that the story was recorded, preserved and recognized.
+2. “An authoritative collection of books” (the Roman Catholic view at the Reformation) means the church gave the books their authority by collecting them. “A collection of authoritative books” (the Reformers) means the church only recognized books that were already authoritative. The problem with the former: it puts the church above Scripture; but authority comes from inspiration: Romans was authoritative when Paul wrote it, not when a council approved it.
+3. Even if a lost apostolic letter were found, it would lack two thousand years of church use and the Spirit’s guidance through that history, and such letters are almost certainly lost; so for practical purposes the canon is closed. The God who sent his Son superintended the writing, preservation and recognition of Scripture, so we can trust the canon we have.
+4. If the writers saw their works as mere human opinion, calling them Scripture would be out of step with them. But Paul expected his letters to be read in all the churches, recognized as “a command of the Lord” (1 Cor 14:37), and obeyed (2 Thess 3:14); so treating them as Scripture agrees with how the authors saw them.
 
 ---
 

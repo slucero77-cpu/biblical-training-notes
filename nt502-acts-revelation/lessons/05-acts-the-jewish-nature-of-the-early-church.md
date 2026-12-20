@@ -37,16 +37,10 @@ Acts 2:46–47 · Acts 3:1 · Acts 5:12–13, 42 · Acts 6:7 · Acts 15:5 · Act
 
 ## Review questions
 
-1. Give three pieces of evidence that the early church was Jewish in practice.
-2. Where was Solomon’s Portico, and why does it matter?
-3. Why did Paul take part in a vow in Acts 21?
-4. Did the early preachers stress continuity or discontinuity with Judaism? Why?
-5. What problem was waiting ahead for the church?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What practice of the early church do you find most surprising, and how does its Jewish setting help explain it?
-2. How does the early church's continuity with the Old Testament shape the way you read Acts?
+1. What activity of the early church do you find most troublesome?
+2. How does Christianity’s continuity with the Old Testament help make some of the early church’s activity understandable?
 
 ## So what for my faith?
 
@@ -54,11 +48,10 @@ My faith is rooted in Israel’s story; Jesus is the fulfillment of promises God
 
 ## Answer key
 
-1. Any three: daily temple attendance; prayer at the temple hours; meeting in Solomon’s Portico; priests and Pharisees becoming believers; Jerusalem believers “zealous for the law”; Paul’s vow.
-2. A covered colonnade along the temple’s east wall; the apostles preached there daily, showing the temple was the center of their ministry.
-3. To quiet rumors that he taught Jews to abandon the law and to show he was not against Jewish customs.
-4. Continuity: Jesus is the fulfillment of God’s promises to Israel, not the founder of a new religion.
-5. Whether Gentile converts had to become Jews (be circumcised and keep the law).
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer. For example, believers worshiping daily in the temple, priests and Pharisees continuing in their roles, and Paul joining in a vow at the temple, 21:23–26.)
+2. The first believers did not see themselves as starting a new religion but as Jews whose hopes were fulfilled in Jesus, the Son of David and promised Messiah. So it made sense for them to keep worshiping in the temple, praying at the set hours, keeping the law and their Jewish customs as heritage pointing to Christ, so long as these were not required for salvation.
 
 ---
 

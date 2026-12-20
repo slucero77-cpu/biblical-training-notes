@@ -44,17 +44,12 @@ Rom 1:16–32 · Rom 2:1–29 · Rom 3:1–20 · Hab 2:4 · Ps 14:1–3 · Ps 5:
 
 ## Review questions
 
-1. State the theme of Romans in 1:16–17.
-2. Why does Paul describe the problem before the remedy?
-3. What three things did God “give them up” to?
-4. How does Paul show that Jews too are guilty?
-5. How should Romans 2:7 and 10 be understood in light of justification by faith?
-6. What is Paul’s conclusion in 3:9–20?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul begins with humanity's problem: all have sinned. Why must the bad news come before the good news?
-2. In a culture that says each person defines their own truth, how does Romans 1–3 speak?
+1. Paul begins his detailed explanation of the gospel by first presenting the problem of man. Describe the problem.
+2. Paul first addresses the Gentiles and then turns to the Jews. Why is it important to start with the problem?
+3. How does he elaborate on the primary problem of the Gentiles? How does he explain the primary problem of the Jews? In what ways is it different and in what ways is it the same?
+4. We now live in a world that can be described as “post-truth” — we all make our own truth and nobody has any right to question it. How do we help a post-truth world see the problem of sin that Paul lays out? Desribe how you would explain it.
 
 ## So what for my faith?
 
@@ -62,12 +57,12 @@ I cannot appreciate grace until I see how deep my need is. It is easy to cheer w
 
 ## Answer key
 
-1. The gospel is God’s saving power for all who believe, Jew and Greek, revealing a righteousness from God received by faith.
-2. People only value a cure when they know how serious their condition is.
-3. Idolatry and impurity; dishonorable passions; a debased mind leading to social sins.
-4. They do many of the same social sins, presume on God’s kindness and covenant, and break the law they possess.
-5. They describe those who seek God and, hearing the gospel, believe and follow Christ, not people earning salvation by works.
-6. Jews and Gentiles alike are under sin; no one is righteous; the law brings knowledge of sin, not justification.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. All people, Gentile and Jew, are sinners under God’s wrath. The Gentiles suppressed the truth about God revealed in creation, turned to idolatry, and God gave them up to sexual immorality and a debased mind; the Jews, though they had the law, do the same things and are guilty too. “None is righteous, no, not one”; the whole world is accountable to God (3:9–20).
+2. Like a doctor showing the disease before prescribing surgery, Paul shows the problem so readers will see their need and welcome the remedy, the righteousness from God by faith in Christ. Without knowing we are lost, grace makes no sense.
+3. Gentiles: they had natural revelation of God’s power and deity but suppressed it and worshiped idols, so three times “God gave them up,” to impurity, dishonorable passions and a debased mind full of social sins (1:18–32). Jews: they judge others but do the same things, presume on God’s kindness and their covenant privileges, and are hearers rather than doers of the law (2:1–3:8). Different: the Gentiles sinned without the law, the Jews with it and its advantages. Same: both are sinners, judged impartially by their works and condemned.
+4. (Personal reflection; no set answer. Paul’s own starting point is that everyone already knows enough of God through creation and conscience, the law written on their hearts, to be without excuse, 1:20; 2:14–15.)
 
 ---
 
