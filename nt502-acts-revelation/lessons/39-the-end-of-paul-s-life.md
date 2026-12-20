@@ -33,7 +33,7 @@
 - **Second Roman imprisonment:** Paul’s later arrest and final imprisonment, ending in martyrdom, according to tradition.
 - **Spanish mission:** Paul’s hoped-for (Rom 15) and traditionally reported mission to Spain.
 - **1 Clement:** A letter from Clement of Rome to the Corinthian church, about AD 96.
-- **Muratorian Canon:** A late second-century list of New Testament books, named after Ludovico Muratori, who discovered it.
+- **Muratorian Canon:** A late second-century list of New Testament books, named after Muratori, who discovered it.
 - **Eusebius:** Fourth-century church historian whose *Ecclesiastical History* gathers early traditions.
 - **Pastoral Letters (Pastorals):** 1 Timothy, 2 Timothy and Titus.
 - **Nero:** Roman emperor (AD 54–68) under whom Peter and Paul were martyred, according to tradition.

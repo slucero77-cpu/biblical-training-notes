@@ -42,7 +42,7 @@
 
 ## Scripture references
 
-Ephesians 4:11–12 · Leviticus 25:1–7
+
 
 ## Review questions
 

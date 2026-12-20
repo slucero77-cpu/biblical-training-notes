@@ -44,7 +44,7 @@
 
 ## Scripture references
 
-James 1:20 · 1 Samuel 18:20; 19:11–17; 25:44 · 2 Samuel 3:14–16; 6:16–23 · Ephesians 4:31 · Colossians 3:1–3, 12–13 · Psalm 51:10–12 · Matthew 5:5; 6:12 · 1 Timothy 1:15 · 1 Corinthians 15:9
+James 1:20 · 1 Samuel 18:20; 19:11–17; 25:44 · 2 Samuel 3:14–16; 6:16–23 · Ephesians 4:31 · Colossians 3:1–3, 12–13 · Psalm 51:10–12 · Matthew 5:5; 6:12 · 1 Timothy 1:15
 
 ## Review questions
 

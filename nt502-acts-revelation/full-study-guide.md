@@ -2160,7 +2160,7 @@ I am not just forgiven; I am made new. Because I died with Christ, I can say no 
 
 1. End of the third journey (Acts 20–21)
    - A delegation from the churches accompanies Paul, fitting the transport of the collection (20:4).
-   - At Miletus he bids the Ephesian elders farewell, warned by the Spirit of chains ahead (20:22–23); Agabus and others urge him not to go; Paul goes, fulfilling his call to testify before kings (9:15).
+   - At Miletus he bids the Ephesian elders farewell, warned by the Spirit of chains ahead (20:22–23); two prophetesses (Philip’s daughters) urge him not to go; Paul goes, fulfilling his call to testify before kings (9:15).
 2. Paul takes a vow (21:17–26)
    - Rumor: Paul teaches Jews to abandon Moses (21:21). Remedy: join four men in a vow and pay their expenses.
    - Being truly free, Paul can keep Jewish customs (1 Cor 9:19–23).
@@ -2733,7 +2733,7 @@ Paul did not just lecture Philemon; he reminded him who Onesimus now was: a brot
 - **Second Roman imprisonment:** Paul’s later arrest and final imprisonment, ending in martyrdom, according to tradition.
 - **Spanish mission:** Paul’s hoped-for (Rom 15) and traditionally reported mission to Spain.
 - **1 Clement:** A letter from Clement of Rome to the Corinthian church, about AD 96.
-- **Muratorian Canon:** A late second-century list of New Testament books, named after Ludovico Muratori, who discovered it.
+- **Muratorian Canon:** A late second-century list of New Testament books, named after Muratori, who discovered it.
 - **Eusebius:** Fourth-century church historian whose *Ecclesiastical History* gathers early traditions.
 - **Pastoral Letters (Pastorals):** 1 Timothy, 2 Timothy and Titus.
 - **Nero:** Roman emperor (AD 54–68) under whom Peter and Paul were martyred, according to tradition.
@@ -4602,7 +4602,7 @@ Key terms from all 59 lessons, alphabetical. Numbers in brackets are the lessons
 - **Mirror-reading:** Inferring a church’s situation from the warnings in a letter. \[33\]
 - **Monarchical bishop:** A single bishop ruling over a region’s churches, as in the second century; not what the Pastorals describe. \[40\]
 - **Moral dualism:** The conflict between good and evil, God and Satan, as opposed to a body–spirit dualism. \[54\]
-- **Muratorian Canon:** A late second-century list of New Testament books, named after Ludovico Muratori, who discovered it. \[39, 58\]
+- **Muratorian Canon:** A late second-century list of New Testament books, named after Muratori, who discovered it. \[39, 58\]
 - **Mystery (Pauline):** A part of God’s plan once hidden but now openly revealed, especially the inclusion of Gentiles with Jews in one body. \[37\]
 - **Mystery religions:** Ancient cults whose members were initiated into secret rites; unlike Paul’s open “mystery.” \[37\]
 - **Natural (general) revelation:** Knowledge of God’s existence and power through creation. \[29\]

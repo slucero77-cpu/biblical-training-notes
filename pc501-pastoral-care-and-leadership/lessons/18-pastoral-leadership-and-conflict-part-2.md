@@ -51,7 +51,7 @@
 
 ## Scripture references
 
-Exodus 15:1–21 · 1 Timothy 6:12 · Acts 15 · Philippians 4:2–3 · Matthew 10:16 · 2 Timothy 2:1 · 1 Corinthians 10:31 · Titus 3:10 · Matthew 18:15 · Ephesians 4:26
+1 Timothy 6:12 · Acts 15 · Philippians 4:2–3 · Matthew 10:16 · 2 Timothy 2:1 · 1 Corinthians 10:31 · Titus 3:10 · Matthew 18:15 · Ephesians 4:26
 
 ## Review questions
 

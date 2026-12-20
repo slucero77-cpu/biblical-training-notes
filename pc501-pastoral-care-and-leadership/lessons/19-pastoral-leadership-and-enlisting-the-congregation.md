@@ -44,7 +44,7 @@
 
 ## Scripture references
 
-Ephesians 4:11–16 · 1 Corinthians 12:4–27 · Romans 12:4–8 · Matthew 5:13–16 · John 17:15–18 · Galatians 6:9
+Ephesians 4:11–16 · Matthew 5:13–16 · John 17:15–18
 
 ## Review questions
 

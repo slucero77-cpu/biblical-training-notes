@@ -50,7 +50,7 @@
 
 ## Scripture references
 
-Mark 12:30 · Matthew 4:10 · John 13:13 · Psalm 136:1 · 1 Corinthians 11:23–26 · Acts 18:24–26 · Romans 1:17–18 · Romans 2:5–8 · Philippians 2:5–7 · Philippians 4:19
+Mark 12:30 · Matthew 4:10 · John 13:13 · Psalm 136:1 · 1 Corinthians 11:23–26 · Acts 18:24–26 · Romans 1:17–18 · Romans 2:5–8
 
 ## Review questions
 

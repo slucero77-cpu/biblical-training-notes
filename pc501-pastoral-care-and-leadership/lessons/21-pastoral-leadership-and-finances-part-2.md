@@ -43,7 +43,7 @@
 
 ## Scripture references
 
-James 2:1–4 · Luke 16:10–11 · 2 Corinthians 8:20–21 · 1 Corinthians 4:2 · Matthew 6:21
+James 2:1–4
 
 ## Review questions
 

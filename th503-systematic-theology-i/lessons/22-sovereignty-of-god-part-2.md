@@ -42,7 +42,7 @@
 
 ## Scripture references
 
-Gen 4 · Rom 9:14 · Titus 1:2 · Rom 12:2 · Phil 2:12–13
+Gen 4 · Rom 9:14 · Titus 1:2 · Phil 2:12–13
 
 ## Review questions
 

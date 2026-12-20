@@ -45,7 +45,7 @@
 
 ## Scripture references
 
-Prov 29:11 · Matt 9:15 · Luke 22:19 · Gal 6:10 · Acts 2:42 · Mark 1:35
+Prov 29:11 · Matt 9:15 · Luke 22:19 · Gal 6:10 · Mark 1:35
 
 ## Review questions
 
