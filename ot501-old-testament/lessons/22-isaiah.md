@@ -58,19 +58,17 @@ Luke 4:14–21 · Isa 61:1–2 · Isa 40:9 · Isa 52:7 · Isa 7:3 · Isa 8:1–3
 
 ## Review questions
 
-1. Why is Isaiah called the “fifth gospel”?
-2. How do the names of Isaiah and his sons summarize his message?
-3. When did Isaiah minister, and what outside evidence confirms events of his time?
-4. What is the critical case for multiple Isaiahs, and how does the lawsuit pattern answer it?
-5. What are the three main parts of the book?
-6. What does Isaiah 6:9–10 mean, and how does the New Testament use it?
-7. Name Isaiah’s five major themes.
-8. How is the tension between a Davidic king and Yahweh as King resolved?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Psalm 115 says we become like what we worship. What are you becoming like, and what do you need to worship more wholeheartedly?
-2. Jesus read Isaiah 61 and said, “Today this Scripture is fulfilled” (Luke 4:21). Which of Isaiah's themes most encourages you about Christ?
+1. In Luke 4: 14-21, what passage from Isaiah does Jesus quote from? Why was it significant to the people in the synagogue that he said, “Today, this scripture is fulfilled in your hearing?” Why is it meaningful to you when you think about who Jesus is, what he did in his ministry on earth and what he continues to do today?
+2. What were the names of Isaiah’s children? What did they mean and what was the prophetic significance of each one?
+3. Even though Isaiah’s message was to Judah, the southern kingdom, what was happening in Israel, the northern kingdom, and how did it affect his message?
+4. What are three divisions of Isaiah based on literary style? What is the theme for each section? Why is it possible, and even likely, that Isaiah was written by one author even though different sections have a different literary style?
+5. What are the seven divisions based on content? What is the theme of each one?
+6. How does Psalm 115 illustrate the principle that, “you become what you worship, either for ruin or restoration?”
+7. What passages in Jeremiah and Ezekiel use verbiage similar to Isaiah’s call in Isaiah 6:10? What is the context in each passage?
+8. In what way in Isaiah 6:10 related to the teaching of parables by Jesus and the miracles he performed? What examples can you think of in the gospels that show that this is accurate?
+9. What are five major themes in the book of Isaiah? How is each of these themes meaningful to the people that Isaiah was preaching to? How does each of them point forward to the coming of Jesus and his ministry?
 
 ## So what for my faith?
 
@@ -78,14 +76,17 @@ Isaiah 6 asks whether I have “ears to hear.” The same word that softens one 
 
 ## Answer key
 
-1. It stresses the good news that God will reverse the lawsuit through a new Davidic King and a new Zion; Jesus announced his own ministry from Isa 61.
-2. Isaiah: “Yahweh saves”; Shear-jashub: “a remnant will return”; Maher-shalal-hash-baz: judgment is coming quickly.
-3. About 740–700 BC under four kings of Judah. Sennacherib’s annals record his 701 BC campaign against Hezekiah.
-4. Critics point to big shifts in subject and setting (Duhm: three authors). But judgment followed by restoration is exactly the lawsuit pattern, and the NT credits both halves to Isaiah.
-5. Chs. 1–39 judgment on the old kingdom; 40–55 the new servant; 56–66 the new Zion.
-6. Isaiah’s preaching will harden an idolatrous people until only a remnant remains. Jesus uses it for his parables and miracles, and John, Paul and Revelation repeat it.
-7. Holy One of Israel; Savior and Redeemer; the remnant; the Servant of the Lord; Yahweh’s kingship.
-8. In the new covenant Yahweh himself becomes the incarnate son of David, Jesus.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Isaiah 61:1–2 (“The Spirit of the Lord is upon me… to proclaim good news to the poor”). He was claiming to be the anointed one Isaiah promised, there in front of them. (The last part is personal reflection.)
+2. Shear-jashub, “a remnant shall return” (7:3), and Maher-shalal-hash-baz, “quick to the plunder, swift to the spoil” (8:1–3). With Isaiah’s own name, “Yahweh saves,” they summarize the book: judgment comes swiftly, a remnant returns, and Yahweh saves.
+3. The northern kingdom was falling to Assyria (722 BC). Isaiah used Israel’s fate as a warning to Judah.
+4. Chapters 1–39 (the old kingdom judged), 40–55 (a new leader, the Davidic servant) and 56–66 (a new dwelling, Zion). The shifts follow the lawsuit pattern of judgment then restoration, Jesus and the apostles credit the book to Isaiah, and John 12 quotes Isaiah 53 and Isaiah 6 side by side as Isaiah’s.
+5. 1–12 lawsuits with Isaiah’s call in the middle; 13–23 oracles against the nations; 24–27 the “little apocalypse”; 28–33 woes; 34–35 summary and new exodus; 36–39 Hezekiah and Sennacherib; 40–66 comfort (release from captivity, the servant, restored Zion).
+6. Idols have eyes that do not see and ears that do not hear, and “those who make them become like them” (Ps 115:4–8). Israel worshiped idols and became spiritually blind and deaf (Isa 6:9–10); those who worship the true God are restored to his likeness (G. K. Beale).
+7. Jeremiah 5:21 (a foolish people with eyes that do not see, under judgment) and Ezekiel 12:2 (a rebellious house with eyes that do not see, before the sign act of going into exile). Both continue Isaiah’s hardening message as judgment nears.
+8. Jesus taught in parables so that “seeing they may not see” (Mark 4:11–12), and John 12:38–40 cites Isaiah 6 to explain unbelief despite his miracles. His words and signs harden some and save others. (Examples are personal reflection.)
+9. God as the Holy One of Israel; God as Savior and Redeemer; the remnant; the Servant of the Lord; and Yahweh’s kingship. Each assured Israel that judgment was not the end, and each is fulfilled in Jesus: the Holy One among us, our Redeemer, the true Israel and Servant who bore our griefs, and the Davidic King who is Yahweh himself.
 
 ---
 

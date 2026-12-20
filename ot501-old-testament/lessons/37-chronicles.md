@@ -66,20 +66,22 @@ Matt 23:35 · Luke 11:51 · 2 Chr 24:20–22 · 1 Chr 1:1 · Gen 50:24–25 · 2
 
 ## Review questions
 
-1. What are the four parts of Chronicles?
-2. How does Jesus’ saying about Abel and Zechariah show the shape of his Bible?
-3. List ways Chronicles mirrors Genesis.
-4. How does Chronicles connect to Matthew?
-5. Why does the date of writing (about 400 BC) matter, given that the book ends at 538 BC?
-6. What do the genealogies emphasize, and how are they arranged?
-7. Which two events in David’s life does the Chronicler highlight?
-8. How is Solomon portrayed differently than in Kings?
-9. What are the last words of the Hebrew Bible, and what question do they raise?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Chronicles retells Israel's history to give the returned exiles hope and identity. How does remembering God's past faithfulness help you face the future?
-2. Chronicles ends with a call to “go up” to rebuild God's house, and Matthew picks up the story with Jesus' genealogy. How does that link the Testaments for you?
+1. When Jesus mentions the blood of the prophets in Matthew 23:35, why does he refer to Abel and Zechariah?
+2. What is similar about the beginning of both Genesis and Chronicles? What is similar about their endings?
+3. What is similar about Chronicles and Matthew?
+4. What time period in history does Chronicles cover?
+5. Why are the genealogies of Judah and Levi in the first chapters of Chronicles more detailed than the genealogies of the other tribes?
+6. What does Miles mean when he says that the genealogies are, “concentric?” Why is there an emphasis on this tribe?
+7. Why can the content beginning in 1 Chronicles 10 be described as “recursive narrative?” What is the purpose in presenting the material this way?
+8. What percentage of Chronicles focuses on the life of two kings? Which kings were they?
+9. What two events of David’s life does Chronicles highlight?
+10. What roles did David and Solomon each play in building the temple?
+11. How is the account of the lives of David and Solomon in Chronicles different from the account in Samuel and Kings? Why?
+12. In 1 Chronicles 10-29, what two major events in David’s life are highlighted? After each event what does David do? What are the two themes underlying these accounts? What is something that God has done in your life lately? How have you responded?
+13. What examples of wisdom does the author of Chronicles use to bracket their description of Solomon’s life?
+14. What word does the Chronicler use 3 times to describe God’s selection of Solomon to succeed David and build the temple? Why do you think that this word isn’t applied to kings after Solomon?
 
 ## So what for my faith?
 
@@ -87,15 +89,22 @@ Chronicles shows that God never lost track of his promise, even through long lis
 
 ## Answer key
 
-1. Genealogies from Adam to Saul; David; Solomon; the kings of Judah from Rehoboam to Zedekiah.
-2. Abel is the first martyr (Genesis) and Zechariah the last (2 Chronicles), so Jesus’ Bible ran from Genesis to Chronicles.
-3. Both begin with Adam and genealogies; both end with hope of going up to the land, using the same verbs (“visit/appoint” and “go up”).
-4. They are the only books that begin with genealogies; Matthew completes the line in Jesus, the right King and Priest.
-5. By ending at 538 after the readers had already returned, the book suggests that the real return is still to come.
-6. Kingship (Judah) and priesthood (Levi); they are arranged in concentric circles from the nations to Israel to Jerusalem to the temple.
-7. The Davidic covenant and his preparations for building the temple.
-8. He is presented as wholly faithful, God’s chosen temple builder, with his sins omitted.
-9. “Let him go up” (2 Chr 36:23); it raises the question of who will lead the true return, answered by Jesus.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Abel is the first murder in Genesis and Zechariah son of Jehoiada was stoned in the temple court in 2 Chronicles 24:20–22. In Jesus’ Bible, Genesis was the first book and Chronicles the last, so “from Abel to Zechariah” means all the righteous blood shed from the beginning to the end of the Scriptures.
+2. Beginnings: both begin with Adam (the first word of Chronicles is “Adam”) and with genealogies tracking the seed. Endings: both end in exile with hope of return. Joseph says God will “visit” you and you will “bring up” my bones (Gen 50:24–25); Cyrus says God has “appointed” (the same verb) him to build a house, “let him go up” (2 Chr 36:23).
+3. They are the only books of the Bible that begin with genealogies. Chronicles ends waiting for the true return; Matthew begins with a genealogy that ends in Jesus, the true King and Priest who brings it.
+4. From Adam to Cyrus’s decree in 538 BC, the longest time span of any OT book (though the Davidic line in 1 Chr 3 runs to about 400 BC).
+5. Judah is the royal tribe of David’s line, and Levi is the priestly tribe; together they take almost half the genealogies, because Chronicles is a theological history of king, priest and temple.
+6. The genealogies are arranged in concentric rings, like the tabernacle: Adam to Israel and the nations on the outside, then the tribes with Judah, Benjamin and Levi in the middle, then Jerusalem, with the temple personnel at the center. The emphasis is on Israel (and Judah and Levi within it) because the Messiah comes through it, to bless all nations.
+7. After chapter 9 mentions the return from exile, chapter 10 jumps back to Saul’s death around 1000 BC and retells the history again, like Genesis 2 going back over Genesis 1 in more detail. The purpose: having set the scene with the genealogies, it re-tells the story to focus on what matters, the Davidic king and the temple, interpreting the history for the returned community.
+8. About 40 percent, covering David and Solomon (80 years).
+9. The Davidic covenant (1 Chr 17) and David’s preparations for building the temple.
+10. David prepared: he received the plans, gathered materials and organized the Levites, priests, gatekeepers and musicians. Solomon completed it: he built, dedicated and blessed the temple (like Moses and Joshua).
+11. Chronicles leaves out most of the negative material (David’s adultery with Bathsheba and the troubles in his family; Solomon’s foreign wives and idolatry), including only David’s census because it led to the temple site. Its purpose is to present them as models of the faithful king and temple builder, the standard by which later kings are measured, for a community waiting for the true son of David.
+12. The Davidic covenant and his preparations for the temple. After each, David worships: after bringing the ark to Jerusalem, a song of praise (1 Chr 16, drawn from Pss 96, 105, 106); after the temple preparations, a prayer of praise (1 Chr 29). The two underlying themes are kingdom and cult (worship/temple), woven together. (The last part is personal reflection.)
+13. Solomon’s request for wisdom (2 Chr 1:10) at the start, and all the kings of the earth seeking his presence to hear his God-given wisdom (9:23) at the end.
+14. “Chosen”: God “has chosen” Solomon (1 Chr 28:6, 10; 29:1), to be his son and to build the temple. After Solomon the temple was built, and the later kings were measured by David and Solomon; the verb is held back after him, perhaps because the next “chosen” son of David is the Messiah. (The last part is your reflection.)
 
 ---
 

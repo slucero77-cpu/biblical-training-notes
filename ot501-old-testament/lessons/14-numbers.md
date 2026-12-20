@@ -50,18 +50,16 @@ Num 1; 26 · Num 10:11 · Num 11 · Num 13–14 · Num 20:2–13 · Num 21:4–9
 
 ## Review questions
 
-1. What is the main purpose of the book of Numbers?
-2. What are the four sections of Numbers?
-3. Why was Moses kept out of the Promised Land?
-4. How does Van Pelt define holiness?
-5. Why are there still twelve tribes even though Levi received no land?
-6. How is the believer’s life like Israel’s wilderness wandering?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Numbers shows both God's faithfulness and Israel's failure in the wilderness. Where have you seen each in your own life recently?
-2. Israel failed its wilderness tests, but Jesus passed his (Matthew 4). What comfort does that give you?
-3. Believers are still “wandering” toward the promised rest, now with God's Spirit dwelling in them. How does that shape the way you face hard seasons?
+1. What is the two-fold purpose of the book of Numbers? What is an example of each one? What is a recent example of each one that you can think of from your life?
+2. What was the sin of the people of Israel at Meribah? What was the sin of Moses at Meribah? What does it mean that God is holy as it relates to the people of Israel?
+3. Since there was no land allotment for Levi or for Joseph, why are there still land allotments for twelve tribes of Israel?
+4. What was the job of the Levites? How did they provide for themselves? Where did they live?
+5. What was the purpose of the cities of refuge?
+6. In Numbers 13 and 14 when the people of Israel first spied out the Promised Land, how many spies did they send? What did the spies report? Why did the Lord judge the nation? What was the judgment? What was the significance of the length of the judgment?
+7. In what instances in Numbers during their 40 years in the wilderness, did the nation of Israel fail the test of showing themselves totally devoted to God? By contrast, how did Jesus pass his test when at the beginning of his public ministry when he was in the wilderness being tempted for 40 days and 40 nights?
+8. What was the sign of God’s presence when the people of Israel were in the wilderness? How did that change at Pentecost after the resurrection of Jesus? Miles describes believers as, “wandering tabernacles of God’s presence in the wilderness of this world?” Do you agree? Why or why not?
 
 ## So what for my faith?
 
@@ -69,12 +67,16 @@ Israel’s problem wasn’t a lack of provision but a lack of trust in God’s p
 
 ## Answer key
 
-1. To contrast God’s faithfulness with Israel’s faithlessness and explain why Israel spent 40 years in the wilderness.
-2. Preparing to leave Sinai (1–10); Sinai to Kadesh (10–20); Kadesh to Moab (20–25); preparing to enter the land (26–36).
-3. At Meribah he struck the rock in anger instead of speaking to it and did not uphold God as holy before the people.
-4. Consecration, being 100% devoted or set apart to someone; moral purity is the result.
-5. Joseph’s two sons, Ephraim and Manasseh, each became a tribe.
-6. We live between promise and fulfillment, with God’s presence dwelling in us by the Spirit, journeying toward the new creation.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. To contrast God’s faithfulness (Israel keeps growing, shown by two censuses) with Israel’s faithlessness (grumbling and rebellion, such as the spies’ report and Meribah). (The last part is personal reflection.)
+2. The people brought a legal complaint against God and Moses for lack of water. God told Moses to speak to the rock, but he struck it twice in anger and did not “uphold me as holy.” Holiness is first consecration (being wholly set apart to God); God had shown himself fully committed to his people’s needs.
+3. Levi received no land because the Lord was its inheritance, and Joseph’s two sons, Ephraim and Manasseh, adopted by Jacob, each received a share, keeping the count at twelve.
+4. They served at the tabernacle in rotation. They had no land and were supported by the offerings (the Lord was their inheritance). They lived in Levitical cities scattered through the tribes.
+5. To protect someone guilty of accidental killing (manslaughter) from the avenger of blood until the death of the high priest.
+6. Twelve. All agreed the land was good, but ten said its people were giants and Israel like grasshoppers; only Joshua and Caleb trusted that “the LORD is with us.” God judged the nation for unbelief and rebellion (they tested him ten times). That generation would die in the wilderness during 40 years, one year for each day of the spying.
+7. Grumbling for food and water, the spies’ report and refusal to enter, Meribah, and other rebellions, even though they had manna, quail and water. Jesus fasted 40 days and nights in the wilderness and obeyed, answering temptation with Scripture from Deuteronomy.
+8. The tabernacle (with the cloud and fire) in the middle of the camp. Since Pentecost God’s presence dwells by the Spirit in each believer (1 Cor 6:19), so we are like Israel between promise and fulfillment. (Agreeing is personal reflection.)
 
 ---
 

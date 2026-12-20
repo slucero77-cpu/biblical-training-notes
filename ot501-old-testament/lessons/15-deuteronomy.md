@@ -56,12 +56,15 @@ Deut 1:1–5 · Deut 5:1–21 · Exod 20 · Deut 10:14–16 · Deut 17:18–19 �
 
 ## Review questions
 
-1. Why is Deuteronomy called a covenant renewal document?
-2. What are the parts of the ancient treaty form, and how does Deuteronomy follow it?
-3. What does “no other gods before me” mean in its setting?
-4. What is the real “problem of the law”?
-5. Name and explain the three uses of the law.
-6. How is the church like Israel on the Plains of Moab?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. What is the purpose of the book of Deuteronomy? Why was this an important time for this message?
+2. What are the elements of the covenant that form the structure of the book of Deuteronomy? Why is this an argument for a date it was written of about 1400 BC rather than 640 BC?
+3. What is the theme of the prologue? What are some examples that are used in the prologue to make this point?
+4. What is different about the account of the ten commandments in Deuteronomy from the account of the ten commandments in Exodus. Give one example for each commandment.
+5. What is the problem with the Law? When and how does Moses say that the problem will be solved? How does the crucifixion of Christ solve this problem?
+6. What does the Decalogue reveal? What does John Calvin describe as the three uses of the Law? Describe and give an example for each of them.
+7. In what way does Deuteronomy help you understand that Jesus did that we can’t do for ourselves? How is Jesus a prophet like Moses only better? How does Deuteronomy give us a picture of what our ultimate salvation will be like?
 
 ## From the course handouts
 
@@ -77,24 +80,21 @@ A course handout compares the parts of a second-millennium BC international trea
 | Blessings and curses | Response to loyalty or betrayal | Lev 26 | 27–28 | 19–20 |
 | Oath and ratification | Sealing the covenant | Exod 24 | 31–32 | 16–18, 21, 24 |
 
-## For discussion
-
-1. Calvin spoke of three uses of the Law: as a mirror, a restraint and a guide. Give an example of each in your own experience.
-2. How is Jesus a prophet like Moses, only better? What does he do for us that the Law could not?
-3. Deuteronomy calls Israel to remember what God has done. What practices help you remember his faithfulness?
-
 ## So what for my faith?
 
 The law shows me how good God’s way is and how far I fall short, so it drives me to Christ, whose death circumcised my heart. Now I can read God’s commands as a path of wisdom and gratitude, not a ladder to earn his favor.
 
 ## Answer key
 
-1. It renews the Sinai covenant for the second generation before they enter the land.
-2. Preamble, historical prologue, stipulations, document clause, witnesses, blessings and curses, oath and ritual; Deuteronomy’s chapters follow this order.
-3. No rival gods may be placed in God’s presence, as conquerors put captured idols in their temples.
-4. Not the law itself, which is perfect, but the uncircumcised human heart that cannot obey it.
-5. Pedagogical (a mirror that leads to Christ), civil (restraining evil in society) and normative (guiding believers in grateful obedience).
-6. We’ve been redeemed and have God’s presence but still wait to enter our inheritance in the new creation.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. To urge the new generation to obey the covenant and so experience blessing rather than curse (Longman). Israel was on the Plains of Moab about 1406 BC, about to enter the land after the first generation died.
+2. Preamble, historical prologue, stipulations, document clause (storage and public reading), witnesses, blessings and curses, and an oath. This is the form of second-millennium BC treaties, so it fits Moses’ time better than the 7th century.
+3. Yahweh is faithful and Israel rebels (1:6–3:29), as in the spies’ episode at Kadesh and the wilderness journey.
+4. In Deuteronomy the Sabbath is grounded in redemption from Egypt (in Exodus, in creation), with rest even for servants, animals and sojourners; and “wife” comes before “house” in the coveting command. Van Pelt also explains the commands: “no other gods before me” means in God’s presence (no rival idols in his temple); not taking the name in vain means not swearing falsely by it. Numbering systems differ, which Calvin said does not matter greatly.
+5. The problem is not the law but the uncircumcised heart (10:16). Moses says that after exile and return God will circumcise their hearts (30:5–6). Christ’s death is our circumcision, and our debt is nailed to the cross (Col 2:11–14); true circumcision is of the heart by the Spirit (Rom 2:25–29).
+6. God’s moral will, written on every conscience. Calvin’s three uses: pedagogical (a mirror showing our sin and driving us to Christ), civil (restraining evil through punishment) and normative (guiding grateful believers in wisdom). (Examples are personal reflection.)
+7. It shows the law could not be kept without a new heart, which Christ provides. He is the prophet like Moses (Deut 34:10–12) but greater, the Son over God’s house. The church lives “on the Plains of Moab,” looking across the Jordan to the promised land and waiting for the true Joshua.
 
 ---
 

@@ -41,17 +41,18 @@ Luke 24:25–27, 44–45 · John 5:36–47 · Rom 1:1–3 · 2 Sam 7 · Ps 89 ·
 
 ## Review questions
 
-1. What did Jesus teach the Emmaus disciples about the Old Testament?
-2. According to John 5, why did the Pharisees’ Bible study fail to give them life?
-3. What three phrases in Romans 1:2–3 describe the gospel promised beforehand?
-4. How does Jesus use Jonah and Solomon in Luke 11?
-5. Why are the people of Hebrews 11 called “witnesses” rather than examples?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How has knowing who Jesus is changed the way you read a familiar Old Testament passage?
-2. Hebrews 11 calls the faithful “witnesses,” not just examples. Which of them encourages you most right now, and why?
-3. How would you explain to a non-Christian Paul's summary of his message, “Christ and him crucified” (1 Corinthians 2:2)?
+1. What did Jesus teach the disciples on the road to Emmaus? What changed in their biblical interpretation as a result of their conversation with Jesus? How do you understand and interpret the Bible differently based on your understanding of who Jesus is and your relationship to him?
+2. In John 5: 36-40 what did Jesus say are the two witnesses that testify about who he is? Why should the Pharisees have known this? What is something that God has revealed to you recently from a familiar Bible verse that you did not realize before? How did it affect your relationship with God and make a difference in how you live your life?
+3. In John 5: 45-47, who does Jesus say writes about him? What are some examples that Miles gives?
+4. How does Paul describe the Old Testament in Romans 1:1-3? What are the three prepositional phrases in that Miles says are key to understanding how Paul views the Old Testament? What is the meaning and significance of each phrase?
+5. What does Paul say in 2 Corinthians 1:20 about how many of the Old Testament promises Christ fulfilled? What are some examples of these promises? Why does this give you confidence that both the Old Testament and New Testament are inspired by God? How does this make a difference in your motivation to read and understand the Bible and also to apply to your life?
+6. In John 1:1, 14 what metaphor does John use to describe the nature and existence of Jesus? Why is Jesus uniquely qualified to quote passages from the Old Testament? How does Jesus’ honor and use of the Old Testament help you to see the Old Testament as being important in your spiritual walk?
+7. Why does Stuart Olyott say that a key feature of preaching is Christ-centeredness? What New Testament verses indicate that this includes the Old Testament?
+8. In Luke 11:29-32, what two Old Testament people does Jesus use as “types” of himself? How does he describe himself as being the, “true and better” version of them?
+9. Why is it significant that the author of Hebrews refers to the people in chapter 11 as a great cloud of “witnesses” not a great cloud of “examples?” Which one of these people is an encouragement to you to live by faith at this time in your life? Why?
+10. How does Paul summarize the message of his preaching in 1 Corinthians 2:2 and Galatians 6:14? How would you explain this message to someone who is not a believer? What Old Testament passages also teach or prophesy this message?
 
 ## So what for my faith?
 
@@ -59,11 +60,18 @@ In most Old Testament stories I am not the hero; I am Israel in bondage or Ninev
 
 ## Answer key
 
-1. That all the Law, the Prophets and the Psalms were written about him, his sufferings and glory; he opened their minds to understand.
-2. They knew the text but would not come to the one it testifies about.
-3. Through his prophets, in the Holy Scriptures, concerning his Son.
-4. As types of himself: he is the greater Jonah and the greater Solomon, and his hearers should identify with those who repented and sought wisdom.
-5. Their faith testifies and points beyond themselves to Jesus, the author and perfecter of faith.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Beginning with Moses and all the Prophets, he explained what all the Scriptures said about himself (Luke 24:25–27, 44–45). They had the Old Testament but did not understand it until he opened their minds: its content is Jesus, and the means is divine illumination, a “hermeneutical conversion.” (The last part is personal reflection.)
+2. The works the Father gave him to do and the Father himself, who testifies through the Scriptures. The Pharisees studied the Scriptures diligently, yet they missed that “these are the Scriptures that testify about me” (5:39). (The last part is personal reflection.)
+3. Moses (“he wrote about me”). Van Pelt says reading Genesis–Deuteronomy should show the person and work of Jesus every time; for example, Jesus is the true and better Adam.
+4. The Old Testament is “the gospel promised beforehand.” Its three phrases are “through his prophets” (the vehicle of revelation), “in the Holy Scriptures” (the location: the text itself is inspired) and “concerning his Son” (the content), the Son descended from David (2 Samuel 7).
+5. However many promises God has made, they are “Yes” in Christ. Christ is the purpose and goal of every Old Testament promise, shadow, type and hope. (The rest is personal reflection.)
+6. The Word: the one who authored God’s Word became the living, incarnate Word. When he quotes the Old Testament he is affirming what he himself said, and he gave his life to testify to its truth and fulfill its promises. (The last part is personal reflection.)
+7. Preachers are heralds of the Scriptures, and all of Scripture points to Christ, explicitly or implicitly; there is no page that is an exception. The Spirit of Christ moved every Old Testament author (1 Pet 1:10–11), and Jesus himself said the Law, Prophets and Psalms were about him (Luke 24:27, 44).
+8. Solomon and Jonah. He is “something greater than Solomon” and “greater than Jonah”; his hearers are to identify with the queen of the South and the repentant Ninevites who needed saving.
+9. Witnesses point beyond themselves. They call us to persevere by fixing our eyes on Jesus, the author and perfecter of faith (Heb 12:1–2), rather than simply copying them. (The last part is personal reflection.)
+10. “Jesus Christ and him crucified” (1 Cor 2:2), and boasting only “in the cross of our Lord Jesus Christ” (Gal 6:14). Paul’s text for this was the Old Testament. (The rest is personal reflection.)
 
 ---
 

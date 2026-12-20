@@ -62,14 +62,20 @@
 
 ## Review questions
 
-1. What do *mizmor* and *Tehillim* mean?
-2. Name at least four contributors to the Psalms besides David.
-3. Compare the form-critical, cult-functional and canonical approaches.
-4. Summarize the story told by the five books of the Psalter.
-5. Why are laments the most common type of psalm?
-6. List the parts of a lament psalm and show them in Psalm 3.
-7. What does IMART stand for, and where is an example outside the Psalter?
-8. How does Psalm 100 follow the hymn pattern?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. What is the origin of the word, “psalm?” Why is this descriptive of the content of the book?
+2. Who wrote the Psalms? How do we know?
+3. What are, “superscripts?” Give an example of one. How can they be helpful in understanding and interpreting the meaning of a psalm?
+4. What are some of the different types of psalms? How were they used?
+5. What does it mean to study the psalms using a form-critical approach? Give an example.
+6. What is the cult-functional approach to studying Psalms? Why is it difficult to categorize individual psalms like this?
+7. What is the canonical approach to studying the Psalms? What are the divisions and the themes of each division?
+8. List and describe the 10 types of Psalms and give an example for each one.
+9. What is the acronym used for understanding the lament psalms? What does each letter in the acronym stand for? Choose a lament psalm and write out each of the elements. How can you apply this to a situation in your life today?
+10. What is the acronym used for understanding the thanksgiving psalms? What does each letter in the acronym stand for? Choose a thanksgiving psalm and write out each of the elements. How can you apply this to a situation in your life today?
+11. What is the acronym used for understanding the thanksgiving psalms? What does each letter in the acronym stand for? Choose a thanksgiving psalm and write out each of the elements. How can you apply this to a situation in your life today?
+12. What is the acronym used for understanding the hymns of praise psalms? What does each letter in the acronym stand for? Choose a hymn of praise psalm and write out each of the elements. How can you apply this to a situation in your life today?
 
 ## From the course handouts
 
@@ -90,26 +96,26 @@ The course handouts sort the psalms into types (lists are representative):
 
 Lament psalms usually move through address, complaint, trust, request (supplication), assurance and praise; Psalm 3 is a clear model.
 
-## For discussion
-
-1. Choose a lament psalm and trace its parts (address, complaint, trust, request, praise). How could it give words to your own prayers?
-2. Choose a thanksgiving psalm and retell one of God's saving acts in your own life in the same way.
-3. Which type of psalm do you naturally pray most, and which do you neglect?
-
 ## So what for my faith?
 
 The Psalms give me words when I don’t have any. When life is hard, I can pray a lament: name God, tell him the problem, choose to trust, ask for help, and end in praise. After he rescues me, I can tell the story with thanks. And on an ordinary day I can simply call my soul to praise and give the reason: “for the LORD is good.”
 
 ## Answer key
 
-1. *Mizmor*: a song sung with stringed instruments. *Tehillim*: “praises.”
-2. Asaph, the sons of Korah, Solomon, Moses, Heman, Ethan.
-3. Form-critical classifies psalms by structure (Gunkel); cult-functional tries to recover their worship setting (Mowinckel); canonical reads the final arrangement of the whole book for its message (Childs, Wilson).
-4. Book 1: David and Zion established; Books 2–3: the kingdom rises and falls; Book 4: Yahweh reigns; Book 5: Yahweh brings his people home to Zion.
-5. Believers live between God’s promises and their fulfillment, so suffering and longing are constant.
-6. Address (“O LORD”), complaint (many foes), trust (“you are a shield”), salvation plea (“Arise, O LORD”), assurance (“salvation belongs to the LORD”), praise (blessing on your people).
-7. Introduction, Misery, Appeal, Rescue, Testimony; Jonah 2.
-8. Summons (“Make a joyful noise”), reason (“Know that the LORD is God”), summons (“Enter his gates”), reason (“for the LORD is good”).
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. From the Greek psalmos (string music), translating the Hebrew mizmor. They are songs, and the Hebrew title Tehillim means “praises.”
+2. David (73 psalms headed “of David”), Asaph (12), the sons of Korah (11), Solomon (72, 127), Moses (90), Heman (88) and Ethan (89). We know from the superscriptions, which are part of the Hebrew text.
+3. Headings at the start of a psalm that are part of the Hebrew text, giving author, setting or musical notes; for example, Psalm 3: “A Psalm of David, when he fled from Absalom his son.” They give historical context and are best taken as reliable.
+4. Laments, thanksgivings, hymns, enthronement and royal psalms, Zion songs, songs of trust, wisdom, salvation-history and Torah psalms, plus groups like the Songs of Ascents sung by pilgrims going up to Jerusalem. They were Israel’s prayers and songs in worship.
+5. Classifying psalms by their recurring forms (Hermann Gunkel), for example identifying a lament by its address, complaint, trust and plea.
+6. Guessing which festival or worship occasion each psalm served (Sigmund Mowinckel). It is largely speculative because most psalms do not say how they were used.
+7. Reading the Psalter as a purposeful whole (Childs; Gerald Wilson), with royal psalms at the seams. Introduction (1–2); Book 1, David’s covenant and Zion established; Books 2–3, the rise and fall of David’s kingdom (ending with Ps 89); Book 4, Yahweh reigns (opening with Moses, Ps 90); Book 5, Yahweh leads his people home to Zion; closing doxologies (146–150).
+8. Lament (Ps 3); thanksgiving (Jonah 2); hymn of praise (Ps 100); enthronement (Yahweh reigns); royal (focus on the king, e.g., Ps 2); Zion songs (Ps 84, “How lovely is your dwelling place”); songs of trust; wisdom (two ways, Ps 1); salvation history (Pss 78, 105, 106); Torah psalms (1, 19, 119). Liturgies are a leftover category.
+9. ACTSAD: Address, Complaint, Trust, Deliverance (the plea to be saved), Assurance, and a closing word of praise. Example: Psalm 3, when David fled from Absalom. (Application is personal reflection.)
+10. IMART: Introduction, Misery, Appeal, Rescue, Testimony. Example: Jonah 2, ending “Salvation belongs to the LORD.” (Application is personal reflection.)
+11. IMART: Introduction, Misery, Appeal, Rescue, Testimony. Example: Jonah 2. (This question repeats the one before it in the course guide.)
+12. S-R-S-R: a Summons to praise, then the Reasons, repeated. Example: Psalm 100 (“for the LORD is good”). (Application is personal reflection.)
 
 ---
 

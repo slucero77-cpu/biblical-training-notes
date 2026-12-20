@@ -54,13 +54,16 @@
 
 ## Review questions
 
-1. Why does the prophets’ formal lawsuit begin only after 1 Kings 8?
-2. What evidence shows Moses was the first theocratic prophet?
-3. Name the six elements of a prophetic call.
-4. What is the difference between an oracle and a sign act?
-5. List the parts of the covenant lawsuit form.
-6. Why is Deuteronomy 32 called a “broken lawsuit,” and why does it matter for the prophets?
-7. Which “new” thing does each major prophet emphasize?
+*From the official Student Guide (BiblicalTraining.org).*
+
+1. In the Hebrew Bible, what are the books of the Latter Prophets? What is their purpose?
+2. When did the Latter Prophets live? What had God done by this time to fulfill his promises? What were the people in Israel doing during this time that demonstrated their unfaithfulness?
+3. What are six elements of the call of a prophet? How did Moses experience each of these? How did they apply to the call of Isaiah?
+4. Of the OT call narratives from Isaiah 6, Jeremiah 1:4-19, Ezekiel 1:1-3:11 and Amos 7;10-17, choose 1 and explain which of the 6 elements of the divine prophetic call and commission are included.
+5. What is an oracular prophecy? What words are often used to introduce an oracular prophecy? What are some types of oracular prophecies that are used?
+6. What is the definition of a sign act? What are the two components to that the form of a sign act usually takes? Give two examples of a sign act and the message the prophet was communicating with it.
+7. What are the elements of a covenant lawsuit? From either Isaiah 1:2-17 or Micah 6:1-16, write out the reference and the text of the verses that match each element of the covenant lawsuit.
+8. Instead of ending with a call for repentance, what is Yahweh’s message in Deuteronomy 32:26-43? Why is this referred to as a “broken lawsuit?” How does this affect the message of the other Latter Prophets?
 
 ## From the course handouts
 
@@ -89,25 +92,22 @@ Three handouts go with this lesson.
 
 **Covenant lawsuit worksheet:** practice finding the lawsuit elements in Deuteronomy 32:1–25: the judge identified, his testimony of past faithfulness, the charges, the document, the witnesses, the curses enacted, and the call to return. Isaiah 1 and Hosea 4 are further examples.
 
-## For discussion
-
-1. Choose one call narrative (Isaiah 6, Jeremiah 1, Ezekiel 1–3 or Amos 7). Which elements of the prophetic call can you find in it?
-2. Read Isaiah 1:2–17 or Micah 6:1–16 as a covenant lawsuit. What charges does God bring, and how might they speak to the church today?
-3. Deuteronomy 32 ends not with a call to repent but with God's promise to act. What does that “broken lawsuit” reveal about grace?
-
 ## So what for my faith?
 
 The prophets show that God is patient and fair: he keeps every promise before he brings charges. They also show that his last word is not condemnation but restoration, though it comes through judgment. For me that judgment fell on Christ, so I can hear the prophets’ warnings honestly and still rest in the hope they announce.
 
 ## Answer key
 
-1. By then God had fulfilled all his promises (land, rest, temple), so Israel had no excuse for unfaithfulness.
-2. Hos 12:13 calls him a prophet; in Exod 20 the people ask him to mediate God’s word; Deut 18 promises a prophet “like” him.
-3. Vision of God; introductory word; commission; reluctance; reassurance; confirming sign.
-4. An oracle is a spoken message (“thus says the LORD”); a sign act is a commanded action that God then interprets.
-5. Identify the judge; state God’s innocence; read the charges; call witnesses; announce curses; call to repentance.
-6. It ends with God atoning for his land and people rather than a call to repent. That pattern of judgment followed by restoration shapes all the Latter Prophets.
-7. Isaiah: new heavens and new earth; Jeremiah: new covenant; Ezekiel: new temple.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Isaiah, Jeremiah, Ezekiel and the Twelve. They are Yahweh’s covenant lawyers who interpret the history of Joshua–Kings as a broken covenant, bring God’s lawsuit and announce restoration through judgment.
+2. Roughly 800 to 400 BC. By then God had kept every promise, giving the land, rest, the king and the temple (1 Kings 8), so Israel had no excuse. Yet the people worshiped other gods and broke the covenant.
+3. A vision of God; an introductory word (the name called twice, a caution, a review of history); the commission; the prophet’s objection; God’s reassurance; and a confirming sign. Moses: the burning bush; “Moses, Moses”; sent to Pharaoh; his excuses; “I will be with you”; the sign of worshiping on that mountain and the staff. Isaiah: the vision of the Lord enthroned; “woe is me”; the coal that cleanses; “Go and say to this people.”
+4. (Answers will vary.) Jeremiah 1:4–19, for example: an introductory word (“before I formed you in the womb I knew you”), the commission (a prophet to the nations), reluctance (“I am only a youth”), reassurance (“I am with you”) and signs (the touched mouth, the almond branch and boiling pot).
+5. A spoken prophecy, often called a massa (“burden”), introduced by “Thus says the LORD” (about 293 times, roughly 77% in the Latter Prophets). Types include woe oracles, war oracles, salvation oracles and oracles against the nations.
+6. An act God commands a prophet to perform, with its interpretation: a command and an explanation. About 30 occur, mostly in Ezekiel and Jeremiah: Isaiah walked stripped and barefoot as a sign of Egypt’s coming captivity (Isa 20); Ezekiel was forbidden to mourn his wife as a sign of Jerusalem’s fall (Ezek 24:15–27).
+7. The judge is identified; God’s innocence is stated; the charges are read; witnesses (heaven and earth) are called; curses are announced; and a call to repent is given. Micah 6: the LORD’s case with the mountains as witnesses (6:1–2); God’s innocence and the exodus recalled (6:3–5); what he requires, to do justice, love kindness and walk humbly (6:6–8); charges of dishonest gain and violence (6:9–12); and curses (6:13–16).
+8. It ends with restoration: God will vindicate his people and “atone for his land and his people” (v. 43). It is a “broken” lawsuit because mercy interrupts the expected verdict and call to repent. It is the backbone of the Latter Prophets, who all announce restoration through judgment.
 
 ---
 

@@ -77,21 +77,21 @@ Hos 1–3 · Joel 2:28–32 · Acts 2:17–21 · Amos 1:2 · Obad 10–11 · Jon
 
 ## Review questions
 
-1. Give three reasons the Twelve were treated as one book.
-2. What do the names of Hosea’s children mean?
-3. How does Hosea’s charge differ from Amos’s?
-4. How does Joel’s “day of the Lord” unfold in three stages?
-5. Why was Jonah angry that Nineveh repented, and what does the book teach?
-6. What three roles do the nations play in the prophets?
-7. What does Haggai 2:9 promise, and why was the return from exile disappointing?
-8. How do Hosea and Malachi frame the Twelve?
-9. What does Malachi’s postscript lead readers to expect?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Hosea was told to love an unfaithful wife. How does that picture God's love for you?
-2. Micah 6:8 calls us to do justice, love mercy and walk humbly with God. Which of the three is God pressing on you right now?
-3. Nahum shows God is patient but will judge in the end. How do both truths shape your view of evil in the world?
+1. Why are the minor prophets known as the Book of the Twelve in the Hebrew Bible?
+2. What is Hosea’s message? What does God tell him to do as a sign to the people of Israel of God’s love and redemption?
+3. What is the predominant theme of the book of Joel? What are the three sections in Joel and the theme of each one?
+4. Where does Amos prophecy? What are the two main elements of his message? How did most people respond to his message?
+5. On whom and for what does Obadiah have an oracle of judgment?
+6. Where does God call Jonah to go and preach? What empire is this city in?
+7. What is the message that Micah was called to preach? What is the key verse in Micah? What have you done lately that people would notice that you are applying this key verse to your life?
+8. What nation does Nahum celebrate because of their downfall as a result of God’s justice? Why didn’t God judge them sooner?
+9. On what nation does Habakkuk pronounce judgment?
+10. What was Zephaniah’s message of judgment? What was his message of hope?
+11. Of what two things did Haggai call for restoration?
+12. What is Malachi’s message? How is Malachi’s message related to Hosea’s message?
+13. Why would the people of Israel consider the experience on the mount of transfiguration as a confirmation that Jesus is the Messiah based on Malachi 4:4?
 
 ## So what for my faith?
 
@@ -99,15 +99,21 @@ The Twelve keep pairing judgment with hope, so I shouldn’t stop reading at the
 
 ## Answer key
 
-1. They are on one scroll; one set of Masoretic notes covers all twelve; and only three blank lines separate them instead of four.
-2. Jezreel: judgment on Jehu’s house; Lo-ruhamah: “no mercy”; Lo-ammi: “not my people.”
-3. Hosea: failure to love God (idolatry as adultery). Amos: failure to love neighbor (social injustice).
-4. The end of the old order; the Spirit poured out at Pentecost; the final coming of the Lord.
-5. Nineveh was Israel’s enemy. The book teaches that salvation belongs to the LORD, that he rules the nations, and that Israel failed to be a light to them.
-6. Instruments of God’s wrath; objects of his judgment; recipients of his grace.
-7. A future glory greater than Solomon’s temple. The rebuilt temple and city were smaller and poorer, so the true restoration was still to come.
-8. Both use marriage, adultery and divorce to picture Israel’s covenant with the Lord.
-9. A coming Elijah before the day of the Lord and a return to Moses’ law; Moses and Elijah appear with Jesus at the Transfiguration.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Hebrew manuscripts always copied them on a single scroll, with only one set of scribal (Masoretic) notes at the end and three blank lines between prophets instead of the four used between books. Together they work like chapters of one prophetic book.
+2. Israel’s covenant unfaithfulness is spiritual adultery. God told Hosea to marry Gomer, and when she was unfaithful, to take her back, picturing judgment, exile and return.
+3. The Day of the Lord. 1:1–2:17: the Day of the Lord and the end of the old order; 2:18–32: the beginning of the new covenant (“I will pour out my Spirit on all flesh,” Acts 2); chapter 3: the climax, the Lord’s final coming.
+4. A herdsman from Tekoa in Judah, he prophesied to the northern kingdom. His message: Israel’s failure to love their neighbor (social injustice) and the need to reunite with Judah under a restored house of David. It did not go over well; they kept trying to kill him.
+5. Edom (Esau’s descendants), for standing aloof and joining in plundering their brother Jacob (vv. 10–11).
+6. Nineveh, the capital of Assyria.
+7. That God would use Assyria and Babylon as his agents of judgment, then restore his people. Key verse: “Do justice, love kindness, and walk humbly with your God” (6:8). (The last part is personal reflection.)
+8. Assyria (Nineveh). God had used it as the instrument of his wrath to destroy the northern kingdom (and had spared it when it repented under Jonah), then judged it justly; he is slow to anger, yet by no means clears the guilty (Nah 1:2–3).
+9. Babylon (Judah’s own invader, used by God).
+10. Judgment: “I will utterly sweep away everything” on the Day of the Lord (1:2). Hope: “Sing aloud, O daughter of Zion… the LORD is in your midst” (3:14–17).
+11. The temple and the house of David (under Zerubbabel).
+12. “Return to the Lord”: God loves them, yet they despise him with polluted offerings and covenant-breaking divorce, which he hates (2:13–16). Hosea opens the Twelve with a broken marriage and Malachi closes it with divorce, framing the whole book.
+13. Malachi closes with “remember the law of my servant Moses” and the promise of Elijah. When Moses and Elijah appeared with Jesus on the mountain, the representatives of the Law and the Prophets stood with him, confirming he is the one they pointed to.
 
 ---
 

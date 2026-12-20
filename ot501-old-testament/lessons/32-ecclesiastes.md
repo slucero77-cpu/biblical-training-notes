@@ -58,21 +58,18 @@ Eccl 1:1–3, 12–15 · Eccl 2:1–11, 18–23 · Eccl 12:8–14 · 1 Kings 8:1
 
 ## Review questions
 
-1. What does *Qoheleth* mean, and why is Solomon the best candidate for author?
-2. What is the difference between the book’s message and its approach?
-3. What does *hebel* mean, and where is the theme line found?
-4. What does “under the sun” signal?
-5. What is the book’s main question, and what answer does the experiment give?
-6. How does Ecclesiastes’ mode of instruction differ from Proverbs?
-7. How does Psalm 73 parallel Ecclesiastes?
-8. How is the book’s outline marked?
-9. How does the New Testament answer Ecclesiastes’ futility?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Psalm 73 and Ecclesiastes both wrestle with life that doesn't make sense. Where are you struggling with life “under the sun,” and what changes when you look to God?
-2. Ecclesiastes ends with “fear God and keep his commandments” in light of coming judgment (12:13–14). How would that change the way you spend this week?
-3. How does Ecclesiastes' honesty about futility prepare you to hear the gospel's hope?
+1. Which verses in chapter 1 indicate that Solomon was the author of Ecclesiastes? Why?
+2. What is the basic message of Ecclesiastes? What is the approach used to communicate the message?
+3. What is the theme of Ecclesiastes? What are the possible English translations of the Hebrew word, “hevel?”
+4. What is the perspective of Ecclesiastes? What phrase is used to illustrate this perspective?
+5. What is the main question of Ecclesiastes that is found in 1:3? What is the answer?
+6. What is the mode of instruction in Ecclesiastes? How is this different from Proverbs?
+7. How is the message of Psalm 73 similar to that of Ecclesiastes? What does the Psalmist do to change their perspective? What is a situation in your life or in the world that you have been struggling with recently? What can you do to apply the message of Psalm 73?
+8. What is the main point in the prologue of 1:1-11? How does this prepare you for what the author will say in the rest of Ecclesiastes?
+9. What is the conclusion of the Epilogue in Ecclesiastes? What does this teach you about God’s character? How will this change the way you live this week?
+10. How does Ecclesiastes look forward to the message of the gospel?
 
 ## So what for my faith?
 
@@ -80,15 +77,18 @@ Ecclesiastes asks me what I’m really living for. If my life is only about work
 
 ## Answer key
 
-1. “The one who assembles.” The author is called son of David and king over Israel in Jerusalem, which fits only Solomon.
-2. The message is to fear God and keep his commands; the approach suspends that belief to test life without God.
-3. Breath or vapor: life without God is empty, fleeting, futile. The line “Vanity of vanities” frames the book (1:2; 12:8).
-4. A perspective limited to this world, without God.
-5. “What profit does a person have from all his toil under the sun?” Answer: none.
-6. Proverbs teaches through received instruction; Ecclesiastes through personal experience and observation.
-7. The psalmist despairs over the prosperous wicked until he enters God’s sanctuary and sees their end; Ecclesiastes leads from under-the-sun despair to the fear of God.
-8. Third-person prologue and epilogue frame a first-person wisdom experiment.
-9. Creation’s futility (Rom 8:20) is answered by Christ’s resurrection and new creation; our labor in the Lord is not in vain.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. 1:1 (“The words of the Preacher, the son of David, king in Jerusalem”) and 1:12 (“I the Preacher have been king over Israel in Jerusalem”). Only Solomon was David’s son who ruled over all Israel from Jerusalem, and qoheleth (“one who assembles”) fits Solomon, who assembled Israel at the temple’s dedication (1 Kings 8:1).
+2. Message: “Fear God and keep his commandments, for this is the whole of man,” because God will judge every deed (12:13–14), the same as Proverbs. Approach: subversive wisdom for the skeptic; the God-fearing author sets aside the heavenly perspective for argument’s sake and examines life “under the sun” to show its emptiness without God.
+3. Theme: all is hebel, “vanity of vanities” (1:2; 12:8). Hebel means breath or vapor; it can be translated vanity, meaningless, incomprehensible (mystery), transient (fleeting), or futile/empty.
+4. Life viewed from a worldview apart from God, from the earthly side only. The phrase is “under the sun” (29 times).
+5. “What does man gain by all the toil at which he toils under the sun?” (1:3). Answer: nothing; “there was nothing to be gained under the sun” (2:11).
+6. Experience and observation: “I observed it and tried it” (the school of hard knocks; 2:1–10). Proverbs teaches through instruction passed from father to son (“I learned it in school”).
+7. Both wrestle with life that seems unfair and empty from an earthly view: the psalmist envies the prosperous wicked until it nearly makes him slip. He changes his perspective by entering God’s sanctuary, where he sees their end and God’s presence with him (73:16–17, 23–26). (The rest is personal reflection.)
+8. Everything goes round in endless circles (generations, sun, wind, rivers); “there is nothing new under the sun.” It is a circular view of life with no hope or goal, preparing us for the experiment that shows life under the sun is futile and leads nowhere without God.
+9. Fear God and keep his commandments, for this is the whole of man; God will bring every deed into judgment, including every secret thing (12:13–14). God sees everything and is a just Judge; fearing him is what we were made for. (The rest is personal reflection.)
+10. Creation was subjected to futility (Rom 8:20, using the Greek word for hebel) and waits to be set free. Christ bore the curse, and his resurrection begins the new creation: our labor in the Lord is not in vain (1 Cor 15:58); in Christ there is a new creation (2 Cor 5:17); and we wait for new heavens and a new earth (2 Pet 3:13). Life is futile only “under the sun”; God is doing a new thing (Isa 43:19).
 
 ---
 

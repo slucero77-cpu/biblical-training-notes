@@ -64,21 +64,17 @@ Esth 1–2 · Esth 2:21–23 · Esth 3:1, 7 · Esth 4:14, 16 · Esth 5:14 · Est
 
 ## Review questions
 
-1. What story do Esther and Daniel share?
-2. Summarize the four parts of the book.
-3. Why was Esther’s place in the canon questioned?
-4. When and where is the story set?
-5. How does Esther 4:14 express God’s providence?
-6. What does the absence of God’s name accomplish?
-7. What is the book’s key verse on faithfulness?
-8. What does “Purim” mean, and how is it celebrated?
-9. How does Esther point to Christ?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God is never named in Esther, yet he is at work everywhere. Where have you seen his providence behind the scenes recently?
-2. Esther was placed “for such a time as this” (4:14). Where might God have placed you to serve his people?
-3. How do the themes of the “seed” and “perishing” in Esther point to Jesus?
+1. What is the purpose of the books of Esther and Daniel? In what ways do they share a story?
+2. Why do some people have doubts about Esther being included in the canon?
+3. In what ways does the book of Esther provide a historical context that is unique to other books of the Bible?
+4. What aspects of the story of Esther teach you about God’s providence? Explain how a recent event in your life is an example of God’s providence. How has it changed your relationship to God and made a difference in how you live each day?
+5. How is God’s presence behind the scenes in contrast to the books of the latter prophets?
+6. What is the theme of how you should live the life of faith in exile? What is the key verse in Esther that is an example of this? In what way is God calling you to live a life of faith that requires risk? How are you living your life differently as a result?
+7. What does the festival of Purim commemorate? How and when did it begin? How is it celebrated?
+8. How is the theme of the “seed” central in the book of Esther and in the life and ministry of Jesus?
+9. How is the theme of “perishing” central in the book of Esther and in the life and ministry of Jesus?
 
 ## So what for my faith?
 
@@ -86,15 +82,17 @@ Most days, God doesn’t speak audibly or part seas; he works quietly through or
 
 ## Answer key
 
-1. Each is an exile who rises to second in the kingdom, faces a plot, and is delivered, saving others.
-2. Esther and Mordecai placed in Persia (1–2); Haman’s threat (3–4); deliverance and Purim (5–9); epilogue of shalom (10).
-3. It never names God, is not quoted in the NT or found at Qumran, adds a festival, and seems morally and spiritually “secular.”
-4. In Susa, Persia, during Xerxes’ reign (486–465 BC), among Jews who did not return after 538 BC.
-5. Mordecai is sure deliverance will come from somewhere, and suggests Esther’s position is God’s appointment for this moment.
-6. It creates a silence that makes readers sense God’s quiet, controlling presence behind events.
-7. “If I perish, I perish” (4:16).
-8. “Lots,” after Haman’s lot-casting. It is kept a month before Passover with reading the scroll, noise at Haman’s name, and festive celebration.
-9. Like Esther, Jesus approached the King to save his people, but he went knowing he would die, and he preserved the true seed.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Both show how God’s people are to live faithfully in exile, faithful even unto death, when God seems absent. They share a story: an exile rises to second place in a foreign kingdom, faces a deadly plot, risks death, and God’s people are delivered.
+2. It is never quoted in the NT; it is the only OT book not found at Qumran; its characters appear nowhere else in Scripture; it never mentions God; it seems secular; it adds a festival (Purim) not in the Law; and some objected to Esther joining the king’s harem. Luther even wished it had not come down to us.
+3. It gives a glimpse of the Jews who remained in Persia decades after Cyrus’s decree (538 BC), under Xerxes (Ahasuerus, 486–465 BC), rather than those who returned to Jerusalem; it is set in the Persian court in Susa and shows life in the Persian diaspora.
+4. Without miracles or prophetic words, God arranges events through apparently ordinary circumstances: Esther becomes queen; Mordecai uncovers a plot against the king (2:21–23); the king’s sleepless night leads to Mordecai being honored (ch. 6); Haman is hanged on his own gallows; the lot (pur) Haman cast turns to the Jews’ good. Mordecai trusts God will deliver his people: “Who knows whether you have come to the kingdom for such a time as this?” (4:14). (The rest is personal reflection.)
+5. In the latter prophets God speaks openly (“Thus says the LORD”) and acts visibly. In Esther God is never named; the author creates a “theological vacuum” so the reader senses God’s quiet presence directing everything behind the scenes for his glory and his people’s good.
+6. Living by faith in exile means being faithful unto death without any guarantee of rescue, like Daniel’s friends at the furnace. Key verse: “I will go to the king, though it is against the law, and if I perish, I perish” (4:16). (The rest is personal reflection.)
+7. It commemorates the Jews’ deliverance from Haman’s plot to destroy them. Its name comes from pur, “lot,” because Haman cast lots to choose the day of destruction (3:7; 9:24). It began when Mordecai and Esther wrote to the Jews to keep the 14th and 15th of Adar each year as days of feasting and gladness (9:20–32). It is kept a month before Passover with the reading of the scroll of Esther, noise-making at Haman’s name, readings about Amalek, feasting, gifts, and a carnival atmosphere.
+8. The seed of the woman, through whom the Savior would come, is always in crisis (Abel, the flood, barren patriarchs), and Haman’s plot threatened to wipe out the whole seed; God preserved it. Jesus is that promised seed, and he saved his seed: by faith we are the preserved seed in him.
+9. Esther went to the king saying “if I perish, I perish” (4:16), to save her people. Jesus went to the King knowing not “if” but “when” he would perish, laying down his life to save his people, so that whoever believes in him should not perish (John 3:16).
 
 ---
 
