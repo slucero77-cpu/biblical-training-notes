@@ -73,6 +73,16 @@
 7. Why are proverbs not promises? Use Prov 22:6.
 8. How does Proverbs 8 point to Christ?
 
+## From the course handouts
+
+The handout lists the fifteen "my son" wisdom poems of Proverbs 1–9: avoid sinful enticement (1:10–33); acquire wisdom (2); trust in the Lord with all your heart (3:1–10); the value of discipline (3:11–20); the Lord your confidence (3:21–35); wisdom is supreme (4:1–9); the way of the wicked is darkness (4:10–19); guard your heart (4:20–27); the adulteress's path leads to death (5:1–6); in full view of the Lord (5:7–23); the ant and the sluggard (6:1–19); the fire, the thief and the adulterer (6:20–35); Lady Folly (7:1–23); Lady Wisdom (7:24–8:31); and wisdom, folly and the fear of the Lord (8:32–9:18).
+
+## For discussion
+
+1. Proverbs points to the best route to a desired end; it is not a list of guarantees. Which proverb have you heard treated as a promise, and how should it be read?
+2. Some proverbs are true only in the right situation (compare Proverbs 26:4–5). How do you decide which wise word fits the moment?
+3. Jesus is “greater than Solomon” and the wisdom of God (Matthew 12:42; 1 Corinthians 1:24). Where do you most need his wisdom this week?
+
 ## So what for my faith?
 
 Wisdom starts with fearing God, not with being clever. Proverbs won’t make my life perfect, but it can keep me from adding pain I don’t need. And when I need wisdom, I can look at Jesus, who is God’s wisdom in person, and ask him to make me pure, peaceable and gentle like him.

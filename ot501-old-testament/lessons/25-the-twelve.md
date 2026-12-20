@@ -87,6 +87,12 @@ Hos 1–3 · Joel 2:28–32 · Acts 2:17–21 · Amos 1:2 · Obad 10–11 · Jon
 8. How do Hosea and Malachi frame the Twelve?
 9. What does Malachi’s postscript lead readers to expect?
 
+## For discussion
+
+1. Hosea was told to love an unfaithful wife. How does that picture God's love for you?
+2. Micah 6:8 calls us to do justice, love mercy and walk humbly with God. Which of the three is God pressing on you right now?
+3. Nahum shows God is patient but will judge in the end. How do both truths shape your view of evil in the world?
+
 ## So what for my faith?
 
 The Twelve keep pairing judgment with hope, so I shouldn’t stop reading at the hard parts. God is a faithful husband who has felt betrayal, and he still says, “Return to me, and I will return to you.” The answer to Micah 6:8 is not just trying harder; it is living as one who has passed through judgment safely in Christ.

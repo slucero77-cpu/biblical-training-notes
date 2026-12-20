@@ -74,6 +74,12 @@ Esth 1–2 · Esth 2:21–23 · Esth 3:1, 7 · Esth 4:14, 16 · Esth 5:14 · Est
 8. What does “Purim” mean, and how is it celebrated?
 9. How does Esther point to Christ?
 
+## For discussion
+
+1. God is never named in Esther, yet he is at work everywhere. Where have you seen his providence behind the scenes recently?
+2. Esther was placed “for such a time as this” (4:14). Where might God have placed you to serve his people?
+3. How do the themes of the “seed” and “perishing” in Esther point to Jesus?
+
 ## So what for my faith?
 
 Most days, God doesn’t speak audibly or part seas; he works quietly through ordinary choices. Esther encourages me to trust that God is present even when he seems hidden, to act wisely and bravely where he has placed me “for such a time as this,” and to rest in Jesus, who laid down his life to save his people.

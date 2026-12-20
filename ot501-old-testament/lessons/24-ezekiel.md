@@ -76,6 +76,21 @@ Ezek 1:1–3 · Deut 32:8–9, 43 · Exod 40:34–35 · 1 Kings 8:10–11 · Exo
 8. What does “knowing” Yahweh mean in the Old Testament?
 9. What is the purpose of apocalyptic visions?
 
+## From the course handouts
+
+The handout (adapted from Iain Duguid) outlines Ezekiel in four parts that follow the covenant lawsuit:
+
+1. **Call and commission (1–3):** the throne-chariot vision, the call, and the watchman's charge.
+2. **Oracles of judgment on Jerusalem (4–24):** sign acts (4–5), the temple vision and the glory's departure (8–11), parables and oracles (12–24), ending with the death of Ezekiel's wife.
+3. **Oracles against the nations (25–32):** Ammon, Moab, Edom, Philistia, Tyre, Sidon and Egypt, with a word of salvation for Israel in the middle (28:24–26).
+4. **Good news, the lawsuit reversed (33–48):** the turning point (33), restoration oracles (34–37), the final test with Gog (38–39), and the new temple (40–48).
+
+## For discussion
+
+1. God's glory left the temple and later returned (Ezekiel 10–11; 43). How does that encourage you when God seems far away?
+2. “Then you will know that I am Yahweh” runs through Ezekiel. How have hard times led you to know God more truly?
+3. Where do you see the pattern of creation, de-creation and new creation in Scripture, and in your own life?
+
 ## So what for my faith?
 
 The worst thing that can happen is for God’s presence to leave, and Ezekiel watched it happen. In Jesus the glory came back, and by his Spirit God now dwells in his people. When I feel spiritually dry, Ezekiel 37 reminds me that God’s breath gives life to bones that cannot help themselves, and that the full story ends in a city named “The LORD is there.”

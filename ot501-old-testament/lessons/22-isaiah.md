@@ -67,6 +67,11 @@ Luke 4:14–21 · Isa 61:1–2 · Isa 40:9 · Isa 52:7 · Isa 7:3 · Isa 8:1–3
 7. Name Isaiah’s five major themes.
 8. How is the tension between a Davidic king and Yahweh as King resolved?
 
+## For discussion
+
+1. Psalm 115 says we become like what we worship. What are you becoming like, and what do you need to worship more wholeheartedly?
+2. Jesus read Isaiah 61 and said, “Today this Scripture is fulfilled” (Luke 4:21). Which of Isaiah's themes most encourages you about Christ?
+
 ## So what for my faith?
 
 Isaiah 6 asks whether I have “ears to hear.” The same word that softens one heart hardens another, and I tend to become like whatever I worship. The cure is the one Isaiah received: to see the holy King, confess my sin, and receive the atonement the suffering Servant provides, so that I become more like him.

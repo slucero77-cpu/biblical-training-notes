@@ -50,6 +50,11 @@ Acts 28:23 · Luke 24:44 · Gen 1:1–2 · Luke 11:49–51 · Matt 23:35 · Gen 
 4. What does “from Abel to Zechariah” tell us about Jesus’ Bible?
 5. What does Sirach’s prologue contribute to the case?
 
+## For discussion
+
+1. God brings order out of chaos in creation. Where is he doing that in your life right now?
+2. How might paying attention to the order of the books change the way you read a familiar one?
+
 ## So what for my faith?
 
 God is a God of order who brings cosmos out of chaos, even in how he gave his word. As his image bearer, I can trust his design in Scripture and in my life, and bring order to the chaos in my home and work.

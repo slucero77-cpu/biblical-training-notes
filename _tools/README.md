@@ -19,3 +19,9 @@ Course downloads (Dec 20, 2026, Steven's request): free PDFs listed under "Class
 in that course's README as one bullet "- Course downloads (free, from BiblicalTraining.org): [Title](url) · ..." right
 after the "Whole guide" bullet. build_app.py reads it into c.dl and the app shows it on the course page. Find them in the
 course page HTML ("field_downloads" or <a> links ending .pdf/.zip). Not every course has any.
+
+Enrichment from downloads (Dec 20, 2026, Steven's request, started with OT501): each lesson gets "## For discussion"
+(2–3 reflection questions in our own words, inspired by the student guide's group questions) and, where a handout fits,
+"## From the course handouts" (charts/outlines summarized in our own words), inserted before "So what for my faith?"
+in lessons/*.md and full-study-guide.md (as ###). Data for OT501 is in _tools/enrich_ot501.py. build_app.py now renders
+markdown tables. PDFs on <code>.biblicaltraining.org hosts can be fetched as https://s3.amazonaws.com/<code>.biblicaltraining.org/<file>.

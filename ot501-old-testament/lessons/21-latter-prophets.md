@@ -62,6 +62,39 @@
 6. Why is Deuteronomy 32 called a “broken lawsuit,” and why does it matter for the prophets?
 7. Which “new” thing does each major prophet emphasize?
 
+## From the course handouts
+
+Three handouts go with this lesson.
+
+**When the writing prophets ministered (approximate dates BC):**
+
+| Prophet | Date | Audience |
+|---|---|---|
+| Amos | 760 | Israel |
+| Hosea | 750 | Israel |
+| Isaiah | 740–700 | Jerusalem |
+| Micah | 725 | Samaria and Jerusalem |
+| Jonah | 700 | Nineveh (Assyria) |
+| Nahum | 630 | Nineveh |
+| Jeremiah | 627–585 | Jerusalem and Egypt |
+| Habakkuk | 605 | The rise of Babylon |
+| Zephaniah | about 630 (Josiah's reign) | Judah and the nations |
+| Ezekiel | 593–571 | Babylon |
+| Obadiah | 580 | Edom |
+| Haggai, Zechariah | 520 | The returned remnant |
+| Malachi | 460 | The returned remnant |
+| Joel | uncertain | |
+
+**Key dates from the timeline of the ancient Near East:** David (about 1004–965); temple built (about 962); kingdom divided (about 926); fall of Samaria to Assyria (722); Josiah killed at Megiddo (609); Babylon defeats Egypt at Carchemish (605) and the first deportation (605); second deportation (597); fall of Jerusalem (587/586); decree of Cyrus (538); temple rebuilt (516).
+
+**Covenant lawsuit worksheet:** practice finding the lawsuit elements in Deuteronomy 32:1–25: the judge identified, his testimony of past faithfulness, the charges, the document, the witnesses, the curses enacted, and the call to return. Isaiah 1 and Hosea 4 are further examples.
+
+## For discussion
+
+1. Choose one call narrative (Isaiah 6, Jeremiah 1, Ezekiel 1–3 or Amos 7). Which elements of the prophetic call can you find in it?
+2. Read Isaiah 1:2–17 or Micah 6:1–16 as a covenant lawsuit. What charges does God bring, and how might they speak to the church today?
+3. Deuteronomy 32 ends not with a call to repent but with God's promise to act. What does that “broken lawsuit” reveal about grace?
+
 ## So what for my faith?
 
 The prophets show that God is patient and fair: he keeps every promise before he brings charges. They also show that his last word is not condemnation but restoration, though it comes through judgment. For me that judgment fell on Christ, so I can hear the prophets’ warnings honestly and still rest in the hope they announce.

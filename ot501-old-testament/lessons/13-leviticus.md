@@ -60,6 +60,12 @@ Lev 1–7 · Lev 8–10 · Lev 11–15 · Lev 16:16, 21–22, 30 · Lev 18 · Le
 5. What does Leviticus 19 teach about neighbors and strangers?
 6. How does Jesus reverse the direction of uncleanness?
 
+## For discussion
+
+1. The Day of Atonement shows how costly it is to come into God's presence. How does Hebrews help you value what Jesus did as our high priest?
+2. Leviticus 19 tells Israel to love both their neighbor and the foreigner. Who are the “neighbors” and “foreigners” God is putting in front of you?
+3. Jesus touched the unclean and made them clean. Where has God done that kind of reversal in your life?
+
 ## So what for my faith?
 
 I can draw near to God with confidence because my great High Priest has entered heaven itself with his own blood, once for all. Because I have been forgiven so much, I can drop grudges and love my neighbor and the stranger as myself.

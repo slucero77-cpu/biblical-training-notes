@@ -59,6 +59,12 @@ Exod 1:1 · Exod 3:1–15 · Exod 4:22–23 · Exod 14–15 · Exod 17:1–7 · 
 5. How does Exodus 34:6–7 reconcile mercy and judgment?
 6. Name three ways Jesus is “true and better” in Exodus.
 
+## For discussion
+
+1. The Red Sea and the plagues show God's power to save. In what present situation do they give you hope and confidence?
+2. God's name, Yahweh, is a promise that he will be with his people. How does Jesus, Immanuel, fulfill that promise for you?
+3. At Massah-Meribah the people tested God, and yet the rock was struck to give them water. How does that picture Christ?
+
 ## So what for my faith?
 
 God’s very name is a promise: “I will be with you.” When I feel unqualified, his presence is the answer. When I grumble “Is the Lord among us or not?”, I can remember that Christ was struck so I could drink, and I am hidden in him from judgment.

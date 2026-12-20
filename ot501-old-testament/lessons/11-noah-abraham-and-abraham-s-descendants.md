@@ -55,6 +55,12 @@ Gen 5:28–29 · Gen 6:1–4, 18 · Gen 9:1–17 · Gen 11:1–9 · Gen 12:1–3
 5. How does Genesis 22 preview the gospel?
 6. How does Genesis 50:20 summarize Genesis and the Bible?
 
+## For discussion
+
+1. God passed between the pieces alone while Abraham slept (Genesis 15). What does that teach about who keeps the covenant?
+2. God provided a ram in place of Isaac. How does that scene help you understand what God did for you in Christ?
+3. Joseph said God meant for good what his brothers meant for evil (Genesis 50:20). Where have you seen God do that in your own story?
+
 ## So what for my faith?
 
 God is my shield: he took the curse I deserved so his promise to me cannot fail. When people mean evil against me, or I cause harm myself, God is able to bring good out of it, just as he did at the cross.

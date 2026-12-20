@@ -57,6 +57,12 @@ Num 1; 26 · Num 10:11 · Num 11 · Num 13–14 · Num 20:2–13 · Num 21:4–9
 5. Why are there still twelve tribes even though Levi received no land?
 6. How is the believer’s life like Israel’s wilderness wandering?
 
+## For discussion
+
+1. Numbers shows both God's faithfulness and Israel's failure in the wilderness. Where have you seen each in your own life recently?
+2. Israel failed its wilderness tests, but Jesus passed his (Matthew 4). What comfort does that give you?
+3. Believers are still “wandering” toward the promised rest, now with God's Spirit dwelling in them. How does that shape the way you face hard seasons?
+
 ## So what for my faith?
 
 Israel’s problem wasn’t a lack of provision but a lack of trust in God’s presence. When I face “giants,” I can say with Joshua and Caleb, “The LORD is with us.” Holiness for me means wholehearted devotion to God, and moral change grows out of that.

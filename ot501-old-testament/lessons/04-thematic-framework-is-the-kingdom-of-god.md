@@ -58,6 +58,12 @@ Matt 4:17 · Matt 10:7 · Acts 1:3 · Acts 8:12 · Col 1:16 · John 17:4 · Eph 
 5. How do the Mosaic and new covenants each fulfill the Abrahamic covenant?
 6. How do baptism and the Lord’s Supper parallel circumcision and the Sabbath?
 
+## For discussion
+
+1. If every person is in covenant with God, either in Adam or in Christ, what difference does that make to how you live each day?
+2. Why does it matter that the covenant of grace is one covenant with several administrations rather than separate, unrelated deals?
+3. Where do you see God's common grace at work in the world around you this week?
+
 ## So what for my faith?
 
 Every person is either in Adam or in Christ. My hope rests on a covenant made before the world began, which Christ kept for me. Each rainbow and each Lord’s Supper reminds me that God keeps his covenant promises.

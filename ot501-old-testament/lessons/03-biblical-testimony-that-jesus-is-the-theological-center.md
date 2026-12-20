@@ -47,6 +47,12 @@ Luke 24:25–27, 44–45 · John 5:36–47 · Rom 1:1–3 · 2 Sam 7 · Ps 89 ·
 4. How does Jesus use Jonah and Solomon in Luke 11?
 5. Why are the people of Hebrews 11 called “witnesses” rather than examples?
 
+## For discussion
+
+1. How has knowing who Jesus is changed the way you read a familiar Old Testament passage?
+2. Hebrews 11 calls the faithful “witnesses,” not just examples. Which of them encourages you most right now, and why?
+3. How would you explain to a non-Christian Paul's summary of his message, “Christ and him crucified” (1 Corinthians 2:2)?
+
 ## So what for my faith?
 
 In most Old Testament stories I am not the hero; I am Israel in bondage or Nineveh needing mercy. That frees me from trying to be the savior and points me to fix my eyes on Jesus, who is the true and better one.

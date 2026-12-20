@@ -58,6 +58,26 @@ Gen 1–3 · Rev 20–22 · Deut 4:2 · Rev 22:18–19 · Heb 3:1–6 · Exod 32
 5. Name three canonical seams.
 6. What is the “rooms of the house” warning about?
 
+## From the course handouts
+
+Van Pelt's chart arranges both Testaments by covenant, following Jesus' words in Luke 24:44:
+
+| Part | Old Testament | New Testament |
+|---|---|---|
+| Covenant prologue | Genesis | |
+| **Covenant** (the covenant made through a mediator) | Exodus, Leviticus, Numbers, Deuteronomy | Matthew, Mark, Luke, John |
+| **Covenant history** (the covenant lived out, and prophets calling the people back) | Joshua, Judges, Samuel, Kings; Isaiah, Jeremiah, Ezekiel, the Twelve | Acts |
+| **Covenant life** (how to think and live as God's people) | The Writings (see below) | Paul's letters, Hebrews, James, 1–2 Peter, 1–3 John, Jude |
+| Covenant epilogue | | Revelation |
+
+The Writings divide into **life in the land** (Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes) and **life in exile** (Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles).
+
+## For discussion
+
+1. The Former Prophets trace Israel's cycle of blessing, sin and judgment. Do you see any of that pattern in your own walk with God?
+2. The Latter Prophets called Israel to repent. Is there an area where God is calling you to turn back to him?
+3. How does knowing a book's place in the covenant structure (covenant, history, life) help you read it well?
+
 ## So what for my faith?
 
 The Bible ends its first testament asking “who will go up?” and Jesus answers. I live like the Writings and Epistles teach, rooted in God’s word and looking for Christ’s return, and I can trust that the book itself was designed by God to lead me to him.

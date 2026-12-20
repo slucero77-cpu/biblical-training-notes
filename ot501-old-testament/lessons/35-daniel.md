@@ -80,6 +80,12 @@ Gen 37–50 · Gen 50:24–25 · Gen 31:47 · Jer 10:11 · Dan 1–6 · Dan 2:47
 8. How do Esther and Daniel complement each other?
 9. What hope does Dan 12 give?
 
+## For discussion
+
+1. Daniel lived faithfully in a pagan court for decades. What can you learn from his strategy for living in a culture that doesn't share your faith?
+2. Jesus called himself the Son of Man (Daniel 7:13–14). What does that title tell you about who he is and what he will do?
+3. Which of Daniel's visions most assures you that God is in charge and will reign in the end?
+
 ## So what for my faith?
 
 Daniel shows that I can serve faithfully in a culture that doesn’t share my faith, working with excellence while refusing to compromise. When the world looks out of control, Daniel reminds me that God sets up and removes kings, that the Son of Man already has the kingdom, and that even if I die waiting, I will rise to receive my inheritance.

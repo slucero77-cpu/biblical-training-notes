@@ -84,6 +84,12 @@ Job 1:1–2:13 · Job 3 · Job 6:4 · Job 9:22–23 · Job 13:15 · Job 19:25–
 9. What detail in the epilogue hints at resurrection?
 10. How does Job point to Christ?
 
+## For discussion
+
+1. Job's friends did best when they sat with him in silence. Who is suffering near you, and how could you simply be present with them?
+2. Think of a time you felt God had let you down. How do God's speeches in Job 38–41 change the way you see that time?
+3. How is Job's suffering and restoration a picture of Christ's, and how is Jesus better than Job?
+
 ## So what for my faith?
 
 I may never learn why something painful happens, and Job shows that knowing why is not what heals. What carries me is knowing who: the God who is worthy of worship even when he takes away. Job also teaches me how to help suffering friends: show up, sit quietly, and don’t rush to explain their pain.

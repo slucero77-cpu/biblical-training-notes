@@ -61,6 +61,12 @@ Gen 2:4–25 · Gen 3:1–24 · Gen 15:12 · Jonah 1:5 · Rev 21–22 · Gen 6:1
 5. What does Adam’s naming of Eve show?
 6. What pattern links corruption of marriage with judgment?
 
+## For discussion
+
+1. Marriage is the one act of creation that brings things together rather than separating them. How can a good marriage, or any faithful covenant relationship, picture what God is doing in the world?
+2. The serpent reversed the created order. Where do you see that same reversal of God's order in temptation today?
+3. Adam named his wife Eve, “mother of the living,” right after the curse. What does that tell you about faith in God's promise?
+
 ## So what for my faith?
 
 My marriage, or my longing for one, is meant to point beyond itself to Christ and his bride. When it disappoints, I don’t have to crush it with ultimate expectations; I can live by faith in the promise, like Adam naming Eve.

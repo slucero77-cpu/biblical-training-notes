@@ -45,6 +45,12 @@ Col 3:15–16 · 2 Tim 3:16–17 · Gen 2:7 · Heb 4:12 · 1 Pet 1:23–25 · Ps
 4. Why do anonymous Old Testament books pose no problem for their authority?
 5. What is wrong with the “Where’s Waldo” approach?
 
+## For discussion
+
+1. Think of a time a verse or passage of Scripture taught, corrected or encouraged you (Colossians 3:16). What made it come alive?
+2. Pick a “pair” from your recent Bible reading. How does seeing the two together sharpen what the Bible is teaching?
+3. Where have you been tempted to read yourself into an Old Testament story? How would reading it as “for us, but about Christ” change it?
+
 ## So what for my faith?
 
 When I open the Old Testament, my first question can be “What does this show me about Jesus and his kingdom?” instead of “Where am I in this?” That turns hard passages into places to meet Christ and finds hope and endurance there (Rom 15:4).

@@ -48,6 +48,12 @@ Exod 3–4 · Acts 28:23, 30–31 · Col 1:16–17 · 2 Cor 1:20 · Matt 1:23
 4. What does Acts 28:23–31 show about Paul’s teaching?
 5. What does the word-counting game suggest about the Old Testament’s main character?
 
+## For discussion
+
+1. Try summing up what the whole Bible is about in 30 seconds. How does your answer compare with Van Pelt's?
+2. Which proposed “center” for the Old Testament (covenant, kingdom, promise and so on) do you find most attractive, and why does the person of Christ hold them all together?
+3. What Old Testament passages come to mind that fit the claim that Jesus is the Bible's theological center?
+
 ## So what for my faith?
 
 Jesus is the one person who can bear the weight of all my needs. Anything I add to him as a second source of meaning becomes an idol. Reading the Old Testament as the works of the Lord keeps him at the center of my study and my life.

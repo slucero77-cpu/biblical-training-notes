@@ -4,7 +4,7 @@ Dr. Miles Van Pelt · BiblicalTraining.org (OT501) · Institute Core course · D
 
 Dr. Van Pelt’s 37 lessons make two passes through the Old Testament: first a big-picture look at what kind of book it is and how it holds together (1–7), then a walk through every book in the order of the Hebrew Bible: the Law (8–15), the Prophets (16–25) and the Writings (26–37).
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short "So what for my faith?" application and an answer key.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short "So what for my faith?" application and an answer key. Ten lessons also summarize the course handouts (charts and outlines) from BiblicalTraining.org.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

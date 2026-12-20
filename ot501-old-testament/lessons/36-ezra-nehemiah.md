@@ -79,6 +79,12 @@ Ezra 1:1 · 2 Chr 36:21–23 · Neh 12:23 · Ezra 2 · Neh 7 · Ezra 4:7–6:18 
 8. Name Nehemiah’s three reforms.
 9. What is the point of all the gates, walls and foundations?
 
+## For discussion
+
+1. Ezra set his heart to study the Law, to do it and to teach it (Ezra 7:10). Which of the three do you most need to grow in?
+2. Nehemiah's reforms dealt with real problems among God's people. Where do you see similar problems today, and how could you be part of the solution?
+3. Ezra-Nehemiah shows people can't build heaven on earth. How does that point you to the city God himself will build (Revelation 21–22)?
+
 ## So what for my faith?
 
 Ezra’s pattern of study, do and teach is a good one for my own Bible reading. Nehemiah’s zeal is admirable, but the book reminds me that I can’t build heaven on earth by effort, programs or reforms. My hope is the city God himself is building, and that frees me to serve faithfully here without expecting this world to satisfy me.

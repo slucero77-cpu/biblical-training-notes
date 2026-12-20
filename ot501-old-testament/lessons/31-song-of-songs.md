@@ -73,6 +73,22 @@ Gen 1:27–28 · Gen 2:24 · Matt 19:4–6 · Mal 2:13–16 · 1 Cor 6:16 · Eph
 8. How does Song 8:6–7 teach that love endures hardship and resists temptation?
 9. How might Solomon have come to write such a book?
 
+## From the course handouts
+
+Van Pelt's handouts and essay on the Song (in our words):
+
+- **Setting:** most likely Solomon's harem. The "daughters of Jerusalem" are the young women gathered there (compare 6:8–9 and Esther 2). The shepherd lover cannot get past the harem wall (2:9), while Solomon arrives with his guards (3:6–11). In the end the woman rejects Solomon's "vineyard" for her own (8:11–12).
+- **Structure:** temptation in Solomon's harem (1:2–2:7); the arrival of the shepherd (2:8–3:5); the arrival of Solomon (3:6–8:4); the return of the woman (8:5–14). The refrain "do not stir up love until it pleases" marks the breaks.
+- **The message (8:6–10):** the commitment of marriage should be rock solid; its intimacy should be white hot; this love endures hardship; it resists temptation; and it brings wholeness (shalom).
+- **Authorship:** no single proof, but Solomon is the best candidate (1:1; 1 Kings 4:32).
+- **Placement:** after Proverbs 31 (the "woman of strength") and Ruth (the one woman called that, Ruth 3:11), the Song shows a good marriage, read finally in light of Christ and his bride (Ephesians 5; Revelation 19:7; 21:2).
+
+## For discussion
+
+1. Marriage is a covenant that pictures Christ and the church (Ephesians 5). How can marriages in your church be a witness to the world?
+2. The Song praises love that is committed, intense, enduring, faithful and whole (8:6–10). Which of these do you most need to grow in, in marriage or in friendship?
+3. What can the woman of the Song, who refuses Solomon's harem for her shepherd, teach about choosing wisely in love?
+
 ## So what for my faith?
 
 God designed marriage to be both faithful and passionate, and the two strengthen each other. Whether I am married or not, the Song reminds me that true love can’t be bought, that faithfulness is worth more than any luxury, and that every human love points to the greater love of Christ for his bride.

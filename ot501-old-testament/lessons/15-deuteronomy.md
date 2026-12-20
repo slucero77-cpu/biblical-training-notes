@@ -63,6 +63,26 @@ Deut 1:1–5 · Deut 5:1–21 · Exod 20 · Deut 10:14–16 · Deut 17:18–19 �
 5. Name and explain the three uses of the law.
 6. How is the church like Israel on the Plains of Moab?
 
+## From the course handouts
+
+A course handout compares the parts of a second-millennium BC international treaty with Israel's covenant documents:
+
+| Treaty section | What it does | Exodus–Leviticus | Deuteronomy | Joshua 24 |
+|---|---|---|---|---|
+| Preamble | Names the great king | Exod 20:2a | 1:1–5 | 2a |
+| Historical prologue | Recalls past kindness | Exod 20:2b | 1:6–3:29 | 2b–13 |
+| Stipulations | The vassal's obligations | Exod 20:1–17; 20:22–23:19 | 4–26 | 14–15 |
+| Document clause | Storing and reading the text | Exod 24:12; 25:16 | 27:2–3; 32:44–47 | 25–26 |
+| Witnesses | Called to witness the oath | Exod 24:4 | 4:26; 30:19; 31:28 | 22–23, 27 |
+| Blessings and curses | Response to loyalty or betrayal | Lev 26 | 27–28 | 19–20 |
+| Oath and ratification | Sealing the covenant | Exod 24 | 31–32 | 16–18, 21, 24 |
+
+## For discussion
+
+1. Calvin spoke of three uses of the Law: as a mirror, a restraint and a guide. Give an example of each in your own experience.
+2. How is Jesus a prophet like Moses, only better? What does he do for us that the Law could not?
+3. Deuteronomy calls Israel to remember what God has done. What practices help you remember his faithfulness?
+
 ## So what for my faith?
 
 The law shows me how good God’s way is and how far I fall short, so it drives me to Christ, whose death circumcised my heart. Now I can read God’s commands as a path of wisdom and gratitude, not a ladder to earn his favor.

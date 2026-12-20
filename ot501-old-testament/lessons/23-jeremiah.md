@@ -71,6 +71,11 @@ Jer 1:2–3 · Jer 1:4–19 · Exod 3 · Jer 16:1–4 · Jer 36:1–32 · Deut 3
 7. List the four main promises of the new covenant in Jer 31:31–34.
 8. What are the three stages of Jeremiah’s ministry?
 
+## For discussion
+
+1. Jeremiah's message cost him marriage, friends and comfort. What has faithfulness to God cost you, and what has it given?
+2. Read the New Covenant promise in Jeremiah 31:31–34. Which of its four elements do you most need to rest in today?
+
 ## So what for my faith?
 
 The new covenant is not a better rulebook; it is God changing my heart and forgetting my sins. When I fear that I will break faith with God, Jeremiah points me to the sun, moon and stars: as long as they shine, God’s covenant with his people in Christ stands.

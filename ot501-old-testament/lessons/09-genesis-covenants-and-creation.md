@@ -59,6 +59,12 @@ Gen 1:1–2:3 · Gen 49:1, 8–10 · Rom 1:3 · Isa 46:10 · Col 1:16 · 2 Kings
 5. Why is day six highlighted, and what is significant about day seven?
 6. What evidence suggests “heavenly days” differ from earthly days?
 
+## For discussion
+
+1. Genesis 1:1 and Colossians 1:16 say God made everything in heaven and on earth. How should that shape the way you pray and live?
+2. What does day six teach about the dignity of every person, male and female, and the sacredness of marriage?
+3. Genesis looks ahead to God's final purposes. Where do you see creation pointing toward the new creation?
+
 ## So what for my faith?
 
 God made the world to be ruled by his image bearers and to end in his rest. Adam failed to enter that rest, but Christ has, and in him I have rest now and will enter it fully. My work today can share in his ordering of chaos into good.

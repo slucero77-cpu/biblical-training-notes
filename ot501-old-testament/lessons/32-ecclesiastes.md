@@ -68,6 +68,12 @@ Eccl 1:1–3, 12–15 · Eccl 2:1–11, 18–23 · Eccl 12:8–14 · 1 Kings 8:1
 8. How is the book’s outline marked?
 9. How does the New Testament answer Ecclesiastes’ futility?
 
+## For discussion
+
+1. Psalm 73 and Ecclesiastes both wrestle with life that doesn't make sense. Where are you struggling with life “under the sun,” and what changes when you look to God?
+2. Ecclesiastes ends with “fear God and keep his commandments” in light of coming judgment (12:13–14). How would that change the way you spend this week?
+3. How does Ecclesiastes' honesty about futility prepare you to hear the gospel's hope?
+
 ## So what for my faith?
 
 Ecclesiastes asks me what I’m really living for. If my life is only about work, pleasure and success “under the sun,” it will feel like chasing wind. But in Christ my labor is not in vain, and ordinary things like eating, drinking and working can be done for God’s glory. Fearing God isn’t a burden; it’s what I was made for.

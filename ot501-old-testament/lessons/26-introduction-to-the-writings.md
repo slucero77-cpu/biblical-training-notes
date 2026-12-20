@@ -56,6 +56,11 @@ Luke 24:44 · Prov 31:10–31 · Ruth 2:1 · Ruth 3:11 · 2 Chr 36:23 · Matt 1:
 7. Why did Jesus call this section “the Psalms”?
 8. What evidence shows the threefold canon existed before Christ?
 
+## For discussion
+
+1. Pick two of the Writings. In a sentence or two each, how do they teach you to think and live in light of the covenant?
+2. Van Pelt pairs books as “exposition and illustration,” such as Proverbs 31 and Ruth. Can you think of another pairing that helps you understand a truth better?
+
 ## So what for my faith?
 
 The Writings show that faith is lived out in worship, suffering, daily wisdom, marriage, and faithfulness far from home. Whether I feel settled “in the land” or out of place “in exile,” Scripture gives me both teaching and examples for living before God.

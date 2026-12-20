@@ -61,6 +61,12 @@
 5. Why was idolatry treated more severely than other sins?
 6. How do Elijah and Elisha act out exile and return?
 
+## For discussion
+
+1. Kings shows God keeping his covenant promises even while judging his people. How does that give you assurance in your own failures?
+2. Jeroboam was offered a lasting house if he obeyed (1 Kings 11:38), but he turned to idols. What “calves” are we tempted to set up to secure our own future?
+3. Elisha's miracles hinted at a return from exile. How do they point forward to Jesus?
+
 ## So what for my faith?
 
 Solomon knew more Scripture and wisdom than anyone, yet his heart drifted after many loves. I need more than knowledge; I need a heart wholly devoted to God. God keeps his word to bless and to curse, and because the curse fell on Christ, my blessing is sure. Resurrection is my true homecoming.

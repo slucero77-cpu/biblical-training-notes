@@ -56,6 +56,12 @@ Matt 1:21 · Exod 17:8–16 · Num 13:16 · Deut 31:14–23 · Deut 34:5 · Josh
 5. What is “intrusion ethics”?
 6. What did Joshua warn Israel at the covenant renewal in chapter 24?
 
+## For discussion
+
+1. Joshua's covenant renewal ends with “As for me and my house, we will serve the Lord” (Joshua 24:15). What would that commitment look like in your home this week?
+2. Achan's hidden sin brought trouble on the whole camp. How does that challenge the idea that sin is ever purely private?
+3. The promised land points to the new heavens and new earth. How is the final inheritance even better than Eden?
+
 ## So what for my faith?
 
 God kept a promise after 700 years, so I can trust him when his promises seem slow. My inheritance is a city I didn’t build, won by the true Joshua who saves me from my real enemy, sin.

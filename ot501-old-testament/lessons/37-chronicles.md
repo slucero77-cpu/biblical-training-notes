@@ -76,6 +76,11 @@ Matt 23:35 · Luke 11:51 · 2 Chr 24:20–22 · 1 Chr 1:1 · Gen 50:24–25 · 2
 8. How is Solomon portrayed differently than in Kings?
 9. What are the last words of the Hebrew Bible, and what question do they raise?
 
+## For discussion
+
+1. Chronicles retells Israel's history to give the returned exiles hope and identity. How does remembering God's past faithfulness help you face the future?
+2. Chronicles ends with a call to “go up” to rebuild God's house, and Matthew picks up the story with Jesus' genealogy. How does that link the Testaments for you?
+
 ## So what for my faith?
 
 Chronicles shows that God never lost track of his promise, even through long lists of names and centuries of failure. Its open ending, “let him go up,” is answered by Jesus, the King and Priest who leads his people home. When history feels like a long list of disappointments, I can trust that God is still moving it toward his Son and his eternal house.

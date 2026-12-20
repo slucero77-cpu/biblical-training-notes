@@ -60,6 +60,24 @@
 5. What did God promise in the Davidic covenant?
 6. How do the apostles apply the Davidic covenant to Jesus?
 
+## From the course handouts
+
+The handout outlines Samuel–Kings in seven movements: Samuel and Eli (1 Sam 1–7); Samuel and Saul (1 Sam 8–15); Saul and David (1 Sam 16–2 Sam 1); David (2 Sam 2–1 Kings 2:11); Solomon (1 Kings 1–11); the divided kingdom (1 Kings 12–2 Kings 17); the southern kingdom alone (2 Kings 18–25).
+
+David's life (1 Sam 16–1 Kings 2) is arranged as a mirror:
+- **A** David anointed by Samuel (1 Sam 16–17)
+- **B** David's kingship in crisis because of Saul (1 Sam 18–2 Sam 1)
+- **C** David's kingdom established: David covenants with Israel and God covenants with David (2 Sam 2–10)
+- **B′** David's kingdom in crisis because of his own sin (2 Sam 11–21)
+- **C′** David's kingdom established again, with David's song and last words (2 Sam 22–24)
+- **A′** Solomon anointed by David (1 Kings 1:1–2:11)
+
+## For discussion
+
+1. David's reign had real tragedies that God turned into blessing. Where has God redeemed a painful chapter in your life?
+2. Solomon's heart was turned away by his foreign wives (1 Kings 11). Is there an area where your loyalty to God is being slowly divided?
+3. The man of war (David) came before the man of peace (Solomon). How does that pattern point to Christ's first and second comings?
+
 ## So what for my faith?
 
 David kept his throne not because he was better than Saul but because God chose him and bound himself by covenant. My security rests the same way on God’s choice and promise in Christ, the Son of David, not on my performance. Reading Scripture daily is a royal calling.

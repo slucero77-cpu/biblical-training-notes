@@ -60,6 +60,20 @@ Judg 1–3 · Judg 2:10–19 · Judg 3:7–31 · Judg 4–5 · Judg 6–8 · Jud
 6. What arguments support Van Pelt’s reading of Jephthah’s vow?
 7. How does Samson foreshadow John the Baptist and Jesus?
 
+## From the course handouts
+
+The handout's outline of Judges is symmetrical, with the introduction and conclusion mirroring each other:
+
+1. **Introduction (1:1–3:6):** the crisis of Israel's inheritance (the land, 1:1–2:5) and the crisis of Israel's faith (idolatry, 2:6–3:6).
+2. **The judges (3:7–16:31):** first three major judges, Othniel, Ehud and Deborah/Barak (with Shamgar, a minor judge); then the second three major judges, Gideon, Jephthah and Samson, with Abimelech as an "anti-judge" and the minor judges Tola, Jair, Ibzan, Elon and Abdon.
+3. **Conclusion (17–21):** the crisis of faith (idolatry, 17–19) and the crisis of inheritance (the tribe of Benjamin, 20–21), in reverse order.
+
+## For discussion
+
+1. Van Pelt sees the judges as faithful “witnesses,” not just flawed heroes. How does that change the way you read their stories?
+2. How does each judge, in one way or another, point ahead to Jesus the true Deliverer?
+3. The birth narratives of the Bible (Isaac, Samson, Samuel, John and others) all lead to Jesus. What do they teach about God's way of bringing salvation?
+
 ## So what for my faith?
 
 The judges remind me that God saves through people who are weak and afraid but willing, and that every rescue was temporary until the true Judge came. I’m not the hero of these stories; I’m the one needing rescue, and I can fix my eyes on Jesus, who won his greatest victory in his death.

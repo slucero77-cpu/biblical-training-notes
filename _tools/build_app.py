@@ -27,8 +27,19 @@ def md(text):
     def close_to(ind):
         while stack and stack[-1][0] > ind:
             out.append('</li></%s>' % stack.pop()[1])
+    tbl = []
+    def flush_tbl():
+        if tbl:
+            rows = [[c.strip() for c in r.strip().strip('|').split('|')] for r in tbl]
+            rows = [r for r in rows if not all(set(c) <= set('-: ') for c in r)]
+            h = '<div class="tw"><table><thead><tr>' + ''.join('<th>%s</th>' % inline(c) for c in rows[0]) + '</tr></thead><tbody>'
+            h += ''.join('<tr>' + ''.join('<td>%s</td>' % inline(c) for c in r) + '</tr>' for r in rows[1:])
+            out.append(h + '</tbody></table></div>'); tbl.clear()
     for raw in text.split('\n'):
         line = raw.rstrip()
+        if line.startswith('|'):
+            flush_para(); close_to(-1); tbl.append(line); continue
+        flush_tbl()
         m = LI.match(line)
         if m:
             flush_para()
@@ -60,7 +71,7 @@ def md(text):
         if line.strip() == '---':
             flush_para(); continue
         para.append(line.strip())
-    flush_para(); close_to(-1)
+    flush_tbl(); flush_para(); close_to(-1)
     return ''.join(out)
 
 def plain(h):

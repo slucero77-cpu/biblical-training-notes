@@ -54,6 +54,11 @@ Matt 10:16 · Gen 1–3 · 2 Kings 22–23 · Exod 17:14 · Exod 24:4 · Exod 34
 4. Give three biblical texts that attribute the Law to Moses.
 5. How is the 1446 BC date calculated?
 
+## For discussion
+
+1. What is helpful about studying theories like the documentary hypothesis, and what is lost when the Pentateuch is only taken apart?
+2. Why does it matter to your faith that Jesus himself treated Moses as the author of the Law?
+
 ## So what for my faith?
 
 How I view the Bible’s origin affects whether I submit to it. If it is only a human product, I can study it at a distance; if it is God’s word through Moses, I study it as an act of worship and obedience.

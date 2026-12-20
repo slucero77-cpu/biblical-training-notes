@@ -51,6 +51,22 @@ Ruth 1:1 · Ruth 3:11 · Ruth 4:17–22 · Prov 31:10–31 · Gen 2:18 · Isa 1�
 4. How does the principle of exposition and illustration explain the order of Psalms–Job and Proverbs–Ruth?
 5. What do Esther and Daniel have in common?
 
+## From the course handouts
+
+The course handout sets the two arrangements side by side:
+
+| English Bible (Septuagint order) | Hebrew Bible (Tanak) |
+|---|---|
+| **Pentateuch:** Genesis–Deuteronomy | **Law:** Genesis–Deuteronomy |
+| **History:** Joshua, Judges, Ruth, 1–2 Samuel, 1–2 Kings, 1–2 Chronicles, Ezra, Nehemiah, Esther | **Prophets (Former):** Joshua, Judges, Samuel, Kings |
+| **Poetry:** Job, Psalms, Proverbs, Ecclesiastes, Song of Songs | **Prophets (Latter):** Isaiah, Jeremiah, Ezekiel, the Twelve |
+| **Prophets:** Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, the twelve Minor Prophets | **Writings:** Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes, Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles |
+
+## For discussion
+
+1. Ruth, Proverbs 31 and the Song of Songs sit side by side in the Hebrew order. How does reading them together shape your view of character and marriage?
+2. Does it matter who arranged the books of the Old Testament? Why or why not?
+
 ## So what for my faith?
 
 Life between God’s promise and its fulfillment includes suffering, which is why so many psalms are laments. I can bring my grief to God in worship, and I can learn from Ruth that true excellence is about faithfulness to the Lord, not background.

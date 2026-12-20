@@ -64,6 +64,12 @@ Prov 12:4 · Prov 31:10 · Ruth 1:16–17, 20–21 · Ruth 2:1, 12 · Ruth 3:9�
 8. How does the book trace a movement from curse to blessing?
 9. What does the final genealogy show?
 
+## For discussion
+
+1. Ruth, a Moabite, took refuge under the wings of Israel's God (Ruth 2:12). What does her story say about who belongs in God's family?
+2. Boaz acted as kinsman-redeemer at a cost to himself. How does he point to Christ, and how can you show that kind of costly kindness?
+3. Naomi's story moves from emptiness to fullness. Where are you waiting for God to turn bitterness into blessing?
+
 ## So what for my faith?
 
 Ruth shows that no one is too much of an outsider to come under God’s wings. Like Naomi, I can feel that God has “brought me back empty” when he is actually working through people and events I overlook. Boaz points to Jesus, my Redeemer, who paid the price to bring me into his family and inheritance.

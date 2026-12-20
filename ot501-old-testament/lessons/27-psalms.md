@@ -71,6 +71,31 @@
 7. What does IMART stand for, and where is an example outside the Psalter?
 8. How does Psalm 100 follow the hymn pattern?
 
+## From the course handouts
+
+The course handouts sort the psalms into types (lists are representative):
+
+| Type | Focus | Examples |
+|---|---|---|
+| Lament (about 60) | Suffering, unanswered promises, God's seeming absence | Community: 44, 74, 80, 137. Individual: 3, 13, 22, 42–43, 88. Penitential: 6, 32, 38, 51, 102, 130, 143 |
+| Thanksgiving | Retelling God's saving acts | 30, 34, 65, 67, 107, 116, 118, 138 |
+| Hymns of praise | Who God is: Creator and Redeemer | 8, 19:1–6, 33, 100, 103, 104, 113, 145–150 |
+| Enthronement | The Lord reigns | 24, 29, 47, 93, 95–99 |
+| Royal (mostly messianic) | The king | 2, 18, 20, 21, 45, 72, 110 |
+| Songs of Zion | Longing for Jerusalem and God's presence | 46, 48, 76, 84, 87, 122 |
+| Songs of trust | An expanded trust section of a lament | 11, 16, 23, 62, 91, 121, 131 |
+| Wisdom | Choosing between two ways | 37, 49, 73, 112, 127, 128 |
+| Salvation history | Reviewing God's saving works | 78, 105, 106, 135, 136 |
+| Torah | Delight in God's law | 1, 19:7–14, 119 |
+
+Lament psalms usually move through address, complaint, trust, request (supplication), assurance and praise; Psalm 3 is a clear model.
+
+## For discussion
+
+1. Choose a lament psalm and trace its parts (address, complaint, trust, request, praise). How could it give words to your own prayers?
+2. Choose a thanksgiving psalm and retell one of God's saving acts in your own life in the same way.
+3. Which type of psalm do you naturally pray most, and which do you neglect?
+
 ## So what for my faith?
 
 The Psalms give me words when I don’t have any. When life is hard, I can pray a lament: name God, tell him the problem, choose to trust, ask for help, and end in praise. After he rescues me, I can tell the story with thanks. And on an ordinary day I can simply call my soul to praise and give the reason: “for the LORD is good.”

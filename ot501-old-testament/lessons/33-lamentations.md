@@ -71,6 +71,12 @@
 8. What hope appears in chapter 5?
 9. How does the New Testament complete Lamentations’ hope?
 
+## For discussion
+
+1. In Lamentations 3, the sufferer finds hope in God's mercies that are new every morning. What grief do you need to bring to God in honest lament?
+2. Jerusalem's fall was God keeping his covenant word, not proof of weakness. How does that change the way you think about God's discipline?
+3. How is the hope of the gospel even greater than the restoration Jerusalem longed for?
+
 ## So what for my faith?
 
 Lamentations gives me permission to grieve honestly and tell God how bad things are. It also reminds me that God is still on his throne, that his mercies are new every morning, and that the fact that I am not consumed is itself his steadfast love. My deepest longings point to a city where every tear will be wiped away.

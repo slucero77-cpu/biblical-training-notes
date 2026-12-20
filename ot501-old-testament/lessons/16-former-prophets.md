@@ -51,6 +51,11 @@ Zech 7:7, 12 · Josh 23:14 · 1 Kings 8:56 · Deut 29:4, 12–13 · Deut 30:1–
 5. What evidence shows the return from exile fell short?
 6. What is the main theme of each of the four books?
 
+## For discussion
+
+1. Israel's life in the land echoes Adam's life in Eden: gift, command, failure and exile. What does that pattern teach about the human heart?
+2. What does the New Covenant give that the Mosaic covenant could not, and how should that change the way you live?
+
 ## So what for my faith?
 
 Every promise God makes, he keeps. My hope isn’t in a covenant I could lose by failing; it’s in the new covenant, where God himself gives me a new heart and can’t be broken. That frees me to obey out of love rather than fear.
