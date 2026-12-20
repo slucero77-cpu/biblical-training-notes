@@ -42,17 +42,12 @@ Job 11 · Job 6:5 · Job 39:5–8 · Jeremiah 13:23
 
 ## Review questions
 
-1. What does Zophar accuse Job of, and how does he exaggerate?
-2. In what ways are Zophar’s words ironically true?
-3. What does Zophar mean by the wild donkey proverb?
-4. How does God’s description of the wild donkey contrast with Zophar’s view?
-5. How does the friends’ tone change across the first cycle?
-6. What are the four main lessons of the first cycle?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why is Zophar's anger so unhelpful?
-2. How do you respond when someone's pain makes you uncomfortable?
+1. What does Dr. Garrett mean when he says that what Zophar says is correct, but not in the way he expects?
+2. What metaphor does Zophar use to describe a stubborn fool? How does he apply this to Job?
+3. When God describes a wild donkey, what characteristics does he focus on? How is this different from Zophar?
+4. Why is Job in an intellectual crisis? What have his friends done to help him or make his situation more difficult?
 
 ## So what for my faith?
 
@@ -60,12 +55,12 @@ Zophar wanted to tame Job, to get him back in line and make the world tidy again
 
 ## Answer key
 
-1. Of mocking God and claiming purity; Job is anguished and confused, not mocking.
-2. Job is pure in God’s sight; God will speak; God’s ways are beyond Job; but not in the way Zophar expects.
-3. A stubborn fool can never become wise, any more than a wild donkey can be born human.
-4. God praises the wild donkey’s freedom and strength as good; Zophar treats wildness as something to tame.
-5. From tactful suggestion (Eliphaz) to open doubt (Bildad) to direct hostility (Zophar).
-6. Rising hostility; the night spirit as foundation; a perversion of true doctrine mixed with truth; Job in intellectual crisis but not rejecting God.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Zophar wishes God would speak and says God’s mysteries are higher than heaven and deeper than Sheol. God will speak, with questions about creation, but not to list Job’s sins, and he will rebuke the friends. Even Zophar’s mocking “You say, ‘I am pure in your sight’” is true, as God said in the prologue.
+2. A wild donkey’s colt: a witless man can no more become wise than a wild donkey’s colt can be born human. He turns Job’s own image of the braying donkey into an insult, calling Job a stubborn fool who must be tamed and repent.
+3. God set the wild donkey free, gave it the wasteland, and it laughs at the tamed donkeys in town (39:5–8). God delights in the wildness he made, while Zophar wants everything tamed and in its place.
+4. Job shares the friends’ retribution premise but knows he is innocent, so his framework has collapsed. The friends made it worse, moving from tactful suggestion to open doubt to direct hostility, building on the night spirit’s claim that humans are foul and righteousness impossible.
 
 ---
 

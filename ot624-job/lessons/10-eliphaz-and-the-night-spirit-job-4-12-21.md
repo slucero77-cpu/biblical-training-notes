@@ -53,17 +53,11 @@ Job 4:12–21 · Job 15:14–16 · Job 20:2–3 · Job 22:3 · Job 25:2–6 · 1
 
 ## Review questions
 
-1. What does the night spirit tell Eliphaz?
-2. Why is the masculine form of *ruach* significant here?
-3. List the signs that the spirit is not from God.
-4. How does the spirit’s message distort the doctrine of total depravity?
-5. How is the spirit’s message like Satan’s in the prologue?
-6. Where do the friends echo the night spirit later in the book?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why should we be cautious about treating private experiences as revelation?
-2. How do you test spiritual experiences against Scripture?
+1. Summarize in your own words the doctrine of total depravity. How does the teaching of the “night spirit” go beyond that?
+2. What is the “spirit’s” attitude toward humans and creation in general? How is that different from God’s attitude? When you have God’s attitude toward people, how does it make a difference in the way you act toward people in your family, your community and the world?
+3. What does “nihilism” teach about reality and the meaning of life? What evidence do you see of the effects of nihilism in culture today? How is a Biblical worldview different? How do you communicate the gospel to people you talk to that have a nihilist perspective on life? What questions can you ask them that can begin to make them curious about who God is?
 
 ## So what for my faith?
 
@@ -71,12 +65,11 @@ Not every “spiritual” voice speaks for God. A message that leaves me feeling
 
 ## Answer key
 
-1. No human can be just before God; God trusts not even his angels; humans of clay perish like moths, and their death is of no importance.
-2. Only in 1 Kings 22, the lying spirit, is *ruach* masculine; it marks an independent spirit being, not God’s Spirit.
-3. No “fear not”; it is like a nightmare; it brings a “stolen” word; it brings no peace (unlike Ps 17:15); it remains shapeless.
-4. It turns universal sinfulness into the claim that humans and even angels are worthless, that God despises creation, and that goodness does not exist.
-5. Both assume no one can truly love God or be good; both are cynical and nihilistic about humans.
-6. Eliphaz in 15:14–16 and 22:3; Zophar’s “spirit” in 20:3; Bildad’s “maggot” and “worm” in 25:4–6.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) Total depravity means sin affects every part of human nature. The night spirit twists this into nihilism: God despises all creation, even angels, trusts no one, humans are loathsome because they are physical, their death is of no importance, and goodness does not exist.
+2. The spirit says humans are worthless dust, crushed like a moth, and God despises his creation. God, by contrast, trusts that Job’s godliness is real and delights in his works. (Personal reflection; no set answer.)
+3. Nihilism denies any goodness, virtue, beauty or meaning; the spirit’s message says pursuing a devout life is pointless. A biblical worldview holds that God made creation good, values the work of his hands and will not lose it. (Personal reflection; no set answer.)
 
 ---
 

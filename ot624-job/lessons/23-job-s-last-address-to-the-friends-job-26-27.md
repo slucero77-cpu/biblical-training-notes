@@ -53,17 +53,11 @@ Job 26:2–14 · Job 27:1–23 · Job 25:1–6 · Ps 23:5 · Rev 20:13
 
 ## Review questions
 
-1. What does Job mean by asking “Whose spirit spoke from your mouth?”
-2. List three images Job uses for God’s power in Job 26.
-3. Why is Job’s refusal to confess sin in 27:1–6 not arrogance?
-4. How do some scholars rearrange chs. 26–27, and why does Garrett reject this?
-5. Why does Job’s agreement with the friends’ theology create his crisis rather than solve it?
-6. Describe the two journeys traced through the three cycles of speeches.
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why does Job refuse to make a false confession?
-2. How does integrity matter even in suffering?
+1. How does Job use sarcasm to describe what his friends have told him? How do you avoid giving advice to people that could result in being hurtful or misapplied?
+2. What examples does Job use to describe God as being in control of everything?
+3. In what ways does Job agree theologically with his three friends? Why does this create a theological crisis for him? Have you had experiences in your life that have caused you to have a similar theological crisis?
 
 ## So what for my faith?
 
@@ -71,12 +65,11 @@ Job shows that faith can confess God’s greatness and justice while still not u
 
 ## Answer key
 
-1. He suggests their “wisdom” comes not from God but from a dark source, likely the night spirit Eliphaz described.
-2. Any three: he rules Sheol and the sea; hangs the earth on nothing; holds water in the clouds; veils the moon; marks the horizon; makes heaven’s pillars tremble; cuts Rahab to pieces; pierces the gliding serpent.
-3. The book’s premise is that Job really is righteous; confessing hidden sin he did not commit would be a lie.
-4. They give parts to Bildad (whose third speech is very short) or Zophar (who has none). Garrett holds that the friends’ speeches already reached fitting climaxes and that the words fit Job’s own beliefs.
-5. He believes God is great and punishes the wicked, yet he, a righteous man, is suffering; without that belief there would be no contradiction to wrestle with.
-6. The friends descend from compassion into lies, insults, and nihilism; Job rises from cursing his birth to honest faith, compassion for the poor, hope for a mediator, and a confession of God’s power and justice.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. “How you have helped the powerless!” He mocks Bildad’s “comfort,” and “Whose spirit spoke from your mouth?” likely points back to the night spirit. (Personal reflection; no set answer.)
+2. God rules the dead in Sheol and the sea, spreads the northern skies over empty space, hangs the earth on nothing, holds water in the clouds, veils the moon, marks the horizon between light and darkness, makes heaven’s pillars tremble, and cut Rahab to pieces; yet these are only the outer fringe of his works.
+3. He agrees that God is great and punishes the wicked. That is his crisis: believing this while knowing he is innocent, he cannot make sense of his suffering; if he did not believe it, he would have no problem. (Personal reflection; no set answer.)
 
 ---
 

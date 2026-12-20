@@ -51,17 +51,14 @@ Job 38:1–38 · Job 3:3–9 · Job 40:3–5 · Job 42:1–6 · Job 1:9
 
 ## Review questions
 
-1. Describe the two-part structure of God’s speeches.
-2. Why do many readers find God’s speech disappointing, and what wrong question are they asking?
-3. What does God rebuke Job for, and what does he not accuse him of?
-4. What do the earth, sea, dawn, and stars have in common in God’s speech?
-5. Explain the image of the earth taking shape “like clay under a seal.”
-6. What point does God make by describing dangerous places and forces like hail, lightning, and the deep?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God answers Job by pointing to creation. How does creation show God's wisdom and order?
-2. Why is God's answer not a put-down?
+1. For what theological conclusion did God rebuke Job? What was God’s purpose? What was a time in your life that, as a result of reading scripture, the leading of the spirit or someone explaining something about a scripture passage, you changed your mind about who God is and how you should live your life?
+2. God begins his speech by emphasizing the stability of creation. Why is that significant in the context of the book of Job? How is this a response to Job’s description of the world as he is experiencing it?
+3. When God asks Job about the creation of the world, what metaphors did he use to describe the stability built into creation? Why was that important for Job to hear?
+4. What is the metaphor that God uses to describe the dawn? How does God describe the effect of the dawn to illustrate how he deals with the wicked? Watch the sun come up in the morning and meditate on what it tells you about God as you see the light overcome the darkness and the sun itself appears.
+5. What characteristic of creation is God illustrating when he refers to the stars? Spend some time looking at the stars at night. What does it teach you about who God is? How does it affect your view of God to know that he created and sustains the universe, including the earth spinning in space in specific relation to the sun and other heavenly bodies, with ecosystems that continually function in a way that is continually orderly and predictable? How does it make a difference in the way you live?
+6. What are examples of dangerous and chaotic places that God mentions in his speech? What is the point he is making by referring to them? How does this affect your understanding of how God is working in the world? How does this encourage you to trust him and live by faith?
 
 ## So what for my faith?
 
@@ -69,12 +66,14 @@ When life feels chaotic, I see only a small piece of the world. God’s answer t
 
 ## Answer key
 
-1. Each half opens with God challenging Job and closes with Job answering; the first covers inanimate and animate nature, the second Behemoth and Leviathan.
-2. It seems to be only natural history and a put-down of mortality; readers ask “Why do the righteous suffer?” instead of the book’s real questions about serving God for nothing and God’s justice.
-3. He rebukes Job for implying God is unjust in running the world; he never says Job’s suffering was punishment or prevention of sin.
-4. Each is fixed and stable because God made it so, showing that God created an ordered world, not chaos.
-5. As a cylinder seal rolled over shapeless clay slowly reveals an image, dawn brings the shapes and detail of the world out of darkness.
-6. The world contains far more danger and chaos than Job knows, but God controls it all and even uses it to give life.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. For implying that God is unjust in how he runs the world. God rebuked Job’s theological conclusion, not his conduct, and his purpose was to change Job’s mind, not to accuse him of sin. (Personal reflection; no set answer.)
+2. Job 3 called for the undoing of creation and pictured a chaotic world; God answers by pointing to the stable, orderly world he made, showing he is the source of order, contrary to Job’s picture of moral chaos.
+3. The earth set on footings with a cornerstone while the morning stars sang, and the sea shut in behind doors and bars (“This far you may come and no farther”). Job needed to hear that the world is not falling into chaos; God holds it firm.
+4. The earth takes shape “like clay under a seal” as the dawn rolls over it, like a cylinder seal rolling out an image; and the light shakes the wicked out of the earth, exposing those who love darkness. (Personal reflection; no set answer.)
+5. Order and stability: the Pleiades, Orion and the Bear are fixed in their places and seasons by God. (Personal reflection; no set answer.)
+6. The springs of the sea and recesses of the deep, the gates of death, the vast earth, the dwelling of light and darkness, and the storehouses of snow, hail, lightning and rain. These dangerous forces are beyond human reach, yet God manages them so they sustain life, even watering the desert; if Job thinks the world has chaos, God manages far more than he knows. (Personal reflection; no set answer.)
 
 ---
 

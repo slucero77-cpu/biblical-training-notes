@@ -47,17 +47,11 @@ Job 1–3 · Job 7:17–21 · Job 28 · Job 42:7–17 · Genesis 1–3 · Psalm 
 
 ## Review questions
 
-1. Why does Garrett reject both the “oldest book” view and the exile view of Job’s date?
-2. What clues suggest Job was written during the monarchy?
-3. List the main sections of Job in order.
-4. What is a chiasm, and how is Job arranged chiastically?
-5. Why is chapter 28 the pivot of the book?
-6. How does Garrett answer those who think the prologue, epilogue and Elihu speeches were added later?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does the careful structure of Job help us follow its argument?
-2. Why might it be fitting that Job's author is unknown?
+1. Why is it likely that Job was written after David lived and before the Babylonian exile?
+2. What is significant about the position of the poem about wisdom in the structure of the book of Job?
+3. Does Dr. Garrett think that the book of Job was written by one author? Why or why not?
 
 ## So what for my faith?
 
@@ -65,12 +59,11 @@ At the very center of Job stands a poem saying true wisdom is beyond human reach
 
 ## Answer key
 
-1. The “oldest book” claim is only tradition; the book never alludes to the exile, and the exile was punishment for sin while Job is innocent.
-2. It alludes to Genesis 1–3 and Psalm 8, and fits Israel’s flowerings of wisdom under Solomon or Hezekiah.
-3. Prologue (1–2); Job’s curse (3); three debate cycles (4–27); wisdom poem (28); speeches of Job, Elihu and God (29:1–42:6); intercession (42:7–9); restoration (42:10–17).
-4. A structure whose second half mirrors the first in reverse; affliction, curse and debates are mirrored by speeches, intercession and restoration around the wisdom poem.
-5. It has no parallel and declares God’s wisdom beyond human reach, turning the book toward its answer.
-6. Without the prologue and epilogue the book makes no sense and the Job of the speeches is the same righteous man; Elihu voices the reader’s unease and prepares for God’s speeches.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. It draws on Genesis 1–3 and seems to turn Psalm 8 on its head (Job 7:17–21), so it was likely written after them; and it is not a response to the exile, which it never mentions (the exile came for Judah’s sin, while Job is innocent). The best guess is the monarchy, perhaps under Solomon or Hezekiah, Israel’s great periods of wisdom; its spelling suggests about 1000–700 BC.
+2. In the chiastic structure (A B C D C’ B’ A’) the wisdom poem (ch. 28) is D, the center, with no parallel. It is the pivot of the book, where we learn that God’s wisdom is beyond human reach, which opens the way to the answer.
+3. Yes. He holds that the prologue, epilogue and Elihu all belong: without the prologue and epilogue we would not know who Job is or why he suffers, and it is the same Job who insists on his innocence; the friends’ coming and condemnation make sense only with the debate between. Elihu’s speech voices the reader’s dissatisfaction and opens the door to God’s speeches.
 
 ---
 

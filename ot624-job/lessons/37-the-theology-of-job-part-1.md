@@ -50,17 +50,14 @@ Job 1:9 · Job 29:2–5 · Job 19:25–27 · Exod 3:6 · Matt 22:31–32 · Jer 
 
 ## Review questions
 
-1. In what sense does Job not fear God “for nothing”?
-2. How did Job’s hope change from the beginning of the book to the end?
-3. Why does Garrett say our hope is in God rather than in the doctrine of resurrection?
-4. What does “orthodoxy is essential but never sufficient” mean?
-5. How do Jeremiah 7 and Matthew 9 illustrate misdirected orthodoxy?
-6. What do Job’s prayers and honesty show, in contrast to the three friends?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does Job gain through suffering? Is God Himself enough for you?
-2. How can suffering be redemptive?
+1. What is Satan’s challenge at the first of the book of Job? What is the answer that we get from the book of Job? How do you get to the point where that is the most important thing for you? In what ways have you experienced it already?
+2. At the beginning of the book, what did Job believe about why people experienced suffering? How is his belief about God different at the end of the book?
+3. Why does Job believe that there needs to be a heavenly redeemer?
+4. What two things did Job understand better as a result of going through the process of suffering?
+5. Why is orthodoxy important? Why is it not sufficient without a relationship with God? How does Dr. Garrett describe legalism? In what ways do you have a tendency toward legalism? In what ways does God wants you to improve in genuinely loving others and extending grace to them?
+6. What is the evidence that Job’s faith and orthodoxy is combined with honesty? What is the value in being honest with God about what you are experiencing and what you are feeling? In what ways are you honest and transparent with God now? In what ways does he want you to improve in this area?
 
 ## So what for my faith?
 
@@ -68,12 +65,14 @@ It is possible to believe all the right things and still not know God, and that 
 
 ## Answer key
 
-1. He gains God himself: God’s presence, friendship, and acceptance are the true reward, more than his restored wealth and family.
-2. He began trusting the principle of retribution; he ends hoping in the person of God, who will defeat Leviathan in his own way and time.
-3. Because hope is personal: God himself holds us as his own and will raise us, as Jesus showed by citing “I am the God of Abraham.”
-4. Right doctrine matters and heresy is destructive, but doctrine without a real relationship with God becomes brittle, harsh, and eventually heretical.
-5. Judah trusted the orthodox belief that the temple was God’s house while unrepentant and called Jeremiah a heretic; the teachers of the law used orthodox reasoning to call Jesus a blasphemer because they did not know God.
-6. Job’s frequent prayer shows a real relationship with God, and his honesty about injustice shows strong faith; the friends never pray and twist facts to defend their doctrine.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. “Does Job fear God for nothing?” The book’s answer is no, but his reward is not health, wealth or children; it is God himself, his friendship and acceptance. (Personal reflection; no set answer.)
+2. He believed in retribution: suffering is punishment for sin. At the end his hope rests not on a theory of retribution but on the person of God, who in his own way and time will destroy Leviathan and set things right.
+3. Job, though innocent, knew he was too small and mortal to stand before God, and he faced death; he needed someone to stand between him and God and to raise him from the dust (19:25–27).
+4. The reality of evil in the world, and God himself: his suffering gave him deeper compassion and deeper knowledge of God.
+5. Orthodoxy matters because heresy is destructive. But held without truly knowing God or repenting, it becomes hard, bitter and defensive (like the Pharisees) and can slide into heresy. Garrett describes legalism as rules imposed on others to justify oneself. (Personal reflection; no set answer.)
+6. Job refused to invent a sin to save his doctrine, honestly observed that the wicked prosper and the oppressed suffer, and kept praying to God throughout, never abandoning him. (Personal reflection; no set answer.)
 
 ---
 

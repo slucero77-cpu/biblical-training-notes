@@ -50,17 +50,13 @@ Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Rut
 
 ## Review questions
 
-1. Why is Job confident he would be acquitted if he could meet God?
-2. What does Job mean by “when he has tested me, I shall come out as gold”?
-3. How is Job’s experience compared with the young Martin Luther’s?
-4. List several kinds of injustice Job describes in chapter 24.
-5. What partial answer to the problem of delayed judgment does Garrett offer?
-6. What are the three main failings of the friends’ theology?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job longs to meet God face to face. When has God seemed hidden from you?
-2. How did you keep seeking Him in that time?
+1. Why does Job want to state his case before God? How would you state your case before God for the way you are living your life? In what ways does God want you to improve?
+2. Why does Job describe God as a, “terror?” What is the solution that Job is hoping for?
+3. What are some of the examples Job gives of how evil people take advantage of others? What are some examples of ways that evil people have tried to exploit you? How do you deal with the emotions you experience when they aren’t punished right away?
+4. If God judged all evil immediately, there would be no more opportunities for anyone to repent. Who do you know that is not living in relationship to God right now? Are you praying for them? What are you doing to cultivate a relationship and show that you care about them?
+5. How does Dr. Garrett summarize what is wrong with the arguments of the three friends?
 
 ## So what for my faith?
 
@@ -68,12 +64,13 @@ Job felt God had become a terror. Many believers have felt the same. The answer 
 
 ## Answer key
 
-1. Because he truly is righteous, and he believes God is just and would find no sin.
-2. God’s testing will prove him pure, like refined gold, because he has kept God’s way.
-3. Both experienced God as a terrifying power they could not appease; both needed reconciliation through a mediator.
-4. Moving boundary stones, stealing flocks, seizing orphans’ and widows’ animals, debt slavery, unpaid laborers, murder, adultery and theft in the dark.
-5. Judging the whole world now would leave no future generations and no room for repentance.
-6. They make God hate his creation, reduce humans to worms, and produce a God no one could love.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He is sure that if he could find God and state his case, the upright could reason with him and he would be acquitted, and the suffering would stop. (Personal reflection; no set answer.)
+2. God is hidden, cannot be found, and does whatever he pleases, so Job is terrified before him. He hopes for reconciliation through a true mediator, the redeemer he has confessed.
+3. The wicked move boundary stones, steal flocks, seize the orphan’s donkey and the widow’s ox, shove the needy off the road, seize infants for debts, and make laborers press olives and tread winepresses while they go hungry and thirsty. (Personal reflection; no set answer.)
+4. (Personal reflection.) Garrett’s partial answer is that judgment now would cut off future generations and the chance to repent.
+5. They affirm God’s majesty but make him a God who abhors creation and people; their doctrine of depravity ends in “man is a maggot... a worm,” ignoring that we bear God’s image and are loved, the theology that made Luther hate God.
 
 ---
 

@@ -47,17 +47,11 @@ Job 38:25–27 · Gen 1:26–28
 
 ## Review questions
 
-1. Why do modern Westerners tend to treasure wilderness, and how did ancient people see it differently?
-2. How does the civilizing of Enkidu illustrate the Mesopotamian view of nature?
-3. What were the black land and the red land in Egyptian thought?
-4. What is maat, and who was responsible for maintaining it?
-5. How did Job and his friends view violent creatures like lions?
-6. Why is it striking that God sends rain on a land where no one lives?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Ancient people saw wild nature as chaos. How does that change the way you hear God's speech?
-2. Where do you see chaos that only God can control?
+1. What is the difference between the way people in the ancient world viewed nature and Rousseau’s view of nature that many people in our modern culture have adopted? What are some practical reasons that would cause people to have these different points of view?
+2. In ancient Egypt, what did they name the land that was characterized by civilization? Why? What did they name the land that was characterized by chaos? Why? Why was the concept of maat important in their society?
+3. What does God say about the wild places? What does it prove? How is that different from the way Job and the societies of the ancient near east view nature?
 
 ## So what for my faith?
 
@@ -65,12 +59,11 @@ I tend to judge whether God is in control by whether things are going well for p
 
 ## Answer key
 
-1. We live in cities with shrinking wilderness and vanishing species, so wild nature seems precious; ancient people lived beside dangerous animals and saw wilderness as chaos to be tamed.
-2. Enkidu moves from living like an animal to eating bread, wearing clothes, using weapons, and protecting flocks from lions: civilization pushes back the wild.
-3. The black land was the fertile Nile valley where people farmed; the red land was the desert of Set, a place of chaos, danger, and death.
-4. Maat is order or justice in society and the cosmos; pharaoh maintained it, and every Egyptian was to live by it.
-5. As symbols of evil and chaos, outside the established order and deadly to people and flocks.
-6. It shows God cares for the wilderness for its own sake, not only for humans, and that he manages wild places that seem chaotic to people.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Ancient people saw wild nature as chaos and death, to be tamed by civilization; since Rousseau, the West romanticizes nature and the “noble savage.” Practically, ancient people had lions, wolves and bears right outside the door, while we live in cities, wild places are shrinking and species are vanishing, so we treasure wilderness.
+2. The fertile strip along the Nile was the “black land,” for its dark silt, the place of farming and civilization. The desert was the “red land,” the realm of Set, god of chaos, storms and death. Maat (order or justice), upheld by a strong pharaoh, kept society ordered, and every Egyptian was to live by it.
+3. God cares for, watches over and manages wild places that have nothing to do with humans, even sending rain on land where no one lives so the desert sprouts grass (38:25–27). It proves he controls more wildness and chaos than Job can imagine and it never gets out of control, while Job and the ancient Near East saw wild nature only as chaos to be pushed back.
 
 ---
 

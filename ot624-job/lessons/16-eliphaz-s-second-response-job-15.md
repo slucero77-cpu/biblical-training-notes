@@ -42,17 +42,12 @@ Job 15 · Job 9:20 · Job 4:17–19 · Proverbs 1:10–19 · Proverbs 7:24–27
 
 ## Review questions
 
-1. How does Eliphaz turn Job’s words in 9:20 against him?
-2. What is good about the tradition of the elders, and what is its limit?
-3. Which part of 15:14–16 comes from the night spirit rather than tradition?
-4. How does Garrett define heresy, and what example does he give?
-5. How does the poem in 15:20–35 portray Job?
-6. What warning does Eliphaz’s progression give us?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Eliphaz mixes truth with accusation. How can we tell godly rebuke from false accusation?
-2. How do you respond when you are wrongly accused?
+1. How did Eliphaz try to use Job’s own words against him?
+2. What part of the teaching of the night spirit is Biblical? What part is not Biblical?
+3. Why does Eliphaz describe Job as being overweight?
+4. What causes Eliphaz and the other friends to become cynical and misanthropic? What is the warning to us? How do you avoid becoming like Job’s friends and the Pharisees?
 
 ## So what for my faith?
 
@@ -60,12 +55,12 @@ Eliphaz shows how a good person can slide into cruelty while defending the faith
 
 ## Answer key
 
-1. Job said even his own mouth would condemn him before God; Eliphaz takes it as Job confessing his guilt.
-2. It preserves hard-won moral wisdom; but it does not answer every question, including Job’s.
-3. That God trusts not his holy ones and the heavens are impure.
-4. A biblical truth distorted, exaggerated or mixed with error; the Arians kept Christ’s humanity but denied his deity.
-5. Each line matches Job’s suffering: torment, marauders, despair, fire, lost wealth, no children; it implies he is the wicked man.
-6. Defending doctrine in anger leads to hatred and false accusation, the path of the friends and the Pharisees.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Job had said his own mouth would condemn him because God had confounded him (9:20); Eliphaz says, “Your own mouth condemns you,” meaning Job’s words prove his guilt.
+2. Human sinfulness is real and biblical. But the claims that God places no trust in his holy ones, that the heavens are not pure, and that humans are nothing but evil, drinking evil like water, are not; humans also show compassion, honesty and conscience.
+3. In his poem on the wicked man, a face “covered with fat” is a mark of wealth and success in a world of constant hunger; it is a veiled reference to rich Job, now in ruins.
+4. Misapplied doctrine defended in anger, blended with the night spirit’s cynicism. The warning: if doctrinal disputes make us angry and hateful, quick to charge opponents with sins, we are following the three friends and the Pharisees who condemned Jesus. (Personal reflection; no set answer.)
 
 ---
 

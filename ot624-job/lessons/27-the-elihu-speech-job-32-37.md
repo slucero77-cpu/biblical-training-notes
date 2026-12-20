@@ -52,17 +52,11 @@ Job 32:1–22 · Job 33:1–33 · Job 34:6–13 · Job 36:4–17 · Job 4:2–9 
 
 ## Review questions
 
-1. Why was Elihu angry with both Job and the three friends?
-2. Give two examples of Elihu’s overconfidence, and explain how they clash with Job 28.
-3. Show how Elihu’s teaching on suffering repeats what the friends already said.
-4. What is ironic about Elihu’s praise of night visions?
-5. What evidence suggests the book deliberately sidelines Elihu?
-6. According to Garrett, why are the Elihu speeches in the book at all?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Elihu claims to have the answers. Why are young, confident voices sometimes wrong and sometimes helpful?
-2. What, if anything, does Elihu add to the conversation?
+1. Elihu claims to have more wisdom and insight than Job or the three friends. In 36:4, he says that he is, “perfect in knowledge.” Have you had a situation in your life where you were convinced you understood something completely and found out later you were wrong? How do you manage the tension of being confident in what scripture says and what the Spirit reveals to you with the possibility that because of your limited perspective and your own motives that sometimes you may be wrong?
+2. Elihu boasts that his speech is long. What does Proverbs and Ecclesiastes say about verbosity? When people are talking to you, are you focusing on what they are saying or just on how you want to respond to them? When you are having a conversation, do you ask more questions or make more statements? When someone makes a comment to you, is your first response to give your opinion or to ask them a question?
+3. Elihu, like the three friends, assumes that Job is suffering because God is punishing him for sins he has committed. Do you make assumptions about others’ relationship to God based on their apparent circumstances? What are you doing on a regular basis to ask God and respond to the leading of the Spirit to know how he wants you to interact with people in your sphere of influence?
 
 ## So what for my faith?
 
@@ -70,12 +64,11 @@ When someone is suffering, it is tempting to rush in with my explanation, sure I
 
 ## Answer key
 
-1. He was angry with Job for justifying himself rather than God, and with the three for condemning Job without being able to refute him.
-2. Examples: “I am full of words,” “I will teach you wisdom,” “one perfect in knowledge is with you.” Job 28 says the deepest wisdom is hidden with God alone.
-3. Like Eliphaz and Zophar, he says God chastens sinners with pain and restores them when they repent, and that God always repays the wicked; he also assumes Job is under judgment.
-4. The only night visitor in the book is the nihilistic spirit Eliphaz heard, not a messenger from God.
-5. No one answers him, and God’s verdict in the epilogue addresses the three but never mentions Elihu.
-6. He mirrors readers who, dissatisfied, try to supply their own answer and end up blaming Job like the friends; he warns us to listen, because only God has the answer.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.) Garrett contrasts Elihu’s claim to be “perfect in knowledge” with Job 28, which says true wisdom is hidden with God.
+2. Wisdom literature calls many words the mark of a fool (Proverbs 10:19; 17:28; 26:12; Ecclesiastes 5:3; 10:14); even a fool who keeps silent is thought wise. (Personal reflection; no set answer.)
+3. (Personal reflection; no set answer.) Garrett warns that readers, like Elihu, often build an answer that assumes Job must have had some sin God had to check, which is exactly the friends’ error; the book tells us to stop talking and listen to God.
 
 ---
 
