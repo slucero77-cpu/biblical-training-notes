@@ -135,8 +135,12 @@ def parse_course(folder):
 root = open(os.path.join(repo, 'README.md'), encoding='utf-8').read()
 cats, cat = {}, 'core'
 for ln in root.split('\n'):
-    m = re.match(r'^## (.*)$', ln)
-    if m: cat = 'elective' if 'elective' in m.group(1).lower() else 'core'; continue
+    m = re.match(r'^#{2,3} (.*)$', ln)
+    if m:
+        h = m.group(1).lower()
+        if 'elective' in h: cat = 'elective'
+        elif 'core' in h: cat = 'core'
+        continue
     for f in re.findall(r'\]\(([\w-]+)/README\.md\)', ln): cats.setdefault(f, cat)
 folders = re.findall(r'\]\(([\w-]+)/README\.md\)', root)
 courses = [parse_course(f) for f in folders]

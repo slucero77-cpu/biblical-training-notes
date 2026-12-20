@@ -4,7 +4,11 @@ Study guides written from the free courses at [BiblicalTraining.org](https://www
 
 **On your phone?** Open the [phone version](app/). It works offline, keeps track of the lessons you've studied, and can be added to your home screen.
 
-## Core courses
+## Institute
+
+The [BiblicalTraining Institute](https://www.biblicaltraining.org/programs/institute) program, made up of Core and Elective courses.
+
+### Core courses
 
 The 10 required courses of the BiblicalTraining Institute, in the recommended order.
 
@@ -19,7 +23,7 @@ The 10 required courses of the BiblicalTraining Institute, in the recommended or
 - [Spiritual Life of the Leader](sf502-spiritual-life-of-the-leader/README.md) (Dr. Stephen Martyn, 26 lessons)
 - [Pastoral Care and Leadership](pc501-pastoral-care-and-leadership/README.md) (Dr. John Johnson, 23 lessons)
 
-## Elective courses
+### Elective courses
 
 Optional courses from the Institute's elective list, in the order BiblicalTraining lists them.
 
