@@ -49,17 +49,10 @@ Matthew 13:44–46 · Matthew 25:1–13 · Luke 16:1–9 · Hebrews 9:27 · Luke
 
 ## Review questions
 
-1. What is the main point of the hidden treasure and the pearl?
-2. Why was the sermon urging people not to be like the wise virgins wrong?
-3. Why does the master commend the dishonest manager?
-4. How do Luke and Matthew describe the sheep differently, and what does each emphasize?
-5. How can Matthew apply the parable differently without contradicting Jesus?
-6. How does Stein define inerrancy?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Parables often place their emphasis at the end. Where does the stress fall in the parable of the workers in the vineyard?
-2. How does the generosity of the landowner challenge our sense of what is fair with God?
+1. What is the definition of a parable? How does this help you find the meaning of a parable and know how to apply it? Why is it important to not be distracted by the details?
+2. Choose one of the examples of the parables of the kingdom of God and apply the four principles of interpreting parables. What did you learn about the parable?
 
 ## So what for my faith?
 
@@ -67,12 +60,10 @@ Is God’s kingdom my greatest treasure? Am I ready to meet the Lord, and am I p
 
 ## Answer key
 
-1. God’s kingdom is the greatest treasure; secure it whatever the cost.
-2. He pressed a detail and missed the main point: be ready for the Lord’s coming.
-3. For his shrewdness in preparing for coming judgment, not for his honesty.
-4. Luke: “lost,” a sinner who repents (Jesus’ outreach to sinners); Matthew: “astray,” a believer who wanders (the church’s care for straying members).
-5. He draws out a legitimate implication: if God seeks the lost, how much more his own straying children.
-6. What the biblical writers, led by the Spirit, intended to say is without error.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. A parable is a brief or extended comparison (Hebrew mashal, Greek parabole) that makes one main point. Knowing this, we look for the single comparison the story makes and apply that point, rather than giving meaning to every detail; details make the story vivid but, pressed, lead us astray (e.g. the man who hides the treasure and buys the field is not a model of ethics; the wise virgins’ refusal to share is not the lesson).
+2. (Your exercise.) For example, the hidden treasure (Matt 13:44): one main point, God’s kingdom is the greatest treasure, worth any cost; Jesus’ hearers knew treasure was often buried in wartime and lost; Matthew pairs it with the pearl (13:45–46) to stress the kingdom’s surpassing worth; implication: give up whatever keeps us from it.
 
 ---
 

@@ -49,17 +49,11 @@ Matthew 7:3–5 · Matthew 6:2–6, 9 · Matthew 23:23–24 · Luke 14:26 · Mar
 
 ## Review questions
 
-1. What is the difference between hyperbole and overstatement?
-2. When is exaggeration dishonest?
-3. What does the “log in your eye” saying teach?
-4. How do Jesus’ own words and actions show that “hate father and mother” is exaggerated?
-5. What is Jesus’ point in “Do not swear at all”?
-6. How should we apply “Give to everyone who begs from you”?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why did Jesus sometimes use exaggerated language? What would be lost if He had spoken only in plain statements?
-2. What clues help us tell when a saying is meant as overstatement rather than as literal instruction?
+1. How does Dr. Stein show the importance of context when using exaggeration by comparing the two situations of balancing your bank statement and a love relationship? What is the difference that makes it acceptable in one situation but not the other?
+2. Four ways to recognize hyperbole are when the exaggeration is literally impossible, when it conflicts with what Jesus said elsewhere, when it conflicts with his behavior or when it conflicts with the Old Testament. Give an example of each from the gospels. In each example, how does it help you understand the meaning of what Jesus is saying by knowing that he is using hyperbole?
+3. Why is exaggeration an effective way to make a point? How have you used exaggeration recently?
 
 ## So what for my faith?
 
@@ -67,12 +61,11 @@ Jesus’ bold sayings are meant to stop me in my tracks. I’m quick to see my n
 
 ## Answer key
 
-1. Hyperbole is literally impossible; overstatement is possible but not meant literally.
-2. When only the speaker knows it is exaggerated and the hearer is misled.
-3. We easily see others’ small faults while missing our own big ones; deal with your own first.
-4. He condemned neglect of parents (Mark 7), commanded love even for enemies, and cared for his mother from the cross.
-5. Be people of such integrity that oaths are unnecessary; he himself answered under oath.
-6. Be generous and willing to be taken advantage of, but use wisdom; Paul says those unwilling to work shouldn’t eat.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Exaggeration deceives only when the hearer does not know it is exaggerated. A bookkeeper “exaggerating” a bank statement deceives, because precise literal language is expected; in a love relationship both know that “you’re the most beautiful woman in the world” is exaggeration, and love can hardly be expressed without it. The context and genre determine whether exaggeration is appropriate.
+2. Literally impossible: a log in your eye (Matt 7:3–5); straining out a gnat and swallowing a camel (Matt 23:23–24). Conflicts with Jesus’ teaching elsewhere: “hate father and mother” (Luke 14:26) versus his rebuke of those who neglected parents (Mark 7:9–13). Conflicts with his behavior: “Do not swear at all” (Matt 5:33–37), yet he answered under oath at his trial (Matt 26:63–64); he provided for his mother on the cross. Conflicts with the OT: “hate your parents” versus “Honor your father and mother”; God himself swore oaths (Heb 6:13–17). Seeing the hyperbole points us to the real meaning: we overlook our own large faults; love Jesus above all; be people whose word needs no oath.
+3. It is powerful, emotional language that grabs attention, shows what matters deeply to the speaker, and is memorable. (The rest is personal reflection.)
 
 ---
 

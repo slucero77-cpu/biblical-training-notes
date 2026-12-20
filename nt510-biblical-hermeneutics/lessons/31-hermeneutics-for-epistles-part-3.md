@@ -44,17 +44,12 @@ Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13
 
 ## Review questions
 
-1. How does Greek differ from English in showing who does what in a sentence?
-2. Why do small connecting words matter so much?
-3. What is the difference between the cause and the means of salvation in Ephesians 2:8?
-4. What does “this” in Ephesians 2:8 refer to, and how do we know?
-5. What does the present imperative in Romans 12:2 suggest?
-6. How does Philippians 2:13 relate to 2:12?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. In Ephesians 2:8–9, what does "this" refer to, and why does the grammar matter for our understanding of grace?
-2. How does studying a verse's grammar carefully deepen rather than dry out your faith?
+1. Key tools for understanding the meaning of a word include a dictionary and a concordance. What is the key tool for understanding the meaning of propositions/ sentences?
+2. According to Ephesians 2:8-9, what is the cause of your salvation? Why isn’t it faith? What medical example illustrates this idea? What does that teach you about God and how you should live your life?
+3. In Romans 12:2, what are the two words are in the imperative? How is that different from a statement of fact or a request? What are you doing in your life to accomplish these two things? As you think and pray about it, what is the Spirit leading you to do in addition to what you are doing now? How will that make a difference in your life?
+4. What is the connection between verses 12 and 13 of Philippians chapter 2? How does this make a difference in your relationship to God and how you live your life each day?
 
 ## So what for my faith?
 
@@ -62,12 +57,12 @@ My salvation rests on what Jesus did, not on how strong my faith feels today. Fa
 
 ## Answer key
 
-1. Greek uses word endings; English relies on word order.
-2. They set the relationship between clauses (cause, result, time, condition), which changes the meaning.
-3. Grace (Christ’s work) is the cause; faith is the means through which we receive it.
-4. The whole of salvation by grace through faith; “this” is neuter, while grace and faith are feminine.
-5. Stop being conformed: the Roman Christians were already being shaped by the world.
-6. Verse 13 gives the reason for verse 12: work out your salvation because God is at work in you.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. A grammar (understanding grammatical relationships: subject and object, and connecting words showing cause, result, purpose, condition, means and so on).
+2. Grace is the cause of salvation (“by grace”); faith is the means (“through faith”). Faith is not the cause, because without Christ’s death and resurrection faith saves no one; saying “I’m saved because I believe” slights God’s grace. The medical example: the medicine (Christ’s work) cures, and the syringe (faith) is how it enters. “This is not your own doing” (neuter) refers to the whole act of salvation. (The rest is personal reflection.)
+3. “Do not be conformed” and “be transformed” are both imperatives, commands rather than statements of fact or requests; “do not be conformed” is a present imperative with a negative, “stop being conformed.” We are transformed by the renewing of the mind, filling it with what renews it, such as Scripture. (The rest is personal reflection.)
+4. Verse 13 is the ground of verse 12: “work out (carry out) your salvation … for it is God who works in you, both to will and to work for his good pleasure.” Our working out rests on God’s work in us, never as a way to earn salvation. (The rest is personal reflection.)
 
 ---
 

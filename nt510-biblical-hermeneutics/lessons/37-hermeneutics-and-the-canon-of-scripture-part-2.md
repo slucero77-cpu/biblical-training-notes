@@ -52,17 +52,12 @@
 
 ## Review questions
 
-1. Explain the difference between an “authoritative collection of books” and a “collection of authoritative books.”
-2. Name the four factors that guided the church in recognizing the canon.
-3. How are the New Testament books arranged, and why?
-4. What is the difference between the canon being completed and being recognized?
-5. How would you answer someone who says Paul never thought he was writing Scripture?
-6. Why is removing 1 John 5:7 not “taking away” from the Bible?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How do Protestants and Catholics differ on the source of authority in interpreting Scripture?
-2. Why does it matter that Scripture is the final authority for faith and life? Where do you see that tested today?
+1. How has learning about the history of the cannon of scripture affected your confidence in the Bible we have today?
+2. What does it mean that the bible is inerrant? How would you respond to question of whether or not our English translations are inerrant?
+3. Describe the Protestant and Roman Catholic views on authority and scripture. Why is it important to have a proper view of authority and scripture?
+4. What questions do you still have about the canon of scripture? How can we rest assured in the canon of scripture in light of the superintendence of the Holy Spirit?
 
 ## So what for my faith?
 
@@ -70,12 +65,12 @@ The authority of my Bible does not rest on a church vote but on God, who spoke t
 
 ## Answer key
 
-1. The first says the church’s act of collecting gives the books authority (the Roman Catholic view); the second says the books already had God’s authority and the church recognized it (the Reformation view).
-2. Apostolic authorship, continuous usage, agreement with the rest of Scripture, and the Holy Spirit’s superintendence.
-3. Logically: the Gospels, Acts, Paul’s letters roughly by length, Hebrews, the general letters, and Revelation to close history.
-4. It was completed when the last book was written; it was recognized by the whole church over time, broadly by about 400.
-5. Whatever he thought about the future, he wrote as an apostle expecting his letters to be read in all the churches and obeyed as the Lord’s command (1 Thess 5:27; 2 Thess 3:14; 1 Cor 14:37).
-6. The verse was added by later copyists and is missing from the early manuscripts, so leaving it out refuses to add to God’s Word.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer. Most of the NT was never in question, and the God who sent his Son superintended its recognition.)
+2. Inerrancy means what the biblical authors meant by their words in the original writings is without error. Translations are not inerrant in themselves, but to the extent they faithfully reproduce the authors’ meaning they share that authority; careful study of the many copies lets us recover the originals with very high confidence.
+3. Roman Catholic view: the NT is an authoritative collection of books; authority rests in the church that made the collection. Protestant (Reformation) view: it is a collection of authoritative books; authority comes from God, and the church only recognized it. A proper view keeps Scripture above the church, so the church is judged by God’s word.
+4. (Personal reflection.) The canon was completed when the last book was written and recognized by about AD 400 through apostolic authorship, continuous use and agreement with Scripture, under the Holy Spirit’s superintendence; the God who sent his Son saw that the record was written, preserved and recognized.
 
 ---
 

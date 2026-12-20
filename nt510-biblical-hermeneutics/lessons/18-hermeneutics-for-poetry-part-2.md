@@ -57,17 +57,14 @@ Matthew 7:7–8 · Luke 6:27–28 · Matthew 6:9–10 · Matthew 7:17–18 · Lu
 
 ## Review questions
 
-1. Why is “ask, seek, knock” not three levels of prayer?
-2. What does Luke 6:27–28 show about loving enemies?
-3. Give an example of step parallelism and of chiastic parallelism.
-4. Why did Jesus teach so often in poetic form?
-5. How can you tell that an expression is an idiom?
-6. What does “Jacob I loved, Esau I hated” mean, and which passages show it?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does seeing the parallelism in Hebrew poetry help you understand what a verse is emphasizing?
-2. What idioms in your own language would confuse a reader 2,000 years from now? How does that help you read biblical idioms?
+1. Define: Synonymous parallelism; Antithetical parallelism; Climatic/step parallelism; Chiasmic parallelism
+2. How does understanding each of the four types of parallelism above aid in the interpretation of scripture?
+3. What have you learned in the past two lectures that has been particularly helpful in your study of poetry in scripture? Where have you struggled with poetry in the past?
+4. Define idiom. What makes idiom’s particularly challenging to interpret?
+5. Cite one idiom that you have used recently in the normal course of a conversation. We are over 2000 years removed from the culture and original language of the Bible. How do we identify idiomatic expressions in Scripture that are unfamiliar to us today?
+6. How do idioms demonstrate that meaning is not a property of the text? How do idioms demonstrate that the etymology of words is of little value in understanding the meaning of the text?
 
 ## So what for my faith?
 
@@ -75,12 +72,14 @@ Jesus doesn’t ask me to feel warm toward my enemies first; he asks me to do th
 
 ## Answer key
 
-1. It is synonymous parallelism: the same thought repeated three ways.
-2. Love is shown in actions: doing good, blessing and praying for them.
-3. Step: Matthew 10:40 or 5:17. Chiastic: Matthew 23:12 or Mark 8:35.
-4. Rhythm made his teaching easy to remember in an oral culture.
-5. It recurs, and it can’t be taken literally in context.
-6. God chose Jacob over Esau (“loved more, loved less”); see Genesis 29:30–31, Deuteronomy 21:15–17 and Luke 14:26 with Matthew 10:37.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Synonymous parallelism: the second line repeats the same thought in other words (“Ask, seek, knock,” Matt 7:7–8). Antithetical parallelism: the second line states the opposite (good tree, bad tree, Matt 7:17–18). Climactic or step parallelism: the second line goes a step further (“whoever welcomes you welcomes me, and whoever welcomes me welcomes the one who sent me,” Matt 10:40). Chiastic parallelism: an A–B, B–A pattern (“whoever exalts himself will be humbled, and whoever humbles himself will be exalted,” Matt 23:12).
+2. It keeps us from over-reading repetition (ask, seek, knock are one idea, not three levels of prayer); lines interpret each other (loving enemies means doing good, blessing and praying for them, Luke 6:27–28; each petition of the Lord’s Prayer explains the others); and it shows contrasts and emphasis.
+3. (Personal reflection; no set answer.)
+4. An idiom is an expression whose meaning cannot be worked out from the literal meaning of its words (“break a leg”). They are hard because they belong to a culture and language far from ours, and reading them literally misleads (e.g. “Jacob I loved, Esau I hated”; “shuts up his bowels”).
+5. (Your example.) We identify biblical idioms when the expression recurs in similar ways and when it cannot be literal in its context (e.g. “hate” meaning “love less,” Gen 29:30–31; Luke 14:26 with Matt 10:37). Thought-for-thought translations can help.
+6. An idiom’s words on paper do not carry its meaning; the user’s meaning does (“really bad” can mean “really good”), so meaning comes from the author, not the text. And the history of a word (etymology) tells little: “hate father and mother” means “love less,” not literal hatred.
 
 ---
 

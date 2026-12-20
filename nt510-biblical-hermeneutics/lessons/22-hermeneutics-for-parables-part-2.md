@@ -53,17 +53,11 @@ Luke 10:25–37 · 1 Kings 12:1–20 · 2 Kings 17:5–41 · John 4:9 · John 8:
 
 ## Review questions
 
-1. What was Jülicher’s key contribution?
-2. What was C. H. Dodd’s key contribution?
-3. What are the four principles for interpreting parables?
-4. How do Luke 10:29 and 10:36 point to the parable’s main point?
-5. How would Jesus’ audience have reacted to a Samaritan hero, and why?
-6. What is the “twist” between the lawyer’s question and Jesus’ question?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does the Good Samaritan's answer to "Who is my neighbor?" challenge you today?
-2. Why is it a mistake to turn every detail of a parable into a hidden symbol?
+1. Since a parable is a comparison that teaches one basic point, how do you interpret a parable differently from the way you interpret an allegory? When you assign a meaning to every detail in a parable, how does it detract from focusing on the main point of the parable? Give an example from the parable of the good Samaritan. What do you think is the primary meaning of the parable of the Good Samaritan? Why? How will it affect your relationship to God and how you live each day?
+2. What are four principles for interpreting a parable? How does this model of interpretation apply to the parable of the good Samaritan? What does it teach you about your relationship with God and how you can apply it to your life?
+3. What did you think about the Cabbage Patch version of the parable of the good Samaritan? How would you write this parable in a way that is specific to the culture in your community?
 
 ## So what for my faith?
 
@@ -71,12 +65,11 @@ The question isn’t “Who deserves my love?” but “Will I be a neighbor to 
 
 ## Answer key
 
-1. Parables are not allegories; they generally teach one main point.
-2. We should understand a parable as Jesus’ first-century audience would have.
-3. One main point; what Jesus meant; what the Gospel writer meant; how it applies today.
-4. The question before and the question after both concern who is a neighbor, so the parable is about being a neighbor.
-5. With shock and offense; Jews and Samaritans had been bitter enemies for centuries.
-6. The lawyer asked who qualifies as his neighbor; Jesus asked who acted as a neighbor.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. In an allegory (like Pilgrim’s Progress) the details carry meaning and should be interpreted; a parable makes one basic comparison, and the details make the story vivid (going “down” to Jericho is geography; oil and wine are first aid). Assigning meaning to every detail distracts from the main point and smuggles in other teachings. The main point: the frame “Who is my neighbor?” (10:29) and “Which of these proved to be a neighbor?” (10:36) shows the parable teaches what it means to be a loving neighbor, even to enemies, not Christ’s saving work. (The rest is personal reflection.)
+2. (1) Seek the one main point; (2) seek what Jesus meant to his first hearers; (3) seek what the Gospel writer meant; (4) seek how it applies to us. For the Good Samaritan: the main point is being a neighbor; to Jesus’ hearers a “good Samaritan” was a contradiction, so the despised outsider shames the respected priest and Levite and indicts racial and religious superiority; Luke highlights outcasts and Samaritans; and today we must love whoever is in need, across every barrier. (The rest is personal reflection.)
+3. (Personal reflection. Clarence Jordan’s Cotton Patch Version sets the story on a Georgia highway with a Black man rescuing a white man, recapturing the shock of the original.)
 
 ---
 

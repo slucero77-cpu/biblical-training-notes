@@ -51,17 +51,12 @@ Joshua 6 · Mark 6:30–44 · Mark 8:1–10 · Matthew 14:22–33 · Deuteronomy
 
 ## Review questions
 
-1. What six features mark the supernatural approach?
-2. How does the rationalist approach explain the feeding of the 5,000, and what does it do to the author’s meaning?
-3. How is the mythical approach like each of the other two?
-4. Why does Stein include “consciously” in his definition of meaning?
-5. According to Borowitz, what really divides traditionalists and liberals?
-6. What presupposition in Bultmann’s historical method decides the outcome in advance?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How do a person's assumptions about whether miracles can happen shape how they read the Gospels?
-2. What presuppositions do you bring to the Bible? Which ones are healthy, and which might need to be examined?
+1. Which approach to miracles in scripture do you find most convincing (Supernatural, rational, or mythical)? Why?
+2. How does your presuppositions about the possibility of miracles determine the way you read and interpret the Bible, especially the Gospels? Which presupposition about miracles is consistent with Jesus being God in the flesh? Why?
+3. Why do presuppositions matter in conversation? Why is it particularly necessary to identify presuppositions with those who differ that you?
+4. What are some presuppositions that you approach scripture with? Can you identify any unhelpful/unhealthy presuppositions?
 
 ## So what for my faith?
 
@@ -69,12 +64,12 @@ I bring beliefs to every page I read. Believing that God is living and active do
 
 ## Answer key
 
-1. The events happened, as recorded; the text presents a divine event; natural causes are irrelevant; history is open to God; the author’s meaning is kept.
-2. As people sharing their food after a boy’s example; it rejects what the author meant.
-3. Like the rationalist, it assumes miracles can’t happen; like the supernaturalist, it accepts that the text proclaims a divine act.
-4. To rule out claims about unconscious “deeper” meanings the author never intended.
-5. Epistemology: how one knows what is true (revelation and tradition versus modern human knowledge).
-6. That history is a closed chain of cause and effect, so miracles cannot happen.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Your judgment.) Supernatural: the events happened as recorded and were acts of God; history is open to God, and the author’s meaning is kept. Rationalist: miracles cannot happen, so a natural event lies behind the story (the feeding of the 5,000 becomes sharing); the author’s meaning is rejected. Mythical (Strauss): miracles cannot happen, but the text proclaims a divine event, so the story is a myth with a deeper, unconscious meaning. Dr. Stein holds the supernatural approach.
+2. If miracles are ruled out in advance, the Gospels must be explained away or treated as myth before reading, and the conclusion is fixed before the evidence. Only a presupposition open to the supernatural is consistent with Jesus being God in the flesh, since his incarnation and resurrection are themselves miracles. (The rest is personal reflection.)
+3. People who disagree often differ not over the evidence but over what they assume is possible (epistemology). Arguing evidence with someone who rules out miracles in advance goes nowhere until presuppositions are addressed (Borowitz); identifying them clarifies where the real disagreement lies.
+4. (Personal reflection; no set answer.)
 
 ---
 

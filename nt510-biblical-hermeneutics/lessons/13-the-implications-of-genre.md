@@ -49,17 +49,12 @@ Proverbs 3:9–10 · Proverbs 10:3–4 · Proverbs 13:21 · Proverbs 15:1 · Pro
 
 ## Review questions
 
-1. How do Caird’s kinds of “meaning” match Stein’s vocabulary?
-2. Why does Stein compare genres to the rules of a game?
-3. What is a proverb?
-4. What is wrong with preaching Proverbs 22:6 as a guarantee?
-5. How do biblical proverbs differ from proverbs of other cultures?
-6. What was the mistake of Job’s friends?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why does recognizing the genre of a passage matter before we try to interpret it?
-2. Proverbs state general truths, not guaranteed promises. How does that help when a proverb does not seem to come true in your life?
+1. What is the, “intentional fallacy?” What is the danger of interpreting scripture using this appproach? How do avoid this when you are reading and studying the Bible?
+2. How does Dr. Stein describe what a proverb is? Why is it important when you are preaching or using a proverb as a reference to note that there are exceptions? What is an example of a proverb that has been true in your life? What’s an example of an exception? What are you doing to read and apply the teachings in the book of Proverbs to your life on a regular basis?
+3. How did Job’s friends misapply the proverbs they were quoting? Why is it important to remember that there are exceptions to proverbs when we see people struggling with wayward children or other difficulties in their lives? Who is someone that you know that could use a word of grace and encouragement from you?
+4. What’s the key to properly understanding a proverb?
 
 ## So what for my faith?
 
@@ -67,12 +62,12 @@ Proverbs give me wise patterns for life, not formulas that force God’s hand. I
 
 ## Answer key
 
-1. Referent = subject matter; value = significance; entailment = implication; sense and intention = meaning.
-2. You can’t understand a game without its rules, and you can’t interpret a literary form without knowing its rules.
-3. A short, pithy saying that states a general truth and allows exceptions.
-4. It turns a general truth into a promise, burdening faithful parents of prodigals with false guilt.
-5. They come from wise people who viewed life through God’s revelation.
-6. They treated true proverbs as universal and applied them to Job, who was an exception.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The “intentional fallacy” (Wimsatt and Beardsley) claims we cannot know an author’s intention because we cannot relive his inner experiences. Dr. Stein’s reply: we are not seeking the author’s feelings or mental acts but what he meant by his words. The danger is detaching meaning from the author and making it what we want; we avoid it by seeking the author’s meaning through his shareable words, genre and context, not by guessing at his mental experiences.
+2. A proverb is a short, pithy saying, often poetic, expressing a general truth that allows exceptions. Noting exceptions matters because a proverb is not a promise (e.g. “Train up a child,” 22:6; godly Eli had wayward sons); treating it as a guarantee can wound people. (The rest is personal reflection.)
+3. Job’s friends quoted true proverbs (Job 4:7–9; 5:15–16; 8:3–7) but treated general truths as universal, applying them where they did not fit: Job was the exception. Remembering exceptions lets us comfort, for example, parents of prodigals instead of clubbing them with a proverb. (The rest is personal reflection.)
+4. Recognize its genre: a proverb states a general truth, usually true, not a universal law or promise, so it must be applied wisely to fitting situations.
 
 ---
 

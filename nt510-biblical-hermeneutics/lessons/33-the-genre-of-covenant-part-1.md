@@ -49,17 +49,11 @@
 
 ## Review questions
 
-1. What is the difference between a parity covenant and a suzerain covenant?
-2. Why is the Abrahamic covenant called gracious but one-sided?
-3. Name three places in the New Testament where covenant appears.
-4. What are the parts of the Sinai covenant in Exodus 20?
-5. What does the order (prologue before stipulations) teach about faith and works?
-6. What is “parallelomania”?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What is a covenant, and how do ancient treaties help us understand God's covenants with Israel?
-2. Why is it significant that God chose to relate to His people through covenant?
+1. What is the difference between a parity covenant and a suzerain covenant? Was the covenant between God and Abraham a parity or suzerain covenant? How did God honor his covenant hundreds of years later when the descendants of Abraham were in Egypt? What does that teach you about God and change the way you live?
+2. In Mark 14: 22-25, what does Jesus say to remind the disciples of Abraham’s covenant and indicate how he is going to fulfill it? As you celebrate the Lord’s Supper, reflect on the fact that you are celebrating the continuing fulfillment of the covenant that God made with Abraham in person, thousands of years ago. How does the weight of that affect your relationship with God and make a difference in how you live?
+3. What are first four elements of a suzerain covenant in the Ancient Near East that are included when God renewed his covenant with the people of Israel at Mount Sinai in Exodus 20? What does it teach you about faith and works? What does this teach you about your relationship to God and make a difference in how you live?
 
 ## So what for my faith?
 
@@ -67,12 +61,11 @@ God set me free before he asked anything of me. The commandments are not a ladde
 
 ## Answer key
 
-1. A parity covenant is between equals; a suzerain covenant is set by a king and accepted or rejected by the people.
-2. God graciously offers it, but he alone sets the terms; there is no bargaining.
-3. Any three: Mark 14:24; Luke 22:20; 1 Corinthians 11:25; Acts 3:25; Hebrews 8.
-4. Preamble, historical prologue, stipulations, and provision for public reading.
-5. God’s saving grace comes first; obedience is the response that keeps people faithful within the covenant, not the way in.
-6. Seeing borrowing everywhere based on superficial similarities.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. A parity covenant is between equals; a suzerain covenant is one where a king sets the terms and the people accept or reject them. God’s covenant with Abraham was a suzerain covenant: God set the terms and gave circumcision as its sign (Gen 17:1–14). Hundreds of years later, when Israel groaned in Egypt, God “remembered his covenant with Abraham, with Isaac, and with Jacob” and began the Exodus (Exod 2:23–25). (The rest is personal reflection.)
+2. Jesus says, “This is my blood of the covenant, which is poured out for many” (14:24; Paul: “the new covenant in my blood,” 1 Cor 11:25), showing he fulfills God’s covenant promises by his death (compare Peter: “you are the heirs … of the covenant” made with Abraham, Acts 3:25). (The rest is personal reflection.)
+3. Preamble: the covenant maker identifies himself, “I am the LORD your God”; historical prologue: what he has graciously done, “who brought you out of the land of Egypt”; stipulations: the Ten Commandments (20:3–17); provision for public reading (Moses read the book of the covenant, 24:7). Grace comes before law: obedience responds to grace already given and does not earn entry. (The rest is personal reflection.)
 
 ---
 

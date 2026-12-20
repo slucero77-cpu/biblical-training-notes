@@ -50,17 +50,12 @@ Matthew 20:1–16 · Luke 15:1–2, 11–32 · Luke 18:2 · Mark 12:29–31 · M
 
 ## Review questions
 
-1. Why do “God is sovereign” and “justification by faith” fail as the main point of the vineyard parable?
-2. What are the three sub-rules for finding the main characters and point?
-3. How does reversing the order of payment show the parable’s emphasis?
-4. Whom were these two parables aimed at, and why?
-5. Name two vivid details in the picture part of the prodigal son.
-6. Why can’t Tertullian’s allegory be Jesus’ meaning?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What did Jesus' first hearers understand when they heard the parable of the tenants in the vineyard?
-2. How does knowing the original setting of a parable keep us from reading our own ideas into it?
+1. What is the Rule of End Stress? How does this help us interpret difficult parables?
+2. How does evaluating direct discourse help us in interpreting parables?
+3. When interpreting the parable of the workers, what are some of the problems with the allegorical interpretation? How would you interpret it using the four principles? How does the Rule of the End Stress used in this parable? How is direct discourse used? What did you learn about God and how will you live differently?
+4. When interpreting the parable of the workers, what are some of the problems with the allegorical interpretation? How would you interpret it using the four principles? How does the Rule of the End Stress used in this parable? How is direct discourse used? What did you learn about God and how will you live differently?
 
 ## So what for my faith?
 
@@ -68,12 +63,12 @@ Can I rejoice when someone who lived far from God is welcomed home, or do I keep
 
 ## Answer key
 
-1. The owner isn’t free with the first workers (he must pay them fairly), and the first workers are paid for work, not by grace.
-2. Who the main characters are (usually two or three), what comes at the end, and where direct discourse and the most space fall.
-3. Told Jesus’ way, it ends with grumbling and the owner’s question, putting the focus on the resentful first-hour workers.
-4. At Pharisees and scribes who grumbled that Jesus welcomed sinners.
-5. Any two: feeding pigs for a Gentile; craving the pigs’ food; the father running; the robe and ring; “this son of yours.”
-6. His hearers could not have understood those details as baptism or the Lord’s Supper.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Good storytellers save the punch line for the end, so the end of a parable usually carries its emphasis. In the laborers in the vineyard, Jesus has the last hired paid first so the story ends with the first-hour workers grumbling and the owner’s question, “Do you begrudge my generosity?” (20:15); retelling it the other way ends in praise and loses the point.
+2. The conversation in direct speech shows which characters matter and where the point lies: in the laborers it is between the owner and the first-hour workers; in the prodigal son, between the father and the older brother.
+3. Allegory (Irenaeus, Origen) made each hour a period of history and the denarius salvation, meanings Jesus’ hearers could not have seen; readings about God’s sovereignty or justification by faith also miss it, since the first workers are paid fairly, not by grace. Four principles: the main point is God’s generosity to latecomers and the wrongness of begrudging it; Jesus aimed it at scribes and Pharisees who resented his welcome of tax collectors and sinners; Matthew applies it to those entering the kingdom at the last hour; we should rejoice when others receive grace. End stress: the story ends with grumbling and the owner’s question. Direct discourse: the owner and the first-hour workers. (The rest is personal reflection.)
+4. (This repeats Question 3 in the course guide; see the answer above. Applied to the prodigal son: the main characters are the father and the older brother, the story ends with their conversation, and it invites grumbling “older brothers,” the Pharisees and scribes of 15:1–2, to join the celebration over sinners who return; Tertullian’s allegory of baptism and the Lord’s Supper fails because Jesus’ hearers could not have seen it.)
 
 ---
 
