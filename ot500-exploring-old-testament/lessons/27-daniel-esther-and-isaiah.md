@@ -56,30 +56,16 @@ Daniel 2 · Daniel 5 · Daniel 7–12 · Esther 2 · Esther 4:14 · Esther 8:8�
 
 ## Review questions
 
-1. What is the main message of Daniel, and how is the book structured?
-2. Why doesn’t a story’s style determine its historicity?
-3. List five characteristics of apocalyptic literature.
-4. Why should Esther not be read mainly as a model for behavior?
-5. What is the significance of God’s name not appearing in Esther?
-6. Why did many exiles not return, and what did Isaiah 40–66 urge them to do?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How do Daniel and Esther show God's care for His people under foreign rule?
-2. How can you remain faithful as a minority in your culture?
+1. What is the main message of Daniel? How can this message convey hope to us today? How would you communicate the message of Daniel to a new believer?
+2. How should Esther be read and used? How should it not be used? What are the most pertinent aspects of Esther that can apply to your life?
+3. What does the second part of Isaiah envision? Why is the second half so important for understanding the message of the entire book?
 
 ## So what for my faith?
 
 Daniel reminds me that the powers of this world are temporary and Christ’s kingdom is forever. Esther shows that God stays faithful even to people who have drifted. Isaiah challenges me not to settle for comfort when God is calling me home to wholehearted worship.
 
-## Answer key
-
-1. Earthly empires will pass and God’s eternal kingdom will come; six chapters of stories followed by six of visions.
-2. True events can be told in popular forms and fiction can be dressed up as scholarship; style says nothing about truth.
-3. Any five: visions, the sweep of history, numerical codes, symbols, images, encouragement, prophet-angel dialogue, hidden truth revealed.
-4. Esther and Mordecai were accommodated, secularized Jews whose actions were mixed; the book shows God’s faithfulness, not ideal conduct.
-5. It signals a secular setting among people who were Jewish ethnically but not religiously; God works there unnamed.
-6. They had prospered in Persia and Judah was poor and in ruins; Isaiah urged them to return to Zion and worship God there.
 
 ---
 

@@ -45,32 +45,17 @@ Rev 1:4–5 · Rev 1:14–20 · Rev 2:1–29 · Rev 3:1–22 · Rev 6:12–17 ·
 
 ## Review questions
 
-1. Describe the four schools of interpreting Revelation. Which does Stein favor?
-2. Why does Stein reject the church-historical approach?
-3. What are three ways to relate the seals, trumpets and bowls?
-4. What evidence suggests the series repeat rather than follow one another?
-5. Why are the seven churches listed in that order, and why seven?
-6. How does each letter connect to the vision of chapter 1?
-7. What does it mean to “conquer” in Revelation?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Which problems in the letters to the seven churches are most relevant to the church today?
-2. How can dying be “conquering” in Revelation, and what does the Lord promise those who overcome?
+1. There is no reason to believe that the letters to the seven churches (chapters 2 & 3) were not written to actual churches, about real issues. What are some of the problems that are addressed? Which issues do you find still relevant in today’s Church?
+2. Which school of interpretation do you most align with when it comes to interpreting Revelation? Why?
+3. Reflect on Dr. Stein’s discussion on conquering. How could dying be consider conquering? If not protecting us from death, what does the Lord promise to us when we face affliction?
+4. Why would it seem strange to think that the way you read this book and identify with it is by sitting at a desk with large sheets of paper to diagram out the end times? How does context help us understand how to respond to this book properly? How might one respond to the book of Revelation properly?
 
 ## So what for my faith?
 
 Revelation is not mainly a code to crack or a chart to draw; it is a call to hold on. Christ promises the one who conquers life, a new name and a place with him. For the first readers, conquering meant staying faithful to the point of death. I need that same steady loyalty in whatever pressure I face.
 
-## Answer key
-
-1. Church-historical (eras of church history), spiritual (timeless good vs. evil), futurist (chapters 4–22 still future), preterist (events of John’s day). Stein favors a combination of preterist and futurist.
-2. Its interpreters never agree on which church or event matches which period, showing it is speculative.
-3. Consecutive (21 events); the seventh seal contains the trumpets, which are then repeated in the bowls; or a threefold repetition of the same events.
-4. The trumpets and bowls closely parallel each other, and each series seems to reach the very end before the story starts again.
-5. They follow a geographical circuit through Asia; seven, the number of completeness, shows the message is for all churches.
-6. Each letter introduces Christ using a detail from the vision of chapter 1, such as the seven stars, the sword, or eyes like fire.
-7. Remaining faithful to Christ, even if it means dying for him.
 
 ---
 

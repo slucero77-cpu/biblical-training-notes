@@ -100,28 +100,15 @@ Acts 7:60
 
 ### Review questions
 
-1. What three groups shaped Anglo-Saxon, and what later added French to English?
-2. How did ordinary people learn the Bible before it was translated into their language?
-3. What was Wycliffe’s Bible translated from, and why?
-4. Name two ways Tyndale’s New Testament revealed his Lutheran sympathies.
-5. What two firsts belong to Miles Coverdale?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What do you hope to gain from studying how to interpret the Bible, and why does it matter for your walk with God?
-2. Why is it helpful to use precise terms (like meaning, significance, genre) when we talk about understanding Scripture?
+1. What do you hope to learn from this class? What questions about biblical interpretation do you hope this class will answer?
+2. What different genres of Biblical literature are you aware of? Why do you think it is important to be able to identify the genre of the text you are studying?
+3. Why do you think it is important to be precise and consistent in defining the terms we use in discussing biblical interpretation?
 
 ### So what for my faith?
 
 People died so I could read the Bible in my own language, and I often leave it closed. Tyndale’s last prayer was for the king who was killing him. I want to treasure the Bible I own and to pray for those who oppose the gospel, not curse them.
-
-### Answer key
-
-1. The Angles, Saxons and Jutes; the Norman Conquest of 1066 brought in French.
-2. Through church art (stained glass, carved doors), preaching, and traveling singers who sang Bible stories.
-3. The Latin Vulgate, because he did not know Greek or Hebrew.
-4. Any two: “repentance” for “penance,” “congregation” for “church,” “elder” for “priest,” Luther’s order of the last four books, his preface on justification.
-5. He published the first complete printed English Bible, and he was the first to separate the Apocrypha from the Old Testament.
 
 ## Lesson 2: Early Beginnings, Part 2
 
@@ -181,30 +168,16 @@ Genesis 3:7 · Revelation 13:18 · Revelation 14:8 · Revelation 16:14
 
 ### Review questions
 
-1. Why did John Rogers publish under the name “Thomas Matthew”?
-2. What two changes made the Great Bible acceptable to church and crown?
-3. What firsts belong to the Geneva Bible, and why did bishops and kings dislike it?
-4. How was the King James translation organized?
-5. Why was the Douay-Rheims translated from the Vulgate?
-6. What concern does Stein raise about today’s many English translations?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does knowing the long, costly history of the English Bible change the way you value the Bible on your shelf?
-2. Many people gave their lives so others could read Scripture in their own language. What does that suggest about how often you should read it?
+1. In a time when only the religious elite had access to the Bible, what is the importance of translating the Bible into a language accessible to the masses?
+2. What Bible translation do you use? Why?
+3. By 1414 it became a capital offense to be found reading an English translation of the Bible, yet many continued to translate and read the Bible in English. What does this say about their affection for God’s word? How would you assess your affection for God’s word?
+4. Do you enjoy reading and studying the Bible? Why or why not? What do you think you could do that would cause you to enjoy it more?
 
 ### So what for my faith?
 
 The Bible I read stands on a long line of faithful translators. I should be grateful for good translations rather than suspicious of every new one, and I can support work that brings Scripture to people who still have none.
-
-### Answer key
-
-1. To hide his identity and avoid Tyndale’s fate (he was later found out and burned in 1555).
-2. It restored the traditional order of New Testament books, and it had no notes.
-3. It was the first English Bible with verse numbers and had extensive study notes; its notes were Calvinistic and attacked the papacy and rulers.
-4. Forty-seven scholars in six panels (three Old Testament, two New Testament, one Apocrypha), followed by a final committee drawn from the panels.
-5. The Council of Trent had made the Vulgate the authoritative text for the Catholic Church.
-6. Many versions are produced partly because they sell, while many languages still have no Bible at all.
 
 ## Lesson 3: Hermeneutical Issues, Part 1
 
@@ -255,28 +228,14 @@ Matthew 1:18–25 · Isaiah 53:7 · 1 John 5:6–8 · Revelation 22:18–19 · J
 
 ### Review questions
 
-1. Why is there no exact equivalence between words in different languages?
-2. How does Matthew 1:18–25 show the problem of translating across cultures?
-3. Why do modern translations differ from the KJV in some passages?
-4. Give two reasons 1 John 5:7 is not considered original.
-5. How should a pastor handle disputed passages with a congregation?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Have you ever compared two Bible translations and noticed a real difference? What did you learn from it?
-2. What are the strengths and weaknesses of a word-for-word translation compared with a thought-for-thought one?
+1. Does learning of the difficulty of translation increase or decrease your confidence in the text of your English bible? What questions does it raise for you?
+2. Go to a website like biblegateway.com and read a verse that is familiar to you using different translations. Include the Amplified Bible and the Message. Does it help you better understand the meaning of the verse? Why or why not? How does this illustrate the challenge of translating from one language to another?
 
 ### So what for my faith?
 
 God’s word comes to me through careful, honest work on the manuscripts. I don’t have to fear textual questions. I can trust that faithful scholars are guarding the Bible from additions as well as losses, and I can speak about these issues with humility.
-
-### Answer key
-
-1. Language is part of culture, and no two cultures are the same; words overlap in meaning but never match completely.
-2. Joseph and Mary are betrothed yet called husband and wife and need a divorce to separate. Betrothal was a binding union with no exact English equivalent.
-3. Modern translations use thousands of older manuscripts found since 1611; the KJV used Erasmus’s text based on a few late manuscripts.
-4. Any two: it appears in only a few late manuscripts, mostly in margins; the one manuscript with it in the text is from the 16th century; early church fathers never quoted it in the Trinitarian debates.
-5. With humility and care: know the congregation, build trust before reaching those passages, and explain that the goal is to keep anything from being added to God’s word.
 
 ## Lesson 4: Hermeneutical Issues, Part 2
 
@@ -324,30 +283,14 @@ John 21:2 · Exodus 20:14 · 1 Corinthians 6:9 · John 8:11 · Psalm 119:161 · 
 
 ### Review questions
 
-1. What was wrong with the Living Bible’s rendering of John 21:2?
-2. Why can a translation be accurate yet hard to use?
-3. Give three KJV words whose meaning has changed.
-4. What makes a translation “universal”?
-5. How does Matthew 1:25 show theological bias in translation?
-6. Why is “Which translation has the highest Christology?” the wrong question?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Which translation do you use most, and why? Would a second translation help your study?
-2. How can comparing versions help you notice what the original text is actually saying?
+1. Why might it be important to reference multiple translations in your study of the bible?
+2. Go to a website like biblegateway.com and read 1 Corinthians 13 in the King James version and a couple other versions. How is this an example of how words in a language change meaning over time? Why is this an ongoing issue for any translation? We are all beneficiaries of the careful and arduous task of translation, with many accurate and readable English translations. Are their individuals in your life that God is calling you to share his Word with? Are there translation efforts for other peoples and languages that God may be calling you to support?
 
 ### So what for my faith?
 
 I should choose Bibles for accuracy and clarity, not because they support what I already believe. God’s word doesn’t need my help. I can let it speak plainly and trust that the truth about Christ is there.
-
-### Answer key
-
-1. It added an interpretation (“my brother James and I”); the text says “the sons of Zebedee.”
-2. Very literal wording (like the NASB) can be awkward and hard to read in long passages.
-3. Any three: charity, besom, outlandish, let, waxed, wist, ghost, suffer, gay.
-4. It avoids regional idioms, weights and coins, and is checked by translators from several English-speaking countries.
-5. “Though he knew her not” was used to support Mary’s perpetual virginity, while the Greek normally means “he did not know her until.”
-6. The goal is accuracy. Translators should render passages about Christ faithfully, not raise or lower them.
 
 ## Lesson 5: Various Issues in Hermeneutics
 
@@ -401,30 +344,15 @@ Isaiah 53:7 · Mark 8:34 · Luke 13:18–21 · Luke 15:3–10 · Luke 1:11–38 
 
 ### Review questions
 
-1. Why can no translation ever be final?
-2. According to Stein, what exactly is inerrant?
-3. Contrast word-for-word and thought-for-thought translation, with an example of each.
-4. How did the NRSV obscure Luke’s intention in Luke 13 and 15?
-5. Why is Stein cautious about study Bibles and footnotes?
-6. Name two translation differences in Galatians 3:23–28.
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does belief in the inerrancy of the original writings relate to the translations we read today?
-2. Why can we trust our translations even though no translation is perfect?
+1. In describing inerrancy, Stein notes that the translation of the original language texts into English is not inerrant but what the Biblical authors meant by these words and the English to the extent that the English translation faithfully reproduces that, it is without error. Knowing this, the translators bear a burden in producing an English translation that correctly captures the authors words and intentions. How does this look different between word for word and thought for thought translations? How does translation approach effect the readers ability to decipher what the author meant?
+2. Stein expresses a concern about footnotes in bibles due to our tendency to assign scriptural authority to them because they are found in our bible. In your experience, how have you found footnotes helpful? Are you prone to assign too much authority to footnotes?
+3. Do you prefer to use a thought for thought or word for word translation? Why?
 
 ### So what for my faith?
 
 My confidence rests on what God said through the biblical authors, not on one English version. I can use different translations for different purposes, and I should hold study-Bible notes loosely: they are helpful human opinions, not Scripture.
-
-### Answer key
-
-1. Language keeps changing, so even a perfect translation would need updating for later readers.
-2. What the biblical authors meant by their words; a translation is without error to the extent it faithfully reproduces that meaning.
-3. Word-for-word seeks the closest English equivalent for each word (KJV, NASB, RSV); thought-for-thought seeks the best expression of the meaning (NIV, REB).
-4. It changed “a man” to “a person,” blurring Luke’s deliberate pairing of a man and a woman in back-to-back parables.
-5. Notes printed beside Scripture borrow its authority, so readers trust them more than they deserve.
-6. Any two: “before faith” vs. “before this faith”; law as jailer “until” Christ vs. tutor “to” Christ; “in Christ Jesus” as describing faith or sonship; “clothed” vs. “clothed yourselves”; “the promise” vs. “promise.”
 
 ## Lesson 6: Introduction to Hermeneutics, Part 1
 
@@ -478,30 +406,16 @@ Luke 24:27 · Acts 14:12 · Galatians 3
 
 ### Review questions
 
-1. What are the three components of communication?
-2. Why does Stein say a text cannot “mean” anything by itself?
-3. What is the window-or-mirror question, and how does reader-response answer it?
-4. Give two everyday examples that show we assume author-centered meaning.
-5. What is the intentional fallacy, and how does Stein answer it?
-6. Why is radical historicism overstated?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Who determines what a text means: the author, the reader, or the text itself? Why does the answer matter so much?
-2. Have you ever heard someone say, "What this verse means to me is..."? How would you respond gently but clearly?
+1. Prior to this lecture, who or what would you say assigns meaning to a text?
+2. What are the implications of saying that the text itself assigns meaning? What are the implications of saying the reader assigns meaning?
+3. Why does Dr. Stein teach that the author assigns meaning to the text? How is this consistent and supported by the doctrine of inspiration of Scripture? How does this affect the way you read and study the Bible?
+4. Read Luke 24:45. When studying scripture we’re not only dealing with an inspired text, but we also have a God who is able to open our minds to understand. How then do prayer and bible study function hand in hand? Take time to ask God to open your mind to understand his words.
 
 ### So what for my faith?
 
 If I read the Bible as a mirror, I will only ever hear myself. I want to read it as a window, asking what God said through Paul, Luke and the prophets, and then letting that meaning correct and shape me.
-
-### Answer key
-
-1. An author, a text and a reader.
-2. Meaning is a product of thought, and texts are ink and paper; they can convey meaning but cannot think or mean.
-3. Whether a text lets us see another’s world (window) or reflects our own thoughts (mirror); reader-response treats it as a mirror.
-4. Any two: turning to Romans to understand Galatians; wanting a teacher’s words understood as he meant them; judging translations by faithfulness to the author; debates over the Constitution, art restoration or a composer’s score.
-5. The claim that we cannot know an author’s inner experience; Stein agrees we cannot relive it but says we seek what the author meant by his words, which his words reveal.
-6. Understanding another culture is hard but not impossible, and our shared humanity in God’s image gives common ground.
 
 ## Lesson 7: Introduction to Hermeneutics, Part 2
 
@@ -557,30 +471,15 @@ Ephesians 5:18 · Matthew 5:21–48 · Mark 9:43–47 · John 2:19–21 · Mark 
 
 ### Review questions
 
-1. Why can the meaning of a text never change?
-2. Using Ephesians 5:18, explain the difference between meaning and implications.
-3. Why do cashews not fit the pattern of Ephesians 5:18?
-4. What is the difference between the norms of language and the norms of utterance?
-5. How does subject matter differ from meaning in Mark’s story of the storm?
-6. Who determines implications, and who determines significance?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What is the difference between a passage's meaning, its implications, and its significance for you?
-2. Think of a familiar verse. What did the author mean, and what new implication might it have in your own situation?
+1. Define the following: Meaning; Implications; Significance.
+2. How does properly defining meaning, implications, and significance - and who assigns each - affect the way you study the bible?
+3. What did you find particularly challenging in this lecture? Why? How were your encouraged by this lecture?
 
 ### So what for my faith?
 
 I can’t escape a command by finding a case Scripture didn’t name, like the boy who bought the game at Walmart. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.
-
-### Answer key
-
-1. It is what an author meant at a moment in history, and the past cannot be changed.
-2. Paul’s meaning was not to get drunk on wine; implications are other cases that fit his pattern, such as beer, whisky or narcotics, even if he never thought of them.
-3. The pattern concerns substances that make you lose control of your mind and actions; cashews don’t do that.
-4. Norms of language are the possible meanings a word can have (dictionary); norms of utterance are the specific meaning in context (grammar and context).
-5. Subject matter includes facts about the lake, storms and boats; the meaning is Mark’s purpose: to show that Jesus is the Son of God, Lord over nature.
-6. The author determines implications (we discover them); the reader determines significance by responding.
 
 ## Lesson 8: Vocabulary for Interpretation, Part 1
 
@@ -625,30 +524,16 @@ Exodus 21:23–25 · Exodus 21:28–30 · Deuteronomy 22:8 · Deuteronomy 6:6–
 
 ### Review questions
 
-1. What word does Stein add to his definition of meaning, and why?
-2. What is an implication, and who controls it?
-3. How does the parapet law of Deuteronomy 22:8 apply to a modern swimming pool?
-4. What principle does “eye for an eye” teach, and why is it not a call to revenge?
-5. How might the command about the holy kiss be obeyed in a culture where kissing is not a greeting?
-6. Why can’t a reader claim Acts 1:8 as a personal call to a specific country?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Which of the interpretation terms in this lesson was most new to you? How will it change the way you read?
-2. Why is it important to separate what a word can mean from what it means in a particular sentence?
+1. What does Dr. Stein mean by “pattern of meaning”? How does studying other writings/books by the same author help us in establishing and understanding a pattern of meaning?
+2. Read Galatians 5:1-2 again. What is a group in today’s society teach that you must do something to earn your relationship to God? Why is the implication of this verse opposed to that teaching?
+3. The Holy Spirit reveals implications from Scripture for our personal lives. Give an example from your life when the Holy Spirit has shown you something from Scripture that gave you insight into a situation you were facing.
+4. Create a list of questions you can ask of a text to determine meaning and implication.
 
 ### So what for my faith?
 
 God’s word is not frozen in the ancient world. When I find the author’s principle, I can trust it reaches my own setting: my home, my habits, my worship. But I also need humility, because not every idea I connect to a verse is what God said. Ask: does this fit what the author was willing to teach?
-
-### Answer key
-
-1. “Consciously”: meaning is what the author knowingly willed, which keeps us from claiming hidden meanings the author never had.
-2. A sub-meaning that fits within the author’s pattern of meaning; the author, not the reader, controls it.
-3. The principle is to protect others from hazards on your property, so a pool should be fenced.
-4. Proportional, limited justice; it restrained revenge rather than commanding it.
-5. Greet fellow believers with a warm, culturally fitting sign of affection, such as a handshake or embrace.
-6. The verse gives the church’s general mission; a specific personal calling comes from the Spirit’s guidance, not from the text’s meaning.
 
 ## Lesson 9: Vocabulary for Interpretation, Part 2
 
@@ -709,30 +594,18 @@ Judges 13–16 · 2 Corinthians 5:14 · John 2:19–21 · 1 Thessalonians · 2 T
 
 ### Review questions
 
-1. Who is master of significance, and what kind of act is it?
-2. How do you move from subject matter to meaning?
-3. How can two correct understandings lead to different interpretations?
-4. What did C. S. Lewis learn about reviewers’ reconstructions of his writing, and why does it matter for Bible study?
-5. What is the difference between norms of language and norms of utterance, and which tool helps with each?
-6. Why does Stein prefer “should have understood” to “would have understood”?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How can knowing the right vocabulary keep a Bible study group from talking past each other?
-2. Pick one term from this lesson and explain it in your own words to someone who has never studied hermeneutics.
+1. Which of the vocabulary from this lecture did you find most challenging?
+2. How do you distinguish between subject matter and meaning? Meaning and understanding? Understanding and interpretation? Why is it important to be able to distinguish between all of these terms?
+3. What was most helpful to you about this lecture? How will having these precise definitions impact your bible study?
+4. Given Klein, Blomberg, and Hubbard’s definition of meaning (“Our goal remains to hear the message of the Bible as the original audiences would have heard it or as the first readers would have understood it.”) why is it significant to change “would” to “should”? How does this help us determine meaning?
+5. How were Klein, Blomberg, and Hubbard’s definitions helpful to you? How might they have caused confusion given Stein’s definitions?
+6. For some passages, determining the original meaning of an author that lived in a culture in a different part of the world many years ago can be a challenge. How can resources like Bible dictionaries, study Bibles, commentaries and online Bible study software be helpful to you in this process?
 
 ### So what for my faith?
 
 I can know what God’s word says and still say no to it. Significance is my part: the place where study turns into obedience. I also don’t need to guess at Paul’s moods. God gave me the text, and that is enough to understand and obey.
-
-### Answer key
-
-1. The reader; it is an act of the will (heart), deciding to obey or not.
-2. Ask why the author told you this: “I have told you this because...”
-3. Understanding is mental and the same when correct; interpretation puts it into words, which vary.
-4. Nearly all their guesses were wrong; if contemporaries fail, we cannot reconstruct ancient authors’ minds, so focus on the text.
-5. Norms of language are the possible meanings (dictionary); norms of utterance are the actual meaning in context (concordance).
-6. Original readers sometimes misunderstood, so the goal is what the author intended them to understand.
 
 ## Lesson 10: Role of the Holy Spirit, Part 1
 
@@ -853,30 +726,16 @@ Romans 1 · Romans 4:1–5 · Ephesians 5:18 · Acts 1:8 · Psalm 14:1 · Matthe
 
 ### Review questions
 
-1. When we pray for unbelieving friends, what are we really asking the Spirit to do?
-2. Which kinds of implications can anyone discover, and which need the Spirit?
-3. What two things together make up “application”?
-4. What are Luther’s external and internal clarity?
-5. What is the point of the mammon exercise?
-6. What changed for Stein about John 3:16 that spring day?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why is the Spirit's help needed most for accepting and applying the truth, rather than for discovering new information?
-2. How can you pray before reading Scripture so that you receive its message, not just study it?
+1. Define illumination. In your own study of the bible, have you been content to simply gain understanding, or have you made it a habit to pray for illumination? Why do we often settle for understanding?
+2. Write out an example of a time when the Holy Spirit used a verse or passage from the Bible to teach you something or direct you in a way that you didn’t expect. What can you do in the way you study the Bible and pray so that would happen more often?
+3. How did this lecture challenge your understanding of the purpose of bible study?
+4. How did this lecture effect the way you might go about interacting with and praying for non-believers?
 
 ### So what for my faith?
 
 When I open my Bible, I can use good tools to learn what it means, and I should. But I also need to pray, “Lord, show me what this means for me, and help me obey.” The goal is not just to know that God loves the world, but to know that he loves me, and to let go of the “mammon” that competes for my heart.
-
-### Answer key
-
-1. Conviction and open hearts to receive the Gospel, not information.
-2. General implications can be worked out by anyone; specific personal implications need the Spirit.
-3. Personal implications and significance.
-4. External: the plain teaching of Scripture, open to all; internal: the Spirit bringing the heart to believe.
-5. A dictionary gives the meaning; the Spirit’s work is applying it to our lives and moving us to repent.
-6. He became personally convinced that God loved him; the meaning was the same, but its personal implication came home.
 
 ## Lesson 12: The Miraculous in Scripture
 
@@ -929,30 +788,16 @@ Joshua 6 · Mark 6:30–44 · Mark 8:1–10 · Matthew 14:22–33 · Deuteronomy
 
 ### Review questions
 
-1. What six features mark the supernatural approach?
-2. How does the rationalist approach explain the feeding of the 5,000, and what does it do to the author’s meaning?
-3. How is the mythical approach like each of the other two?
-4. Why does Stein include “consciously” in his definition of meaning?
-5. According to Borowitz, what really divides traditionalists and liberals?
-6. What presupposition in Bultmann’s historical method decides the outcome in advance?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How do a person's assumptions about whether miracles can happen shape how they read the Gospels?
-2. What presuppositions do you bring to the Bible? Which ones are healthy, and which might need to be examined?
+1. Which approach to miracles in scripture do you find most convincing (Supernatural, rational, or mythical)? Why?
+2. How does your presuppositions about the possibility of miracles determine the way you read and interpret the Bible, especially the Gospels? Which presupposition about miracles is consistent with Jesus being God in the flesh? Why?
+3. Why do presuppositions matter in conversation? Why is it particularly necessary to identify presuppositions with those who differ that you?
+4. What are some presuppositions that you approach scripture with? Can you identify any unhelpful/unhealthy presuppositions?
 
 ### So what for my faith?
 
 I bring beliefs to every page I read. Believing that God is living and active does not make me less honest; it means I am open to what the text actually claims. When friends doubt the miracles, I can gently ask what would ever convince them, and pray that God would open their minds as well as their hearts.
-
-### Answer key
-
-1. The events happened, as recorded; the text presents a divine event; natural causes are irrelevant; history is open to God; the author’s meaning is kept.
-2. As people sharing their food after a boy’s example; it rejects what the author meant.
-3. Like the rationalist, it assumes miracles can’t happen; like the supernaturalist, it accepts that the text proclaims a divine act.
-4. To rule out claims about unconscious “deeper” meanings the author never intended.
-5. Epistemology: how one knows what is true (revelation and tradition versus modern human knowledge).
-6. That history is a closed chain of cause and effect, so miracles cannot happen.
 
 ## Lesson 13: The Implications of Genre
 
@@ -1003,30 +848,16 @@ Proverbs 3:9–10 · Proverbs 10:3–4 · Proverbs 13:21 · Proverbs 15:1 · Pro
 
 ### Review questions
 
-1. How do Caird’s kinds of “meaning” match Stein’s vocabulary?
-2. Why does Stein compare genres to the rules of a game?
-3. What is a proverb?
-4. What is wrong with preaching Proverbs 22:6 as a guarantee?
-5. How do biblical proverbs differ from proverbs of other cultures?
-6. What was the mistake of Job’s friends?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why does recognizing the genre of a passage matter before we try to interpret it?
-2. Proverbs state general truths, not guaranteed promises. How does that help when a proverb does not seem to come true in your life?
+1. What is the, “intentional fallacy?” What is the danger of interpreting scripture using this appproach? How do avoid this when you are reading and studying the Bible?
+2. How does Dr. Stein describe what a proverb is? Why is it important when you are preaching or using a proverb as a reference to note that there are exceptions? What is an example of a proverb that has been true in your life? What’s an example of an exception? What are you doing to read and apply the teachings in the book of Proverbs to your life on a regular basis?
+3. How did Job’s friends misapply the proverbs they were quoting? Why is it important to remember that there are exceptions to proverbs when we see people struggling with wayward children or other difficulties in their lives? Who is someone that you know that could use a word of grace and encouragement from you?
+4. What’s the key to properly understanding a proverb?
 
 ### So what for my faith?
 
 Proverbs give me wise patterns for life, not formulas that force God’s hand. I can work hard, speak gently and train my children well, trusting that these usually bear fruit, while leaving outcomes to God. And when a friend is hurting, I should be slow to quote a proverb at them as if their pain proves their sin.
-
-### Answer key
-
-1. Referent = subject matter; value = significance; entailment = implication; sense and intention = meaning.
-2. You can’t understand a game without its rules, and you can’t interpret a literary form without knowing its rules.
-3. A short, pithy saying that states a general truth and allows exceptions.
-4. It turns a general truth into a promise, burdening faithful parents of prodigals with false guilt.
-5. They come from wise people who viewed life through God’s revelation.
-6. They treated true proverbs as universal and applied them to Job, who was an exception.
 
 ## Lesson 14: Hermeneutics for Prophecy, Part 1
 
@@ -1071,30 +902,15 @@ Jonah 3:4, 10 · Jonah 4:2 · Jeremiah 18:5–11 · Micah 3:12 · Jeremiah 26:16
 
 ### Review questions
 
-1. Why wasn’t Jonah a false prophet when Nineveh was spared?
-2. Where is the rule of conditional judgment stated directly?
-3. Why did Jonah run away?
-4. What is Isaiah 13 actually about, and how do we know?
-5. Name three other passages using cosmic language for historical judgments.
-6. What is literal and what is figurative in prophetic cosmic language?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How should we read prophecies of judgment that seem to come with conditions attached?
-2. Why do the prophets so often use vivid, larger-than-life language? What were they trying to make their hearers feel?
+1. What is the first rule of prophecy mentioned that deals with judgment prophecies? How does that indicate God’s mercy? What has the Lord been speaking to you about recently that you need to repent of?
+2. What does Dr. Stein mean by saying that the prophets used, “Cosmic” language? How did they use it? Why did they use it? Why is it helpful to understand these passages in a poetic context? What is the core message that the prophets are trying to get across? How does this message apply to you personally and in the world today?
+3. What have you found particularly challenging about the genre of prophecy? How did this lecture help you better understand prophecy?
 
 ### So what for my faith?
 
 God’s warnings are acts of mercy. He announces judgment so that people will turn and live. That should humble me when I’m tempted, like Jonah, to want God’s enemies punished. And it gives me hope: it is never too late to repent, because the God who rules the stars is quick to show mercy.
-
-### Answer key
-
-1. Judgment prophecy carries an unstated condition: if they repent, judgment won’t come. Nineveh repented.
-2. Jeremiah 18:7–10 (the potter and the clay).
-3. He knew God was merciful and would spare Nineveh if it repented, and he wanted it judged.
-4. Babylon’s fall to the Medes; the context names Babylon (13:1, 19) and the Medes (13:17).
-5. Any three: Jeremiah 4:23–28 (Jerusalem); Ezekiel 32:7–8 (Egypt); Jeremiah 15:9; Amos 8:9; Isaiah 24:23; Habakkuk 3:11.
-6. The imagery of heavenly signs is figurative; that God will truly bring judgment is literal.
 
 ## Lesson 15: Hermeneutics for Prophecy, Part 2
 
@@ -1144,30 +960,18 @@ Isaiah 11:1–9 · Isaiah 35:1–2, 8–10 · Isaiah 65:25 · Revelation 21:1–
 
 ### Review questions
 
-1. What did the Reformers mean by the “literal sense”?
-2. Will there be lions in God’s paradise? How does Isaiah’s imagery answer that question?
-3. What do the thick walls and always-open gates of the new Jerusalem both teach?
-4. Why does Stein reject splitting Joel’s prophecy in Acts 2 into two fulfillments?
-5. What does “release to the captives” mean in Luke 4:18, and how do we know?
-6. How does Stein explain Matthew’s use of Hosea 11:1?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. When prophets describe the sun darkening or stars falling, what might this cosmic language be meant to convey?
-2. How do passages like Isaiah 65 and Revelation 21 give you hope for the future God has promised?
+1. What is Isaiah describing in chapter 65? How does he describe it? What is different about the descriptions? Why is Isaiah’s message consistent even though the descriptions are different? How does this example of the use of poetry give you a different perspective as you determine the message in other prophetic books?
+2. In the description of the wall in Revelation 21, what is John trying to teach about heaven and our relationship to God? How does he do it by using two aspects of the wall that seem to be contradictory?
+3. What is John trying to communicate when he says that the streets of heaven are made from gold? As you think about that, what does that tell you about who God is and the place he has made for us to be in his presence?
+4. In what way is Pentecost an example of the use of cosmic language in Joel showing that prophecies are often fulfilled multiple times in different contexts? How is that prophecy still actively being fulfilled today? How have you experienced it in your life?
+5. Since Luke 3:4-6 does not refer to actual changes in geography, what is it teaching? How does that help you understand what God has done for you? What difference does that make in how you treat others as you live your daily life?
+6. What is another example of figurative language used in a prophecy to teach us about God and his character? Why is figurative language sometimes more effective than literal language? In what way could you use figurative language in a conversation or a note to encourage someone?
 
 ### So what for my faith?
 
 When life feels unsafe, Revelation gives me a picture to hold: walls no enemy can breach, gates that never need closing, God’s people at peace. The point is not a timetable but a promise: God wins. And Jesus’ “release to the captives” is for me too: freedom from the guilt of my sin.
-
-### Answer key
-
-1. The meaning the author intended, even when expressed figuratively.
-2. The question misses the point: whether lions are tamed or absent, each picture portrays the same peace and safety.
-3. Complete security and peace in God’s presence.
-4. Peter says Pentecost is what Joel spoke of; the cosmic signs describe God’s great act then and there.
-5. Forgiveness of sins; the same word means forgiveness throughout Luke and Acts.
-6. As an implication: just as God brought Israel his son out of Egypt, how much more would he bring back his only Son.
 
 ## Lesson 16: Hermeneutics for Prophecy, Part 3
 
@@ -1217,30 +1021,17 @@ Acts 2:16–21 · 2 Chronicles 7:14 · Psalm 22:1 · Isaiah 7:14 · Mark 13:1–
 
 ### Review questions
 
-1. Why is Stein cautious about sensus plenior?
-2. How might 2 Chronicles 7:14 apply today?
-3. What does the “impressionistic painting” image teach about reading Revelation?
-4. Which parts of Mark 13 refer to the fall of Jerusalem, and how can we tell?
-5. What was the original “desolating sacrilege”?
-6. What about Christ’s return is certain, whatever the imagery?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Can a prophecy carry a fuller meaning than its human author understood? How would you guard that idea from abuse?
-2. How does Mark 13 mix near events and far events, and how should that shape the way we talk about the end times?
+1. Define sensus plenior. Do you agree with Stein’s assessment of seeking sensus plenior in a text? Why or why not?
+2. Has studying the figurative nature of prophecy alleviated some of the challenge of interpreting prophecy? Why or why not?
+3. What are some elements of the prophecy in Mark 13 that were fulfilled in the fall of Jerusalem in 70 a.d.? In what ways could this prophecy also refer to the second coming of Christ?
+4. In 1 Thessalonians when Paul refers a trumpet blowing to announce the second coming of Jesus, do you think it’s figurative or literal? Why? When you read prophetic passages, why is it important to be aware of the tension between viewing the language as “impressionistic” or “scientific?”
+5. What are a couple prophecies that were made in the Bible that were later fulfilled? How does this give us confidence in God’s faithfulness and power? How does this encourage you to live by faith and trust God in your life today?
 
 ### So what for my faith?
 
 Wars and headlines are not a countdown clock; Jesus said not to be alarmed. My job is to stay faithful, endure and share the Gospel. I may not know how literal the trumpet is, but I know the One who is coming. When he does, no one will miss it.
-
-### Answer key
-
-1. Only inspired writers can see such meanings, after the fact; we couldn’t have found them on our own, and a passage that applies to the present event needs no hidden meaning.
-2. As an implication: God will heal any nation that truly humbles itself and repents.
-3. Don’t press the details; step back and see the overall impression (security, glory, God’s victory).
-4. Verses 14–23 and 28–31: fleeing to the mountains, winter, and “this generation” fit AD 70.
-5. Antiochus Epiphanes’ desecration of the temple in 167 BC.
-6. That he will come and everyone will know it.
 
 ## Lesson 17: Hermeneutics for Poetry, Part 1
 
@@ -1289,30 +1080,16 @@ Judges 4–5 · Exodus 14–15 · Isaiah 55:12 · Colossians 1:15–20 · 1 Cori
 
 ### Review questions
 
-1. Why are Judges 4–5 and Exodus 14–15 so helpful for understanding poetry?
-2. What does “the stars fought from heaven” mean?
-3. What clues show that a passage is poetry?
-4. How can the Egyptians be “consumed like stubble” when they drowned?
-5. Why shouldn’t Colossians 1:20 or 1 Corinthians 15:22 be read as teaching universalism?
-6. Why does David call Saul and Jonathan “swifter than eagles”?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why do poets use images and "poetic license"? How should we read a poetic passage differently from a list of facts?
-2. Which psalm or poetic passage has spoken to you most deeply, and how did its imagery help?
+1. Define poetic license. How does understanding poetic license help with interpreting poetic passages?
+2. How can you identify poetry in your bible?
+3. Given then non-literal nature of poetry, how might you go about discovering implications of a poetic text?
+4. In order to understand the meaning of a poetic passage, why is it often helpful to understand the historical context of the author? How did Dr. Stein use the example of the song of Deborah and Barak to illustrate this? What is an example Dr. Stein used from the New Testament? How did it illustrate the importance of historical context to understand a poetic passage?
 
 ### So what for my faith?
 
 The songs of Scripture invite me to celebrate, not just analyze. When God delivers me, plain facts aren’t enough; I need words that shake the mountains. I can read the Psalms as true songs about a real God, and let them teach me to praise him with my whole heart.
-
-### Answer key
-
-1. They tell the same event in prose and in poetry, showing how poetry describes events differently.
-2. God fought for his people from heaven.
-3. Translations set it in lines; in Hebrew, few particles and lines of similar length; and the text may say it is a song.
-4. “Consumed like stubble” is a picture of judgment, not a description of how they died.
-5. They are rhythmic, balanced statements (likely a hymn in Colossians); Paul’s plain teaching elsewhere shows salvation comes by faith.
-6. It is poetic praise for their speed and strength, the fitting language of a eulogy.
 
 ## Lesson 18: Hermeneutics for Poetry, Part 2
 
@@ -1371,30 +1148,18 @@ Matthew 7:7–8 · Luke 6:27–28 · Matthew 6:9–10 · Matthew 7:17–18 · Lu
 
 ### Review questions
 
-1. Why is “ask, seek, knock” not three levels of prayer?
-2. What does Luke 6:27–28 show about loving enemies?
-3. Give an example of step parallelism and of chiastic parallelism.
-4. Why did Jesus teach so often in poetic form?
-5. How can you tell that an expression is an idiom?
-6. What does “Jacob I loved, Esau I hated” mean, and which passages show it?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does seeing the parallelism in Hebrew poetry help you understand what a verse is emphasizing?
-2. What idioms in your own language would confuse a reader 2,000 years from now? How does that help you read biblical idioms?
+1. Define: Synonymous parallelism; Antithetical parallelism; Climatic/step parallelism; Chiasmic parallelism
+2. How does understanding each of the four types of parallelism above aid in the interpretation of scripture?
+3. What have you learned in the past two lectures that has been particularly helpful in your study of poetry in scripture? Where have you struggled with poetry in the past?
+4. Define idiom. What makes idiom’s particularly challenging to interpret?
+5. Cite one idiom that you have used recently in the normal course of a conversation. We are over 2000 years removed from the culture and original language of the Bible. How do we identify idiomatic expressions in Scripture that are unfamiliar to us today?
+6. How do idioms demonstrate that meaning is not a property of the text? How do idioms demonstrate that the etymology of words is of little value in understanding the meaning of the text?
 
 ### So what for my faith?
 
 Jesus doesn’t ask me to feel warm toward my enemies first; he asks me to do them good, bless them and pray for them. And when he says to “hate” my family, he is asking for first place in my heart. Nothing, not even those I love most, should outrank him.
-
-### Answer key
-
-1. It is synonymous parallelism: the same thought repeated three ways.
-2. Love is shown in actions: doing good, blessing and praying for them.
-3. Step: Matthew 10:40 or 5:17. Chiastic: Matthew 23:12 or Mark 8:35.
-4. Rhythm made his teaching easy to remember in an oral culture.
-5. It recurs, and it can’t be taken literally in context.
-6. God chose Jacob over Esau (“loved more, loved less”); see Genesis 29:30–31, Deuteronomy 21:15–17 and Luke 14:26 with Matthew 10:37.
 
 ## Lesson 19: Hermeneutics for Exaggeration, Part 1
 
@@ -1445,30 +1210,15 @@ Matthew 7:3–5 · Matthew 6:2–6, 9 · Matthew 23:23–24 · Luke 14:26 · Mar
 
 ### Review questions
 
-1. What is the difference between hyperbole and overstatement?
-2. When is exaggeration dishonest?
-3. What does the “log in your eye” saying teach?
-4. How do Jesus’ own words and actions show that “hate father and mother” is exaggerated?
-5. What is Jesus’ point in “Do not swear at all”?
-6. How should we apply “Give to everyone who begs from you”?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why did Jesus sometimes use exaggerated language? What would be lost if He had spoken only in plain statements?
-2. What clues help us tell when a saying is meant as overstatement rather than as literal instruction?
+1. How does Dr. Stein show the importance of context when using exaggeration by comparing the two situations of balancing your bank statement and a love relationship? What is the difference that makes it acceptable in one situation but not the other?
+2. Four ways to recognize hyperbole are when the exaggeration is literally impossible, when it conflicts with what Jesus said elsewhere, when it conflicts with his behavior or when it conflicts with the Old Testament. Give an example of each from the gospels. In each example, how does it help you understand the meaning of what Jesus is saying by knowing that he is using hyperbole?
+3. Why is exaggeration an effective way to make a point? How have you used exaggeration recently?
 
 ### So what for my faith?
 
 Jesus’ bold sayings are meant to stop me in my tracks. I’m quick to see my neighbor’s speck and slow to see my own log. I should be someone whose plain yes means yes, and whose generosity is real even if it sometimes gets taken advantage of.
-
-### Answer key
-
-1. Hyperbole is literally impossible; overstatement is possible but not meant literally.
-2. When only the speaker knows it is exaggerated and the hearer is misled.
-3. We easily see others’ small faults while missing our own big ones; deal with your own first.
-4. He condemned neglect of parents (Mark 7), commanded love even for enemies, and cared for his mother from the cross.
-5. Be people of such integrity that oaths are unnecessary; he himself answered under oath.
-6. Be generous and willing to be taken advantage of, but use wisdom; Paul says those unwilling to work shouldn’t eat.
 
 ## Lesson 20: Hermeneutics for Exaggeration, Part 2
 
@@ -1517,30 +1267,15 @@ Luke 14:26 · Matthew 10:34–37 · Mark 10:11–12 · Luke 16:18 · Matthew 5:3
 
 ### Review questions
 
-1. How do Matthew and Paul suggest that Jesus’ divorce saying is an overstatement?
-2. What does “not peace but a sword” mean in its context?
-3. Why isn’t Jesus wrong that “not one stone will be left on another”?
-4. Why didn’t Jesus list exceptions to “Ask and it will be given you”?
-5. Why wouldn’t plucking out an eye accomplish Jesus’ goal?
-6. Why is recognizing exaggeration not the end of interpreting it?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Think of Jesus' command to cut off your hand or pluck out your eye. What is the real point He wants us to feel?
-2. How can we take Jesus' hard sayings seriously without reading them in a wooden, literal way?
+1. How does exaggeration help to establish importance?
+2. Why don’t authors establish exceptions when using exaggeration? How would this affect the point they are trying to make?
+3. Interact with one of the passages Stein references in this lecture – apply what you have learned about exaggeration in properly interpreting one of these passages. What does it teach you about your relationship to God? How will you live your life differently as a result?
 
 ### So what for my faith?
 
 When Jesus raises his voice, I should lean in. His strongest words show what he cares about most: faithful marriages, wholehearted prayer, fierce resistance to sin, and loyalty to him above all. I don’t need to explain away a hard saying; I need to feel its weight and respond.
-
-### Answer key
-
-1. Matthew adds an exception for sexual immorality and Paul adds desertion by an unbeliever, so both treated the saying as a strong rule with exceptions.
-2. Following Jesus may divide families (10:35–37), not bring violence.
-3. In AD 70 the temple was utterly destroyed; a few stones together don’t change that.
-4. Exceptions would draw attention away from his main point: God delights to answer his people’s prayers.
-5. You could still lust with the other eye or in your mind; the point is that no sin is worth hell.
-6. Exaggeration shows what matters most to Jesus, so those sayings call for special attention.
 
 ## Lesson 21: Introduction to Parables (Hermeneutics for Parables, Part 1)
 
@@ -1598,30 +1333,15 @@ Luke 10:25–37 · Luke 4:23 · 1 Thessalonians 5:23 · John 10:8 · Mark 4:1–
 
 ### Review questions
 
-1. Why is “an earthly story with a heavenly meaning” an inadequate definition of a parable?
-2. How did Marcion’s Gnosticism shape his reading of the Good Samaritan?
-3. How did Origen justify finding three levels of meaning?
-4. Give two reasons allegory dominated the church for so long.
-5. What were Cassian’s four senses of “Jerusalem”?
-6. What made Calvin’s interpretation of the Good Samaritan so remarkable?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why did Jesus teach so often in parables? What do parables do that straightforward teaching cannot?
-2. How should we look for the main point of a parable rather than finding meaning in every detail?
+1. In the allegorical interpretations of the parable of the good Samaritan, what are a few comparisons that are consistent with the teaching of the Bible in general? What are a few comparisons that are adding to the original meaning of the parable?
+2. What is the difference between Luther’s interpretation of the meaning of the parable of the good Samaritan and Calvin’s interpretation? What was Calvin’s reasoning for his interpretation?
+3. What are the two reasons that Dr. Stein cites for people interpreting parables as allegories? Why is it risky to interpret a passage of the Bible in a way that is different from the literal meaning?
 
 ### So what for my faith?
 
 It’s easy to make the Bible say what I want, especially when the result sounds spiritual. Calvin’s warning is for me too: God’s word deserves enough respect that I listen for what he actually said. I’d rather find one true point Jesus made than ten clever ones he never intended.
-
-### Answer key
-
-1. “Parable” covers many kinds of comparisons, including short sayings that aren’t stories.
-2. Believing matter evil, he denied Christ’s birth and said Christ first appeared as the Samaritan.
-3. From a three-part view of humans (body, soul, spirit) based on 1 Thessalonians 5:23, he said Scripture has literal, moral and spiritual senses.
-4. Jesus’ explanation of the parable of the soils seemed to model it, and allegory was a common way to handle sacred texts in the ancient world.
-5. Literal: the city; moral: the soul; spiritual: the church; heavenly: the heavenly Jerusalem.
-6. He was the first known writer in 1,500 years to say it is not an allegory about Christ.
 
 ## Lesson 22: Hermeneutics for Parables, Part 2
 
@@ -1676,30 +1396,15 @@ Luke 10:25–37 · 1 Kings 12:1–20 · 2 Kings 17:5–41 · John 4:9 · John 8:
 
 ### Review questions
 
-1. What was Jülicher’s key contribution?
-2. What was C. H. Dodd’s key contribution?
-3. What are the four principles for interpreting parables?
-4. How do Luke 10:29 and 10:36 point to the parable’s main point?
-5. How would Jesus’ audience have reacted to a Samaritan hero, and why?
-6. What is the “twist” between the lawyer’s question and Jesus’ question?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does the Good Samaritan's answer to "Who is my neighbor?" challenge you today?
-2. Why is it a mistake to turn every detail of a parable into a hidden symbol?
+1. Since a parable is a comparison that teaches one basic point, how do you interpret a parable differently from the way you interpret an allegory? When you assign a meaning to every detail in a parable, how does it detract from focusing on the main point of the parable? Give an example from the parable of the good Samaritan. What do you think is the primary meaning of the parable of the Good Samaritan? Why? How will it affect your relationship to God and how you live each day?
+2. What are four principles for interpreting a parable? How does this model of interpretation apply to the parable of the good Samaritan? What does it teach you about your relationship with God and how you can apply it to your life?
+3. What did you think about the Cabbage Patch version of the parable of the good Samaritan? How would you write this parable in a way that is specific to the culture in your community?
 
 ### So what for my faith?
 
 The question isn’t “Who deserves my love?” but “Will I be a neighbor to whoever is in need?” This parable asks me who I quietly look down on, and whether I’d let that person be the hero. Love that crosses lines of race, religion and politics is what Jesus asks of me.
-
-### Answer key
-
-1. Parables are not allegories; they generally teach one main point.
-2. We should understand a parable as Jesus’ first-century audience would have.
-3. One main point; what Jesus meant; what the Gospel writer meant; how it applies today.
-4. The question before and the question after both concern who is a neighbor, so the parable is about being a neighbor.
-5. With shock and offense; Jews and Samaritans had been bitter enemies for centuries.
-6. The lawyer asked who qualifies as his neighbor; Jesus asked who acted as a neighbor.
 
 ## Lesson 23: Hermeneutics for Parables, Part 3
 
@@ -1750,30 +1455,14 @@ Matthew 13:44–46 · Matthew 25:1–13 · Luke 16:1–9 · Hebrews 9:27 · Luke
 
 ### Review questions
 
-1. What is the main point of the hidden treasure and the pearl?
-2. Why was the sermon urging people not to be like the wise virgins wrong?
-3. Why does the master commend the dishonest manager?
-4. How do Luke and Matthew describe the sheep differently, and what does each emphasize?
-5. How can Matthew apply the parable differently without contradicting Jesus?
-6. How does Stein define inerrancy?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Parables often place their emphasis at the end. Where does the stress fall in the parable of the workers in the vineyard?
-2. How does the generosity of the landowner challenge our sense of what is fair with God?
+1. What is the definition of a parable? How does this help you find the meaning of a parable and know how to apply it? Why is it important to not be distracted by the details?
+2. Choose one of the examples of the parables of the kingdom of God and apply the four principles of interpreting parables. What did you learn about the parable?
 
 ### So what for my faith?
 
 Is God’s kingdom my greatest treasure? Am I ready to meet the Lord, and am I preparing as seriously as a shrewd businessman prepares for a crisis? And the lost sheep reminds me to go after the friend who used to come to church and has drifted, not to look down on them.
-
-### Answer key
-
-1. God’s kingdom is the greatest treasure; secure it whatever the cost.
-2. He pressed a detail and missed the main point: be ready for the Lord’s coming.
-3. For his shrewdness in preparing for coming judgment, not for his honesty.
-4. Luke: “lost,” a sinner who repents (Jesus’ outreach to sinners); Matthew: “astray,” a believer who wanders (the church’s care for straying members).
-5. He draws out a legitimate implication: if God seeks the lost, how much more his own straying children.
-6. What the biblical writers, led by the Spirit, intended to say is without error.
 
 ## Lesson 24: Hermeneutics for Parables, Part 4
 
@@ -1825,30 +1514,16 @@ Matthew 20:1–16 · Luke 15:1–2, 11–32 · Luke 18:2 · Mark 12:29–31 · M
 
 ### Review questions
 
-1. Why do “God is sovereign” and “justification by faith” fail as the main point of the vineyard parable?
-2. What are the three sub-rules for finding the main characters and point?
-3. How does reversing the order of payment show the parable’s emphasis?
-4. Whom were these two parables aimed at, and why?
-5. Name two vivid details in the picture part of the prodigal son.
-6. Why can’t Tertullian’s allegory be Jesus’ meaning?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What did Jesus' first hearers understand when they heard the parable of the tenants in the vineyard?
-2. How does knowing the original setting of a parable keep us from reading our own ideas into it?
+1. What is the Rule of End Stress? How does this help us interpret difficult parables?
+2. How does evaluating direct discourse help us in interpreting parables?
+3. When interpreting the parable of the workers, what are some of the problems with the allegorical interpretation? How would you interpret it using the four principles? How does the Rule of the End Stress used in this parable? How is direct discourse used? What did you learn about God and how will you live differently?
+4. When interpreting the parable of the workers, what are some of the problems with the allegorical interpretation? How would you interpret it using the four principles? How does the Rule of the End Stress used in this parable? How is direct discourse used? What did you learn about God and how will you live differently?
 
 ### So what for my faith?
 
 Can I rejoice when someone who lived far from God is welcomed home, or do I keep score? These parables expose the older brother in me. God’s generosity is not unfair to me; it is the only reason I’m in the house at all. The party is going on, and the Father is inviting me in.
-
-### Answer key
-
-1. The owner isn’t free with the first workers (he must pay them fairly), and the first workers are paid for work, not by grace.
-2. Who the main characters are (usually two or three), what comes at the end, and where direct discourse and the most space fall.
-3. Told Jesus’ way, it ends with grumbling and the owner’s question, putting the focus on the resentful first-hour workers.
-4. At Pharisees and scribes who grumbled that Jesus welcomed sinners.
-5. Any two: feeding pigs for a Gentile; craving the pigs’ food; the father running; the robe and ring; “this son of yours.”
-6. His hearers could not have understood those details as baptism or the Lord’s Supper.
 
 ## Lesson 25: Allegory in Parables, Part 1
 
@@ -1898,30 +1573,14 @@ Isaiah 5:1–7 · Mark 12:1–12 · Matthew 21:33–46 · Luke 20:9–19 · Psal
 
 ### Review questions
 
-1. What two tests show whether a parable’s details should be read allegorically?
-2. Why would Jesus’ hearers have read the vineyard parable as being about Israel?
-3. What does the “beloved son” show about how Jesus saw himself?
-4. Why do Matthew and Luke reverse “killed” and “threw out,” and what does that show?
-5. Who were the God-fearers, and why did many become Christians?
-6. What do the two sendings in the great banquet represent?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. When is it right to see allegory in a parable, and when does it go too far?
-2. How does the story of the rich man and Lazarus (Luke 16) speak to how we use our wealth now?
+1. What are the two guidelines for suggesting that a parable should be interpreted as an allegory? How do these apply to the parable of the vineyard in Mark chapter 5?
+2. What elements of Luke 16:19-31 indicate that it might be a narrative story? What might indicate that it’s a parable? Which do you think it is? Why? What does it teach you about God and how you should live?
 
 ### So what for my faith?
 
 God has been patient with his people for generations, sending messenger after messenger, and finally his Son. The great banquet is ready and the invitation is open, even to people like me from the “roads and lanes.” The only tragedy is making excuses. Today is the day to come in.
-
-### Answer key
-
-1. Whether Jesus’ audience would have seen meaning in the details, and whether the evangelist’s audience would have.
-2. Isaiah 5 had already pictured Israel as God’s vineyard, with the same details.
-3. He is God’s unique Son, different from all the prophets (servants).
-4. To match Jesus’ death outside Jerusalem; they read the parable as an allegory of his death.
-5. Gentiles drawn to the synagogue; Christianity offered what they valued without circumcision and kosher laws.
-6. First, the outcasts of Israel (tax collectors, sinners); then the Gentiles.
 
 ## Lesson 26: Allegory in Parables, Part 2
 
@@ -1969,30 +1628,14 @@ Matthew 25:31–46 · Matthew 23:8 · Matthew 28:10 · Matthew 12:46–50 · Mat
 
 ### Review questions
 
-1. What question unlocks the meaning of the sheep and goats parable?
-2. How does Matthew use “brothers” figuratively?
-3. How does Matthew 10:40–42 parallel the sheep and goats parable?
-4. How does the Philippian jailer illustrate the parable’s point?
-5. How do we know Luke meant the rich man and Lazarus as a parable?
-6. What is the main point of the rich man and Lazarus?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does Matthew 25:31–46 shape the way you think about caring for "the least of these"?
-2. What safeguards help us interpret a parable's details the way Jesus intended?
+1. What is the central teaching of Matthew 25:31-46? What does it teach you about God and how you should live?
+2. What elements of Luke 16:19-31 indicate that it might be a narrative story? What might indicate that it’s a parable? Which do you think it is? Why? What does it teach you about God and how you should live?
 
 ### So what for my faith?
 
 How I treat Christ’s people, especially those who carry his message, is how I treat Christ. Do I welcome, support and pray for missionaries and pastors? And I don’t need a sign from heaven. God has already spoken in his word; a willing heart will find enough there.
-
-### Answer key
-
-1. Who are “the least of these my brothers” (25:40)?
-2. For Jesus’ disciples: those who do the Father’s will (12:50; 23:8; 28:10).
-3. Both say that welcoming his disciples means welcoming him, even with a cup of water.
-4. His treatment of Paul changed from abuse to care once he believed, showing his heart toward Christ.
-5. It opens with “a certain rich man” (tis), Luke’s usual parable introduction, and takes liberties no real account would.
-6. Those who won’t heed Scripture won’t be convinced even by a resurrection.
 
 ## Lesson 27: Hermeneutics for Historical Narrative, Part 1
 
@@ -2040,30 +1683,14 @@ Exodus 1–15 · Mark 2:1–12 · 2 Kings 6:1–7 · 1 Corinthians 15:12–19
 
 ### Review questions
 
-1. How did Christians before the Enlightenment decide whether an account was historical?
-2. How would a university class study the Exodus differently from a Sunday school?
-3. According to Frei, what changed in the 18th century?
-4. Why did skeptics still need to find the Bible “meaningful”?
-5. What two stages of interpretation emerged, and how does Stein evaluate them?
-6. Where did 18th- and 19th-century scholars look for meaning, and where did they not look?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What is the author of a biblical narrative trying to teach through the events he chose to record?
-2. Is everything described in a narrative meant to be copied? How do we tell description from instruction?
+1. What elements of a story help you recognize it as the genre of historical narrative? What books in the Bible would you identify as being primarily historical narrative?
+2. Do you believe the historical events in the Bible happened as they are recorded? Do archaeological discoveries support or contradict the events recorded in the Bible? Do you believe that Jesus performed miracles? Why or why not?
 
 ### So what for my faith?
 
 The Gospel stands on things that really happened. If Christ was not raised, our faith is futile (1 Cor 15:17). Each Easter I can say with joy, “Thank God it happened!” And when I read a Bible story, I want the meaning God’s inspired writer gave it, not just my own lesson from the event.
-
-### Answer key
-
-1. By genre: if it was historical narrative (not a parable or poetry), they accepted it as true.
-2. It would examine archaeology, ancient texts and inscriptions, and whether miracles are possible, alongside Exodus.
-3. People began to separate the text’s account from “what really happened.”
-4. The Bible had shaped many good lives, and pastors and professors depended on the church.
-5. First the author’s meaning, then a historical assessment; Stein says only the first is interpretation and the second belongs to significance.
-6. In the event (subject matter) or the author; never in the reader.
 
 ## Lesson 28: Hermeneutics for Historical Narrative, Part 2
 
@@ -2116,30 +1743,16 @@ Mark 6:30–44 · Daniel 7:13–14 · Mark 5:1–20 · 1 Kings 15:5 · 1 Kings 2
 
 ### Review questions
 
-1. What do rationalists and supernaturalists who preach the event have in common?
-2. What is the accommodation theory, and why did it fail?
-3. What dilemma do the accommodation and mythical approaches create?
-4. How do editorial comments help interpret narrative?
-5. How does Acts 1:8 explain the structure of Acts?
-6. What repeated patterns reveal the message of Judges?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does an author's own comments in a narrative help us find the lesson he wanted readers to draw?
-2. How would you respond to someone who says the Gospels cannot be historical because they contain miracles?
+1. Before 1700, hermeneutics was determining what the author meant by interpreting the literal and grammatical sense of the text. What assumption was made to require the use of “historical assessment?” What did the enlightenment have to do with this change? How did the process of, “historical assessment” change hermeneutics?
+2. Why does Dr. Stein believe that “historical assessment” is not legitimate when interpreting the Bible? Do you believe this step is necessary? Why or why not?
+3. When reading an historical narrative in the Bible, to what parts to you pay attention in order to understand the author’s intended meaning? Why is context so important in seeking to determine the meaning of a particular narrative?
+4. What have you traditionally found to be particularly difficult in interpreting narrative? How have the lectures on narrative helped? What questions and/or challenges still remain?
 
 ### So what for my faith?
 
 When I read a Bible story, I should ask not just “What can I learn from this event?” but “Why did the inspired writer tell me this?” Judges also shows the danger of everyone doing what is right in their own eyes, then and now. I need a King, and I have one in Jesus, the Son of David.
-
-### Answer key
-
-1. Both locate meaning in the event and supply their own interpretation, bypassing the author’s.
-2. That the writers knowingly used false miracle stories; it makes them liars, and they clearly believed what they wrote.
-3. You must choose between the writers’ integrity (myth) and their intelligence (accommodation).
-4. They reveal the writer’s own interpretation and repeated emphases.
-5. It traces the Gospel from Jerusalem to Judea and Samaria to the ends of the earth, ending in Rome.
-6. The cycle of rebellion, retribution, repentance and restoration, and the refrain about having no king.
 
 ## Lesson 29: Understanding the Letters in the New Testament (Hermeneutics for Epistles, Part 1)
 
@@ -2191,30 +1804,17 @@ Romans 4 · Ephesians 2:8 · 1 Corinthians 15:1–5 · Romans 1:13 · James 2:2 
 
 ### Review questions
 
-1. What three clues help you decide which words to study closely?
-2. Why is a word’s root meaning usually irrelevant?
-3. What is the difference between diachronic and synchronic study?
-4. When is etymology useful, and why?
-5. How did ancient Greeks and Jews normally drink wine?
-6. What does Revelation 14:10 suggest about normal wine?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why is it important to read a letter as a whole and not just as a collection of separate verses?
-2. What does it mean that a letter was written to a real situation, and how do we apply it to ours?
+1. What language was most of the OT originally written in? What language was most of the NT written in?
+2. What is the difference between norms of language and norms of utterance? What resources do we use to find the norms of language of Hebrew words and Greek words? How do we find the norms of utterance?
+3. How is it sometime misleading to determine the meaning of a word by studying its etymology? What is an example? Why do we sometimes use this approach?
+4. What is an example of a word in English that is used with a different meaning now than it was when the King James Bible was translated in 1611? How does it affect the meaning of the passage where that word is used in the King James translation?
+5. What is the difference between how wine was made in ancient cultures and how it is made now? How does this affect your view of what scripture teaches about whether or not people should drink wine today? Why?
 
 ### So what for my faith?
 
 Good Bible study takes patience: looking up how words were really used instead of repeating clever “root meanings.” Stein’s study of wine also shows grace and wisdom together. I can make careful personal choices for the sake of my family and witness without making my conviction everyone’s rule.
-
-### Answer key
-
-1. Frequency, the word’s role in the sentence, and whether the author defines it.
-2. Speakers use words in their current sense, not their origin (“let,” “nice”).
-3. Diachronic traces meaning over time; synchronic looks at meaning at one point, the time of writing.
-4. Only when we have almost no other evidence, as with epiousios; it is a last resort.
-5. Mixed with water, often two or three parts water to one part wine; unmixed was barbaric.
-6. Wine was normally mixed; “unmixed” stresses the full strength of God’s wrath.
 
 ## Lesson 30: Hermeneutics for Epistles, Part 2
 
@@ -2263,30 +1863,18 @@ Philippians 1:29 · Philippians 2:12–13 · Romans 15:18 · 2 Corinthians 12:12
 
 ### Review questions
 
-1. Arrange the sources in the “funnel” from least to most helpful.
-2. Why does Stein reverse the order in practice?
-3. How does Paul’s use of grace language change our reading of Philippians 1:29?
-4. What does “work out your salvation” mean, and how do we know?
-5. What kind of faith does James say cannot save?
-6. How do James’s “works” differ from the “works” Paul rejects?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does understanding what words could mean in that time differ from understanding what Paul meant in this sentence?
-2. Philippians 1:29 speaks of suffering as a gift. How does that change the way you view hardship?
+1. In Philippians 1:29, Dr. Stein says that our suffering for Christ is a grace from God, not something we should view as an ordeal to be borne by gritting our teeth. How does the approach of determining the norms of utterance of a word lead to this conclusion? What does that teach you about God and how you should live your life?
+2. How does the passage in Romans 4 about how Abraham is justified seem to contradict the passage in James 2? How does understanding the norms of utterance show that they agree? What does it teach you about God and how you should live?
+3. According to Dr. Stein, we need to progress from the “norms of language” to the “norms of utterance”. What does he mean by this statement and why is it especially true when interpreting the genre of letters.
+4. When identifying the “norms of utterance”, where and in what order should you look to help define a term?
+5. When reading a letter in the New Testament, how does a student identify important words on which to focus his/ her attention?
+6. In what ways is a concordance more helpful than attempting an etymological study of a word?
 
 ### So what for my faith?
 
 Suffering for Christ is not just something to endure; it is a gift of grace. And saving faith is not checking a box that God exists (even demons do that). It is trust that works itself out in love: feeding the hungry, clothing the poor, serving others. Real faith always shows.
-
-### Answer key
-
-1. Classical Greek, church fathers, Septuagint, other New Testament writers, the author’s other writings, the same book, chapter, paragraph, sentence.
-2. Time: the nearest context is most helpful, so start there and work outward as needed.
-3. Suffering for Christ is a gracious privilege God grants, not just a burden.
-4. Carry out or demonstrate your salvation; Paul uses the same verb for accomplishing and performing (Rom 15:18; 2 Cor 12:12), never for earning.
-5. Faith without works: bare belief that God is one, like that of demons.
-6. James’s works are acts of love that flow from faith; Paul rejects works done to earn merit (circumcision, law keeping).
 
 ## Lesson 31: Hermeneutics for Epistles, Part 3
 
@@ -2332,30 +1920,16 @@ Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13
 
 ### Review questions
 
-1. How does Greek differ from English in showing who does what in a sentence?
-2. Why do small connecting words matter so much?
-3. What is the difference between the cause and the means of salvation in Ephesians 2:8?
-4. What does “this” in Ephesians 2:8 refer to, and how do we know?
-5. What does the present imperative in Romans 12:2 suggest?
-6. How does Philippians 2:13 relate to 2:12?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. In Ephesians 2:8–9, what does "this" refer to, and why does the grammar matter for our understanding of grace?
-2. How does studying a verse's grammar carefully deepen rather than dry out your faith?
+1. Key tools for understanding the meaning of a word include a dictionary and a concordance. What is the key tool for understanding the meaning of propositions/ sentences?
+2. According to Ephesians 2:8-9, what is the cause of your salvation? Why isn’t it faith? What medical example illustrates this idea? What does that teach you about God and how you should live your life?
+3. In Romans 12:2, what are the two words are in the imperative? How is that different from a statement of fact or a request? What are you doing in your life to accomplish these two things? As you think and pray about it, what is the Spirit leading you to do in addition to what you are doing now? How will that make a difference in your life?
+4. What is the connection between verses 12 and 13 of Philippians chapter 2? How does this make a difference in your relationship to God and how you live your life each day?
 
 ### So what for my faith?
 
 My salvation rests on what Jesus did, not on how strong my faith feels today. Faith is only the hand that receives the gift. And because God is already at work in me, I can work out my salvation with confidence, while guarding my mind from the world’s constant shaping and filling it with what renews it.
-
-### Answer key
-
-1. Greek uses word endings; English relies on word order.
-2. They set the relationship between clauses (cause, result, time, condition), which changes the meaning.
-3. Grace (Christ’s work) is the cause; faith is the means through which we receive it.
-4. The whole of salvation by grace through faith; “this” is neuter, while grace and faith are feminine.
-5. Stop being conformed: the Roman Christians were already being shaped by the world.
-6. Verse 13 gives the reason for verse 12: work out your salvation because God is at work in you.
 
 ## Lesson 32: Hermeneutics for Epistles, Part 4
 
@@ -2405,30 +1979,15 @@ Romans 13:1–7 · Mark 12:17 · Acts 15:23 · James 1:1 · Romans 1:1–15 · R
 
 ### Review questions
 
-1. What are the theological and practical grounds Paul gives for submitting to authorities?
-2. What does “he does not bear the sword in vain” mean?
-3. How might Christians apply Romans 13 under an evil government?
-4. List the usual parts of an ancient letter.
-5. Why is Romans 1:1–7 so long?
-6. What is significant about Galatians 1:6?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Paul skips his usual thanksgiving in Galatians. What does that tell us about his concern in Galatians 1:6–9?
-2. How should we apply Romans 13 on governing authorities wisely in our own setting?
+1. What are the parts of a typical ancient letter? How does Paul deviate from that pattern in Galatians 1:6-9? What was the point he was trying to make to the Galatians? How could that apply to you individually or your church? How should you live differently?
+2. How would you summarize the arguments that Paul presents in Romans 13:1-7? How do you think it applied to Christians living in Rome at that time? How do you think it applies to you? Is there something that the Spirit is leading you to change in your life as a result of this passage?
+3. What can we learn from an introduction of a letter? How does studying an introduction help us better understand a letter as a whole?
 
 ### So what for my faith?
 
 God has given government for our good, so respect, taxes and honor are part of my obedience to him. Yet my ultimate loyalty is to God, and no ruler can demand what he forbids. I also notice how Paul nearly always begins with thanks for fellow believers. That’s a good habit for my own prayers and letters.
-
-### Answer key
-
-1. Theological: authority comes from God, so resisting it resists God. Practical: rulers reward good and punish evil.
-2. The ruler holds God-given power to punish wrongdoers, even with death.
-3. Paul describes government that punishes evil; one that rewards evil and punishes good isn’t the government in view, and Christians have responded in various ways.
-4. Greeting (salutation), thanksgiving or prayer, body, exhortation and instruction, conclusion.
-5. Paul hadn’t founded the church, so he explains his authority and purpose: his apostleship to all nations.
-6. Paul omits the usual thanksgiving and goes straight to rebuke, showing a crisis in those churches.
 
 ## Lesson 33: The Genre of Covenant, Part 1
 
@@ -2479,30 +2038,15 @@ God has given government for our good, so respect, taxes and honor are part of m
 
 ### Review questions
 
-1. What is the difference between a parity covenant and a suzerain covenant?
-2. Why is the Abrahamic covenant called gracious but one-sided?
-3. Name three places in the New Testament where covenant appears.
-4. What are the parts of the Sinai covenant in Exodus 20?
-5. What does the order (prologue before stipulations) teach about faith and works?
-6. What is “parallelomania”?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What is a covenant, and how do ancient treaties help us understand God's covenants with Israel?
-2. Why is it significant that God chose to relate to His people through covenant?
+1. What is the difference between a parity covenant and a suzerain covenant? Was the covenant between God and Abraham a parity or suzerain covenant? How did God honor his covenant hundreds of years later when the descendants of Abraham were in Egypt? What does that teach you about God and change the way you live?
+2. In Mark 14: 22-25, what does Jesus say to remind the disciples of Abraham’s covenant and indicate how he is going to fulfill it? As you celebrate the Lord’s Supper, reflect on the fact that you are celebrating the continuing fulfillment of the covenant that God made with Abraham in person, thousands of years ago. How does the weight of that affect your relationship with God and make a difference in how you live?
+3. What are first four elements of a suzerain covenant in the Ancient Near East that are included when God renewed his covenant with the people of Israel at Mount Sinai in Exodus 20? What does it teach you about faith and works? What does this teach you about your relationship to God and make a difference in how you live?
 
 ### So what for my faith?
 
 God set me free before he asked anything of me. The commandments are not a ladder to climb into his favor but the way to live as someone already rescued. Every time I take the Lord’s Supper, I’m reminded that I belong to a covenant sealed with Jesus’ blood. His grace is enough.
-
-### Answer key
-
-1. A parity covenant is between equals; a suzerain covenant is set by a king and accepted or rejected by the people.
-2. God graciously offers it, but he alone sets the terms; there is no bargaining.
-3. Any three: Mark 14:24; Luke 22:20; 1 Corinthians 11:25; Acts 3:25; Hebrews 8.
-4. Preamble, historical prologue, stipulations, and provision for public reading.
-5. God’s saving grace comes first; obedience is the response that keeps people faithful within the covenant, not the way in.
-6. Seeing borrowing everywhere based on superficial similarities.
 
 ## Lesson 34: The Genre of Covenant, Part 2
 
@@ -2558,30 +2102,16 @@ Exod 19:8 · Exod 24:3, 7 · Josh 24:1–27 · Lev 2–6 · Deut 19:14–15 · D
 
 ### Review questions
 
-1. Name the parts of the treaty form found in Joshua 24, with verses.
-2. What does the long historical prologue in Joshua 24 teach about the place of obedience?
-3. Why does Stein reject the Scofield note on Exodus 19:8?
-4. What are the three kinds of Old Testament law? Give an example of each.
-5. Which kinds still apply to Christians, and why?
-6. Why do Christians worship on Sunday, according to Stein?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does the covenant pattern in Joshua 24 call the people to a decision? What decision does it call you to?
-2. What covenant promises of God are you holding on to right now?
+1. What are the final two elements of a suzerain covenant that are included when God renewed his covenant with the people of Israel at Mount Sinai in Exodus 20? Summarize how the elements of the covenant are illustrated in Joshua 24. Since God was dictating the terms of the covenant, why was it a, “good deal” for the people of Israel? How did Christ’s death and resurrection continue to make it a, “good deal?” What does this teach you about God and how does it make a difference in the way you live?
+2. If you enter into a covenantal relationship with God, is it possible for you to lose that relationship? What verses do you use to support your position? How do you include the Perseverance of the Saints in your reasoning? What does this teach you about your relationship with God and how you relate to others in your sphere of influence?
+3. What are three types of law found in the Old Testament? Which of these did Dr. Stein argue still apply to Christians? What role does law play in the life of a Christian?
+4. What was the original purpose for God instituting the Sabbath? How do you celebrate the Sabbath? Is the Spirit leading you to change the way you celebrate the Sabbath? What does the way God set up the Sabbath teach us about who he is and how he wants us to worship and serve him?
 
 ### So what for my faith?
 
 The commands of God come after the story of what he has done. I do not obey to get into the family; I obey because I am already in it. When I fall short, I am not starting over with the Judge; I am a child going back to my Father to set things right. That frees me to take God’s moral will seriously without turning it into a ladder I have to climb.
-
-### Answer key
-
-1. Preamble (24:1–2a), historical prologue (2b–13), stipulations (14–21), witnesses (22–23), oath (24–25), and the written record with the stone as witness (26–27).
-2. God’s saving acts come first, so obedience is a grateful response to grace, not a way to earn it.
-3. It treats Israel’s promise to obey as a fall from grace into law, but the covenant form shows law given within grace.
-4. Civil (cities of refuge, boundary markers), cultic (sacrifices, food laws), and moral (the Ten Commandments).
-5. The moral law, because it reflects God’s unchanging character; cultic law is fulfilled in Christ, and civil law belonged to Israel as a nation, though its principles are wise.
-6. The early church met on the first day, the day of the resurrection (1 Cor 16:2; Acts 20:7; Rev 1:10), and it came to replace the Sabbath as the church became mostly Gentile.
 
 ## Lesson 35: The Genre of Psalms
 
@@ -2641,30 +2171,18 @@ Ps 2 · Ps 13 · Ps 21 · Ps 32 · Ps 41:13 · Ps 48 · Ps 72:18–20 · Ps 84 �
 
 ### Review questions
 
-1. How is the book of Psalms organized, and how do we know where each book ends?
-2. Why does Stein think the editors who arranged the Psalms were also guided by God?
-3. How should a Christian read a royal psalm like Psalm 2?
-4. How does Stein explain the harsh request at the end of Psalm 137?
-5. Name the five parts of a lament psalm and find them in Psalm 13.
-6. Why does Stein urge pastors to teach the lament psalms?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Psalms are prayers and songs addressed to God. How should that shape the way we read and use them?
-2. Which psalm best expresses your current season, and how could you pray it this week?
+1. We typically think of Scripture as being God’s Word to us. However, the majority of the Psalms were written as songs to be sung to God. How does this change your approach to reading Psalms?
+2. As poems, what are some guidelines that are helpful to keep in mind in interpreting Psalms? Why would this book not be an ideal place to look for precise doctrinal positions?
+3. Dr. Stein reviewed a number of various types of Psalms. Why is it helpful to recognize these when reading Psalms? Why might it be helpful to have the various Psalms identified by type, beforehand?
+4. Why is a lament not an expression of despair? What are some circumstances that would warrant a corporate expression of a lament? How could a familiarity with lament help you personally?
+5. Are the Psalms a frequent part of your Scripture intake? Why or why not? How has this lesson affected your understanding and appreciation of this book?
+6. Choose one Psalm to read from each of the five sections. What does each one teach you about who God is and how he is working in your life right now?
 
 ### So what for my faith?
 
 God gave me words for the times when he seems far away. I do not have to fake joy before him or think I am a failure because I am hurting. Like the psalmist, I can pour out the whole complaint and still end in trust, because I come to God in hope, not despair.
-
-### Answer key
-
-1. In five books (1–41, 42–72, 73–89, 90–106, 107–150), each ending with a doxology; Psalm 150 closes the whole collection.
-2. Where they placed each psalm shapes how it is read, so that arranging work is part of the inspired Scripture we have.
-3. First as a song about Israel’s anointed king; since what was true of him is more true of the King of kings, it points above all to Jesus.
-4. Ancient conquerors wiped out a ruling family to end a dynasty; the psalmist asks God to bring his justice on Babylon’s brutal rule, not for personal revenge.
-5. Address (13:1a), complaint (1–2), prayer for help (3–4), confession of confidence (5), vow of praise (6).
-6. About a third of the Psalms are laments; believers will face dark times and need to know they can bring that pain to God in hope.
 
 ## Lesson 36: Hermeneutics and the Canon of Scripture, Part 1
 
@@ -2797,30 +2315,16 @@ The books in my Bible were not picked by a committee late in the game. Believers
 
 ### Review questions
 
-1. Explain the difference between an “authoritative collection of books” and a “collection of authoritative books.”
-2. Name the four factors that guided the church in recognizing the canon.
-3. How are the New Testament books arranged, and why?
-4. What is the difference between the canon being completed and being recognized?
-5. How would you answer someone who says Paul never thought he was writing Scripture?
-6. Why is removing 1 John 5:7 not “taking away” from the Bible?
+*From the official course guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How do Protestants and Catholics differ on the source of authority in interpreting Scripture?
-2. Why does it matter that Scripture is the final authority for faith and life? Where do you see that tested today?
+1. How has learning about the history of the cannon of scripture affected your confidence in the Bible we have today?
+2. What does it mean that the bible is inerrant? How would you respond to question of whether or not our English translations are inerrant?
+3. Describe the Protestant and Roman Catholic views on authority and scripture. Why is it important to have a proper view of authority and scripture?
+4. What questions do you still have about the canon of scripture? How can we rest assured in the canon of scripture in light of the superintendence of the Holy Spirit?
 
 ### So what for my faith?
 
 The authority of my Bible does not rest on a church vote but on God, who spoke through his apostles and watched over their words. When I read Paul or John, I am not reading old advice I may take or leave; I am hearing what the apostles meant to be obeyed in every church, including mine.
-
-### Answer key
-
-1. The first says the church’s act of collecting gives the books authority (the Roman Catholic view); the second says the books already had God’s authority and the church recognized it (the Reformation view).
-2. Apostolic authorship, continuous usage, agreement with the rest of Scripture, and the Holy Spirit’s superintendence.
-3. Logically: the Gospels, Acts, Paul’s letters roughly by length, Hebrews, the general letters, and Revelation to close history.
-4. It was completed when the last book was written; it was recognized by the whole church over time, broadly by about 400.
-5. Whatever he thought about the future, he wrote as an apostle expecting his letters to be read in all the churches and obeyed as the Lord’s command (1 Thess 5:27; 2 Thess 3:14; 1 Cor 14:37).
-6. The verse was added by later copyists and is missing from the early manuscripts, so leaving it out refuses to add to God’s Word.
 
 ## Glossary
 

@@ -50,30 +50,25 @@
 
 ## Review questions
 
-1. Why should a pastor never commit to a wedding date before premarital counseling?
-2. What reasons does the lecturer give for not marrying a believer to an unbeliever?
-3. Why ask cohabiting couples to separate before the wedding?
-4. What policies should a church settle before doing weddings?
-5. How can a chosen Scripture passage shape the ceremony and vows?
-6. List the main elements of the wedding ritual.
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why should a wedding be both joyful and serious?
-2. What kind of preparation would most help a couple you know before marriage?
+1. What is your policy for allowing non-members to use your church? How does your reasoning for this policy support your mission, vision and strategies of your church?
+2. What are your guidelines for which couples you will marry? What is your process and the resources you use for premarital counseling? What is your process for following up to encourage and mentor couples you have married?
+3. For people that are living together, what rationale would you use to encourage them to live separately for a period of time before the wedding?
+4. What are the legal guidelines for marriage in area? How do you incorporate these into your process for pre-marital counseling and the ceremony?
+5. What is the fee schedule for people using your church building and staff (e.g., sound, janitor, weeding coordinator, etc.) for a wedding? What are the guidelines for the kinds of music that can be played? What are the guidelines for flowers, candles, alcoholic beverages, smoking, etc. Is it allowed for a visiting pastor to conduct the ceremony?
+6. What are the five passages that Dr. Johnson recommends as options for using as the theme for a wedding ceremony? Are there any that you would add to this list?
+7. What details can you decide before the rehearsal that will make the rehearsal go smoother and be less stressful? Who will be making these decisions? (e.g., bride, groom, wedding coordinator, etc.)
+8. What are the advantages and disadvantages of having a wedding coordinator? Do you have people that you can recommend for being a wedding coordinator?
+9. What jokes or anecdotes do you know that you can use to provide appropriate humor to provide an atmosphere of levity to begin a wedding service? What verses and/ or ideas do you know that will help you provide an atmosphere of dignity and seriousness to a wedding ceremony?
+10. What are the advantages and disadvantages of having a video before or during the ceremony showing pictures of the couple? What guidelines would you give that would help make it enjoyable and appropriate for all the guests at the wedding ceremony?
+11. What does Dr. Johnson say is the value of the bride and groom not seeing each other prior to the start of the wedding ceremony? How would you advise a couple on this issue? How would you advise the couple to work with their photographer if they decide to do this?
+12. What elements of ritual do you think should be included in a wedding ceremony? What guidelines will you recommend to the couple as they plan the service?
 
 ## So what for my faith?
 
 Marriage is a covenant, not a contract. Whether I’m married or supporting others who are, I can treat “divorce is not an option” as a settled commitment and let a passage like Colossians 3 shape how I love.
 
-## Answer key
-
-1. Counseling may reveal the couple shouldn’t marry, and a prior commitment makes it hard to say no.
-2. Scripture forbids it (2 Cor 6:14), and without a shared faith something essential is missing; such marriages often end badly.
-3. It makes a clean break, restores purity, and teaches that sex is the crowning of covenant commitment.
-4. Whether to marry nonbelievers, fees, coordinators, music, facilities, candles, alcohol, smoking and who may officiate.
-5. The pastor preaches from it and the couple can make its words their vows, so the whole service centers on that truth.
-6. Welcome and prayer, giving away, message, vows, rings, pronouncement, charge, prayer and presentation, recessional and signing.
 
 ---
 

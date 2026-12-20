@@ -64,37 +64,22 @@ Esth 1–2 · Esth 2:21–23 · Esth 3:1, 7 · Esth 4:14, 16 · Esth 5:14 · Est
 
 ## Review questions
 
-1. What story do Esther and Daniel share?
-2. Summarize the four parts of the book.
-3. Why was Esther’s place in the canon questioned?
-4. When and where is the story set?
-5. How does Esther 4:14 express God’s providence?
-6. What does the absence of God’s name accomplish?
-7. What is the book’s key verse on faithfulness?
-8. What does “Purim” mean, and how is it celebrated?
-9. How does Esther point to Christ?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God is never named in Esther, yet he is at work everywhere. Where have you seen his providence behind the scenes recently?
-2. Esther was placed “for such a time as this” (4:14). Where might God have placed you to serve his people?
-3. How do the themes of the “seed” and “perishing” in Esther point to Jesus?
+1. What is the purpose of the books of Esther and Daniel? In what ways do they share a story?
+2. Why do some people have doubts about Esther being included in the canon?
+3. In what ways does the book of Esther provide a historical context that is unique to other books of the Bible?
+4. What aspects of the story of Esther teach you about God’s providence? Explain how a recent event in your life is an example of God’s providence. How has it changed your relationship to God and made a difference in how you live each day?
+5. How is God’s presence behind the scenes in contrast to the books of the latter prophets?
+6. What is the theme of how you should live the life of faith in exile? What is the key verse in Esther that is an example of this? In what way is God calling you to live a life of faith that requires risk? How are you living your life differently as a result?
+7. What does the festival of Purim commemorate? How and when did it begin? How is it celebrated?
+8. How is the theme of the “seed” central in the book of Esther and in the life and ministry of Jesus?
+9. How is the theme of “perishing” central in the book of Esther and in the life and ministry of Jesus?
 
 ## So what for my faith?
 
 Most days, God doesn’t speak audibly or part seas; he works quietly through ordinary choices. Esther encourages me to trust that God is present even when he seems hidden, to act wisely and bravely where he has placed me “for such a time as this,” and to rest in Jesus, who laid down his life to save his people.
 
-## Answer key
-
-1. Each is an exile who rises to second in the kingdom, faces a plot, and is delivered, saving others.
-2. Esther and Mordecai placed in Persia (1–2); Haman’s threat (3–4); deliverance and Purim (5–9); epilogue of shalom (10).
-3. It never names God, is not quoted in the NT or found at Qumran, adds a festival, and seems morally and spiritually “secular.”
-4. In Susa, Persia, during Xerxes’ reign (486–465 BC), among Jews who did not return after 538 BC.
-5. Mordecai is sure deliverance will come from somewhere, and suggests Esther’s position is God’s appointment for this moment.
-6. It creates a silence that makes readers sense God’s quiet, controlling presence behind events.
-7. “If I perish, I perish” (4:16).
-8. “Lots,” after Haman’s lot-casting. It is kept a month before Passover with reading the scroll, noise at Haman’s name, and festive celebration.
-9. Like Esther, Jesus approached the King to save his people, but he went knowing he would die, and he preserved the true seed.
 
 ---
 

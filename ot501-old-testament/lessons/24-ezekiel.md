@@ -66,46 +66,25 @@ Ezek 1:1–3 · Deut 32:8–9, 43 · Exod 40:34–35 · 1 Kings 8:10–11 · Exo
 
 ## Review questions
 
-1. What single theme unifies Ezekiel, according to Freedman?
-2. When and where did Ezekiel minister, and what does “the thirtieth year” probably mean?
-3. Name the three deportations and who went in each.
-4. What does “son of man” mean for Ezekiel?
-5. Give the four main sections of the book.
-6. Why is the throne chariot significant in chapter 1?
-7. How can you tell which covenant Ezekiel is referring to in chapters 36–37?
-8. What does “knowing” Yahweh mean in the Old Testament?
-9. What is the purpose of apocalyptic visions?
+*From the official course guide (BiblicalTraining.org).*
 
-## From the course handouts
-
-The handout (adapted from Iain Duguid) outlines Ezekiel in four parts that follow the covenant lawsuit:
-
-1. **Call and commission (1–3):** the throne-chariot vision, the call, and the watchman's charge.
-2. **Oracles of judgment on Jerusalem (4–24):** sign acts (4–5), the temple vision and the glory's departure (8–11), parables and oracles (12–24), ending with the death of Ezekiel's wife.
-3. **Oracles against the nations (25–32):** Ammon, Moab, Edom, Philistia, Tyre, Sidon and Egypt, with a word of salvation for Israel in the middle (28:24–26).
-4. **Good news, the lawsuit reversed (33–48):** the turning point (33), restoration oracles (34–37), the final test with Gog (38–39), and the new temple (40–48).
-
-## For discussion
-
-1. God's glory left the temple and later returned (Ezekiel 10–11; 43). How does that encourage you when God seems far away?
-2. “Then you will know that I am Yahweh” runs through Ezekiel. How have hard times led you to know God more truly?
-3. Where do you see the pattern of creation, de-creation and new creation in Scripture, and in your own life?
+1. What made Israel distinct from all the other nations in the world?
+2. What is the key theme?
+3. In what city does Ezekiel’s ministry begin? Why is he there?
+4. What other name is Ezekiel called by in the book?
+5. What are the four major sections in the book of Ezekiel? How does this follow the pattern in Deuteronomy 32?
+6. What is different about Ezekiel’s message after chapter 33? Why is this a timely message for the current situation in the world today?
+7. Which visions is Mark Devers referring to when says that if you understand 3 of Ezekiel’s visions, it helps you understand the book as a whole? Do you agree? Why or why not? Which vision does Miles add as a fourth? Why?
+8. What are the different administrations of the covenant of grace? What are the major themes for each one to help you identify which on a prophet is referring to?
+9. In what ways is the theme of God’s glory portrayed throughout the book of Ezekiel? How is it an encouragement to you to know that God’s glory will return?
+10. Throughout the Old Testament, how is “knowing” used in a covenantal context? Why is the phrase, “You will know that I am Yahweh” significant to the message of the book of Ezekiel? How is this idea significant in your relationship to God?
+11. What are some events in the Old Testament that illustrate the theme of creation, de-creation and new creation? How does this apply to the nation of Israel in Ezekiel’s time?
+12. What is apocalyptic literature? What are three purposes of apocalyptic literature? Choose one of Ezekiel’s apocalyptic visions and explain how it would have fulfilled those purposes for the people in his time and also for you today?
 
 ## So what for my faith?
 
 The worst thing that can happen is for God’s presence to leave, and Ezekiel watched it happen. In Jesus the glory came back, and by his Spirit God now dwells in his people. When I feel spiritually dry, Ezekiel 37 reminds me that God’s breath gives life to bones that cannot help themselves, and that the full story ends in a city named “The LORD is there.”
 
-## Answer key
-
-1. The departure of God’s glory from the temple and its return.
-2. 593–571 BC among the exiles by the Chebar canal in Babylon. Probably Ezekiel’s age, when a priest would begin serving.
-3. 605 BC (Daniel), 597 BC (Ezekiel), 586 BC (destruction of Jerusalem).
-4. He is a human admitted into God’s heavenly council, distinct from the divine beings there.
-5. Call (1–3); judgment on Judah (4–24); oracles against nations (25–32); restoration (33–48).
-6. It is God’s mobile throne, showing that he is about to leave the temple.
-7. Land, offspring and blessing = Abraham; obeying the law and the sanctuary = Moses; one shepherd-king = David; new heart, Spirit and everlasting peace = new covenant.
-8. To be bound to him in covenant relationship, not just to know facts about him.
-9. To comfort and strengthen a suffering people by showing that God rules the unseen world and will win in the end.
 
 ---
 

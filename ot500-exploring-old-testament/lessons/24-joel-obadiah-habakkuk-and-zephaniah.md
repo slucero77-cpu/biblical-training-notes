@@ -46,30 +46,16 @@ Joel 2:11 · Joel 2:28–32 · Joel 3:1–16 · Acts 2:16–21 · Matthew 11:11 
 
 ## Review questions
 
-1. What ancient idea lies behind the phrase “the Day of the Lord”?
-2. What does the “democratization of the Spirit” mean?
-3. Why do the prophets condemn Edom so often, and what did Edom do during the Babylonian siege?
-4. What were Habakkuk’s two complaints and God’s answers?
-5. Why was Habakkuk 2:4 important to Paul and Luther?
-6. How does Zephaniah connect to Josiah’s revival?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What is the Day of the Lord, and why is it both fearful and hopeful?
-2. How does Habakkuk teach us to trust God when we don't understand His ways?
+1. Why is the “day” of the Lord significant? What does it convey about God’s sovereign strength against his enemies? How can this bring you hope in the midst of injustice you have experienced in your life?
+2. Why was God upset with Edom? What does this reveal about how God views vindictive attitudes and behavior towards others? How can this inform the way you treat your enemies?
+3. Habakkuk questions why God allowed evil to come upon Israel. How is there a mixture of judgment and hope in God’s response to Habakkuk? How are the faithful to live in the midst of this? In what ways can this message be applied to the church today?
 
 ## So what for my faith?
 
 Habakkuk gives me permission to bring honest questions to God, and an answer for times when the world seems to be getting worse: live by faith, and rejoice in the Lord even when the fields are empty. Joel reminds me that God’s Spirit is given to every believer, so no one is too young, too old or too ordinary to be used by him.
 
-## Answer key
-
-1. Ancient kings claimed a truly great sovereign could defeat his enemy in a single day; God, the supreme King, will win decisively.
-2. In the new covenant the Spirit is poured out on all God’s people, regardless of gender, age or status, not just on prophets and leaders.
-3. Edom was a constant enemy from Esau onward; during the siege it gloated, took Judah’s land, looted Jerusalem and handed refugees to the Babylonians.
-4. First: how can God allow the wicked Babylonians to triumph? They are his instruments of judgment. Second: how can he let them succeed? It is temporary; they too will fall.
-5. It shows that the righteous receive life by faith, the basis of Paul’s teaching on justification and Luther’s break with salvation by works.
-6. He preached during Josiah’s reign, warning of judgment and calling for repentance, helping prepare for the revival of 622 BC.
 
 ---
 

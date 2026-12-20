@@ -45,30 +45,16 @@ Rom 3:21–4:25 · Gen 15:6 · Gen 17:9–14 · Ps 32:1–2
 
 ## Review questions
 
-1. What two senses of “law” appear in Romans 3:21?
-2. Explain the debate over “faith of Jesus Christ.”
-3. What is the difference between propitiation and expiation?
-4. How does the cross show that God is both just and the justifier?
-5. Why is boasting excluded?
-6. How does Abraham demonstrate justification by faith?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does it mean that righteousness is “reckoned” or credited to the believer?
-2. What is the difference between justification and sanctification, and why does it matter in daily life?
+1. What are the arguments for “faith in Jesus” meaning the faithfulness of Jesus? What are the arguments for it meaning Jesus as the object of faith for a believer? Which does Dr. Stein argue? Why? Do you agree?
+2. What is the significance of the word “reckon” in Paul’s argument?
+3. What’s the difference between justification and sanctification?
 
 ## So what for my faith?
 
 I stand before God with a verdict of “not guilty,” not because of my record but because Christ’s death covered my sin. I have nothing to boast about except him. And my standing with God is settled even while my growth in holiness is still in progress.
 
-## Answer key
-
-1. Law as a legalistic means of earning righteousness, and the Law (with the Prophets) as Scripture.
-2. It could mean Christ’s own faithfulness (subjective) or our faith in Christ (objective); the context favors faith in Christ.
-3. Propitiation turns away God’s wrath; expiation covers or removes sin.
-4. God did not ignore sin but dealt with it in Christ’s death, so he is righteous in declaring believers righteous.
-5. Justification is by faith, which trusts another’s work, not by works one could boast about.
-6. He was counted righteous by believing (Gen 15) before circumcision (Gen 17), so as an uncircumcised man he is father of all who believe.
 
 ---
 

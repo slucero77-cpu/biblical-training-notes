@@ -44,30 +44,18 @@ Zech 7:7, 12 · Josh 23:14 · 1 Kings 8:56 · Deut 29:4, 12–13 · Deut 30:1–
 
 ## Review questions
 
-1. Which two texts frame the Former Prophets, and what do they emphasize?
-2. What five stages does Deuteronomy 29–31 predict?
-3. What did the Mosaic covenant not provide?
-4. Why does Van Pelt call Israel’s exile “plan A”?
-5. What evidence shows the return from exile fell short?
-6. What is the main theme of each of the four books?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Israel's life in the land echoes Adam's life in Eden: gift, command, failure and exile. What does that pattern teach about the human heart?
-2. What does the New Covenant give that the Mosaic covenant could not, and how should that change the way you live?
+1. What are the books of the Former Prophets? What are the two events that frame the beginning and the end of the time period they cover? About how many years is this?
+2. What are the two verses that frame the Former Prophets literarily? What is the historical context of each verse? What is the key them that both of them emphasize?
+3. What are the five stages of Israel’s occupation of the land of Canaan? In what way is Israel’s occupation of the land a stage 1 fulfillment of the Abrahamic covenant? About how long after God made his covenant with Abraham did this take place? How does this give you confidence that God will fulfill his promises in the future?
+4. What did the Mosaic covenant lack that the New Covenant provides? What did the Mosaic covenant promise if the people would obey it? What is the promise of the New Covenant? How should living under the New Covenant be different than living under the Mosaic Covenant?
+5. In what ways is the experiences of the people of Israel in the Promised Land similar to Adam’s experiences in the garden of Eden? What chapters at the end of Deuteronomy predict that this will happen? When Yahweh restores his people, what will he do that will give them the ability to keep the Law? How has Jesus done that for us?
 
 ## So what for my faith?
 
 Every promise God makes, he keeps. My hope isn’t in a covenant I could lose by failing; it’s in the new covenant, where God himself gives me a new heart and can’t be broken. That frees me to obey out of love rather than fear.
 
-## Answer key
-
-1. Josh 23:14 and 1 Kings 8:56; not one of God’s good promises has failed.
-2. Occupation of the land, idolatry, prophetic warning, exile and return.
-3. The power to obey (a circumcised heart) and eternal life; it offered only long life in the land.
-4. The Mosaic covenant was designed as temporary and typological, and Deuteronomy predicts the people would break it.
-5. Haggai says the rebuilt temple seemed like nothing, and Chronicles ends with Cyrus’s decree again.
-6. Joshua: the land given; Judges: Israel’s idolatry and God’s deliverers; Samuel: kingship and the Davidic covenant; Kings: the monarchy’s rise and fall.
 
 ---
 

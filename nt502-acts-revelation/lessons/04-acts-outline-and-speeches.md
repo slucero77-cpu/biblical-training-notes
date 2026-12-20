@@ -39,28 +39,15 @@ Acts 1:8 · Acts 6:7 · Acts 9:31 · Acts 12:24 · Acts 16:5 · Acts 19:20 · Ac
 
 ## Review questions
 
-1. Quote or paraphrase Acts 1:8 and explain why it is the theme verse.
-2. List the six geographical divisions of Acts.
-3. What feature marks the end of each division?
-4. Give two arguments that Luke did not invent the speeches.
-5. What did Thucydides say about recording speeches?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does Acts 1:8 provide a map for the whole book, and where do you fit in that map today?
-2. Why does it matter that the speeches in Acts faithfully represent what was said?
+1. How does Acts 1:8 help us understand the structure of the whole book of Acts?
+2. Why do you think that it is important that Luke didn’t simply make up the speeches found in Acts?
 
 ## So what for my faith?
 
 The gospel has been moving outward ever since Acts 1:8, and the book ends with the story still open. I am part of that unfinished chapter. The same Spirit who empowered Peter and Paul empowers me to be a witness where I live.
 
-## Answer key
-
-1. “You will receive power when the Holy Spirit comes on you, and you will be my witnesses in Jerusalem, Judea and Samaria, and to the ends of the earth.” The book is arranged to show that promise fulfilled step by step.
-2. Jerusalem; Judea/Samaria/Galilee; Syria; Asia Minor; Europe; Rome.
-3. A summary statement about the church or the word growing.
-4. Any two: the speeches differ by audience and content; Pauline justification appears only on Paul’s lips; good historians kept to the gist of real speeches.
-5. When he could not recall exact words, he wrote what speakers would have said, keeping as close as possible to the general sense of what was actually said.
 
 ---
 

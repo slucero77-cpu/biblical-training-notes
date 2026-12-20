@@ -48,30 +48,18 @@ Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corin
 
 ## Review questions
 
-1. Why is conflict inevitable in pastoral ministry?
-2. What three reasons for conflict does the lecturer give?
-3. How can unresolved conflict harm a leader?
-4. Why does change create conflict between leaders and congregations?
-5. Name four other common sources of church conflict.
-6. How does a clear pastoral identity reduce conflict?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why is conflict unavoidable in ministry, and how might God use it to refine us?
-2. Is there an unresolved conflict you need to address?
+1. What is a conflict you are currently having? What is the root cause? How is it distracting you? How is it keeping you from fulfilling your calling? What are you doing to resolve it? What are you learning in the process about yourself and about how to approach conflict?
+2. What is a ministry conflict that you have had in the past that you waited too long to address? How did you resolve it? What did you learn in the process about yourself and about how to resolve conflict?
+3. In what ways are your relationship with your staff good? In what areas do you have conflict? What is the source of the conflict? What are you doing currently to strengthen areas of agreement and address areas of conflict?
+4. Over what aspects of your preaching has there been conflict? How have you dealt with those situations? In what areas was this a confirmation of how you approach preaching? How has your perspective on preaching changed as a result?
+5. What is your identity as a pastor? How have you let people define your role?
 
 ## So what for my faith?
 
 Conflict doesn’t mean God has abandoned me; he often uses it to refine me. When I face it, I can deal with it rather than bury it, and ask what God might be shaping in me through even the hardest people.
 
-## Answer key
-
-1. Sin, competing desires and spiritual warfare are part of life, and leaders must confront and change things.
-2. It is part of life; it comes with the leadership role; God allows it for our growth.
-3. It drains energy, distracts and distorts perspective, and can derail a calling.
-4. Leaders are called to move people forward, while many people want things to stay the same.
-5. Any four: leadership style, worship style, staffing, budgets, preaching, disappointing metrics, unmet expectations.
-6. It lets a pastor filter expectations and decline roles that aren’t his calling, instead of trying to please everyone.
 
 ---
 

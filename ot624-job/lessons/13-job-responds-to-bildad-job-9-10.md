@@ -45,30 +45,16 @@ Job 9–10 · Psalm 8 · Psalm 139:1–16 · Exodus 32:12 · Genesis 1:31 · Gen
 
 ## Review questions
 
-1. How does Job describe God’s power in 9:2–10, and is he being sarcastic?
-2. Why does God’s power terrify Job instead of comforting him?
-3. What does Job mean by “He destroys both the blameless and the wicked”?
-4. What does Job wish for in 9:33, and why is it important?
-5. Why does Job ask, “Do you have eyes of flesh?” How does this point to Christ?
-6. How does Job use Psalm 139 and the creation story in chapter 10?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job never doubts God's power; it is what frightens him. How can God's power be both comforting and frightening?
-2. What does Job's longing for a mediator point toward?
+1. Why does Job’s view of God become terrifying to him? When his friends try to comfort him, why are their comments about God a source of terror to Job?
+2. When Job prays in chapter 10, Job asks for someone who can identify with him. What would be necessary for someone to be a mediator for Job? How does this point to the coming of Christ?
+3. In Job’s prayer, how does he take the teachings of one of the psalms and interpret it as something negative and terrifying? Have there been situations where you have felt like Job did?
 
 ## So what for my faith?
 
 Job longed for someone who could stand with God and also know human weakness. I have that person in Jesus. He is the mediator between God and humanity, and he has felt hunger, pain and grief. When I feel God is distant or harsh, I can come through the one who knows exactly what it is like to be me.
 
-## Answer key
-
-1. He moves mountains, shakes the earth, commands the sun, made the heavens, sea and constellations; Job means it sincerely.
-2. If God treats the innocent as guilty, nothing can check him and there is no escape.
-3. Suffering falls on good and bad alike; he sees no evident justice in how calamity falls.
-4. A mediator to stand between him and God; it is the first step toward hope in a heavenly redeemer.
-5. He wonders if God understands human frailty; a true mediator must be both divine and human, as Jesus is.
-6. He echoes Psalm 139’s knitting in the womb and creation’s “good,” but turns them into complaints that God made him only to destroy him.
 
 ---
 

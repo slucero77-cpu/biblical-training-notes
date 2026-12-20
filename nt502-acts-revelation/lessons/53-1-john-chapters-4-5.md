@@ -49,32 +49,17 @@
 
 ## Review questions
 
-1. What two tests does John give in chapter 4, and why did they work in his day?
-2. What four guides does Stein suggest for judging teaching today?
-3. What is the Johannine Comma, and how did it enter the KJV?
-4. What is the strongest historical argument that it was not original?
-5. What does “water and blood” likely mean in 5:6, and whom is John answering?
-6. How does Stein explain the “sin that leads to death”?
-7. Why does Stein think 5:20 calls Jesus “the true God”?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. John wrote so believers could know they have eternal life (5:13). How do his tests give you assurance?
-2. How can a church discern whether a teacher is faithful?
+1. The purpose of John’s letter is clearly stated in 5:13. How would you summarize the tests that John teaches in order for the true church to know that they are in the faith?
+2. John teaches that correct belief is a critical test for Christians yet the false teachers actually came from within the church. What are some reliable means by which the church can determine the orthodoxy of a teacher? What are some current examples of false teaching within church?
+3. How would you describe the textual problem in 1 John 5:7 to a local church member? How do the Greek manuscripts play into the issue? How would you explain that our English translations are reliable and that our Bibles are still trustworthy?
+4. How does Dr. Stein describe sins that are mortal and sins that are not mortal (1 John 5)? What was your understanding of “unforgivable sin” prior to this lesson? What are some examples of mortal sin that Dr. Stein gives? Does the idea of mortal sins make you uncomfortable? Why or why not?
 
 ## So what for my faith?
 
 Knowing that a verse was added later does not shake the Trinity, since the church formed that doctrine without it. Honest study of Scripture’s history strengthens trust rather than threatening it. And John reminds me to test what I hear by Scripture and the church’s long witness, not just by what is new or exciting.
 
-## Answer key
-
-1. Confessing that Jesus Christ has come in the flesh, and listening to the apostles’ teaching; both exposed the Gnostic teachers of his time.
-2. Scripture (which judges creeds), the church’s long tradition, the historic creeds, and the life and character of the teacher.
-3. The added words “the Father, the Word, and the Holy Ghost, and these three are one”; Erasmus added them to a later edition of his printed Greek text after a single late manuscript with them was produced, and the KJV followed that text.
-4. No one cited it during the centuries-long Trinitarian debates, which is unthinkable if it had been in their Bibles.
-5. Christ came through his baptism and through his death; John is answering the Gnostic idea that the divine Christ left Jesus before the cross.
-6. Not a sin beyond God’s willingness to forgive, but sin that so hardens a person that they cannot repent.
-7. “This” most naturally refers to the nearest antecedent, Jesus Christ, and 1:2 already calls him “the eternal life.”
 
 ---
 

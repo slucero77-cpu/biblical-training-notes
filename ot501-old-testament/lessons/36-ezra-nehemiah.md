@@ -69,37 +69,23 @@ Ezra 1:1 · 2 Chr 36:21–23 · Neh 12:23 · Ezra 2 · Neh 7 · Ezra 4:7–6:18 
 
 ## Review questions
 
-1. Why are Ezra and Nehemiah treated as one book?
-2. Why does Ezra–Nehemiah come before Chronicles in the Hebrew Bible?
-3. Give the key dates from 538 to 445 BC.
-4. Summarize the structure of the book (return, build, reform).
-5. What are the Aramaic sections, and what do they mostly contain?
-6. What is Ezra’s threefold commitment in Ezra 7:10?
-7. Why were Ezra and Nehemiah so concerned about mixed marriages, Sabbath and tithes?
-8. Name Nehemiah’s three reforms.
-9. What is the point of all the gates, walls and foundations?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Ezra set his heart to study the Law, to do it and to teach it (Ezra 7:10). Which of the three do you most need to grow in?
-2. Nehemiah's reforms dealt with real problems among God's people. Where do you see similar problems today, and how could you be part of the solution?
-3. Ezra-Nehemiah shows people can't build heaven on earth. How does that point you to the city God himself will build (Revelation 21–22)?
+1. What is the difference in the order of Ezra-Nehemiah in the English Bible and Hebrew Bible? What are the reasons for the difference?
+2. What are the arguments for and against Ezra being the author of Ezra-Nehemiah? Do you think Ezra was the author? Why or why not?
+3. How did Ezra’s background prepare and qualify him for his role in the return from exile? How does Ezra 7:10 summarize the elements that were important for him to prepare for and accomplish his responsibilities?
+4. What reform did Ezra institute? Why was this a problem for the people returning from exile? Why was Ezra concerned that this was happening? What instances in the Old Testament of God’s judgment were there that were precipitated by people of Israel intermarrying and honoring the marriage covenant?
+5. What was Nehemiah’s position in Persia? Why was this an important position? What commission did Nehemiah receive from the Persian king?
+6. What was Nehemiah’s first reform? Why was it necessary? In what ways do you see these same problems evident today? What is the Lord calling you to do to be a positive influence in these areas?
+7. What was the second reform of Nehemiah? What steps did they take to accomplish it?
+8. What was the third reform of Nehemiah? What steps did they take to accomplish it?
+9. What four words are found often in Ezra-Nehemiah and also in Revelation chapters 21 and 22?
+10. Why is Ezra-Nehemiah a good example of the inability of people to build heaven on earth? What are examples in the Old Testament of other unsuccessful attempts of people to do this? How does this make a difference in the way you share about God to others in the context of the attempts that people are still making to build heaven on earth?
 
 ## So what for my faith?
 
 Ezra’s pattern of study, do and teach is a good one for my own Bible reading. Nehemiah’s zeal is admirable, but the book reminds me that I can’t build heaven on earth by effort, programs or reforms. My hope is the city God himself is building, and that frees me to serve faithfully here without expecting this world to satisfy me.
 
-## Answer key
-
-1. Hebrew manuscripts always join them, with one set of scribal notes at the end of Nehemiah.
-2. Chronicles ends by repeating Cyrus’s decree, signaling that the return recorded in Ezra–Nehemiah was not the true, final return.
-3. 538 Cyrus’s decree; 536 Zerubbabel’s return; 520–516 temple rebuilt and dedicated; 458 Ezra returns; 445 Nehemiah returns and rebuilds the wall.
-4. Return and temple (Ezra 1–6); Ezra’s reforms (Ezra 7–10); Nehemiah’s return and wall (Neh 1–7); covenant renewal (Neh 8–10); resettlement and reforms (Neh 11–13).
-5. Ezra 4:8–6:18 and 7:12–26; mostly copies of official letters and records.
-6. To study the law, to do it, and to teach it.
-7. These were the very sins (idolatry through foreign marriages, neglect of Sabbath and release years, neglect of the temple) that had led to exile.
-8. Economic justice (Neh 5); covenant pledge on marriages, Sabbath and temple support (Neh 10); purging the temple, restoring tithes, enforcing the Sabbath and confronting mixed marriages (Neh 13).
-9. They show a human attempt to rebuild God’s city, which falls short and points to the true city of Revelation 21–22.
 
 ---
 

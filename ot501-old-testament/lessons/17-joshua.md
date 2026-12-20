@@ -49,31 +49,23 @@ Matt 1:21 · Exod 17:8–16 · Num 13:16 · Deut 31:14–23 · Deut 34:5 · Josh
 
 ## Review questions
 
-1. What does Joshua’s name mean, and how does it connect to Jesus?
-2. In what ways is Joshua a “second Moses”?
-3. What are the four verbs that structure the book?
-4. Give two reasons for holy war and its limits.
-5. What is “intrusion ethics”?
-6. What did Joshua warn Israel at the covenant renewal in chapter 24?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Joshua's covenant renewal ends with “As for me and my house, we will serve the Lord” (Joshua 24:15). What would that commitment look like in your home this week?
-2. Achan's hidden sin brought trouble on the whole camp. How does that challenge the idea that sin is ever purely private?
-3. The promised land points to the new heavens and new earth. How is the final inheritance even better than Eden?
+1. What did Joshua do before he became the leader of the nation of Israel? Who changed his name? What was the difference in meaning after it was changed? Why was he allowed to enter the promised land?
+2. What were some examples in Joshua’s life where he acted like a “2nd Moses” figure? What were some examples in the life of Jesus where Jesus acted like a “2nd Moses” figure? How does this consistent and overarching theme give you confidence in God’s plan and the trustworthiness of the Bible?
+3. Whose death account appears in the last chapter of Deuteronomy and the first chapter of Joshua that links the two books? What is the crisis that this indicates?
+4. What is the purpose of the book of Joshua? Why is Israel’s possession of the land so important?
+5. What were the similarities between God’s call of Moses and God’s call of Joshua? What was unique about each call that was symbolic and prophetic about what they did as leaders?
+6. What did Achan do that was against God’s instruction? (Joshua chapter 7) What happened to him and his family as a result? What parallels do you see with the story of Ananias and Sapphira in Act chapter 5?
+7. What are the two chapters in Deuteronomy that explain the concept of Holy War? What are the purposes of Holy War? In what three ways is it limited? In what way is God suspending common grace and allowing the ethics of the eschaton to intrude? How are Noah’s flood and God’s judgment on Sodom and Gomorrah examples of this? What does miles refer to as positive intrusions of the eschaton? How does this help you explain the idea of Holy War to people who aren’t believers?
+8. Describe the two covenant renewal services in Joshua 8 and Joshua 24. What were the circumstances surrounding each one? How is the statement of the people in Joshua 24 and Joshua’s response to them proven out in the book of Judges? In what specific ways have you committed to be faithful to God? What is an area in which you have done well? What is an area in which God is calling you to do better?
+9. In what way is the occupation of the promised land by the nation of Israel a fulfillment of the promises to the Partriarchs? How long did it take between the promise and the fulfillment? How does this help you to have faith that God will fulfill his promises to you and to the world in the future?
+10. How is the Promised Land a type of the garden of Eden? How does this point to the ultimate fulfillment in the new heaven and new earth? How is the new heaven and new earth even better than the garden of Eden and the promised land?
 
 ## So what for my faith?
 
 God kept a promise after 700 years, so I can trust him when his promises seem slow. My inheritance is a city I didn’t build, won by the true Joshua who saves me from my real enemy, sin.
 
-## Answer key
-
-1. “Yahweh saves”; it is the same name as Jesus, who saves his people from their sins.
-2. He is commissioned with God’s presence, parts the waters of the Jordan, and is told to remove his sandals on holy ground.
-3. Cross over, take, divide and serve.
-4. To protect Israel’s worship from corruption and to execute God’s judgment on Canaan’s sin; it was limited to that time, place and people.
-5. The suspension of common grace so that the ethics of final judgment (or blessing) break into the present age.
-6. That they were not able to serve the holy, jealous LORD; they insisted they would.
 
 ---
 

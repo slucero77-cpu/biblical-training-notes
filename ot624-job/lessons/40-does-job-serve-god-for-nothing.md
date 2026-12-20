@@ -44,30 +44,16 @@ Job 1:9 · Luke 14:12–14 · Matt 19:29 · 2 Tim 4:1–8 · Job 42:10–17
 
 ## Review questions
 
-1. What is “disinterested piety,” and what truth is there in the idea?
-2. Why does Garrett say purely disinterested virtue is unrealistic?
-3. How does Matthew 19:29 show that Jesus does not expect disinterested discipleship?
-4. How does Paul’s testimony in 2 Timothy 4 combine suffering and reward?
-5. What is Garrett’s answer to Satan’s question?
-6. What does Job ultimately learn about his reward?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Does anyone serve God "for nothing"? How is your devotion mixed with self-interest?
-2. What would it look like to love God for who He is?
+1. How is disinterested piety inconsistent with what it means to be human? When you are serving God, how do you evaluate your motives? Was there something you did for God and you didn’t get out of it as much as you expected? How did you deal with that? Is there something you did for God and you got more out of it than you expected, maybe even in an unexpected way?
+2. In verses like Matt 19:29, does Jesus expect that our devotion to him will be exclusively disinterested? In what ways is expressing our devotion to God not always easy or rewarded in this life, as in Hebrews 11:36-40?
+3. What is the answer to Satan’s question, “Does Job serve God for nothing?” What does Job conclude is his true reward for serving God? In what ways are you experiencing that in your life? What can you do to experience this more consistently at a deeper level? Are you willing to do it?
 
 ## So what for my faith?
 
 I do not have to pretend I serve God with no hope of reward; Jesus himself promises a hundredfold. What proves my love is real is staying faithful when the rewards are hidden and the suffering is real. And the best reward is not anything God gives, but God himself.
 
-## Answer key
-
-1. Serving God or doing good purely for its own sake, with no thought of benefit; it rightly warns against phony virtue done only for payback.
-2. Humans naturally consider how choices affect them; even keeping marriage vows involves knowing adultery is self-destructive.
-3. Jesus promises those who leave everything for him a hundredfold reward and eternal life.
-4. Paul’s life has been poured out in suffering, yet he looks forward to the crown of righteousness the Lord will give him and all who long for his appearing.
-5. Job does not fear God for nothing, but his love is real because it endures through terrible suffering.
-6. His true reward is God himself, a relationship with God that holds firm whether he is rich or poor.
 
 ---
 

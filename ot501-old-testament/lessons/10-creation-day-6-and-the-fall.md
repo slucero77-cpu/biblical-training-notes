@@ -54,31 +54,19 @@ Gen 2:4–25 · Gen 3:1–24 · Gen 15:12 · Jonah 1:5 · Rev 21–22 · Gen 6:1
 
 ## Review questions
 
-1. What is the “crisis of shrubbery” in Genesis 2, and how is it solved?
-2. Why is the one-flesh marriage covenant unique among the acts of creation?
-3. How does Genesis 3:15 imply a delay of judgment?
-4. Why does God curse the ground rather than the man?
-5. What does Adam’s naming of Eve show?
-6. What pattern links corruption of marriage with judgment?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Marriage is the one act of creation that brings things together rather than separating them. How can a good marriage, or any faithful covenant relationship, picture what God is doing in the world?
-2. The serpent reversed the created order. Where do you see that same reversal of God's order in temptation today?
-3. Adam named his wife Eve, “mother of the living,” right after the curse. What does that tell you about faith in God's promise?
+1. In the creation narrative, what is the only thing that God said was not good? What did he do about it initially? Why wasn’t this sufficient? What did God do to ultimately solve the problem?
+2. Describe how the acts of creation involve separation. What is the one aspect of creation that involves coming together? In what way is this a picture of the eternal state? How can a good marriage be practical evangelistic tool?
+3. When God created humans in chapter 1, what was the cultural mandate he gave them? Why is the marriage covenant necessary to accomplish this? Why is it significant that marriage was established before sin entered the world?
+4. How did the serpent reverse the order of creation? How did God restore the order that he had established?
+5. What does the name, “Eve” mean? Why is it significant that Adam chooses this name?
+6. When God comes to Adam and Eve after they have sinned in 3:8, what translation does Miles suggest rather than, “the cool of the day?” Why? How does that affect the description of the setting where God pronounces judgment on the serpent, Adam and Eve?
 
 ## So what for my faith?
 
 My marriage, or my longing for one, is meant to point beyond itself to Christ and his bride. When it disappoints, I don’t have to crush it with ultimate expectations; I can live by faith in the promise, like Adam naming Eve.
 
-## Answer key
-
-1. Nothing grew because there was no rain and no man to cultivate; God sends mist and forms the man, then plants a garden with rivers.
-2. Everything else was created by separation; marriage is the first thing joined together, picturing the final union of heaven and earth.
-3. If the woman will have offspring, she and Adam do not die that day; judgment waits until the seed comes.
-4. Cursing the man would leave him without hope of redemption; instead his work becomes painful toil.
-5. Faith that God’s promise of a seed who brings life is true.
-6. Gen 6, Ham’s sin and Sodom all show corruption of marriage just before judgment.
 
 ---
 

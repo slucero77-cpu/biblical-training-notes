@@ -54,30 +54,17 @@ Exod 19:8 · Exod 24:3, 7 · Josh 24:1–27 · Lev 2–6 · Deut 19:14–15 · D
 
 ## Review questions
 
-1. Name the parts of the treaty form found in Joshua 24, with verses.
-2. What does the long historical prologue in Joshua 24 teach about the place of obedience?
-3. Why does Stein reject the Scofield note on Exodus 19:8?
-4. What are the three kinds of Old Testament law? Give an example of each.
-5. Which kinds still apply to Christians, and why?
-6. Why do Christians worship on Sunday, according to Stein?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does the covenant pattern in Joshua 24 call the people to a decision? What decision does it call you to?
-2. What covenant promises of God are you holding on to right now?
+1. What are the final two elements of a suzerain covenant that are included when God renewed his covenant with the people of Israel at Mount Sinai in Exodus 20? Summarize how the elements of the covenant are illustrated in Joshua 24. Since God was dictating the terms of the covenant, why was it a, “good deal” for the people of Israel? How did Christ’s death and resurrection continue to make it a, “good deal?” What does this teach you about God and how does it make a difference in the way you live?
+2. If you enter into a covenantal relationship with God, is it possible for you to lose that relationship? What verses do you use to support your position? How do you include the Perseverance of the Saints in your reasoning? What does this teach you about your relationship with God and how you relate to others in your sphere of influence?
+3. What are three types of law found in the Old Testament? Which of these did Dr. Stein argue still apply to Christians? What role does law play in the life of a Christian?
+4. What was the original purpose for God instituting the Sabbath? How do you celebrate the Sabbath? Is the Spirit leading you to change the way you celebrate the Sabbath? What does the way God set up the Sabbath teach us about who he is and how he wants us to worship and serve him?
 
 ## So what for my faith?
 
 The commands of God come after the story of what he has done. I do not obey to get into the family; I obey because I am already in it. When I fall short, I am not starting over with the Judge; I am a child going back to my Father to set things right. That frees me to take God’s moral will seriously without turning it into a ladder I have to climb.
 
-## Answer key
-
-1. Preamble (24:1–2a), historical prologue (2b–13), stipulations (14–21), witnesses (22–23), oath (24–25), and the written record with the stone as witness (26–27).
-2. God’s saving acts come first, so obedience is a grateful response to grace, not a way to earn it.
-3. It treats Israel’s promise to obey as a fall from grace into law, but the covenant form shows law given within grace.
-4. Civil (cities of refuge, boundary markers), cultic (sacrifices, food laws), and moral (the Ten Commandments).
-5. The moral law, because it reflects God’s unchanging character; cultic law is fulfilled in Christ, and civil law belonged to Israel as a nation, though its principles are wise.
-6. The early church met on the first day, the day of the resurrection (1 Cor 16:2; Acts 20:7; Rev 1:10), and it came to replace the Sabbath as the church became mostly Gentile.
 
 ---
 

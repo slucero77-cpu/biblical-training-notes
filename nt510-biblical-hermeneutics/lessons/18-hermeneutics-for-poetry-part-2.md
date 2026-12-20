@@ -57,30 +57,19 @@ Matthew 7:7–8 · Luke 6:27–28 · Matthew 6:9–10 · Matthew 7:17–18 · Lu
 
 ## Review questions
 
-1. Why is “ask, seek, knock” not three levels of prayer?
-2. What does Luke 6:27–28 show about loving enemies?
-3. Give an example of step parallelism and of chiastic parallelism.
-4. Why did Jesus teach so often in poetic form?
-5. How can you tell that an expression is an idiom?
-6. What does “Jacob I loved, Esau I hated” mean, and which passages show it?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does seeing the parallelism in Hebrew poetry help you understand what a verse is emphasizing?
-2. What idioms in your own language would confuse a reader 2,000 years from now? How does that help you read biblical idioms?
+1. Define: Synonymous parallelism; Antithetical parallelism; Climatic/step parallelism; Chiasmic parallelism
+2. How does understanding each of the four types of parallelism above aid in the interpretation of scripture?
+3. What have you learned in the past two lectures that has been particularly helpful in your study of poetry in scripture? Where have you struggled with poetry in the past?
+4. Define idiom. What makes idiom’s particularly challenging to interpret?
+5. Cite one idiom that you have used recently in the normal course of a conversation. We are over 2000 years removed from the culture and original language of the Bible. How do we identify idiomatic expressions in Scripture that are unfamiliar to us today?
+6. How do idioms demonstrate that meaning is not a property of the text? How do idioms demonstrate that the etymology of words is of little value in understanding the meaning of the text?
 
 ## So what for my faith?
 
 Jesus doesn’t ask me to feel warm toward my enemies first; he asks me to do them good, bless them and pray for them. And when he says to “hate” my family, he is asking for first place in my heart. Nothing, not even those I love most, should outrank him.
 
-## Answer key
-
-1. It is synonymous parallelism: the same thought repeated three ways.
-2. Love is shown in actions: doing good, blessing and praying for them.
-3. Step: Matthew 10:40 or 5:17. Chiastic: Matthew 23:12 or Mark 8:35.
-4. Rhythm made his teaching easy to remember in an oral culture.
-5. It recurs, and it can’t be taken literally in context.
-6. God chose Jacob over Esau (“loved more, loved less”); see Genesis 29:30–31, Deuteronomy 21:15–17 and Luke 14:26 with Matthew 10:37.
 
 ---
 

@@ -48,30 +48,23 @@ Joshua 10:10–14 · 1 Samuel 14 · 2 Samuel 5:17–25 · 1 Kings 9:15–17 · 1
 
 ## Review questions
 
-1. Why is the Shephelah called the “lowlands,” and what kind of terrain is it?
-2. Explain the “swinging doors” picture of the Shephelah.
-3. Why would Pharaoh give Gezer to Solomon?
-4. Why was the Elah Valley strategically important in the David and Goliath story?
-5. What might Shaaraim, the “two gates,” refer to?
-6. Why does Micah sound so much more urgent than Isaiah?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The Shephelah was a buffer zone where faith was tested. Where are your "buffer zones" of temptation?
-2. What does the story of David and Goliath gain when set in this valley?
+1. What is the meaning of the word “shephelah?” Why was it given this name?
+2. What kind of rock is visible here? Why is it a good agricultural zone? Why is it an area that people often fought over to gain control?
+3. What are the six valleys that Dr. Parker mentions?
+4. What were some of the battles in and around the Aijalon Valley? Why was this land worth fighting over?
+5. What city did Pharaoh conquer and give as a gift to Solomon? Why did he do this?
+6. What are some reasons to consider the Elah Valley as second in significance to the Aijalon Valley?
+7. What was significant about the food items that Jesse sent with David to give to his brothers? In addition to the safety of his sons, why might Jesse have had an interest in the outcome of the battle with the Philistines?
+8. What does, “Shaaraim” mean in Hebrew? Why is this an unusual name for a city? Why is this city mentioned in the story describing the aftermath of the battle with David and Goliath?
+9. What is significant about the cities that Rehoboam fortifies against Egypt, listed in 2 Chronicles 11:5-11?
+10. When comparing Micah and Isaiah, how do the differences in their messages and the way they communicate them reflect where they come from? When you read Micah and Isaiah, how does this help you to understand what they were saying and how you can apply it to your life? What is one passage from each of these books that is meaningful to you?
 
 ## So what for my faith?
 
 Israel lived with enemies always pushing at the door, so trusting God instead of alliances felt foolish. I’m not so different when trouble is in my face. Before I judge them, I can ask where I am relying on my own strategies. And Micah’s alarm reminds me that real love sometimes shouts a warning.
 
-## Answer key
-
-1. It is low only from the hill country’s view; it has low rolling hills and wide, fertile valleys.
-2. Its east–west valleys let whoever was stronger, Philistines or Israelites, push through, so control swung back and forth.
-3. Gezer guarded the international road; with his daughter married to Solomon, Egypt had a strong ally keeping trade open.
-4. Its roads led to both Bethlehem and Hebron, so a Philistine breakthrough would open Judah’s heartland.
-5. Possibly Khirbet Qeiyafa, an early Israelite fortress with two gates overlooking the valley, perhaps built by David.
-6. Micah lived in the Shephelah, right where Assyria was destroying Azekah and Lachish, so his life was in danger; Isaiah was safer in Jerusalem.
 
 ---
 

@@ -52,30 +52,24 @@ Genesis 41:50–52 · Genesis 37:25 · Joshua 3:16 · Joshua 17:14–18 · 1 Kin
 
 ## Review questions
 
-1. Who made up the house of Joseph, and why does their mother matter?
-2. Why was the Sharon Plain swampy and empty for most of biblical history?
-3. How did Mount Carmel’s geology create passes, and where did each lead?
-4. Why was the coast an attractive place for Herod to build Caesarea, and how did he do it?
-5. How did Caesarea change trade patterns?
-6. Why is the house of Joseph more open to the outside than Judah?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How did geography shape where the great international road ran, and why does that matter for Israel's mission?
-2. What does Elijah's contest on Mount Carmel teach about choosing whom to serve?
+1. What are the two tribes that are known as the House of Joseph? Why do you think Jacob conferred a double blessing on his youngest son, Joseph, instead of his oldest son, Reuben? (cf. Genesis 48:1-7)?
+2. Where is the Yarkon river located? Why does it affect the route of the coastal highway?
+3. What type of rock is found in the western part of this region? How does that affect the lifestyle of the people that live here?
+4. What geographical features define the Sharon Plain? Why were there few cities in this region during biblical times? Why are there cities there now? What crops is it known for?
+5. Where is the Plain of Dor and how is it formed? Why doesn’t the international road go through here?
+6. What type of soil is visible on the western part of Mt. Carmel? Why was this significant to the Canaanites?
+7. What is the soil and the geography like on the eastern side of Mt. Carmel?
+8. What are the three passageways through Mt. Carmel that people often took? What are the destinations and routes of each one?
+9. Why did Herod build the city of Caesarea? What construction method did he use to make the harbor? What was the water source for the city? How did this affect the trade routes?
+10. What are the geographical features that define the Jordan River Valley?
+11. What roads and passageways give people access to different places in the House of Joseph? How is this different from the tribal areas of Judah and Benjamin?
 
 ## So what for my faith?
 
 Naaman nearly missed healing because the Jordan looked too muddy and ordinary. I can do the same when God works through humble means. Herod could build a harbor in the sea to make a name for himself, but everything he built is in ruins; what lasts is obedience to God’s word, however plain it looks.
 
-## Answer key
-
-1. Ephraim and Manasseh, Joseph’s sons; their mother Asenath was Egyptian, a reminder that Israel’s family line included outsiders.
-2. Kurkar ridges blocked drainage, trapping runoff in the plain, so it was swamp and scrub.
-3. Soft chalk troughs between harder rocks made easy routes: Jokneam toward Acco and the sea, Megiddo toward Galilee and Damascus, and Dothan toward the Jezreel Valley and Gilead.
-4. It had no Israelite history to offend anyone; he used underwater concrete with volcanic ash to build a harbor and an aqueduct to bring water.
-5. Goods no longer had to pass through Carmel’s passes; they flowed to Caesarea and by sea to Rome, enriching Herod.
-6. Several valleys and crossings (Wadi Farah, Adam, Beth-shan, roads to the coast) give it many ways in and out, unlike Judah’s protected, isolated hills.
 
 ---
 

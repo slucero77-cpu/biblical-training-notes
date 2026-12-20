@@ -42,29 +42,25 @@ Exod 3–4 · Acts 28:23, 30–31 · Col 1:16–17 · 2 Cor 1:20 · Matt 1:23
 
 ## Review questions
 
-1. Why does the Bible’s diversity make finding a center difficult?
-2. What evidence shows the Old Testament’s claim to divine authorship?
-3. Why does Van Pelt prefer “covenant history” to “redemptive history”?
-4. What does Acts 28:23–31 show about Paul’s teaching?
-5. What does the word-counting game suggest about the Old Testament’s main character?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Try summing up what the whole Bible is about in 30 seconds. How does your answer compare with Van Pelt's?
-2. Which proposed “center” for the Old Testament (covenant, kingdom, promise and so on) do you find most attractive, and why does the person of Christ hold them all together?
-3. What Old Testament passages come to mind that fit the claim that Jesus is the Bible's theological center?
+1. How would you explain the content and structure of the Bible to someone in 15-30 seconds? Compare your answer after listening to this lecture.
+2. What are some of the ways in which the content of the Bible is diverse? Why is this a challenge in identifying a theological center?
+3. What is the three-word phrase that indicates that God is communicating his message in the Old Testament? How many times is it used? Why does this give you a theological center for the Old Testament?
+4. What is the three-word phrase that Jesus is recorded as using 76 times in the New Testament when he is teaching? Why would a Jewish audience recognize this as Jesus claiming to be God in the flesh?
+5. What are some ideas people have proposed as being a theological center for the Old Testament and for the Bible as a whole? Choose one and give a few reasons why it would be a valid consideration?
+6. What does Miles say is the theological center of the Old Testament and the whole Bible? What are the phrases in Acts 28:23, 30-31 that describe Paul’s ministry? Why does this also show that Jesus is the theological center of the Old Testament and the Bible? How do you think this will affect the way you understand the meaning of passages in the Old Testament?
+7. Dr. House suggests, “redemptive history” as a theological theme of the Old Testament. Why does Miles suggest that, “covenant history” is a more accurate term?
+8. What is Graeme Goldsworthy’s argument for Jesus being the theological center of the Bible? What verses can you think of that support this position?
+9. What is Motyer’s argument for Christ being the theological center of the Bible? When Jesus validates the Old Testament, what authority does he have that gives more weight than the circular argument that the Bible is inspired because it says it is?
+10. What is the difference in meaning between the terms, Christo-centric, Christo-telic and Christo-pantic?
+11. What proper nouns occur most in the Old Testament? What does that indicate about the themes of the Old Testament?
+12. What proper nouns occur most in the New Testament? What does that indicate about the themes of the New Testament?
 
 ## So what for my faith?
 
 Jesus is the one person who can bear the weight of all my needs. Anything I add to him as a second source of meaning becomes an idol. Reading the Old Testament as the works of the Lord keeps him at the center of my study and my life.
 
-## Answer key
-
-1. It spans three languages, about 66 books, many authors (some anonymous), many genres and 1,500 years.
-2. “Thus says the LORD” and similar formulas, about 472 explicit claims to be God’s words, far more than any human attribution.
-3. Covenant history includes both blessings for obedience and curses for disobedience; it is not redemptive for everyone.
-4. For two years Paul taught the kingdom of God and Jesus from the Law of Moses and the Prophets.
-5. Yahweh is by far the most-named figure (about 19% of proper names), so the Old Testament is really “The Works of Yahweh.”
 
 ---
 

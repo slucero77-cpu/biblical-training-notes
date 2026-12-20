@@ -54,30 +54,16 @@ Ephesians 5:18 · Matthew 5:21–48 · Mark 9:43–47 · John 2:19–21 · Mark 
 
 ## Review questions
 
-1. Why can the meaning of a text never change?
-2. Using Ephesians 5:18, explain the difference between meaning and implications.
-3. Why do cashews not fit the pattern of Ephesians 5:18?
-4. What is the difference between the norms of language and the norms of utterance?
-5. How does subject matter differ from meaning in Mark’s story of the storm?
-6. Who determines implications, and who determines significance?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What is the difference between a passage's meaning, its implications, and its significance for you?
-2. Think of a familiar verse. What did the author mean, and what new implication might it have in your own situation?
+1. Define the following: Meaning; Implications; Significance.
+2. How does properly defining meaning, implications, and significance - and who assigns each - affect the way you study the bible?
+3. What did you find particularly challenging in this lecture? Why? How were your encouraged by this lecture?
 
 ## So what for my faith?
 
 I can’t escape a command by finding a case Scripture didn’t name, like the boy who bought the game at Walmart. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.
 
-## Answer key
-
-1. It is what an author meant at a moment in history, and the past cannot be changed.
-2. Paul’s meaning was not to get drunk on wine; implications are other cases that fit his pattern, such as beer, whisky or narcotics, even if he never thought of them.
-3. The pattern concerns substances that make you lose control of your mind and actions; cashews don’t do that.
-4. Norms of language are the possible meanings a word can have (dictionary); norms of utterance are the specific meaning in context (grammar and context).
-5. Subject matter includes facts about the lake, storms and boats; the meaning is Mark’s purpose: to show that Jesus is the Son of God, Lord over nature.
-6. The author determines implications (we discover them); the reader determines significance by responding.
 
 ---
 

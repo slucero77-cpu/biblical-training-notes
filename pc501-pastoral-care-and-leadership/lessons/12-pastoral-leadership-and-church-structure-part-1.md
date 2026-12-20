@@ -47,30 +47,17 @@ Ephesians 4:11–13 · 1 Thessalonians 5:12 · Hebrews 13:17 · Romans 12:8 · 1
 
 ## Review questions
 
-1. What two misperceptions about administration does the lecturer warn against?
-2. Why can’t a pastor fully delegate administration?
-3. Describe the three historic models of church government.
-4. What forms can congregational government take?
-5. What does the APEST model propose, and what concerns does it raise?
-6. Where does any church leader’s authority ultimately come from?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Which areas of your life are organized and purposeful, and which need more order?
-2. Why is administration a spiritual task and not just a business one?
+1. What are areas in your life in which you are organized and purposeful? What areas in your life need to be more organized and purposeful? How does your ability to organize and be purposeful in your own life affect your leadership in the administration of your church? What can you continue to do that is effective? What can you do to improve?
+2. What areas in your church are organized and purposeful? What areas in your church need to be more organized and purposeful? How does better organization in your church help you to lead and care for your congregation better? What steps can you, your staff and your board take to improve in this area?
+3. What is the current leadership structure that is in place in your church? What is the Lord leading you to keep the same? What is the Lord leading you to change? How will you lead in a way that motivates people in your staff, board and congregation to embrace the changes you are proposing?
+4. In your church, upon whom does the ultimate leadership fall? Considering your church’s history, gifts and abilities of people in the current congregation and your gifts and abilities, what are three specific actions you can take to strengthen the way the leaders interact? What are three specific actions you can take to strengthen the way the leaders interact with the congregation?
 
 ## So what for my faith?
 
 Order isn’t the enemy of the Spirit; it serves love. Whatever role I hold, I can bring both care for people and faithful organization to it, so the work actually gets done and people aren’t neglected.
 
-## Answer key
-
-1. That administration doesn’t matter to ministry, and that ministry is mainly administration.
-2. The church needs a wise ordering of itself, the pastor must set direction and work with the board, and volunteers and staff can’t carry it all.
-3. Episcopalian (bishops), Presbyterian (elders in sessions and presbyteries), Congregational (autonomous local churches).
-4. A single elder with deacons; plural elders (elder-led or elder-ruled); or a congregation that decides major matters.
-5. That the five Ephesians 4 gifts share leadership; concerns include whether apostles and prophets continue and where final responsibility lies.
-6. From God’s Word, rightly interpreted and applied, not from the leader himself.
 
 ---
 

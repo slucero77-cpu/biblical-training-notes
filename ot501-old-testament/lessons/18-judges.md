@@ -52,41 +52,30 @@ Judg 1–3 · Judg 2:10–19 · Judg 3:7–31 · Judg 4–5 · Judg 6–8 · Jud
 
 ## Review questions
 
-1. Why are the judges called “judges”?
-2. Summarize the structure of the book in one sentence.
-3. What does Judges 2 teach about how to evaluate the judges?
-4. How does Hebrews 11 challenge negative readings of the judges?
-5. What are the seven steps of the judge cycle?
-6. What arguments support Van Pelt’s reading of Jephthah’s vow?
-7. How does Samson foreshadow John the Baptist and Jesus?
+*From the official course guide (BiblicalTraining.org).*
 
-## From the course handouts
-
-The handout's outline of Judges is symmetrical, with the introduction and conclusion mirroring each other:
-
-1. **Introduction (1:1–3:6):** the crisis of Israel's inheritance (the land, 1:1–2:5) and the crisis of Israel's faith (idolatry, 2:6–3:6).
-2. **The judges (3:7–16:31):** first three major judges, Othniel, Ehud and Deborah/Barak (with Shamgar, a minor judge); then the second three major judges, Gideon, Jephthah and Samson, with Abimelech as an "anti-judge" and the minor judges Tola, Jair, Ibzan, Elon and Abdon.
-3. **Conclusion (17–21):** the crisis of faith (idolatry, 17–19) and the crisis of inheritance (the tribe of Benjamin, 20–21), in reverse order.
-
-## For discussion
-
-1. Van Pelt sees the judges as faithful “witnesses,” not just flawed heroes. How does that change the way you read their stories?
-2. How does each judge, in one way or another, point ahead to Jesus the true Deliverer?
-3. The birth narratives of the Bible (Isaac, Samson, Samuel, John and others) all lead to Jesus. What do they teach about God's way of bringing salvation?
+1. What was the job of the judges? How did they function differently than judges in today’s court system?
+2. What is the content of the book of Judges? Why is the number of Judges significant?
+3. The book of Judges took place between the lives of what two biblical characters? What is the earliest event mentioned and the latest dateable event recorded in Judges?
+4. What is the purpose of the book of Judges? How is this different from the book of Joshua?
+5. What is Miles’ opinion about the way the Judges are portrayed in the book of Judges? How is this different from the “modern consensus?” What examples does Miles give for his view of the Judges? Do you agree? Why or why not?
+6. What other passages in the Bible and extra-biblical literature describe the judges and their conduct? What is the assessment of each one?
+7. What does Miles mean when he refers to the, “symmetry” in the outline of the content in Judges? What is a chiasm? How does this outline fit the pattern of a chiasm?
+8. Which Judge narratives does Miles describe as, “double narratives?” What characteristics of these narratives are doubled?
+9. What is significant about the account of the judge Othniel?
+10. How many parts are there to most of the judge narratives? What are they?
+11. What are the three qualities of a judge? How is that consistent with the life and ministry of Jesus?
+12. In what ways were Deborah and Barak’s deliverance from Israel similar to God’s deliverance of Israel from the Red Sea?
+13. In what ways was Gideon’s calling and actions as a judge similar to what Moses did?
+14. Why does Miles say that Jephthah’s vow is not rash and that he didn’t kill his daughter?
+15. What person in the New Testament has their birth narrative patterned after Samson? What are the similarities in their births and what they did in their lives? In what ways are Samson’s actions honorable and consistent with what the Spirit is directing him to do?
+16. How many birth narratives are there in the Bible? Whose births do they describe? What do they have in common? Why is Jesus the climax of these birth narratives?
+17. What are some examples from the lives of the judges that show that they are witnesses of what is to come?
 
 ## So what for my faith?
 
 The judges remind me that God saves through people who are weak and afraid but willing, and that every rescue was temporary until the true Judge came. I’m not the hero of these stories; I’m the one needing rescue, and I can fix my eyes on Jesus, who won his greatest victory in his death.
 
-## Answer key
-
-1. They were God’s officials who brought his judgment on Israel’s enemies and delivered his people.
-2. Two introductions, two conclusions, twelve judges (six major, six minor) and one anti-judge.
-3. They were raised up by God, set apart from the unfaithful people, empowered by his presence, and gave rest while they lived.
-4. It commends Gideon, Barak, Samson and Jephthah by name for their faith.
-5. Israel does evil; God sells them to oppressors; they cry out; God raises a judge; God delivers; the land has rest; the judge dies.
-6. The Spirit was on him when he vowed; she weeps for her virginity; the text adds that “she never knew a man”; death is never mentioned; offerings can be figurative.
-7. Both had announced births and lifelong Nazirite vows and began a work finished by another; Samson’s greatest victory came in his death, like Jesus.
 
 ---
 

@@ -59,30 +59,19 @@ Judges 13–16 · 2 Corinthians 5:14 · John 2:19–21 · 1 Thessalonians · 2 T
 
 ## Review questions
 
-1. Who is master of significance, and what kind of act is it?
-2. How do you move from subject matter to meaning?
-3. How can two correct understandings lead to different interpretations?
-4. What did C. S. Lewis learn about reviewers’ reconstructions of his writing, and why does it matter for Bible study?
-5. What is the difference between norms of language and norms of utterance, and which tool helps with each?
-6. Why does Stein prefer “should have understood” to “would have understood”?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How can knowing the right vocabulary keep a Bible study group from talking past each other?
-2. Pick one term from this lesson and explain it in your own words to someone who has never studied hermeneutics.
+1. Which of the vocabulary from this lecture did you find most challenging?
+2. How do you distinguish between subject matter and meaning? Meaning and understanding? Understanding and interpretation? Why is it important to be able to distinguish between all of these terms?
+3. What was most helpful to you about this lecture? How will having these precise definitions impact your bible study?
+4. Given Klein, Blomberg, and Hubbard’s definition of meaning (“Our goal remains to hear the message of the Bible as the original audiences would have heard it or as the first readers would have understood it.”) why is it significant to change “would” to “should”? How does this help us determine meaning?
+5. How were Klein, Blomberg, and Hubbard’s definitions helpful to you? How might they have caused confusion given Stein’s definitions?
+6. For some passages, determining the original meaning of an author that lived in a culture in a different part of the world many years ago can be a challenge. How can resources like Bible dictionaries, study Bibles, commentaries and online Bible study software be helpful to you in this process?
 
 ## So what for my faith?
 
 I can know what God’s word says and still say no to it. Significance is my part: the place where study turns into obedience. I also don’t need to guess at Paul’s moods. God gave me the text, and that is enough to understand and obey.
 
-## Answer key
-
-1. The reader; it is an act of the will (heart), deciding to obey or not.
-2. Ask why the author told you this: “I have told you this because...”
-3. Understanding is mental and the same when correct; interpretation puts it into words, which vary.
-4. Nearly all their guesses were wrong; if contemporaries fail, we cannot reconstruct ancient authors’ minds, so focus on the text.
-5. Norms of language are the possible meanings (dictionary); norms of utterance are the actual meaning in context (concordance).
-6. Original readers sometimes misunderstood, so the goal is what the author intended them to understand.
 
 ---
 

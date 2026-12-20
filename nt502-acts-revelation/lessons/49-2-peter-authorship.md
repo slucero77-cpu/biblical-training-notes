@@ -43,32 +43,15 @@
 
 ## Review questions
 
-1. Why does Stein call 2 Peter the hardest New Testament book to defend in terms of authorship?
-2. List three arguments against Petrine authorship.
-3. What does 2 Peter claim about its author?
-4. Why does Stein reject Bauckham’s “transparent fiction” view?
-5. What are the antilegomena, homologoumena and notha, and where did 2 Peter fit?
-6. What are four possible explanations for the similarities between 2 Peter and Jude?
-7. What is the latest possible date for 2 Peter, and why?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Does the debate over who wrote 2 Peter trouble you? Why or why not?
-2. Which arguments for Peter's authorship do you find most convincing?
+1. Petrine authorship of 2 Peter is widely disputed, even among conservative commentaries such as The Word Biblical Commentary. Does it bother you that Petrine authorship is so highly disputed? Why is pseudepigrapha doubtful in this situation? What questions does is raise for you?
+2. Which of the arguments for Petrine authorship do you find most convincing?
 
 ## So what for my faith?
 
 Stein models honest faith: he admits questions he cannot fully answer, yet gives weight to what the text itself claims. I do not need every difficulty solved to trust God’s Word. I can hold my questions honestly while standing on what Peter says he saw: Christ’s majesty on the holy mountain.
 
-## Answer key
-
-1. Its style and vocabulary differ sharply from 1 Peter, it seems to treat a collection of Paul’s letters as Scripture, it parallels Jude, and it was slow to be accepted; even conservative commentators deny Petrine authorship.
-2. Any three: very different style and vocabulary; Paul’s letters called Scripture; dependence on Jude; considered a transparent pseudepigraph; slow acceptance into the canon.
-3. It claims to be from Simon Peter, an apostle and eyewitness of the transfiguration, writing his second letter to these readers.
-4. No one in the early church treated it as an open fiction; the debate was whether Peter wrote it or it was a fraud, and pseudepigraphy only worked when the claimed author had been dead for centuries.
-5. Antilegomena were disputed books, homologoumena were accepted by all, and notha were rejected; 2 Peter was among the disputed books but was never rejected.
-6. Jude used 2 Peter; 2 Peter used Jude; both used a common source; the same author wrote both.
-7. About AD 135, because the Apocalypse of Peter, written then, alludes to it.
 
 ---
 

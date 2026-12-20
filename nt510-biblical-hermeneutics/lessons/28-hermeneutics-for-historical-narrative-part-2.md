@@ -51,30 +51,17 @@ Mark 6:30–44 · Daniel 7:13–14 · Mark 5:1–20 · 1 Kings 15:5 · 1 Kings 2
 
 ## Review questions
 
-1. What do rationalists and supernaturalists who preach the event have in common?
-2. What is the accommodation theory, and why did it fail?
-3. What dilemma do the accommodation and mythical approaches create?
-4. How do editorial comments help interpret narrative?
-5. How does Acts 1:8 explain the structure of Acts?
-6. What repeated patterns reveal the message of Judges?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does an author's own comments in a narrative help us find the lesson he wanted readers to draw?
-2. How would you respond to someone who says the Gospels cannot be historical because they contain miracles?
+1. Before 1700, hermeneutics was determining what the author meant by interpreting the literal and grammatical sense of the text. What assumption was made to require the use of “historical assessment?” What did the enlightenment have to do with this change? How did the process of, “historical assessment” change hermeneutics?
+2. Why does Dr. Stein believe that “historical assessment” is not legitimate when interpreting the Bible? Do you believe this step is necessary? Why or why not?
+3. When reading an historical narrative in the Bible, to what parts to you pay attention in order to understand the author’s intended meaning? Why is context so important in seeking to determine the meaning of a particular narrative?
+4. What have you traditionally found to be particularly difficult in interpreting narrative? How have the lectures on narrative helped? What questions and/or challenges still remain?
 
 ## So what for my faith?
 
 When I read a Bible story, I should ask not just “What can I learn from this event?” but “Why did the inspired writer tell me this?” Judges also shows the danger of everyone doing what is right in their own eyes, then and now. I need a King, and I have one in Jesus, the Son of David.
 
-## Answer key
-
-1. Both locate meaning in the event and supply their own interpretation, bypassing the author’s.
-2. That the writers knowingly used false miracle stories; it makes them liars, and they clearly believed what they wrote.
-3. You must choose between the writers’ integrity (myth) and their intelligence (accommodation).
-4. They reveal the writer’s own interpretation and repeated emphases.
-5. It traces the Gospel from Jerusalem to Judea and Samaria to the ends of the earth, ending in Rome.
-6. The cycle of rebellion, retribution, repentance and restoration, and the refrain about having no king.
 
 ---
 

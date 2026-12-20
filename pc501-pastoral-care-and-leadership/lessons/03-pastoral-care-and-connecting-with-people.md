@@ -56,30 +56,21 @@ Hebrews 13:17 · Mark 1:35–38 · Luke 10:38–42 · John 5:1–9 · Acts 5:42 
 
 ## Review questions
 
-1. Why does Hebrews 13:17 make personal connection a requirement for pastors?
-2. How did Jesus model a “go to them” ministry rather than a “come to me” ministry?
-3. What did Richard Baxter’s practice show about visitation in a large church?
-4. List the five essentials for connecting.
-5. How does visitation enhance preaching?
-6. What are three risks of visitation, and why is it still worth it?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Jesus went to people where they lived and worked. Who in your church or neighborhood could you visit this month?
-2. What makes a home visit encouraging rather than awkward?
+1. What are the scriptural examples that Dr. Johnson refers to as the basis for visiting people in their homes? How do those examples give you a model for patterning your format and purposes for visiting people in their homes?
+2. Have you previously visited people in their homes as a pastor? If you have visited people in their homes in the past, what characterizes your good experiences? What characterizes your bad experiences? What does this tell you about what you should emphasize and what you should avoid?
+3. What procedure do you plan to use to visit everyone? How will you record what happened in each visit so you can refer to the information later?
+4. How much time do you plan to spend on each visit? How will you structure your conversation so you talk about subjects that are significant while you are there?
+5. What questions can you ask to prompt people to share about significant experiences and issues in their lives? How will you remind yourself to ask follow-up questions and observe body language to give people an opportunity and feel safe enough to share more deeply about what they are currently experiencing and feeling?
+6. How will you model prayer as you are praying with people in their home (e.g., praying a few times as items of praise and needs are mentioned, praying at the end, praying for spiritual growth and strength and not just comfort and ease, etc.)? How will you remember to continue to pray for them? What is your plan for communicating with them later that you are praying for them and asking for an update?
+7. When was the last time you included an emphasis in your sermon because you knew of people in your congregation who were experiencing and/or struggling with a certain issue? What difference did it make in individual lives and corporately? If it has been a while since something like this has happened, how do you plan to pray differently during your sermon preparation and interact with people so that this will happen more often?
+8. How will you structure your schedule to make time for visitation? How can your office staff help you with the administrative details so you can focus more of your time in face-to-face interaction?
 
 ## So what for my faith?
 
 Texts and screens can’t replace being present. I can choose one person in my circle this week, even someone I’d rather avoid, and go to their world: share a meal, listen to their story, and ask how I can pray for them.
 
-## Answer key
-
-1. Leaders must give an account for the souls in their care, which is impossible if they know names but not people.
-2. He went to homes, workplaces and outsiders, and left a crowd waiting at Peter’s house to go to other villages.
-3. Even with some 800 families he visited each one yearly with order and notes, proving it can be done systematically.
-4. Order, intentionality, listening, prayer and sharing a needed word.
-5. It keeps sermons grounded in real struggles, shows the pastor knows his people, and humbles him about his own illustrations.
-6. It interrupts other demands, can be unnerving, and can drift into wasted time; yet it authenticates ministry, deepens relationships and reveals real needs.
 
 ---
 

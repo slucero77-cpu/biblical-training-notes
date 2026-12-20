@@ -42,30 +42,15 @@
 
 ## Review questions
 
-1. Why did ancient kings want to expand their empires?
-2. What are the three T’s?
-3. What did Elisha mean by asking for a double portion of Elijah’s spirit?
-4. Name two purposes of miracles in Elijah’s and Elisha’s ministries.
-5. What happened to the northern kingdom in 722 BC, and how does it relate to the Samaritans?
-6. Which three kings stand out in 2 Kings 18–25, and how?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What do Elijah and Elisha teach about God's power in a time of widespread idolatry?
-2. How did Israel's slide into idolatry happen little by little?
+1. Why do both Israel and Judah ultimately experience exile according to the narrative of 2 Kings? How should this effect the way we think about our relationship with God?
+2. When Elisha requests the double portion of Elijah’s spirit what conclusions should we draw? How is this passage misused in some church traditions? What should we think instead?
 
 ## So what for my faith?
 
 The world’s empires seemed to be running history, but 2 Kings shows God working through them to keep his word. When the powers of my day feel overwhelming, I can remember that God is still the one in charge, and that faithfulness like Hezekiah’s and Josiah’s still matters.
 
-## Answer key
-
-1. To pay for temples, palaces and public works, which needed wealth they could take from other nations.
-2. Tribute, tax and toll.
-3. He was asking to be Elijah’s heir, to carry on his ministry, since the double portion was the firstborn’s inheritance.
-4. Any two: they confirmed that the prophets were sent by God, and they gave a glimpse of heaven’s wholeness.
-5. Assyria conquered it, exiled part of the people and resettled foreigners there; their mixed descendants became the Samaritans.
-6. Hezekiah (a good reformer), Manasseh (the worst king, who reigned longest) and Josiah (the last good king).
 
 ---
 

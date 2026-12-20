@@ -51,30 +51,26 @@ Matthew 28:19–20 · Hebrews 10:25 · Ephesians 4:11–13 · 1 Corinthians 5 ·
 
 ## Review questions
 
-1. Why does accountability begin with discipleship?
-2. Describe Gordon MacDonald’s five kinds of people and where pastors should invest most.
-3. What four questions did Wesley’s band societies ask?
-4. How is church membership a two-way accountability?
-5. What are the first steps in church discipline, and why avoid triangulation?
-6. How can a church guard against accountability becoming abusive?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Who holds you accountable in your walk with Christ?
-2. How can accountability be loving rather than harsh or controlling?
+1. What was the result of Jesus focusing his time and energy on a few disciples rather than the crowds? How are you following the model of Jesus in the way that you spend your time and energy?
+2. What should be the criteria for the people you choose to disciple? Who are the people that you are discipling? Why did you choose them?
+3. What are the core outcomes that Dr. Johnson suggests? What are the core outcomes that you have set as your goals? What is your short-term and long-term plan for nurturing and cultivating those relationships in a way that focuses on your core outcomes?
+4. What are the five types of people that Gordon MacDonald describes? Who are people in your church that fit into each of those categories? Who are you currently spending time with? Who should you spend your time with? How will you structure that time?
+5. What were the four questions that the people in John Wesley’s small groups asked each other when they met? How would you answer these questions? What questions do you currently ask in your small groups to encourage people to talk about spiritual issues in their lives? How could you introduce and/or modify these questions to begin people to discuss their spiritual lives in a small group setting?
+6. When Dr. Johnson talks about Congregational discipleship, what passage of scripture does he use? One of the key words is the idea of “mending.” How does he apply that idea to accountability in the church body as a whole? Do you see that happening in your church? How do you know? How can you as the pastor encourage this to become a priority for the people in your church?
+7. What is a passage you preached on that called for corrective action from people in your congregation? How did you change as a result? What was the impact on your church?
+8. What is the process for people to become members in your church? How do you present the mission and vision of your church to potential members? After someone becomes a member in your church, what process do you have in place to encourage their involvement in the life and ministry of your church community as investors, not just consumers?
+9. What does it mean for you to provide security and protection to people in your congregation? What are you doing to accomplish this? What is a recent example?
+10. In what ways does Dr. Johnson suggest that members of the congregation should hold you accountable as a pastor? Who are people in your congregation that you trust to do this? In what ways do you provide time and opportunities for this to happen? When is the last time you received feedback from someone that helped you make a change that made a positive difference in your ministry?
+11. How do you pray for someone about sin in their life before you confront them about it? Have you encountered a situation where it was solved by prayer before you met with the person?
+12. Why is it important to meet one-on-one first with a person you are confronting about sin? At what point do you involve other people? How do you structure the conversations to show that you love the person and emphasize redemption and restoration?
+13. What are the eight commitments that Dr. Johnson recommends when you are confronting someone about sin in their life?
 
 ## So what for my faith?
 
 I grow best when someone knows me well enough to ask hard questions. I can invite one trusted friend to ask me Wesley’s questions about the state of my soul, my sins and my temptations, and return the favor in love.
 
-## Answer key
-
-1. Jesus built the church by pouring into a few disciples; accountability flows from intentional relationships aimed at clear marks of maturity.
-2. Resourceful, important, trainable, nice and draining; invest most in the trainable who will become future leaders.
-3. What is the state of your soul? What sins have you committed since we last met? What temptations are you facing? How did you escape them?
-4. Members commit to the mission, attendance and giving; pastors commit to protect, nurture, teach faithfully and be present.
-5. Prayer, then private one-on-one confrontation; going through third parties prevents honest reconciliation.
-6. Make it mutual, always done in love, aimed at restoration, with leaders also watching over their own souls.
 
 ---
 

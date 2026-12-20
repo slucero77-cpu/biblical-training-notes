@@ -46,30 +46,15 @@ John 21:2 · Exodus 20:14 · 1 Corinthians 6:9 · John 8:11 · Psalm 119:161 · 
 
 ## Review questions
 
-1. What was wrong with the Living Bible’s rendering of John 21:2?
-2. Why can a translation be accurate yet hard to use?
-3. Give three KJV words whose meaning has changed.
-4. What makes a translation “universal”?
-5. How does Matthew 1:25 show theological bias in translation?
-6. Why is “Which translation has the highest Christology?” the wrong question?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Which translation do you use most, and why? Would a second translation help your study?
-2. How can comparing versions help you notice what the original text is actually saying?
+1. Why might it be important to reference multiple translations in your study of the bible?
+2. Go to a website like biblegateway.com and read 1 Corinthians 13 in the King James version and a couple other versions. How is this an example of how words in a language change meaning over time? Why is this an ongoing issue for any translation? We are all beneficiaries of the careful and arduous task of translation, with many accurate and readable English translations. Are their individuals in your life that God is calling you to share his Word with? Are there translation efforts for other peoples and languages that God may be calling you to support?
 
 ## So what for my faith?
 
 I should choose Bibles for accuracy and clarity, not because they support what I already believe. God’s word doesn’t need my help. I can let it speak plainly and trust that the truth about Christ is there.
 
-## Answer key
-
-1. It added an interpretation (“my brother James and I”); the text says “the sons of Zebedee.”
-2. Very literal wording (like the NASB) can be awkward and hard to read in long passages.
-3. Any three: charity, besom, outlandish, let, waxed, wist, ghost, suffer, gay.
-4. It avoids regional idioms, weights and coins, and is checked by translators from several English-speaking countries.
-5. “Though he knew her not” was used to support Mary’s perpetual virginity, while the Greek normally means “he did not know her until.”
-6. The goal is accuracy. Translators should render passages about Christ faithfully, not raise or lower them.
 
 ---
 

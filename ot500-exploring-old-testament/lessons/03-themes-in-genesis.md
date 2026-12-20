@@ -43,30 +43,16 @@ Genesis 2:18–23 · Genesis 6:1–8 · Genesis 9:20–27 · Genesis 11:27–32 
 
 ## Review questions
 
-1. What does ezer kenegdo in Genesis 2:18 mean, and why is “suitable helper” a weak translation?
-2. Who are the “sons of God” in Genesis 6:1–3, according to the lecturer, and what is the passage’s purpose?
-3. How does the flood story preview the final judgment?
-4. Why is the so-called “curse of Ham” a misreading?
-5. What does the change of pace between Genesis 1–11 and 12–24 tell us about the book’s purpose?
-6. What did God mean when he said the sin of the Amorites had not yet reached its full measure?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does Genesis present man and woman as equal partners?
-2. Which misread passage in Genesis surprised you most, and why?
+1. Which interpretation of these difficult passages offered by Dr. Stuart most surprised you? Why? How would you explain these difficult passages to a new believer?
+2. If the main storyline of Genesis relates to Abraham and his family, why do we so often hear that Genesis describes for us how old the earth is? Is that a central message of the book, or not?
+3. According to the lecture, why will God not tolerate evil in his creation? How does this make you feel that God is committed to bringing goodness and justice into the world?
 
 ## So what for my faith?
 
 God is patient, but he is not indifferent to evil. He waited four generations before judging the Amorites, and he still waits today, but the flood shows he will not tolerate sin forever. That should make me grateful for his patience and serious about repentance. It should also make me quick to reject any teaching, like the “curse of Ham,” that uses the Bible to look down on others.
 
-## Answer key
-
-1. It means a source of help that corresponds to him, like a mirror image; it stresses equality and partnership, not mere usefulness.
-2. Angels (fallen ones) who corrupted humans; the passage is a brief sample of how Satan’s influence spread wickedness before the flood.
-3. God judged evil and preserved the righteous; at the end he will remove all evil and keep what is good.
-4. Noah cursed Canaan, not Ham, and the curse concerns Israel and the Canaanites, who were not Africans; nothing in Scripture curses any race.
-5. Moses moves quickly through world history to focus on Abraham and God’s people, because the main story is God’s plan of redemption through a people.
-6. Canaanite culture was evil but had not yet reached the point where God, as just judge, would destroy it; when it did, he used Israel as his agents of justice.
 
 ---
 

@@ -51,45 +51,27 @@ Gen 1–3 · Rev 20–22 · Deut 4:2 · Rev 22:18–19 · Heb 3:1–6 · Exod 32
 
 ## Review questions
 
-1. How do Genesis and Revelation mirror each other?
-2. What makes Exodus–Deuteronomy parallel to the four Gospels?
-3. What literary evidence separates Genesis from Exodus–Deuteronomy?
-4. Which chapters of Deuteronomy act as the “spine” of the Former and Latter Prophets?
-5. Name three canonical seams.
-6. What is the “rooms of the house” warning about?
+*From the official course guide (BiblicalTraining.org).*
 
-## From the course handouts
-
-Van Pelt's chart arranges both Testaments by covenant, following Jesus' words in Luke 24:44:
-
-| Part | Old Testament | New Testament |
-|---|---|---|
-| Covenant prologue | Genesis | |
-| **Covenant** (the covenant made through a mediator) | Exodus, Leviticus, Numbers, Deuteronomy | Matthew, Mark, Luke, John |
-| **Covenant history** (the covenant lived out, and prophets calling the people back) | Joshua, Judges, Samuel, Kings; Isaiah, Jeremiah, Ezekiel, the Twelve | Acts |
-| **Covenant life** (how to think and live as God's people) | The Writings (see below) | Paul's letters, Hebrews, James, 1–2 Peter, 1–3 John, Jude |
-| Covenant epilogue | | Revelation |
-
-The Writings divide into **life in the land** (Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes) and **life in exile** (Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles).
-
-## For discussion
-
-1. The Former Prophets trace Israel's cycle of blessing, sin and judgment. Do you see any of that pattern in your own walk with God?
-2. The Latter Prophets called Israel to repent. Is there an area where God is calling you to turn back to him?
-3. How does knowing a book's place in the covenant structure (covenant, history, life) help you read it well?
+1. What books are the introduction and conclusion to the Bible? What is a chiasm? What is an inclusio? What are the parallel themes in these books and how can they be illustrated as a chiasm and an inclusio?
+2. What are the covenant books of the Old Testament? What are the covenant books of the New Testament? How is the Old Testament and New Testament content similar?
+3. What are the parallels between Moses and Jesus? Why is this significant?
+4. What is, “poetic intrusion?” What are some examples? What examples of poetic intrusion indicate that Genesis is part of the Law and yet distinct from Exodus to Deuteronomy?
+5. Which books are the former prophets and which are the latter prophets? How does Miles describe the content of each group?
+6. What was the job of the latter prophets? Why weren’t they popular with the people?
+7. Why are the former prophets often described as Deuteronomic history? What are the main events that happened in the history of Israel as outlined in Deuteronomy? Do you see any parallels in your relationship with God?
+8. What is the job of the latter prophets? Why weren’t they popular? What is an area of your life in which God is currently calling you to repent?
+9. What are the three apostolic speeches in the book of Acts that Miles refers to as being significant? How do each of the speeches build on passages in the Old Testament?
+10. What is the theme of the books in the Writings? What are the New Testament books with this theme?
+11. What are three literary devices that indicate a canonical seam? What are the similarities in the genealogies in Chronicles and Matthew? How are the endings of Genesis and Chronicles similar?
+12. How are the ending verses of Deuteronomy and Malachi connected to the experience of Jesus and the disciples on the mount of transfiguration? How was this a confirmation that Jesus is the Messiah?
+13. What is the similarity between Joshua 1:8 and Psalms chapter 1?
+14. What practical illustration does Miles use to explain the importance of understanding the context of each section, book and passage of the Bible?
 
 ## So what for my faith?
 
 The Bible ends its first testament asking “who will go up?” and Jesus answers. I live like the Writings and Epistles teach, rooted in God’s word and looking for Christ’s return, and I can trust that the book itself was designed by God to lead me to him.
 
-## Answer key
-
-1. Creation, marriage and Satan’s entrance in Genesis 1–3 are answered in reverse by Satan’s defeat, the new marriage and the new creation in Revelation 20–22.
-2. Both are four books beginning with the covenant mediator’s birth and ending with his death, recording his life and teaching.
-3. Both Genesis 49 and Deuteronomy 33–34 close with a poetic blessing of the twelve tribes and the death of the blesser, marking two parallel parts.
-4. Deuteronomy 29–31 for the Former Prophets and Deuteronomy 32 for the Latter Prophets.
-5. Any three: Genesis and Chronicles begin with Adam and end with “visit/go up”; Chronicles and Matthew begin with genealogies; Deut 34 and Mal 4 point to Moses and Elijah; Josh 1:8 and Ps 1:2 call for meditation day and night.
-6. Each part of Scripture has its own function and genre; don’t read all of it through one section, like the Epistles or narrative.
 
 ---
 

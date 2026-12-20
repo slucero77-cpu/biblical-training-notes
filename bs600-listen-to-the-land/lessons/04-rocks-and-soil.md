@@ -56,30 +56,22 @@ Deuteronomy 8:7–10 · Deuteronomy 11:9–15 · Exodus 3:8 · Genesis 1:31 · 1
 
 ## Review questions
 
-1. Name the three limestone layers and describe each.
-2. Why are the eastern slopes mostly Senonian and the western slopes Cenomanian?
-3. How did the rock at the surface decide whether people lived in houses or tents?
-4. What do “milk” and “honey” each represent?
-5. What contrast does Deuteronomy 11 draw between Egypt and the promised land?
-6. Why does Parker prefer the name “the land between”?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does "a land flowing with milk and honey" tell you about the variety of God's gifts?
-2. How did the land's rocks and soil shape the way people lived and worked?
+1. What are the three kinds of rocks that primarily make up the layers of sediment that have been laid down over time?
+2. What are the three layers of limestone in order from top to bottom? What causes these layers to be different thicknesses and exposed in different ways in different places?
+3. What are the characteristics of Cenomanian limestone? What uses do these characteristics promote? What kinds of rock formations are often created? What is the name of the soil that is created when this rock breaks down?
+4. What are the characteristics of Senonian limestone? What is the name of the soil that is created when it breaks down? What lifestyle activities does this soil support?
+5. What are the characteristics of Eocene? What soil is created when it erodes?
+6. What type of rock is created by volcanic activity? What are the characteristics of this type of rock? In what area of the country is it often found?
+7. What does the phrase, “land of milk and honey” mean? What might milk and honey refer to individually?
+8. How does Deuteronomy 11:9-15 describe living in the land as being different from living in Egypt? How will the “sense of agency” be different? How will this affect the way the people of Israel live their lives? What does this teach you about how God wants you to live your life? What is a way you can put that into practice today?
+9. What are different names that people use to refer to this land? What does Dr. Parker prefer? Why?
 
 ## So what for my faith?
 
 The land God chose was not the easy one. Whether I’m in a barren season or a fruitful one, I’m called to depend on him: to see his hand when there’s nothing else, and not to forget him when life is good.
 
-## Answer key
-
-1. Cenomanian (hard, layered, cave-forming, red terra rossa soil), Senonian (chalky, water-shedding, poor rendzina soil), Eocene (chalk under a hard nari crust, brown forest soil).
-2. Heavy rain on the west eroded the upper layers away, exposing Cenomanian; the drier east kept its Senonian cover.
-3. Cenomanian and nari provided building stone and good soil for settled farming; Senonian offered no building stone and little farmland, so people herded and lived in tents.
-4. Milk stands for the shepherd’s life; honey (bee honey or date syrup) for the farmer’s.
-5. Egypt’s Nile let people water their fields themselves; the promised land depends on rain from heaven that God gives as his people obey.
-6. It describes how the land really works, squeezed between sea and desert, empires and continents, without political overtones.
 
 ---
 

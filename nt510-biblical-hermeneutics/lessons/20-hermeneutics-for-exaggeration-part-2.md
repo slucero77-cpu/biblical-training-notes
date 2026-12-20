@@ -47,30 +47,16 @@ Luke 14:26 · Matthew 10:34–37 · Mark 10:11–12 · Luke 16:18 · Matthew 5:3
 
 ## Review questions
 
-1. How do Matthew and Paul suggest that Jesus’ divorce saying is an overstatement?
-2. What does “not peace but a sword” mean in its context?
-3. Why isn’t Jesus wrong that “not one stone will be left on another”?
-4. Why didn’t Jesus list exceptions to “Ask and it will be given you”?
-5. Why wouldn’t plucking out an eye accomplish Jesus’ goal?
-6. Why is recognizing exaggeration not the end of interpreting it?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Think of Jesus' command to cut off your hand or pluck out your eye. What is the real point He wants us to feel?
-2. How can we take Jesus' hard sayings seriously without reading them in a wooden, literal way?
+1. How does exaggeration help to establish importance?
+2. Why don’t authors establish exceptions when using exaggeration? How would this affect the point they are trying to make?
+3. Interact with one of the passages Stein references in this lecture – apply what you have learned about exaggeration in properly interpreting one of these passages. What does it teach you about your relationship to God? How will you live your life differently as a result?
 
 ## So what for my faith?
 
 When Jesus raises his voice, I should lean in. His strongest words show what he cares about most: faithful marriages, wholehearted prayer, fierce resistance to sin, and loyalty to him above all. I don’t need to explain away a hard saying; I need to feel its weight and respond.
 
-## Answer key
-
-1. Matthew adds an exception for sexual immorality and Paul adds desertion by an unbeliever, so both treated the saying as a strong rule with exceptions.
-2. Following Jesus may divide families (10:35–37), not bring violence.
-3. In AD 70 the temple was utterly destroyed; a few stones together don’t change that.
-4. Exceptions would draw attention away from his main point: God delights to answer his people’s prayers.
-5. You could still lust with the other eye or in your mind; the point is that no sin is worth hell.
-6. Exaggeration shows what matters most to Jesus, so those sayings call for special attention.
 
 ---
 

@@ -38,28 +38,16 @@ Acts 6:1–7 · Acts 7:44–53 · Isa 66:1–2 · Acts 8:1–4
 
 ## Review questions
 
-1. What was the difference between Hellenists and Hebrews in Acts 6?
-2. How did the apostles solve the widows’ complaint, and why was it wise?
-3. Why does the existence of the Hellenists matter for the reliability of the Gospel tradition?
-4. What did Stephen say that so angered his hearers?
-5. Why did the persecution after Stephen’s death leave the apostles in Jerusalem?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does the appointment of the Seven teach about handling conflict in the church?
-2. Persecution scattered the believers and spread the gospel (Acts 8:1–4). Where have you seen hardship advance God's work?
+1. What can we learn about dealing with issues/conflict in the Church from the appointment of the first deacons?
+2. Why was Stephen’s speech so enraging to the Jews? Why were the Hellenist Christians a threat?
+3. How does persecution end up advancing the gospel? How is this a testament to the faithfulness of the Church?
 
 ## So what for my faith?
 
 The early church handled conflict by listening and giving responsibility to those who felt overlooked. And God used even Stephen’s death to spread the gospel. Opposition and conflict are not the end of the story when God is at work.
 
-## Answer key
-
-1. Language: Hellenists spoke Greek; Hebrews spoke Aramaic.
-2. They had the church choose seven Spirit-filled men, all Greek-speaking, to manage the distribution, so the aggrieved group oversaw the solution and the apostles stayed with prayer and the word.
-3. Jesus’ teaching was translated into Greek very early in Jerusalem, among bilingual eyewitnesses who could check it.
-4. He downplayed the temple and accused his hearers of resisting the Spirit and killing the Righteous One, threatening the practices that united Judaism.
-5. The persecution targeted the Hellenists who challenged the temple and the law; the apostles did not raise those issues.
 
 ---
 

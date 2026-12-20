@@ -48,28 +48,19 @@ Matt 10:16 · Gen 1–3 · 2 Kings 22–23 · Exod 17:14 · Exod 24:4 · Exod 34
 
 ## Review questions
 
-1. What four criteria did Wellhausen use to identify sources?
-2. Identify J, E, D and P with their proposed dates.
-3. What is the biggest weakness of the Documentary Hypothesis?
-4. Give three biblical texts that attribute the Law to Moses.
-5. How is the 1446 BC date calculated?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What is helpful about studying theories like the documentary hypothesis, and what is lost when the Pentateuch is only taken apart?
-2. Why does it matter to your faith that Jesus himself treated Moses as the author of the Law?
+1. What does that documentary hypothesis claim for the authorship of the first five books of the Old Testament and the date it was written?
+2. What were the criteria that Welhausen used in the Documentary hypothesis to distinguish between the four sources? What did he name each of the four sources? How did he describe the uniqueness of each one?
+3. How many of the sources in the documentary hypothesis have been discovered? Why is it inconsistent to apply modern western literary conventions to ancient middle eastern documents?
+4. What is the Old Testament evidence for Moses being the author of the first five books? What is the evidence in the New Testament for Moses being the author of the first five books? Who does Miles think is the source and the author of the Law? Why is this important?
+5. Why does estimating the date that the first five books were written depend on who that author was? What events can be considered in this discussion and when did they happen?
+6. What is the value of studying theories like the documentary hypothesis? What is one of the downsides in isolating the individual pieces? How does Miles compare this to the metaphor of a car?
 
 ## So what for my faith?
 
 How I view the Bible’s origin affects whether I submit to it. If it is only a human product, I can study it at a distance; if it is God’s word through Moses, I study it as an act of worship and obedience.
 
-## Answer key
-
-1. Divine names, double stories, double namings and differences in theology.
-2. J (Yahwist, 10th century), E (Elohist, 9th century), D (Deuteronomist, late 7th century, Josiah), P (Priestly, exilic or post-exilic).
-3. There is no concrete evidence: none of the sources has ever been found or agreed on.
-4. Any three: Exod 24:4; Deut 31:24; Josh 8:31; Neh 13:1; Mark 12:26; John 5:46; Rom 10:5.
-5. 1 Kings 6:1 puts the Exodus 480 years before Solomon’s fourth year (966 BC): 966 + 480 = 1446 BC.
 
 ---
 

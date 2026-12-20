@@ -51,31 +51,27 @@ Matt 4:17 · Matt 10:7 · Acts 1:3 · Acts 8:12 · Col 1:16 · John 17:4 · Eph 
 
 ## Review questions
 
-1. How does Jesus’ use of “kingdom of God” show it is the Bible’s framework?
-2. What is the covenant of redemption, and what texts support it?
-3. What did the covenant of works require of Adam?
-4. How do the two Noahic covenants differ?
-5. How do the Mosaic and new covenants each fulfill the Abrahamic covenant?
-6. How do baptism and the Lord’s Supper parallel circumcision and the Sabbath?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. If every person is in covenant with God, either in Adam or in Christ, what difference does that make to how you live each day?
-2. Why does it matter that the covenant of grace is one covenant with several administrations rather than separate, unrelated deals?
-3. Where do you see God's common grace at work in the world around you this week?
+1. What are some of the examples that Miles gives to show that the Kingdom of God is the over-arching theme of the Bible? How does this help you understand the connection between the Old Testament and the New Testament?
+2. How does Miles describe the covenant of redemption? When was it inaugurated? What are the roles of each member of the covenant? What are some examples from the Old Testament and the New Testament that show how they fulfilled their roles in the covenant?
+3. Who was the covenant of works between? What were the terms? Were the terms fulfilled? What was the result?
+4. Who was the covenant of grace between? What were the terms? What was the result?
+5. What does Miles mean when he says that, “Every person in humanity is in covenant with God.” What is the difference in how you live in each covenant and the final result of each one?
+6. What were the signs of the covenant of works? When was each one given and what was the significance of each one?
+7. What does Miles mean when he says that there are different, “administrations” in the covenant of grace? Why is it significant that there is one covenant with different administrations rather than separate covenants?
+8. What are the characteristics of the first Noahic covenant in Genesis chapter 6? Why is it significant to the covenant of grace that God preserves humans by saving Noah and his family?
+9. What is common grace? How is it different from the covenant of grace? Why does Miles consider the Flood as an event where common grace was suspended?
+10. What chapter in Genesis is the second Noahic covenant found? What are the characteristics of this covenant? When does it end? What is the symbolism of the rainbow?
+11. What are the characteristics of the Abrahamic covenant? What are the two stages of fulfillment? How does each stage fulfill the covenant? What are the signs of the covenant?
+12. What are the characteristics of the Mosaic covenant? What part of the Bible is it found in? What are the two signs of this covenant? How do they work together? Since there is an principle of works involved, why does that make it complicated? What are the parallels of the Mosaic covenant to the covenant with Adam? Is it possible to gain eternal life by fulfilling the Mosaic covenant? Why or why not?
+13. What are the characteristics of the Davidic covenant? What did the Davidic covenant establish?
+14. What are the documents of the New covenant? How are the signs of the New covenant parallel to signs of the Mosaic covenant in the Old Testament? How is the principle of works part of each of the covenants?
 
 ## So what for my faith?
 
 Every person is either in Adam or in Christ. My hope rests on a covenant made before the world began, which Christ kept for me. Each rainbow and each Lord’s Supper reminds me that God keeps his covenant promises.
 
-## Answer key
-
-1. It summarizes his preaching, his disciples’ mission and his 40 days of teaching after the resurrection, assuming hearers already knew it from the Old Testament.
-2. An eternal agreement in which the Father elects, the Son redeems and the Spirit applies salvation; John 17:4, Eph 1:4 and 1 Pet 1:20.
-3. To fill and rule the earth, to work and keep the garden, and not to eat from the tree of the knowledge of good and evil.
-4. Noah 1.0 is bilateral and redemptive, preserving the seed through the flood; Noah 2.0 is unilateral, universal and non-redemptive, restoring common grace.
-5. The Mosaic covenant is the temporary, typological shadow; the new covenant is the eternal substance in Christ.
-6. Baptism marks entrance into the covenant community like circumcision; the Lord’s Supper is a regular reminder like the weekly Sabbath.
 
 ---
 

@@ -46,30 +46,15 @@
 
 ## Review questions
 
-1. Reconstruct the sequence of visits and letters between Paul and Corinth.
-2. What does the image of “earnest money” teach about the Holy Spirit?
-3. Why did Paul refuse financial support from the Corinthians?
-4. Why does Paul “boast,” and what does he boast about?
-5. What was God’s answer to Paul’s prayers about his thorn?
-6. What is significant about 2 Corinthians 13:14?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul gave up his right to be paid in order to serve better. What rights do you hold onto that may limit your service?
-2. God did not remove Paul's thorn in the flesh but gave sufficient grace (12:7–10). What does that teach you about prayer and weakness?
+1. Despite being perfectly within his rights to receive pay from every church he worked with, there’s only one church that we know of that Paul accepted money from — the Philippians — so that he could better serve them. What rights do you cling to that may inhibit ministry possibility?
+2. Paul prays three times that the Lord would remove the thorn in his flesh, but the Lord does not remove it. What does this teach us about prayer? Do you think that the Lord still uses “thorns in the flesh”? Why or why not?
 
 ## So what for my faith?
 
 God’s power shows up best in my weakness, not my strength. My limitations are not obstacles to God’s work but places where his grace is sufficient. And the Spirit in me is God’s down payment and promise that everything else he has promised will come.
 
-## Answer key
-
-1. Founding visit; previous letter; 1 Corinthians; Timothy’s bad report; painful visit; severe letter via Titus; Titus’s good news in Macedonia; 2 Corinthians; planned third visit.
-2. The Spirit is both part of our inheritance now and the guarantee that the rest will come.
-3. To avoid any accusation that he preached for money and to set an example.
-4. His rivals boasted and the Corinthians were impressed, so he “boasts as a fool” about his sufferings and weaknesses.
-5. “My grace is sufficient for you, for my power is made perfect in weakness.”
-6. It names the Lord Jesus Christ, God and the Holy Spirit side by side, an early Trinitarian formula.
 
 ---
 

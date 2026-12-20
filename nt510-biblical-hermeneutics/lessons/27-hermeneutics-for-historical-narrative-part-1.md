@@ -46,30 +46,15 @@ Exodus 1–15 · Mark 2:1–12 · 2 Kings 6:1–7 · 1 Corinthians 15:12–19
 
 ## Review questions
 
-1. How did Christians before the Enlightenment decide whether an account was historical?
-2. How would a university class study the Exodus differently from a Sunday school?
-3. According to Frei, what changed in the 18th century?
-4. Why did skeptics still need to find the Bible “meaningful”?
-5. What two stages of interpretation emerged, and how does Stein evaluate them?
-6. Where did 18th- and 19th-century scholars look for meaning, and where did they not look?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What is the author of a biblical narrative trying to teach through the events he chose to record?
-2. Is everything described in a narrative meant to be copied? How do we tell description from instruction?
+1. What elements of a story help you recognize it as the genre of historical narrative? What books in the Bible would you identify as being primarily historical narrative?
+2. Do you believe the historical events in the Bible happened as they are recorded? Do archaeological discoveries support or contradict the events recorded in the Bible? Do you believe that Jesus performed miracles? Why or why not?
 
 ## So what for my faith?
 
 The Gospel stands on things that really happened. If Christ was not raised, our faith is futile (1 Cor 15:17). Each Easter I can say with joy, “Thank God it happened!” And when I read a Bible story, I want the meaning God’s inspired writer gave it, not just my own lesson from the event.
 
-## Answer key
-
-1. By genre: if it was historical narrative (not a parable or poetry), they accepted it as true.
-2. It would examine archaeology, ancient texts and inscriptions, and whether miracles are possible, alongside Exodus.
-3. People began to separate the text’s account from “what really happened.”
-4. The Bible had shaped many good lives, and pastors and professors depended on the church.
-5. First the author’s meaning, then a historical assessment; Stein says only the first is interpretation and the second belongs to significance.
-6. In the event (subject matter) or the author; never in the reader.
 
 ---
 

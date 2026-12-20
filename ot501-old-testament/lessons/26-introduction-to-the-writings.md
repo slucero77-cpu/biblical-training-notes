@@ -47,34 +47,16 @@ Luke 24:44 · Prov 31:10–31 · Ruth 2:1 · Ruth 3:11 · 2 Chr 36:23 · Matt 1:
 
 ## Review questions
 
-1. What are the three parts of the OT, and what does each provide?
-2. What phrase from Goldsworthy actually explains the Writings?
-3. List the six books on life in the land and the six on life in exile.
-4. How do Proverbs 31 and Ruth relate?
-5. What story do Esther and Daniel share?
-6. Why does the ending of Chronicles point to Matthew?
-7. Why did Jesus call this section “the Psalms”?
-8. What evidence shows the threefold canon existed before Christ?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Pick two of the Writings. In a sentence or two each, how do they teach you to think and live in light of the covenant?
-2. Van Pelt pairs books as “exposition and illustration,” such as Proverbs 31 and Ruth. Can you think of another pairing that helps you understand a truth better?
+1. In a couple sentences for each book, summarize how they teach you how to think and live in light of the covenant.
+2. What is the theme of the first six books? What is the theme of the second group of six books?
+3. What does Miles mean when he talks about the principle of, “exposition and illustration?” Give an example from the Hebrew order of the first six books of the Writings that illustrates this principle.
 
 ## So what for my faith?
 
 The Writings show that faith is lived out in worship, suffering, daily wisdom, marriage, and faithfulness far from home. Whether I feel settled “in the land” or out of place “in exile,” Scripture gives me both teaching and examples for living before God.
 
-## Answer key
-
-1. Law: covenant documents; Prophets: covenant history and its interpretation; Writings: covenant life.
-2. “Israel before her God.”
-3. Land: Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes. Exile: Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles.
-4. Proverbs 31 describes the woman of valor; Ruth is the only woman given that title, so she illustrates it.
-5. A faithful exile rises to second in the empire, faces a deadly plot, is delivered, and sees enemies destroyed.
-6. Chronicles ends asking who will “go up” to Jerusalem; Matthew answers with Jesus, the son of David.
-7. Psalms is the first book of the section, and books and sections were named by their opening.
-8. The prologue to Ben Sira (about 132 BC) refers to the Law, the Prophets and the other books as an old tradition.
 
 ---
 

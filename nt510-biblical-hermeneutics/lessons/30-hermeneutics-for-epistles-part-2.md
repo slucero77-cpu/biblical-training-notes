@@ -47,30 +47,19 @@ Philippians 1:29 · Philippians 2:12–13 · Romans 15:18 · 2 Corinthians 12:12
 
 ## Review questions
 
-1. Arrange the sources in the “funnel” from least to most helpful.
-2. Why does Stein reverse the order in practice?
-3. How does Paul’s use of grace language change our reading of Philippians 1:29?
-4. What does “work out your salvation” mean, and how do we know?
-5. What kind of faith does James say cannot save?
-6. How do James’s “works” differ from the “works” Paul rejects?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does understanding what words could mean in that time differ from understanding what Paul meant in this sentence?
-2. Philippians 1:29 speaks of suffering as a gift. How does that change the way you view hardship?
+1. In Philippians 1:29, Dr. Stein says that our suffering for Christ is a grace from God, not something we should view as an ordeal to be borne by gritting our teeth. How does the approach of determining the norms of utterance of a word lead to this conclusion? What does that teach you about God and how you should live your life?
+2. How does the passage in Romans 4 about how Abraham is justified seem to contradict the passage in James 2? How does understanding the norms of utterance show that they agree? What does it teach you about God and how you should live?
+3. According to Dr. Stein, we need to progress from the “norms of language” to the “norms of utterance”. What does he mean by this statement and why is it especially true when interpreting the genre of letters.
+4. When identifying the “norms of utterance”, where and in what order should you look to help define a term?
+5. When reading a letter in the New Testament, how does a student identify important words on which to focus his/ her attention?
+6. In what ways is a concordance more helpful than attempting an etymological study of a word?
 
 ## So what for my faith?
 
 Suffering for Christ is not just something to endure; it is a gift of grace. And saving faith is not checking a box that God exists (even demons do that). It is trust that works itself out in love: feeding the hungry, clothing the poor, serving others. Real faith always shows.
 
-## Answer key
-
-1. Classical Greek, church fathers, Septuagint, other New Testament writers, the author’s other writings, the same book, chapter, paragraph, sentence.
-2. Time: the nearest context is most helpful, so start there and work outward as needed.
-3. Suffering for Christ is a gracious privilege God grants, not just a burden.
-4. Carry out or demonstrate your salvation; Paul uses the same verb for accomplishing and performing (Rom 15:18; 2 Cor 12:12), never for earning.
-5. Faith without works: bare belief that God is one, like that of demons.
-6. James’s works are acts of love that flow from faith; Paul rejects works done to earn merit (circumcision, law keeping).
 
 ---
 

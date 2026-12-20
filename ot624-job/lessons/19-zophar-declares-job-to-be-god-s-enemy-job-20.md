@@ -38,30 +38,16 @@ Job 20 · Job 16:13 · Job 19:25 · Psalm 37:10, 35–36 · Habakkuk 2:5–17 ·
 
 ## Review questions
 
-1. What appeal does Zophar open with?
-2. What three main metaphors does Zophar use for the fate of the wicked?
-3. How are these metaphors biblical?
-4. How does Zophar use Job’s own words against him?
-5. How does 20:11 respond to Job’s confession in 19:25?
-6. What warning does Garrett draw from Zophar’s speech?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Zophar's teaching sounds orthodox but is aimed wrongly. How can sound doctrine be misused?
-2. How do we keep our theology from becoming a weapon?
+1. What characteristics of a dream does Zophar use when describing a godless person? How is that consistent with the doctrine of retribution?
+2. What metaphors does Zophar use to describe the wicked? What previous statements of Job is he referring to in order to accuse Job of being wicked?
+3. What is the warning that Dr. Garrett gives by using Zophar as an example? How does the leading of the Spirit help us to avoid this? What are you doing daily to know what the Bible says and to listen to the voice of the Spirit in your life?
 
 ## So what for my faith?
 
 It is possible to quote nothing but Bible verses and still do wrong. Zophar never said anything unbiblical here, but he used God’s word to crush a hurting man. Before I use Scripture to correct someone, I want to ask whether it truly fits their situation and whether I am speaking from love or from the desire to win.
 
-## Answer key
-
-1. An appeal to ancient tradition: this is how it has always been since humans were placed on earth.
-2. A fleeting dream, eating that turns to poison, and God as a warrior.
-3. Similar images appear in the Psalms (the wicked vanish) and Habakkuk (the greedy consumer judged).
-4. He takes Job’s complaint that God’s archers surround him and says that is what happens to the wicked.
-5. Job hopes his Redeemer will rise against the dust; Zophar says the wicked man’s vigor will just lie in the dust.
-6. True Scripture can be misused as a weapon when we are angry or want to win, applying it where it does not fit.
 
 ---
 

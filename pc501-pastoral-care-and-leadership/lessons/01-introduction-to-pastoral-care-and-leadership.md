@@ -52,30 +52,20 @@ Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2
 
 ## Review questions
 
-1. What does the word behind “ministry” tell us about the nature of pastoral work?
-2. Why does Johnson think “shepherd” remains the best metaphor for pastoral leadership?
-3. Name the five tasks of a shepherd.
-4. What three descriptions of the church should shape a pastor’s work?
-5. What are the four parts of the church’s mission?
-6. How can a pastor move a congregation from passivity to involvement?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Who are you called to serve, and how do your gifts fit that calling?
-2. What does it look like for a pastor, or any leader, to act as a shepherd rather than a manager?
+1. As a minister, who does Dr. Johnson say that you are called to serve? Based on your gifts, abilities, training and your congregation, what will your priorities be in order to serve according to God’s calling for you? What strategies will you use?
+2. Describe what it means as a pastor to fulfill the role of a shepherd. What will your priorities be to accomplish this? What strategies will you use?
+3. How does Dr. Johnson describe the four aspects of the mission of any church? What is your vision for fulfilling each of them in the church you are currently in? How will you communicate this to your board and congregation to determine with them the strategies to accomplish them?
+4. What are you doing in your ministry to encourage people in your congregation to see themselves as a community, not just a collection of independent individuals?
+5. How are members of your congregation currently growing closer in their relationships with God and with each other? What is something that is hindering this from happening? What are you doing to encourage people to grow closer to God and to each other? How will you know whether or not it’s happening?
+6. How would you describe a church that is functioning as a missional community? How would you describe the mission that God has called your church to? How are you leading your church to accomplish that mission? How will you know if you are accomplishing your mission?
+7. In what ways do you see people in your church exhibiting attitudes of passivity? What would it look like for people to live out a culture of involvement characterized by activity? How can you lead in a way that causes this to happen?
 
 ## So what for my faith?
 
 If I am part of a church, I am not an audience member but a minister. This week I will ask God to show me my gifts and look for one “one another” I can practice, perhaps opening my home or encouraging someone in their walk with the Lord.
 
-## Answer key
-
-1. It comes from everyday words for waiting on tables, so ministry is humble service of God and people, modeled by Jesus.
-2. It combines leadership and care, God uses it for himself and his leaders throughout Scripture, and no modern substitute captures both.
-3. Protect, provide (feed), guide and lead, exercise authority, and extend care.
-4. A community of souls, a reconciled community, and a missional community.
-5. Pursuing truth, worship as a response to truth, loving one another, and sharing the faith to win the lost.
-6. Teach that every believer is a minister, help people discover their gifts, release them to serve, engage them actively in preaching, and practice the “one anothers” such as hospitality.
 
 ---
 

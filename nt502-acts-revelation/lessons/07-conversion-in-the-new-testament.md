@@ -43,28 +43,16 @@ Gal 3:2, 26–27 · Col 2:11–12 · Mark 1:4, 14–15 · Acts 2:37–38 · Eph 
 
 ## Review questions
 
-1. Name the five parts of conversion and who performs each.
-2. Why can Peter say “repent and be baptized” without mentioning faith?
-3. How does Stein’s wedding illustration help explain conversion?
-4. What problem arises when baptism is separated in time from conversion?
-5. What practical counsel does Stein give about the timing of baptism?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Describe repentance, faith, confession, regeneration and baptism in your own words. Which part is God's work alone?
-2. Why is it helpful to see conversion as a package of responses rather than a single act?
+1. Define repentance, faith, confession, regeneration, and baptism in your own words.
+2. There are a number of elements that are associated with conversion. Of the five components given by Dr. Stein, which ones involve the response of the individual? Which one involves the action of God alone? Why is it important to recognize that true conversion involves a package of components when reading the NT?
+3. What did you find most difficult in this lesson? What in this lesson did you find most helpful?
 
 ## So what for my faith?
 
 My conversion was not just a prayer or a moment of feeling. It was turning from sin, trusting Christ, confessing him, receiving his Spirit and being joined to his people in baptism. Each of these is a gift and a reminder that I belong to him.
 
-## Answer key
-
-1. Repentance, faith and confession (the person); regeneration (God); baptism (the church).
-2. Because the parts were a package; when one is not named it is assumed.
-3. Many moments (ring, vows, pronouncement, consummation) together make up one event, just as the parts of conversion do.
-4. Passages that link baptism to salvation seem strange to us, and churches build differing theologies to fit their own practice.
-5. Keep baptism as close to conversion as possible, but always after faith, never before.
 
 ---
 

@@ -37,30 +37,15 @@ Acts 6:4 (the ministry of the Word)
 
 ## Review questions
 
-1. What is the difference between studying a book’s “introduction” and studying its content, and which does this course stress?
-2. Roughly when did King David live, and why is knowing dates like this useful?
-3. Why does the course move through the books in roughly chronological order?
-4. What is the purpose of giving students the study questions in advance?
-5. Why should every Christian ministry have the Bible at its center?
-6. What kinds of reference tools does the lecturer recommend for finding answers?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Have you ever read the whole Old Testament? What has helped or hindered you?
-2. Why do Christians need the Old Testament to understand Jesus?
+1. Write some personal thoughts regarding what you hope to learn from the course.
+2. How do you hope this course will add value to your own personal and spiritual formation?
 
 ## So what for my faith?
 
 God chose to reveal himself through real events in real history, and he gave us a book so we could know them. If I cannot place David or say anything about Haggai, part of what God gave me to build my confidence is still unopened. This course is a chance to read the whole Old Testament, not just favorite passages, and to learn it in a way I can pass on to someone else.
 
-## Answer key
-
-1. “Introduction” covers critical questions such as authorship, date and structure; content is what the book actually says and its main themes. The course stresses content.
-2. Around 1000 BC (reigning about 1011–971 BC). Fixed points like this let you place other people and events and see how God worked over time.
-3. So students gain a sense of the sweep of Israel’s history and see how God worked through it, which builds confidence and helps us see how he works today.
-4. Knowing the questions motivates students to learn the answers through class, reading and reference work, so they master the material.
-5. Because New Testament ministry is the ministry of the Word; a ministry without Scripture is not a Christian ministry.
-6. Multivolume Bible encyclopedias such as the ISBE, Zondervan Pictorial and Anchor Bible Dictionary, and one-volume Bible dictionaries such as the New Bible Dictionary.
 
 ---
 

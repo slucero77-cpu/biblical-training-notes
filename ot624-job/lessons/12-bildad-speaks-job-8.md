@@ -39,30 +39,15 @@ Job 8 · Psalm 1:1–3 · Jeremiah 17:5–8
 
 ## Review questions
 
-1. How does Bildad’s opening differ from Eliphaz’s?
-2. What does Bildad say about Job’s children, and why is it so cruel?
-3. What is Bildad’s conservative appeal, and what is right and wrong about it?
-4. What do the images of papyrus and the spider’s web teach?
-5. How does Bildad use the image of the well-watered plant, and where else does it appear?
-6. What is the main flaw in Bildad’s conclusion?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Bildad says Job's children died for their sins. Why is that so cruel?
-2. What is wrong with assuming that suffering always means punishment?
+1. To what truth was Bildad referring when he referred to what the former generations learned? Why was he misapplying it in Job’s case? Have you misapplied a spiritual truth to your life or someone else’s? What can you do to prevent this happening in the future? (e.g., asking more questions, listening better, taking time to reflect and pray, asking for the guidance of the Spirit, etc.)
+2. Why does the Bible use the imagery of a tree to describe the life of the righteous? In what ways does this metaphor describe your life? What parts of your life does God want you to change so that your life can be describe as a flourishing tree?
 
 ## So what for my faith?
 
 I value what earlier generations of believers learned, and I should. But tradition can become a weapon if I use it to avoid listening. Bildad was so sure of his framework that he could tell a grieving father his children deserved to die. I want to hold truth firmly and still have room for compassion and for questions I cannot answer yet.
 
-## Answer key
-
-1. Eliphaz was tactful; Bildad attacks directly, calling Job’s words wind and implying blasphemy.
-2. That they died for their own sins; he says it to a father who just lost all ten children violently.
-3. Learn from earlier generations; wise in itself, but he misapplies it and ignores questions the ancestors never resolved.
-4. Those who forget God wither and their trust fails, like plants without water or a web that gives way.
-5. A plant torn from its spot is disowned by it; the righteous tree by streams appears in Psalm 1 and Jeremiah 17.
-6. He makes God’s justice automatic and immediate, ignoring that the righteous often suffer and the wicked thrive.
 
 ---
 

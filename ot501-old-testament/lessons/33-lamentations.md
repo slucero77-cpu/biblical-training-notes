@@ -61,37 +61,21 @@
 
 ## Review questions
 
-1. What do the English and Hebrew titles of Lamentations mean?
-2. Why is Jeremiah traditionally linked with the book?
-3. Describe the acrostic structure of chapters 1–5.
-4. Why would a book about chaos be so tightly ordered?
-5. What does Lam 2:17 teach about who caused Jerusalem’s fall?
-6. Who is the “man” of chapter 3, and how does he relate to Job?
-7. How might Lam 3:22 be translated, and what principle does it express?
-8. What hope appears in chapter 5?
-9. How does the New Testament complete Lamentations’ hope?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. In Lamentations 3, the sufferer finds hope in God's mercies that are new every morning. What grief do you need to bring to God in honest lament?
-2. Jerusalem's fall was God keeping his covenant word, not proof of weakness. How does that change the way you think about God's discipline?
-3. How is the hope of the gospel even greater than the restoration Jerusalem longed for?
+1. What are some of the reasons that Jeremiah may have written Lamentations?
+2. What is an acrostic? Where do you find acrostics in Lamentations? What is the point to this structure in Lamentations?
+3. In what way was Jerusalem’s destruction and exile an act of covenant faithfulness by God and not evidence that he was too weak to protect Jerusalem from her enemies? How is this similar to the death of Jesus on the cross?
+4. What is the subject of the lament in chapter 3? In what ways is this person’s situation similar to Job’s experience? What is the message in Lamentations 3 that can help you endure suffering that you experience in this world?
+5. In what ways does the poem in chapter 4 describe the conditions for people living in a city that is besieged? What caused this to happen? In what area of your life is there sin that you need to confess and repent of?
+6. What are the passages in chapter 5 that focus on hope? In what is their hope?
+7. What is the message of Lamentations that points to the hope of the gospel? In what ways is the promise of the gospel even better than what Jerusalem had been?
+8. What causes situations in the Old Testament where God brings judgment? What are instances of God postponing judgment or providing a remnant to survive judgment? How is Christ’s death evidence of God’s love and mercy? In what ways is the final judgment more severe than the accounts of judgment in the Old Testament? How does this help you personally to understand God’s character and be motivated to worship him?
 
 ## So what for my faith?
 
 Lamentations gives me permission to grieve honestly and tell God how bad things are. It also reminds me that God is still on his throne, that his mercies are new every morning, and that the fact that I am not consumed is itself his steadfast love. My deepest longings point to a city where every tear will be wiped away.
 
-## Answer key
-
-1. English: “laments” (funeral songs). Hebrew: *Eikhah*, “How!”
-2. 2 Chronicles 35:25 says he composed laments, and he witnessed Jerusalem’s fall.
-3. Chs. 1, 2 and 4 are 22-verse acrostics (ch. 1 perfect, chs. 2 and 4 with two letters reversed; ch. 4 shorter); ch. 3 is a triple acrostic; ch. 5 has 22 verses but no acrostic.
-4. The ordered form reassures readers that God remains in control and can bring order out of chaos.
-5. The LORD himself did it, carrying out the covenant curses he had promised; it was not a sign of weakness.
-6. A representative righteous sufferer within the judged nation, the remnant; he shares about 13 features with Job.
-7. “It is the LORD’s steadfast love that we are not cut off”; the existence of a remnant is proof of God’s mercy.
-8. Confession of sin, confidence that the LORD reigns forever, and a plea for restoration.
-9. It points to the heavenly city God builds and the new Jerusalem, where mourning ends (Heb 11:10; 13:14; Rev 21:4).
 
 ---
 

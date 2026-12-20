@@ -40,30 +40,15 @@
 
 ## Review questions
 
-1. Why does the Chronicler emphasize David, Solomon and the temple?
-2. Why was the destroyed temple such a problem for the returning Jews?
-3. What is the new covenant equivalent of the temple?
-4. How did Persia’s policy toward conquered peoples differ from Assyria’s and Babylon’s?
-5. Why would a pagan king like Cyrus support rebuilding Yahweh’s temple?
-6. Which post-exilic books were written before the temple was rebuilt, and which after?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why was rebuilding the temple such an important question after the exile?
-2. How did God work through a pagan king like Cyrus?
+1. What is highly important for the Chronicler? Why? How can this emphasis in Chronicles apply to the way we treat our own bodies today?
+2. A syncretist allowed the Jews to return to their land and rebuild the temple. What do you think of this? Can this inform the way we think of our political leaders today?
 
 ## So what for my faith?
 
 If I belong to Christ, I am part of God’s temple. The question for me is the one Ezra, Nehemiah and Malachi asked: will I honor God’s presence or neglect it? I can also take comfort that God works out his plans even through leaders who don’t share my faith.
 
-## Answer key
-
-1. He was writing to encourage the rebuilding of the temple, and David and Solomon were the original temple builders.
-2. The temple was God’s dwelling place among them; without it they lacked the visible sign of his presence and the place of sacrifice.
-3. God’s people themselves, indwelt by the Holy Spirit.
-4. Persia did not deport conquered peoples and allowed exiles to return home.
-5. As a syncretist he honored many gods, hoping for their favor and for prayers for him and his sons.
-6. Before: Chronicles, Haggai, Zechariah. After: Malachi, Ezra, Nehemiah.
 
 ---
 

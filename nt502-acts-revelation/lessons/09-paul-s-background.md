@@ -47,30 +47,16 @@ Acts 7:58–8:1 · Phil 3:4–6 · Acts 22:3 · Acts 23:6 · Gal 1:13–14 · Ac
 
 ## Review questions
 
-1. Why could Paul take pride in being of the tribe of Benjamin?
-2. What does “a Hebrew of Hebrews” most likely mean?
-3. What did being “zealous for the law” involve?
-4. What benefits did Roman citizenship give Paul?
-5. How does the phrase “born, brought up, educated” show Paul was raised in Jerusalem?
-6. Why does this matter for interpreting Paul?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God shaped Paul's background for his calling. What experiences, gifts and passions has God given you, and how could he use them?
-2. How does knowing Paul's Jewish, Greek and Roman background help you read his letters?
+1. How does understanding each of the aspects of Paul’s background help us to better understand his writing?
+2. It’s easy to see how the Lord orchestrated Paul’s background for his purposes. Think about your background — what are the experiences, gifts, and passions that Lord has given you that he might use for his purposes?
+3. How can you put your experiences, gifts and passions to work towards God’s kingdom purposes?
 
 ## So what for my faith?
 
 God took a zealous persecutor and made him the apostle to the nations. My past does not disqualify me from God’s grace or his use. And God can use everything in my background, my upbringing, training and even citizenship, for his purposes.
 
-## Answer key
-
-1. Benjamin and Judah were the tribes that stayed loyal to David’s line; Paul was also probably named for King Saul, the famous Benjamite.
-2. That he was raised as a Hebrew/Aramaic speaker in a Hebrew home, not a Greek-speaking Hellenist.
-3. Fervent defense of what marked Jews as Jews: circumcision, Sabbath, food laws and the temple.
-4. Protection from flogging without trial, the right to appeal to Caesar, and exemption from crucifixion.
-5. Luke uses the same trio for Moses, where “brought up” refers to infancy; so Paul was brought up in Jerusalem from early childhood.
-6. Paul’s thought should be understood mainly from Judaism, not Greek philosophy.
 
 ---
 

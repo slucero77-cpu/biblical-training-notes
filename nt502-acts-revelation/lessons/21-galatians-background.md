@@ -40,28 +40,16 @@ Gal 1:1–9 · Gal 2:13 · Gal 3:2, 10, 24–25 · Gal 4:10–20 · Gal 5:2–12
 
 ## Review questions
 
-1. What is the difference between the North and South Galatia hypotheses?
-2. Give three reasons Stein prefers the South Galatia view.
-3. What three things were the false teachers adding to faith?
-4. How did they attack Paul personally?
-5. What is unusual about the opening of Galatians, and what does it signal?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul was astonished that the Galatians were turning to “a different gospel” (1:6). How can we guard against distorting the gospel ourselves?
-2. Why did Paul need to defend his apostleship, and why does that matter for the gospel he preached?
+1. Paul confronts the Galatians in regards to the doctrine of justification. He even used strong language as he proclaimed in (1:6) “I am astonished that you are so quickly deserting him who called you in the grace of Christ and are turning to a different gospel.” What specifically was he addressing? Like the Galatians we too can misrepresent the gospel. How can we prevent this same error in our own experience as Christians?
+2. Why do you think Paul had to defend his own apostleship and what defense did he use? What was significant in the way he defended himself that we too could model as we stand for the gospel?
+3. Why do you think Paul puts the emphasis on the receiving of the Spirit by faith rather than salvation, obedience to Christ or forgiveness of sin?
 
 ## So what for my faith?
 
 It is easy to slide from “Christ alone” to “Christ plus” something I do. Paul’s alarm shows how serious that is: adding to the gospel destroys it. I want to rest in grace and lovingly resist anything that makes faith in Christ insufficient.
 
-## Answer key
-
-1. South: the Roman province, with churches from the first journey. North: the older ethnic territory, with churches founded later.
-2. The readers knew Barnabas; Paul uses Roman provincial names; the Galatian churches (including Gaius of Derbe) took part in the collection.
-3. Circumcision, keeping the law, and observing Jewish feasts.
-4. They said he was not a true apostle, unlike the leaders in Jerusalem.
-5. There is no thanksgiving; Paul goes straight to astonishment and a curse, showing how upset he is.
 
 ---
 

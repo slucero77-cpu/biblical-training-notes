@@ -45,30 +45,16 @@ Deuteronomy 28–32 · Amos 1–2 · Isaiah 1:2 · Isaiah 20 · Ezekiel 4–5 ·
 
 ## Review questions
 
-1. Why is it misleading to say the prophets were the first to teach ethical monotheism?
-2. What does it mean to call a prophet a “covenant enforcement mediator”?
-3. What is a covenant lawsuit, and who serves as witnesses?
-4. What is the basic pattern of prophetic eschatology?
-5. How did Amos’s list of foreign nations catch his audience off guard?
-6. Name four of Hosea’s major themes.
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The prophets enforced the covenant God had already made. How does that change how you read them?
-2. What prophetic warning do you think the church most needs to hear today?
+1. How are the prophets dependent on the Pentateuch? Why is this significant at this time period? How can this inform the way we read the law and the prophets?
+2. What is dramatized prophecy? What does that reveal about God’s way of communicating with people? How can this apply to Christian witness today?
+3. God corrects those whom he loves. How does this make you feel? If this is the case does it change the way you think about committing sin?
 
 ## So what for my faith?
 
 The prophets remind me that God’s warnings are not arbitrary; they grow out of promises he already made. When I read a prophet, I can ask what covenant promise or warning lies behind the words, and trust that the same God who disciplines also restores.
 
-## Answer key
-
-1. Their message rests on the Law of Moses; they call Israel back to an existing covenant rather than inventing new teaching.
-2. They announce that God is about to carry out the covenant’s sanctions, showing the evidence of disobedience and naming the curses or blessings that follow.
-3. A courtroom-style speech in which God charges his people with breaking the covenant; heaven and earth (or the mountains) are called as witnesses.
-4. Blessing, then curse, then renewed blessing: judgment is real but not the last word.
-5. After condemning the surrounding nations, he turned to Judah and Israel and condemned them on the same terms.
-6. Any four: reversal of blessing, loved and chastened, diplomacy versus trusting God, the remnant, ritual without substance, corrupt clergy, sin as infidelity, sin and political instability, forgiveness.
 
 ---
 

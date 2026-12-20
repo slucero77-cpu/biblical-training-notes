@@ -46,30 +46,17 @@ Luke 9:51 · Luke 19:28–44 · Exodus 19:16–19 · Exodus 32:28 · Leviticus 2
 
 ## Review questions
 
-1. Why was the disciples’ 40-day wait significant on the calendar?
-2. What did Shavuot remind first-century Jews of, and how does Acts 2 echo it?
-3. Explain each stage of Acts 1:8 and why Galilee is not named.
-4. Why does Caesarea Maritima mark the start of “the ends of the earth”?
-5. How could 3,000 people be baptized in one day, and what does the number recall?
-6. What did the first church have to work out as the gospel went beyond the land?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does reading Pentecost with the calendar enrich your understanding of it?
-2. The gospel goes out from the land to the nations. What is your part in that mission?
+1. What journey does Luke trace in chapters 9-19 of his Gospel? What are some of the stops along the way? What is the journey he traces in the book of Acts? What are some of the stops along the way?
+2. What Jewish holiday was the disciples preparing to celebrate that took place 7 weeks after the death of Jesus? How did people of Israel at this time connect his holiday with Mt. Sinai? How was theophany at Mt. Sinai similar to what happened with the coming of the Holy Spirit at Pentecost?
+3. When Peter gives his sermon in Acts chapter 2, what is his main emphasis? What does he say that is an indication that he is speaking primarily to a Jewish audience? When 3,000 people respond to the message of the gospel that day and are saved, how is that connected to the events on Mt. Sinai?
+4. What is the tension in the message of the disciples of “going out” to bring the gospel to all people and all cultures and also to “remember” that what Jesus did is anchored in Jerusalem?
 
 ## So what for my faith?
 
 The Spirit came the way God came at Sinai, and the same God who once gave the law now writes it on hearts. The gospel moved out to people who knew nothing of Israel’s story, including me. I’m a guest invited into that story, so I want to learn its land and history and keep my faith anchored in what Jesus did in Jerusalem.
 
-## Answer key
-
-1. Forty days after Passover put them just before Shavuot, the next pilgrimage festival, 49 days later.
-2. God giving the covenant at Sinai with fire, wind and thunder; the Spirit came with wind, fire and sound on that very festival.
-3. Jerusalem (the heart), Judea (the returned exiles), Samaria (estranged kin, needed for a fully restored Israel), and the ends of the earth (total outsiders); the list follows theology and history, not simple distance.
-4. Herod built it on land with no Israelite story as a Roman city facing Rome; it was the doorway to the Gentile world.
-5. The temple area was surrounded by ritual baths; 3,000 coming to life reverses the 3,000 who died at Sinai.
-6. How Gentiles could join without becoming Jews first, and how to bring a message rooted in Israel’s land and story to cultures without that background (Acts 15).
 
 ---
 

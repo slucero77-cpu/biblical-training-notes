@@ -50,30 +50,17 @@ Romans 1 · Romans 4:1–5 · Ephesians 5:18 · Acts 1:8 · Psalm 14:1 · Matthe
 
 ## Review questions
 
-1. When we pray for unbelieving friends, what are we really asking the Spirit to do?
-2. Which kinds of implications can anyone discover, and which need the Spirit?
-3. What two things together make up “application”?
-4. What are Luther’s external and internal clarity?
-5. What is the point of the mammon exercise?
-6. What changed for Stein about John 3:16 that spring day?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why is the Spirit's help needed most for accepting and applying the truth, rather than for discovering new information?
-2. How can you pray before reading Scripture so that you receive its message, not just study it?
+1. Define illumination. In your own study of the bible, have you been content to simply gain understanding, or have you made it a habit to pray for illumination? Why do we often settle for understanding?
+2. Write out an example of a time when the Holy Spirit used a verse or passage from the Bible to teach you something or direct you in a way that you didn’t expect. What can you do in the way you study the Bible and pray so that would happen more often?
+3. How did this lecture challenge your understanding of the purpose of bible study?
+4. How did this lecture effect the way you might go about interacting with and praying for non-believers?
 
 ## So what for my faith?
 
 When I open my Bible, I can use good tools to learn what it means, and I should. But I also need to pray, “Lord, show me what this means for me, and help me obey.” The goal is not just to know that God loves the world, but to know that he loves me, and to let go of the “mammon” that competes for my heart.
 
-## Answer key
-
-1. Conviction and open hearts to receive the Gospel, not information.
-2. General implications can be worked out by anyone; specific personal implications need the Spirit.
-3. Personal implications and significance.
-4. External: the plain teaching of Scripture, open to all; internal: the Spirit bringing the heart to believe.
-5. A dictionary gives the meaning; the Spirit’s work is applying it to our lives and moving us to repent.
-6. He became personally convinced that God loved him; the meaning was the same, but its personal implication came home.
 
 ---
 

@@ -48,30 +48,23 @@ Ephesians 4:11–16 · Matthew 5:13–16 · John 17:15–18
 
 ## Review questions
 
-1. Why do giving and volunteering problems often trace back to people not being “in the story”?
-2. How do mission and vision differ?
-3. What makes a good entry point for newcomers?
-4. Why are mentors at handoff points so important?
-5. How do churches often misuse volunteers, and what is the alternative?
-6. Describe the four models of how the church relates to culture.
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How can you help a newcomer find their place in your church's story?
-2. What part of your church's mission are you personally invested in?
+1. What does Dr. Johnson mean when he refers to people, “not being the in story?” Which people might that describe in your church? What can you do to change that?
+2. Greg Ogden speaks of the second reformation as the recovery of the ministry to the people. In what ways do the mission, vision and strategies of your church focus on this? In what ways do these need to be changed to reflect this?
+3. How do you want people to think and feel when they first enter your church? What are you doing to accomplish that?
+4. What characteristics do you look for in people who would create a good, “first impression.” What training to you have in place for them?
+5. How do you care for a new person in entry points like the worship service or a mid-group? How can you do better to make them more at ease and aware of what is happening?
+6. Do you have a multi-week, “entry” class for new people to tell them about the church and invites them to tell their story? What characteristics would you look for in people to lead this class? What kind of training would you give them?
+7. What is the path in your church to go from someone who is a new person, to being actively involved in the mission and vision of the church? Who will be the mentors to serve at key hand-off points? How will you identify and train these mentors?
+8. What mid-groups or small groups do you have that people can join? What process do you have to introduce people to these groups and help them join?
+9. At what point do you ask people what they are passionate about? What process do you have for helping people find a place to serve in an area that they are passionate about and also gifted in? What additional training and mentoring do you have available to help people be successful when they serve?
+10. What are you doing in your church to help people articulate their faith and be able to give rational arguments for current cultural issues?
 
 ## So what for my faith?
 
 I’m not meant to be a spectator. I can look for the next step in my church, such as a class, a group or a ministry that fits my gifts, and I can be the person who notices and welcomes someone new this Sunday.
 
-## Answer key
-
-1. People give their time and money to a mission they own; spectators don’t invest.
-2. Mission is the shared, biblical purpose of every church; vision is a church’s particular picture of its future.
-3. Welcoming greeters who remember being new, an alert worship service, clear signs and an entry class to hear people’s stories.
-4. Without guides at each transition, newcomers stall and never become committed members and servants.
-5. They fill gaps with untrained people in roles that don’t fit; instead, train people and place them by gifts and passions.
-6. The church separated from the world, in (conformed to) the world, over the world (politically), and engaging the world as salt and light.
 
 ---
 

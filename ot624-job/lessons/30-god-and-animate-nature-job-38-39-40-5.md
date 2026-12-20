@@ -58,30 +58,20 @@ Job 38:39–41 · Job 39:1–30 · Job 40:3–5 · Job 4:10–11 · Job 4:17–1
 
 ## Review questions
 
-1. How does God’s attitude toward lions contrast with Eliphaz’s?
-2. What does God’s care for the doe and mountain goat show?
-3. Why is God’s statement about the ostrich so surprising to ancient wisdom?
-4. What is the point of describing the war horse?
-5. How does God’s speech answer the theology of the night spirit?
-6. Why does Garrett think Job’s reply in 40:3–5 is more than being overwhelmed by power?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What do the wild animals teach about God's care for a world we don't control?
-2. How does God's care for animals reassure you about His care for you?
+1. What is the difference between God’s perspective on predators and Eliphaz’s perspective?
+2. What is the point God makes when he uses the example of animals of prey?
+3. What is the point that God makes when he uses the examples of the wild donkey and wild ox?
+4. What is the point that God makes when he uses the example of the ostrich?
+5. In Job’s day, why would a horse used in battle be considered a terrifying instrument of war? Where does the horse get its strength? Why is this opposed to the conventional thought of Job’s culture?
+6. What are the 3 ways that God’s description of his relationship to the natural world challenge the assumptions about wisdom in Job’s culture? Based on Dr. Garrett’s definitions, what is the difference between type 2 wisdom and type 3 wisdom? What evidence do you see in your life and in the world that God operates on the basis of type 3 wisdom?
+7. How does God’s speech answer the demonic theology of the, “night spirit?
 
 ## So what for my faith?
 
 When the news makes the world seem out of control, I can remember that God has been feeding lions and guarding fawns since creation. Chaos is not new to him. My part is to trust the One who manages it, even when the pattern is beyond me.
 
-## Answer key
-
-1. Eliphaz wanted lions starved and their teeth broken; God hunts prey for them and keeps them alive.
-2. That however dangerous the wilderness and however vulnerable a creature is, God watches over it and protects it.
-3. Sages believed wisdom was necessary for life, even for animals; God says the ostrich has no wisdom yet thrives.
-4. Even civilization’s mightiest tool, the war horse, gets its strength from God, not from humans.
-5. The night spirit said God despises all creatures; God shows care and delight in even the wildest creatures, consistent with Genesis 1:31.
-6. Job already knew God was powerful; what he learns is that God manages chaos, so the world is not out of control.
 
 ---
 

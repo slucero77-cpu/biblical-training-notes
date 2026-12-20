@@ -53,30 +53,17 @@ Job 12–14 · Luke 1:46–55 · Mark 12:18–27 · Daniel 12:2 · 1 Corinthians
 
 ## Review questions
 
-1. What does Job mean by “ask the animals”?
-2. Why does Job repeat traditional teaching about God’s power in 12:10–25?
-3. How are the friends “showing partiality” to God?
-4. What does “Though he slay me, yet I will hope in him” reveal about Job’s faith?
-5. How does Job contrast a tree and a human being?
-6. Why does Garrett say taking death seriously is important, and what is the Bible’s answer to death?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job insists that the world is full of injustice. Why does honesty about that matter for faith?
-2. How does Job keep faith while facing hard facts?
+1. What does Job mean when he says to his friends, “wisdom will die with you.?”
+2. What is Job accusing his friends of in 13:8 when he says, “will you show him [God] partiality?”
+3. In Job’s statement of faith in 13:14-19, why is this a statement of faith in God, not just in himself? Why is this a step forward in his journey?
+4. How does Job describe death as a significant problem? How does he foreshadow God’s solution in 14:14-15?
 
 ## So what for my faith?
 
 “Though he slay me, yet I will hope in him.” Job did not have all the answers, but he held on to God himself. My hope is not that death is unreal or that every hardship makes sense now. It is that the God who made me will call me, and I will answer, because he longs for the work of his hands.
 
-## Answer key
-
-1. Nature shows the strong devouring the weak without penalty; the world is plainly unjust.
-2. To show he already knows their theology and to show that, true as it is, it does not apply to him.
-3. By lying about Job’s guilt, a man they know to be good, to protect their idea of God’s justice.
-4. He will keep trusting God even if God kills him, while still maintaining his innocence; the answer lies in God himself.
-5. A cut tree can sprout again from its stump, but a man dies and does not rise.
-6. Death is a real enemy, not a doorway to be shrugged off; the Bible’s answer is God’s power to raise the dead.
 
 ---
 

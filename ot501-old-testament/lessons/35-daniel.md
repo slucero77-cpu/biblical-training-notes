@@ -70,37 +70,26 @@ Gen 37–50 · Gen 50:24–25 · Gen 31:47 · Jer 10:11 · Dan 1–6 · Dan 2:47
 
 ## Review questions
 
-1. Why is Daniel in the Writings rather than with the writing prophets in the Hebrew Bible?
-2. Name five ways Daniel’s life parallels Joseph’s.
-3. Why should we be careful about “dare to be a David” applications?
-4. How do the two halves of Daniel differ?
-5. Why is part of Daniel written in Aramaic?
-6. What does Dan 7:13–14 reveal about the Son of Man?
-7. List the confessions made by foreign kings in chapters 1–6.
-8. How do Esther and Daniel complement each other?
-9. What hope does Dan 12 give?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Daniel lived faithfully in a pagan court for decades. What can you learn from his strategy for living in a culture that doesn't share your faith?
-2. Jesus called himself the Son of Man (Daniel 7:13–14). What does that title tell you about who he is and what he will do?
-3. Which of Daniel's visions most assures you that God is in charge and will reign in the end?
+1. How is the content of the book of Daniel different than the writing prophets?
+2. What similarities do Daniel and Ezekiel have both historically and in their content?
+3. In preparing the people of Israel for a second exodus, how was the life of Daniel modeled after the life of Joseph who prepared the people of Israel for the first exodus?
+4. What are the two sections in content of the book of Daniel? What is different about the literary style in each section?
+5. What two languages were used in writing the book of Daniel? Which sections were written in each language? What was the purpose for using a different language for each section?
+6. How are Daniel’s visions significant for understanding the book of Revelation?
+7. When Jesus referred to himself as the, “Son of Man,” why would that be significant to people in Israel who were familiar with Daniel 7:13-14? How can this passage be helpful to you today as you are talking to non-believers about Jesus being both God and man?
+8. Why was the righteousness of Daniel described as only being able to save himself? In what way is the righteousness of Jesus different?
+9. What is the ministry that Daniel and his friends have? What is their strategy for accomplishing this?
+10. Who does Miles describe as the, “evangelist of the book of Daniel?” Why? Do you agree? Why or why not?
+11. What does Beltashazaar do to provoke God? What happens as a result? How does Beltashazaar respond to the vision he sees? What is something that God has revealed to you recently? How did you respond?
+12. Give a couple examples from the visions of how they give you hope that God is in charge and will someday reign supreme. How does this give you encouragement and hope right now in what you see going on in the world and in what you are facing in your personal life?
+13. In what ways are the themes in Daniel and Esther the same? In what ways do they complement each other in the ways that they express these themes differently?
 
 ## So what for my faith?
 
 Daniel shows that I can serve faithfully in a culture that doesn’t share my faith, working with excellence while refusing to compromise. When the world looks out of control, Daniel reminds me that God sets up and removes kings, that the Son of Man already has the kingdom, and that even if I die waiting, I will rise to receive my inheritance.
 
-## Answer key
-
-1. He is a wisdom figure and statesman, an example of covenant life in exile, rather than a prophet prosecuting the covenant lawsuit.
-2. Any five: deported young; prospered by God-given ability; handsome; interpreted kings’ dreams and rose to second in command; had their own visions; trapped for integrity and promoted; prepared the way for others; hoped to return; died in exile.
-3. Some figures (like David or Moses) did what only God’s anointed mediator could do, pointing to Christ; we should not put on ourselves what God intends to do for us.
-4. Chs. 1–6: third-person stories of faithful living; chs. 7–12: first-person visions of future hope.
-5. Aramaic was the international language, so that section addresses the nations; the Hebrew frame addresses God’s people.
-6. A heavenly figure in human form comes to God and receives an everlasting, worldwide kingdom: Jesus, both God and man.
-7. Nebuchadnezzar three times (chs. 2, 3, 4) and Darius once (ch. 6).
-8. Esther shows God hidden yet working in the visible world; Daniel shows God openly ruling and reveals the unseen realm.
-9. The faithful will be delivered and raised to everlasting life; Daniel himself will rise to his inheritance at the end.
 
 ---
 

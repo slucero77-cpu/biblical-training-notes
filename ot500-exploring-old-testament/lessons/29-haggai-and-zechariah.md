@@ -53,30 +53,15 @@ Haggai 1:2–11 · Haggai 2:6–9 · Haggai 2:10–19 · Haggai 2:20–23 · Ezr
 
 ## Review questions
 
-1. What was Haggai’s main purpose, and when did he prophesy?
-2. Why did Zerubbabel and Joshua need such strong public encouragement?
-3. Name the four themes of Haggai.
-4. How did Darius I’s rise help the temple get rebuilt?
-5. How does Zechariah differ from Haggai?
-6. Explain the vision of the four horns and four workers.
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Haggai called the people to put God first. Where have your priorities slipped?
-2. How do Zechariah's visions encourage a discouraged people?
+1. What is the main message of Haggai? Why is his message so important in this period? Are there people in your life who need a similar encouraging message to complete something they have started?
+2. If you were going to encourage someone using the book of Zechariah what passage would you take them to? And what would you say to them about that passage? Is there someone in your life you can do this for?
 
 ## So what for my faith?
 
 Haggai asks me whether I’m busy with my own house while God’s work waits. Zechariah encourages me that God can restore and use people who failed before, and that his work goes forward “not by might, nor by power, but by my Spirit.”
 
-## Answer key
-
-1. To encourage the people and their leaders to rebuild the temple; within a few months of 520 BC.
-2. They had started the rebuilding in 536 BC but stopped when opposition came, so people doubted them.
-3. God and his work come first; putting self first is self-defeating; God blesses those who put him first; work is valued by its fit with God’s will.
-4. He stabilized the empire, so Judah’s neighbors could not stop the work by force, and he confirmed the Jews’ legal right to build.
-5. Zechariah is longer, more visionary and apocalyptic, covers a longer time, and contains many messianic prophecies.
-6. The horns are the powers that scattered Israel and Judah; the workers drive them back, meaning God’s people will not be scattered again.
 
 ---
 

@@ -46,30 +46,15 @@ Ezekiel 1 · Ezekiel 3:17 · Ezekiel 8–11 · Ezekiel 18 · Ezekiel 26–32 · 
 
 ## Review questions
 
-1. What is the single message of Ezekiel 1–24?
-2. What does Ezekiel’s opening vision mean?
-3. Give two examples of modern false hope that Ezekiel’s message speaks to.
-4. What is distinctive about Ezekiel’s oracles against foreign nations?
-5. How do Ezekiel’s pictures of the future land, city and temple differ from the historical ones, and why?
-6. Why should we not read prophetic descriptions of restoration in a purely material way?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How did Ezekiel's vision of God's glory leaving and returning give hope to the exiles?
-2. Where do you need God to breathe new life into dry bones?
+1. Why does the fall of Jerusalem receive so much emphasis in Ezekiel? How does this serve to prepare readers for the second half of the book?
+2. Ezekiel is prophesying at a turning point in history. Describe this turning point and what Ezekiel is attempting to convey to the people of Judah. How can we take hope in his message today?
 
 ## So what for my faith?
 
 Ezekiel takes away hopes God never promised so I can rest on the ones he did. No place, even exile, is beyond his presence, and the future he is preparing is better than anything I can picture. Hardship doesn’t mean I’m outside God’s will.
 
-## Answer key
-
-1. Don’t fool yourselves: the exile will be long and complete, and Jerusalem must fall.
-2. It shows God’s glory on a swift chariot throne that moves in every direction; he is sovereign everywhere, even in Babylon.
-3. Any two: that good parenting guarantees good children, that true faith means you won’t get sick, that following Christ makes life smooth.
-4. They focus on the rulers (Pharaoh, the king of Tyre) as much as the nations, showing the link between leaders and people.
-5. They look nothing like the old ones, because God’s restoration is something far greater and different, not a return to the past.
-6. The prophets used physical images to describe blessings beyond human description; the reality is greater than the picture.
 
 ---
 

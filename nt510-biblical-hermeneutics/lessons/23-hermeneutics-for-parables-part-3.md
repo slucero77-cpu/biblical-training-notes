@@ -49,30 +49,15 @@ Matthew 13:44–46 · Matthew 25:1–13 · Luke 16:1–9 · Hebrews 9:27 · Luke
 
 ## Review questions
 
-1. What is the main point of the hidden treasure and the pearl?
-2. Why was the sermon urging people not to be like the wise virgins wrong?
-3. Why does the master commend the dishonest manager?
-4. How do Luke and Matthew describe the sheep differently, and what does each emphasize?
-5. How can Matthew apply the parable differently without contradicting Jesus?
-6. How does Stein define inerrancy?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Parables often place their emphasis at the end. Where does the stress fall in the parable of the workers in the vineyard?
-2. How does the generosity of the landowner challenge our sense of what is fair with God?
+1. What is the definition of a parable? How does this help you find the meaning of a parable and know how to apply it? Why is it important to not be distracted by the details?
+2. Choose one of the examples of the parables of the kingdom of God and apply the four principles of interpreting parables. What did you learn about the parable?
 
 ## So what for my faith?
 
 Is God’s kingdom my greatest treasure? Am I ready to meet the Lord, and am I preparing as seriously as a shrewd businessman prepares for a crisis? And the lost sheep reminds me to go after the friend who used to come to church and has drifted, not to look down on them.
 
-## Answer key
-
-1. God’s kingdom is the greatest treasure; secure it whatever the cost.
-2. He pressed a detail and missed the main point: be ready for the Lord’s coming.
-3. For his shrewdness in preparing for coming judgment, not for his honesty.
-4. Luke: “lost,” a sinner who repents (Jesus’ outreach to sinners); Matthew: “astray,” a believer who wanders (the church’s care for straying members).
-5. He draws out a legitimate implication: if God seeks the lost, how much more his own straying children.
-6. What the biblical writers, led by the Spirit, intended to say is without error.
 
 ---
 

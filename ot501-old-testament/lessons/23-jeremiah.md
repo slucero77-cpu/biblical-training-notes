@@ -62,34 +62,22 @@ Jer 1:2–3 · Jer 1:4–19 · Exod 3 · Jer 16:1–4 · Jer 36:1–32 · Deut 3
 
 ## Review questions
 
-1. Why was Jeremiah forbidden to marry?
-2. Give at least four ways Jeremiah parallels Moses.
-3. In what sense does Jeremiah reverse Moses’ work?
-4. What does Jeremiah 36 show about how the book was written?
-5. What sits at the center of the book’s chiastic structure?
-6. What does the Hebrew word *rîb* tell us about Jeremiah’s oracles?
-7. List the four main promises of the new covenant in Jer 31:31–34.
-8. What are the three stages of Jeremiah’s ministry?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Jeremiah's message cost him marriage, friends and comfort. What has faithfulness to God cost you, and what has it given?
-2. Read the New Covenant promise in Jeremiah 31:31–34. Which of its four elements do you most need to rest in today?
+1. What is Jeremiah’s marital status? What prophetic significance does this have?
+2. In what ways is Jeremiah a, “second Moses” figure? In what ways does God reverse the work of Moses through Jeremiah?
+3. What are the 5 main sections in Jeremiah? How are they arranged in a chiasm?
+4. What are some examples from Jeremiah chapter 2 of what the people of Israel had done to cause Jeremiah to bring a covenant lawsuit against them?
+5. With the destruction of the temple, Jerusalem and the monarchy, what has come to an end? In the Book of Consolation, what does God tell Jeremiah he will establish with his people when they return?
+6. What is the main message of the Book of Consolation in Jeremiah 30:3? When this happens and God raises up a Davidic king, how does this point to Jesus (30:9)?
+7. What are four elements of the New Covenant? (31:31-34) How are each of these fulfilled in Jesus?
+8. What is the content of Jeremiah’s message in each of the three stages of his ministry?
+9. What are the different ways God uses and responds to, “the nations” for his purposes?
 
 ## So what for my faith?
 
 The new covenant is not a better rulebook; it is God changing my heart and forgetting my sins. When I fear that I will break faith with God, Jeremiah points me to the sun, moon and stars: as long as they shine, God’s covenant with his people in Christ stands.
 
-## Answer key
-
-1. His singleness pictured the Lord’s “divorce” from unfaithful Israel as the Mosaic covenant ended.
-2. Levites; similar calls; objections about speaking; promise of God’s presence; 40-year ministries; opposition; first edition destroyed; historical appendix.
-3. Moses brought Israel out of Egypt into covenant; Jeremiah announced the covenant’s curse and was taken back into Egypt.
-4. Jeremiah dictated to Baruch; Jehoiakim burned the scroll; a second, expanded edition was written.
-5. The Book of Consolation (chs. 30–33), with the new covenant promise.
-6. They are legal charges in God’s covenant lawsuit against his people.
-7. Israel and Judah renewed and reunited; the law written on the heart; all know the Lord; sins forgiven and remembered no more (and the covenant is unbreakable).
-8. About 626–597 lawsuit and call to repent; 597–586 inevitable curse; 586 message of redemption and hope.
 
 ---
 

@@ -61,30 +61,20 @@
 
 ## Review questions
 
-1. How does the organism come to serve the organization, and why does that lead to decline?
-2. What makes a board meeting productive?
-3. Name five of the ten things to avoid in meetings.
-4. What is the difference between governing and managing?
-5. What should a healthy pastoral review include?
-6. Why is the board chair and pastor relationship so important?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What helps a church develop new leaders rather than wear out the same few?
-2. Why is planning for succession an act of faithfulness?
+1. Do you have a process for training elders in your church? What curriculum do you use for training and who oversees the process?
+2. What are the responsibilities of your elders? How do you communicate the expectations for elders in a way that encourages them to develop care and trust for each other?
+3. How do you purposefully relate to your elders in a way that encourages them and motivates them personally and in their responsibilities as an elder?
+4. What is the selection process for leaders in your church? Is there anything that could be changed in the process or people involved to identify and confirm better leaders in your church?
+5. Which of the four criteria for productive meetings do you already follow? On which of the four do you need improvement? What do you plan to do to make changes?
+6. Of the ten things that Dr. Johnson mentioned to avoid in a meeting, what are three (or more) that you have experienced in a board meeting recently? What can you do with your board to improve in those areas?
+7. On what questions does your board focus when they evaluate the staff? What input does the staff have in determining what questions should be considered in the evaluation process? What can you and your board do to bring encouragement and emphasize focus in areas of strength and bring support in areas where growth is needed? What can you do to agree on the areas and goals of evaluation and make the outcomes measurable?
 
 ## So what for my faith?
 
 How I handle meetings and disagreements is part of my discipleship. I can come prepared, disagree without attacking, speak to people directly instead of around them, and support a decision once it’s made.
 
-## Answer key
-
-1. Policies and bylaws gradually become more important than the mission, squeezing ministry into the rules.
-2. Preparation, a set agenda, time limits and a firm end time, clear procedures, and agreed values of civility.
-3. Any five: intimidation, avoiding tough issues, personal attacks, digression, unprepared hot-button issues, unpreparedness, too much on money or people, losing the mission, domination, insisting on unanimity.
-4. Governing sets mission, values, budget and policy and oversees; managing runs daily operations, which belongs to the staff.
-5. The pastor’s spiritual life, family, health and finances, as well as performance, with both encouragement and correction.
-6. Their unity or rivalry shapes the whole church’s unity; a loyal partnership protects the pastor and the church.
 
 ---
 

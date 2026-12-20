@@ -62,30 +62,25 @@ Genesis 16:1–12 · Genesis 19:30–38 · Genesis 21 · Genesis 28:9 · Genesis
 
 ## Review questions
 
-1. Which four rivers divide the Transjordan, and what regions do they separate?
-2. Why was Bashan known for big cattle and big cities?
-3. What point is Amos making when he calls Samaria’s women “cows of Bashan”?
-4. Why was the Medeba plateau always contested?
-5. How does geography explain why Naomi’s family went to Moab?
-6. What does Deuteronomy 2 reveal about God’s attitude toward Ammon, Moab and Edom?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does knowing Israel's neighbors east of the Jordan help you read stories like Ruth or Elijah?
-2. What does it look like to live faithfully next to people with very different beliefs?
+1. What is the name of the area near the Yarmuk River? Why is the line of sight unrestricted in major parts of this area? How does this affect the attitudes of the people living there?
+2. What type of soil is common in this area? What are some areas difficult to farm? What is commonly raised here?
+3. What references do other biblical writers make when referring to Bashan?
+4. What points of connection are there in Gilead? What geographical features make this possible? What non-Israel people group is in this area?
+5. What type of rock is exposed on the Dome of Gilead? What nearby area has soil and climate that is similar to this?
+6. What is the origin of the Ammonites? In Deuteronomy 2:19, how does God instruct the people of Israel to treat the Ammonites? Why?
+7. Where is the Mishor region in relation to the Dome of Gilead? What type of landscape is it? What is the predominant type of soil? What is this region good for raising?
+8. What is the difference in terrain of the two international roads going through Moab? What would cause you to choose one over the other?
+9. What types of soil are visible in Edom? What color is it?
+10. What is the meaning of the word, “Seir?” What are possible reasons why this is descriptive of this area and the origins of the people who live there?
+11. What is the primary economic activity in Edom? Why?
+12. What is the origin of the people of Edom? How is this related to God’s promise to Hagar in Genesis 16? What does God tell the people of Israel about how they should treat the people of Edom as they are approaching the promised land?
 
 ## So what for my faith?
 
 Deuteronomy 2 surprised me: God gave lands to Israel’s awkward relatives and told his people to leave them alone. His care reaches beyond the people at the center of the story. I can trust that he sees and provides for others too, and I should treat them with the same respect.
 
-## Answer key
-
-1. The Yarmuk (between Bashan and Gilead), the Jabbok (splitting Gilead), the Arnon (between the plateau and Moab’s heartland) and the Zered (between Moab and Edom).
-2. Its volcanic soil, high rainfall and springs grew rich grasses and crops, and its flat plateau carried the international roads.
-3. The wealthy in Samaria had grown fat and comfortable like Bashan’s prize cattle while oppressing the poor.
-4. It was flat, good grazing and farm land and an easy route toward the Jordan crossing at Jericho, so Ammon, Moab and Israel all wanted it.
-5. Moab is higher than Bethlehem and gets more rain; during a drought they could see green land across the Dead Sea with a similar way of life.
-6. God gave each its land as a possession and told Israel not to harass or provoke them; he provides for other peoples too.
 
 ---
 

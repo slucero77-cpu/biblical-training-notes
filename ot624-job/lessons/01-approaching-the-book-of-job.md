@@ -48,30 +48,18 @@ Job 1–2 · Job 38–42 · Psalm 4 · Exodus 35:30–35 · 1 Corinthians 1:21�
 
 ## Review questions
 
-1. What is Satan’s challenge in the prologue, and how does Job respond to each round of loss?
-2. Why does Garrett say Job does not answer “Why do the righteous suffer?”
-3. What is the doctrine of retribution, and why does it fail in Job’s case?
-4. Why are the Psalms, rather than Job, the place to turn for comfort in suffering?
-5. What are the five essentials for reading Job rightly?
-6. What are the three levels of wisdom, and which does Job lead us toward?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why do you think God included a whole book about the suffering of a righteous man?
-2. What questions about suffering have you wrestled with?
+1. When you see what you would describe as suffering, evil and injustice in the world, how does that affect your view of God?
+2. When you are talking to a person who is not a Christian, how do you explain evil in the world if God is good and loving? [Compare your answer after you have listened to the class.] (For someone who believes there is no objective standard for right and wrong, on what basis can anything be considered evil? )
+3. What is the principle of, “retribution?” According to this principle, why is Job’s situation unique?
+4. What is Satan’s challenge? If Satan said the same thing about you, in what ways would he be wrong? In what ways might he be right?
+5. Describe the three levels of wisdom. Give an example of each one from your life.
 
 ## So what for my faith?
 
 It is tempting to explain every hardship as punishment, in my own life or someone else’s. Job warns me against that easy answer. When I hurt, I can pray the Psalms; when I wrestle with the evil in the world, I can trust that God’s wisdom is deeper than my explanations, and that it is seen most fully at the cross.
 
-## Answer key
-
-1. That Job serves God only because God protects him; after losing wealth and children he blesses God, and after losing his health he still refuses to curse God.
-2. Because Job’s case is unique, the prologue’s reason is never offered as a general answer, and the book’s concern is God’s justice, not the causes of suffering.
-3. That God always punishes the wicked and rewards the righteous; Job is righteous yet suffers terribly.
-4. The Psalms are general, so we can bring our own pain into them; Job is a specific case addressing a philosophical problem.
-5. Job is righteous; Satan’s challenge is not the solution; the friends speak orthodoxy but are wrong here; look for veiled connections; face hard facts.
-6. Skill, practical wisdom for life, and God’s secret wisdom; Job leads toward the third.
 
 ---
 

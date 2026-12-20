@@ -61,34 +61,18 @@ Eph 1:1 · Eph 1:9 · Eph 1:13–23 · Eph 2:1–10 · Eph 3:1–19 · Eph 4:1�
 
 ## Review questions
 
-1. How is Paul’s use of “mystery” different from that of the mystery religions, and what is the mystery in Ephesians?
-2. What does it mean that believers are “sealed” with the Spirit?
-3. What does total depravity mean, and what does it not mean?
-4. In 2:8, what does “this” refer to, and why?
-5. List the seven “ones” of 4:4–6.
-6. According to 4:11–12, what is the purpose of spiritual gifts?
-7. What three things does Stein note about the command “be filled with the Spirit”?
-8. Why does Stein place 5:21 with the preceding verses?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Read Ephesians 2:1–10. What do we deserve apart from grace, and what does God give instead?
-2. Spiritual gifts are given for the good of the church. What gifts do you have, and how are you using them for others?
+1. How would Paul define the word “mystery”? What is the mystery that he refers to in Ephesians?
+2. Define total depravity. Why is total depravity an important doctrine? Read Ephesians 2:4–7 then describe the results of total depravity (what is owed to us?) and the results of grace.
+3. Dr. Stein argues that spiritual gifts, according to Paul, are given for the sake of the church, not for the sake of the individual. What gifting do you have? How might you use your gifting for the sake of the church?
+4. Prior to this lecture, what was your understanding of Paul’s command to be filled with the Spirit? How does Dr. Stein relate being filled with the Spirit and grieving the Spirit? How does our emphasis on individualism hinder our understanding of being filled with the Spirit?
+5. Review the list of participles pertaining to being filled with the Spirit — What is your local church doing well in regards to being filled with the Spirit and what is one way it can improve?
 
 ## So what for my faith?
 
 Being filled with the Spirit is not about twisting God’s arm; he is eager to fill me, and my part is to stop getting in his way. And it happens together: as my church sings, gives thanks and submits to one another, we are filled as a body. That changes how I approach worship and how I treat my brothers and sisters.
 
-## Answer key
-
-1. In the mystery religions, a mystery was a secret for initiates only; for Paul, it is something once hidden and now openly proclaimed to all. The mystery is that Gentiles are fellow heirs and members of one body with Jews (3:6).
-2. The Spirit marks believers as belonging to God, protects them, and guarantees their future inheritance until the day of redemption.
-3. Sin affects every part of a person (body, mind, conscience); it does not mean people are as bad as they could possibly be.
-4. The whole idea of being saved by grace through faith; “this” is neuter in Greek while “faith” is feminine.
-5. One body, one Spirit, one hope, one Lord, one faith, one baptism, one God and Father.
-6. To equip the saints for the work of ministry and to build up the body of Christ.
-7. It is a present imperative (keep on being filled), not a one-time experience; “filled” speaks of the Spirit’s control, contrasting with being drunk; and it is plural, addressed to the church as a body.
-8. Because “submitting” in 5:21 is the last in a string of participles that depend on “be filled”; 5:22 begins a new form and subject.
 
 ---
 

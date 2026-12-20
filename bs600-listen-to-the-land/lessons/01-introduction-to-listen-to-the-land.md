@@ -40,30 +40,18 @@ Psalm 23 · 1 Samuel 16:11
 
 ## Review questions
 
-1. What does it mean to call the land a “character” in the Bible?
-2. How did living in the hill country versus the coastal plain shape people differently?
-3. How does the setting of the Judean wilderness change the meaning of Psalm 23?
-4. Define topography, toponymy and archaeology.
-5. How did Robinson and Smith identify biblical sites?
-6. What can archaeology do for Bible study, and what can it not do?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does picturing the actual place help a Bible story come alive for you?
-2. What place in your own life has shaped your faith?
+1. Think of a couple of places that have different geography and climate, for instance a Scandinavian country and an equatorial island nation. Think of the different lifestyles, food, cultures, customs and worldviews they would have. Which places in Israel have different climates and geography? How will that affect their lifestyle, occupation, politics, relationships, etc.?
+2. The biblical writers used their landscape to explain their theology. When you read the Bible, you fill in those pictures and analogies with what you are familiar with. What is the danger in that? How can understanding the geography help with this problem?
+3. When you think about God being your shepherd in Psalm 23, how does imagining sheep in a lush fenced pasture rather than out in the open in an arid wilderness area change your theology and your relationship with God?
+4. What does “geography cannot prove the Bible, but the events of the Bible are not disproved by it” mean? Do you think the Bible is trustworthy? Why or why not?
+5. What is archaeology? What is the process archaeologists use to get artifacts that they can examine? How does this help to get more information about events that are recorded in the Bible?
 
 ## So what for my faith?
 
 If the Lord is my shepherd in a dangerous land, then I need him every day, not just to get me somewhere comfortable. Reading the Bible with the right pictures in mind can deepen my trust and remind me to get up and follow him daily.
 
-## Answer key
-
-1. The land influences what people do and how stories unfold, just as human characters do.
-2. The hill country made people more closed off, rugged and family-centered; the coastal plain made people more open to outside ideas and trade.
-3. It shows the shepherd is essential for daily survival amid danger and scarcity, and the sheep must keep following him.
-4. Topography is the land’s physical features; toponymy links place names to locations; archaeology studies the past through excavation and artifacts.
-5. They asked local Arabic speakers what they called each place and found that many ancient names had been preserved.
-6. It clarifies history, corrects wrong assumptions and fills in daily life, but it does not prove every biblical claim.
 
 ---
 

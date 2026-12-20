@@ -46,30 +46,19 @@ Joshua 10:42 · Judges 1–3 · Judges 2:7–19 · Judges 13–16 · Judges 17�
 
 ## Review questions
 
-1. Why is it wrong to see the conquest either as total or as a failure?
-2. What are the four planes of decline in Judges?
-3. Describe the Deuteronomic cycle from Judges 2.
-4. Why do only six judges get full stories?
-5. What does the closing line of Judges, “everyone did as he saw fit,” mean?
-6. What lessons does the book of Ruth teach, and why is its genealogy significant?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Where do you see the cycle of Judges (sin, trouble, crying out, rescue) in your own life?
-2. How does Ruth show God's faithfulness in an ordinary family during dark times?
+1. How does knowing the extent of the conquest of Joshua help frame your reading of Judges?
+2. What does the Deuteronomic cycle reveals about God’s faithfulness to his covenant promises? If the same God who was faithful to Israel is also our God, how might that inform the way you trust in his promises?
+3. Israel declines in multiple ways during the period of the Judges. Discuss. How might their decline have prevented? And how might their decline be a warning to us?
+4. Which of the emphases in Ruth could be relevant in your life? How might this emphasis change the way you feel towards God?
+5. Boaz is cunning in his dealing with the men at the city gate. Is there integrity in this action? How can Boaz’s craftiness be applicable to your life?
+6. God is able to be involved in messy situations. How does this change your view of God’s holiness and transcendence? Do you believe God is able to involve himself in the messy stuff in your life and use it for good? How might this belief cause you to change certain behaviors in your life?
 
 ## So what for my faith?
 
 Judges warns me how quickly a generation, a church or a person can drift once the fire of revival fades, so faithfulness has to be renewed, not assumed. Ruth reminds me I do not have to follow the culture downhill; ordinary kindness and obedience in one small town mattered to God’s plan. And Jesus’ family tree tells me no past is too broken for God to redeem.
 
-## Answer key
-
-1. Joshua did take many cities, a supernatural gift, but often only “once”; Canaanites returned, and the conquest was not completed until David.
-2. Military, spiritual, religious and moral decline.
-3. Faithful and free, apostasy, God’s anger, enemy oppression, crying out, deliverance through a judge, then faithfulness again, until the next apostasy.
-4. The author is selective: six stories are enough to show the pattern of decline, and the other six judges are simply listed, giving twelve in all.
-5. Israel had no good king and lived in moral chaos; it is a tragic statement of their need for godly leadership.
-6. God controls history, a faithful few can be exceptions, obedience includes kindness to others, and God welcomes outsiders; Ruth, a Moabite, becomes an ancestor of David and of Jesus.
 
 ---
 

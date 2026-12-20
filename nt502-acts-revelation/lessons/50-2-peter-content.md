@@ -48,32 +48,16 @@
 
 ## Review questions
 
-1. How does the Greek grammar of 1:1 show that Jesus is called God?
-2. Why are 1:11, 3:18 and 1:2 important for interpreting 1:1?
-3. What is unusual about the doxology in 3:18?
-4. What do 1:20–21 teach about the origin of Scripture?
-5. What kind of person is described in 2:20–22?
-6. How does Peter explain the delay of the Lord’s return?
-7. What are the two possible meanings of “hastening” in 3:12?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does 2 Peter make a strong case for the deity of Christ?
-2. How should the promise of Christ's return (3:11–13) shape the way you live now?
+1. In what ways does Peter make a strong argument for the deity of Christ?
+2. Describe the warning passages found in 2 Peter in your own words. How does Dr. Stein differentiate between denouncing Christ and falling away?
+3. What is the parousia? Does your faith tradition hold the an interpretation of 2 Peter 3:11–12 as hastening the day of the Lord? How have you been taught to hasten the day of the Lord? Do you think that’s what Peter has in mind in this passage? Why or why not?
 
 ## So what for my faith?
 
 The Lord’s apparent delay is not slowness; it is patience, giving more people time to repent. That changes how I view waiting. Instead of growing cynical, I can use the time well: living a holy life, longing for his coming, and praying for those who still need to turn to him.
 
-## Answer key
-
-1. One article governs both “God” and “Savior,” so both titles refer to the one person, Jesus Christ.
-2. In 1:11 and 3:18 the same construction (“Lord and Savior”) clearly refers to one person; in 1:2 two articles distinguish God from Jesus, showing that the single article in 1:1 is deliberate.
-3. It is addressed to Jesus, while almost all New Testament doxologies are addressed to God.
-4. Prophecy did not originate from the prophets’ own ideas but from God, as the Holy Spirit carried them along.
-5. Someone who came to know Christ and escaped the world’s corruption, then deliberately turned back and renounced him.
-6. A day is like a thousand years to the Lord, and he is patient, wanting all to come to repentance.
-7. Actually speeding the day’s arrival, or earnestly desiring and longing for it.
 
 ---
 

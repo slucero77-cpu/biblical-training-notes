@@ -53,31 +53,20 @@ Lev 1–7 · Lev 8–10 · Lev 11–15 · Lev 16:16, 21–22, 30 · Lev 18 · Le
 
 ## Review questions
 
-1. What is the main purpose of Leviticus?
-2. Name the five offerings and one feature of each.
-3. What happened on the Day of Atonement, and why is it central to the book?
-4. According to Hebrews 9–10, why were the old sacrifices insufficient?
-5. What does Leviticus 19 teach about neighbors and strangers?
-6. How does Jesus reverse the direction of uncleanness?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The Day of Atonement shows how costly it is to come into God's presence. How does Hebrews help you value what Jesus did as our high priest?
-2. Leviticus 19 tells Israel to love both their neighbor and the foreigner. Who are the “neighbors” and “foreigners” God is putting in front of you?
-3. Jesus touched the unclean and made them clean. Where has God done that kind of reversal in your life?
+1. Why does Miles describe the book of Leviticus has having, “narrative focus?” How is this different from Genesis and Exodus?
+2. What are the five types of offerings in the sacrificial system? How would you describe each one? What are the two purposes that all of them have in common?
+3. What family were the priests from? Who were Nadab and Abihu? Why were they consumed with fire? How is this consistent with God’s character?
+4. How often is the Day of Atonement observed? What is the high priest allowed to do? What is the purpose of this observance? What does this teach you about what it takes to come into God’s presence and live in relationship with him? How does Hebrews chapters 9 and 10 mean when it says that the sacrificial system of the Mosaic covenant is a shadow of this to come? How does fulfill this system by becoming the perfect sacrifice?
+5. In Leviticus 19:18 and 19:34, who are the two groups of people that the people of Israel were commanded to love as their neighbor? How were they supposed to treat them? Who are some people that God wants you to demonstrate love to during this next week? What will you do that they will see as loving?
+6. In what ways does the book of Hebrews show that Leviticus points to Jesus as the ultimate fulfillment of the sacrificial system and the Mosaic Law?
+7. What are some of the instances that Jesus healed people by touching them? How would people at that time see this as a reversal of the Mosaic Law? What is something that has God done in your life that is unexpected.
 
 ## So what for my faith?
 
 I can draw near to God with confidence because my great High Priest has entered heaven itself with his own blood, once for all. Because I have been forgiven so much, I can drop grudges and love my neighbor and the stranger as myself.
 
-## Answer key
-
-1. To promote the holiness of God’s people so a holy God can dwell among them.
-2. Burnt (wholly burned, substitution); grain (a gift, partly for priests); peace (a shared covenant meal); sin (purification from defilement); guilt (restitution plus 20%).
-3. The high priest entered the Holy of Holies, purified the sanctuary with one goat’s blood and sent the scapegoat away bearing sins; it is the center of the book’s chiastic structure.
-4. They were copies and shadows that had to be repeated and could not cleanse the conscience; Christ’s single sacrifice does.
-5. No vengeance or grudges; love your neighbor and even the foreigner as yourself, remembering you were strangers in Egypt.
-6. Normally the unclean defiled the clean; Jesus touched the unclean and made them clean.
 
 ---
 

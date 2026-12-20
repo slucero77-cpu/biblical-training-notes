@@ -42,30 +42,19 @@ Job 3 · Job 4:12–16 · Job 5:2, 9–16, 19 · Job 21:17–21 · Job 28 · Psa
 
 ## Review questions
 
-1. How does Proverbs differ in purpose from Ecclesiastes and Job?
-2. What is the main question of Ecclesiastes, and of Job?
-3. Give an example of lament and of hymn in Job, with a biblical parallel for each.
-4. What makes Job 28 and Proverbs 30 different from a conventional wisdom poem like Proverbs 31?
-5. What is a numerical saying? Give an example.
-6. What is reflective questioning, and how does Job’s use differ from Ecclesiastes’?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job is wisdom for people facing harder questions than Proverbs answers. When have simple rules not seemed to fit your experience?
-2. How do Proverbs and Job work together?
+1. What is the focus of the teaching of the book of Proverbs? What is the focus of the teaching of Ecclesiastes? Why is Job more similar to Ecclesiastes than Proverbs?
+2. What are a couple phrases that Job uses in Job 3:1-26 to powerfully express his emotions? What are a couple phrases in Psalm 22 where the Psalmist powerfully expresses his emotions? How would you describe your emotions at a time in your life where you were experiencing distress? What Bible verses or songs has God used to encourage you in those times? How is God calling you to encourage others?
+3. How are the hymns to God in Job 5:9-16 and Psalm 94 similar? What is your favorite Psalm when you are feeling thankful? What is your favorite Psalm when you are feeling discouraged? When is the last time you shared a Psalm with someone to encourage or comfort them?
+4. What do you think the proverb in Job 5:2 means? What is an example from your life where that was true or could have been true? What is happening in your life right now that this proverb would apply to?
+5. What is the central thought of the wisdom poems in Job 28 and Proverbs 30? How do you search for God’s wisdom on a regular basis? What is a situation that you have experienced recently in which God has given you wisdom? What do you see in your life and in the world that reminds you that God’s wisdom is higher than ours and we can never know it completely?
+6. What is the purpose of Job’s questions in Job 21:17-19? How is it similar to Ecclesiastes 9:2-3? How is it different? What is a question that Job has about God that you have also had? What has your answer to that question been so far?
 
 ## So what for my faith?
 
 The Bible gives me more than simple rules. It also gives me laments, hard questions and honest struggle. I do not have to pretend that life fits neatly into easy formulas. God’s word has room for my questions, and it meets me in them.
 
-## Answer key
-
-1. Proverbs gives basic rules for a young person starting out; Ecclesiastes and Job are advanced wisdom for those who accept the rules but face harder questions.
-2. Ecclesiastes asks how to live when death makes everything fleeting; Job asks where God’s righteousness is when the wicked prosper and the good suffer.
-3. Lament: Job 3, like Psalm 22. Hymn: Job 5:9–16, like Psalm 94.
-4. They confess that wisdom is beyond human reach instead of simply teaching a lesson.
-5. A saying that gives a number and then one more; “from six calamities... in seven” (Job 5:19).
-6. Asking hard questions aloud to draw the reader in; Job questions God’s justice, Ecclesiastes questions the meaning of life under death.
 
 ---
 

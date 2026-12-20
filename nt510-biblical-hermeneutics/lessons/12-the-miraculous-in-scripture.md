@@ -51,30 +51,17 @@ Joshua 6 · Mark 6:30–44 · Mark 8:1–10 · Matthew 14:22–33 · Deuteronomy
 
 ## Review questions
 
-1. What six features mark the supernatural approach?
-2. How does the rationalist approach explain the feeding of the 5,000, and what does it do to the author’s meaning?
-3. How is the mythical approach like each of the other two?
-4. Why does Stein include “consciously” in his definition of meaning?
-5. According to Borowitz, what really divides traditionalists and liberals?
-6. What presupposition in Bultmann’s historical method decides the outcome in advance?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How do a person's assumptions about whether miracles can happen shape how they read the Gospels?
-2. What presuppositions do you bring to the Bible? Which ones are healthy, and which might need to be examined?
+1. Which approach to miracles in scripture do you find most convincing (Supernatural, rational, or mythical)? Why?
+2. How does your presuppositions about the possibility of miracles determine the way you read and interpret the Bible, especially the Gospels? Which presupposition about miracles is consistent with Jesus being God in the flesh? Why?
+3. Why do presuppositions matter in conversation? Why is it particularly necessary to identify presuppositions with those who differ that you?
+4. What are some presuppositions that you approach scripture with? Can you identify any unhelpful/unhealthy presuppositions?
 
 ## So what for my faith?
 
 I bring beliefs to every page I read. Believing that God is living and active does not make me less honest; it means I am open to what the text actually claims. When friends doubt the miracles, I can gently ask what would ever convince them, and pray that God would open their minds as well as their hearts.
 
-## Answer key
-
-1. The events happened, as recorded; the text presents a divine event; natural causes are irrelevant; history is open to God; the author’s meaning is kept.
-2. As people sharing their food after a boy’s example; it rejects what the author meant.
-3. Like the rationalist, it assumes miracles can’t happen; like the supernaturalist, it accepts that the text proclaims a divine act.
-4. To rule out claims about unconscious “deeper” meanings the author never intended.
-5. Epistemology: how one knows what is true (revelation and tradition versus modern human knowledge).
-6. That history is a closed chain of cause and effect, so miracles cannot happen.
 
 ---
 

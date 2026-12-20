@@ -45,30 +45,15 @@ Lamentations 1–5 · Lamentations 3:21–24 · 2 Chronicles 35:25 · Psalms 44,
 
 ## Review questions
 
-1. Who may have written Lamentations, and what is certain about the author?
-2. What is a theodicy, and how is Lamentations one?
-3. Why might exiles have concluded that Yahweh had failed?
-4. Describe the acrostic pattern across the five chapters and what it conveys.
-5. What stands at the center of the book’s chiastic structure?
-6. Why do so many exilic and post-exilic prophecies carry dates?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How can lament be an act of faith rather than a loss of faith?
-2. What would it look like to lament honestly before God in a hard season?
+1. Why is Lamentations comforting to the Jewish people who experienced the destruction of Jerusalem? How can lamentations serve as a comfort to us today?
+2. What is significant about the structure of Lamentations? How should the intentional arrangement of biblical texts encourage you as you study?
 
 ## So what for my faith?
 
 Lamentations gives me words for grief that don’t pretend things are fine, and it shows me that grief can be prayed. In the middle of the worst loss, I can still say that the Lord’s compassions never fail and are new every morning.
 
-## Answer key
-
-1. Possibly Jeremiah, as tradition says, but it is anonymous; the author was surely an eyewitness to Jerusalem’s fall in 586 BC.
-2. A vindication of God’s justice; Lamentations shows the disaster was the covenant punishment God had promised, so he had not failed.
-3. They thought of him as a national god whose job was to protect them; Judah’s defeat seemed to prove Babylon’s god was stronger.
-4. Chapters 1 and 2 are acrostic, chapter 3 is triple acrostic, chapter 4 is shorter, chapter 5 is not acrostic; it builds to a climax and fades like a tragedy, while giving grief a full, ordered expression.
-5. Chapter 3, with the declaration of God’s steadfast love and faithfulness.
-6. People were counting down Jeremiah’s seventy years toward the rebuilding of the temple.
 
 ---
 

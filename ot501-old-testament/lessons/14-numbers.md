@@ -50,31 +50,21 @@ Num 1; 26 · Num 10:11 · Num 11 · Num 13–14 · Num 20:2–13 · Num 21:4–9
 
 ## Review questions
 
-1. What is the main purpose of the book of Numbers?
-2. What are the four sections of Numbers?
-3. Why was Moses kept out of the Promised Land?
-4. How does Van Pelt define holiness?
-5. Why are there still twelve tribes even though Levi received no land?
-6. How is the believer’s life like Israel’s wilderness wandering?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Numbers shows both God's faithfulness and Israel's failure in the wilderness. Where have you seen each in your own life recently?
-2. Israel failed its wilderness tests, but Jesus passed his (Matthew 4). What comfort does that give you?
-3. Believers are still “wandering” toward the promised rest, now with God's Spirit dwelling in them. How does that shape the way you face hard seasons?
+1. What is the two-fold purpose of the book of Numbers? What is an example of each one? What is a recent example of each one that you can think of from your life?
+2. What was the sin of the people of Israel at Meribah? What was the sin of Moses at Meribah? What does it mean that God is holy as it relates to the people of Israel?
+3. Since there was no land allotment for Levi or for Joseph, why are there still land allotments for twelve tribes of Israel?
+4. What was the job of the Levites? How did they provide for themselves? Where did they live?
+5. What was the purpose of the cities of refuge?
+6. In Numbers 13 and 14 when the people of Israel first spied out the Promised Land, how many spies did they send? What did the spies report? Why did the Lord judge the nation? What was the judgment? What was the significance of the length of the judgment?
+7. In what instances in Numbers during their 40 years in the wilderness, did the nation of Israel fail the test of showing themselves totally devoted to God? By contrast, how did Jesus pass his test when at the beginning of his public ministry when he was in the wilderness being tempted for 40 days and 40 nights?
+8. What was the sign of God’s presence when the people of Israel were in the wilderness? How did that change at Pentecost after the resurrection of Jesus? Miles describes believers as, “wandering tabernacles of God’s presence in the wilderness of this world?” Do you agree? Why or why not?
 
 ## So what for my faith?
 
 Israel’s problem wasn’t a lack of provision but a lack of trust in God’s presence. When I face “giants,” I can say with Joshua and Caleb, “The LORD is with us.” Holiness for me means wholehearted devotion to God, and moral change grows out of that.
 
-## Answer key
-
-1. To contrast God’s faithfulness with Israel’s faithlessness and explain why Israel spent 40 years in the wilderness.
-2. Preparing to leave Sinai (1–10); Sinai to Kadesh (10–20); Kadesh to Moab (20–25); preparing to enter the land (26–36).
-3. At Meribah he struck the rock in anger instead of speaking to it and did not uphold God as holy before the people.
-4. Consecration, being 100% devoted or set apart to someone; moral purity is the result.
-5. Joseph’s two sons, Ephraim and Manasseh, each became a tribe.
-6. We live between promise and fulfillment, with God’s presence dwelling in us by the Spirit, journeying toward the new creation.
 
 ---
 

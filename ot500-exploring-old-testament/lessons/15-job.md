@@ -42,30 +42,16 @@ Job 1–2 · Job 3 · Job 4–27 · Job 28:28 · Job 29–31 · Job 32–37 · J
 
 ## Review questions
 
-1. Describe the concentric structure of Job.
-2. What was the real test in Job, and how would God win it?
-3. What do Job’s friends believe about suffering, and why is it wrong?
-4. How does God answer Job, and what does he leave unsaid?
-5. Why does God say Job spoke rightly?
-6. How does the book point beyond this life?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job's friends assumed people always get what they deserve. Where do you hear that idea today?
-2. How does God's answer to Job comfort you in suffering without explaining everything?
+1. Job’s friends believed they were providing the correct advice, but they were wrong. How should that effect the way we give advice or offer wisdom to our friends? What is the right tone we should take in offering our perspective to friends?
+2. Is God’s answer to human suffering in Job sufficient for you or not? Why or why not? What more would you like to know about human suffering? And are there other places in scripture one can look to understand why suffering happens?
+3. Job is vindicated in the end because despite the fact that he questioned God. How does this impact the way we approach God in prayer? What does it say about the sorts of questions God can handle from us?
 
 ## So what for my faith?
 
 When suffering comes, I may never learn why, and neither did Job. What I can know is that God is in charge and knows what he is doing. I should be slow to tell a hurting person that their pain must be punishment for sin. And I can be honest with God about how unfair life feels, as long as I do not turn away from him, because the best is yet to come.
 
-## Answer key
-
-1. Prologue and epilogue on the outside; Job’s lament and closing contrition; three cycles of dialogue and the closing monologues; the wisdom poem of chapter 28 at the center.
-2. Satan claimed Job would curse God if he suffered; God wins as long as Job does not curse him, even if Job complains.
-3. That people always get what they deserve, so Job must have sinned; Job was righteous, and in this life the righteous often suffer.
-4. He points to his power in creation and his control of the world; he never tells Job about the contest with Satan or why he suffered.
-5. Because Job said truthfully that life is unfair and that his suffering was not a punishment for sin.
-6. Job’s longing for a mediator and his restoration at the end suggest that justice and blessing will finally come beyond this unfair life.
 
 ---
 

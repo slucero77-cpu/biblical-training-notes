@@ -42,30 +42,16 @@
 
 ## Review questions
 
-1. What does the letter say about its author?
-2. What are three objections to Petrine authorship, and how does Stein answer each?
-3. Who were the original readers, and what evidence shows they were mostly Gentiles?
-4. How does the meaning of “dispersion” differ between James and 1 Peter?
-5. Where was “Babylon,” and why?
-6. Give the main outline of the letter.
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Peter wrote to mostly Gentile believers yet used many Old Testament texts. What does that say about how today's church should study the Bible?
-2. How does knowing Peter used a secretary help explain the style of 1 Peter?
+1. Dr. Stein pointed out that the intended audience for 1 Peter was mostly Gentiles yet Peter highlighted the continuity between the OT and NT (1:10) and used numerous OT references in 2:4–8. What does this tell us about the early Gentile Christians in regard to their knowledge of the OT Scriptures? What implication does this have for how today’s church should approach the study of the Bible?
+2. What is an amanuensis? How does the use of an amanuensis affect the word choices and phrases of an author? How does this assuage the concerns of the Greek in 1 Peter being too good?
+3. In addressing his audience, Peter says “once you were no people, but now you are God’s people.” That is true of the Gentiles Peter is addressing, and it’s true of you if you’re a follower of Jesus Christ. Reflect on being a “no people” and the hope and joy of being God’s people. What has changed in your life? What are a few major ways God’s hand has been evident since being his people? How can you practice thankfulness for being made his people this week?
 
 ## So what for my faith?
 
 Peter tells former pagans that they are now God’s own people, exiles who belong to him even while scattered in a world that does not understand them. When I feel out of place because of my faith, that is not a sign something is wrong; it is part of being God’s people in a foreign land.
 
-## Answer key
-
-1. It claims to be from Peter, an apostle of Jesus Christ (1:1), a fellow elder and witness of Christ’s sufferings (5:1).
-2. Greek too good: Silvanus helped, and Peter’s skill likely grew over decades. Too Pauline: it reflects the shared faith of the church, and Silvanus worked with Paul. State persecution: it looks unofficial and local, and the letter views authorities positively.
-3. Christians in Pontus, Galatia, Cappadocia, Asia and Bithynia; “once you were not a people” (2:10) and leaving behind “what the Gentiles want to do” (4:3) show they were Gentiles.
-4. In James it refers to Jewish Christians scattered abroad; in 1 Peter it refers to Gentile believers who are now part of God’s scattered people.
-5. Most likely Rome, since Babylon is a code name for Rome elsewhere (Revelation), and Mark, who was with Peter, is traditionally tied to Rome.
-6. Salutation; the identity of God’s people; responsibilities of God’s people; responsibilities of the church and elders; conclusion.
 
 ---
 

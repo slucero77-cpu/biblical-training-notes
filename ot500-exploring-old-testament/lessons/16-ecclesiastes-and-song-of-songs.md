@@ -44,30 +44,19 @@ Ecclesiastes 1–6 · Ecclesiastes 3:1–8 · Ecclesiastes 12:13–14 · Matthew
 
 ## Review questions
 
-1. What does existentialism mean by “because of death, life is absurd”?
-2. Summarize the outlook of Ecclesiastes 1–6.
-3. What is a literary foil, and how does Ecclesiastes use it?
-4. What is the conclusion of Ecclesiastes, and why does it change everything?
-5. What storyline does the lecturer see in the Song of Songs?
-6. Name four lessons about true love from the Song of Songs.
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does Ecclesiastes show the emptiness of life without God?
-2. What does Song of Songs teach about the goodness of married love?
+1. Why can the book of Ecclesiastes be classified as a literary foil? Why might it be significant that scripture entertains other perspectives for the majority of the book? How can this posture towards other perspectives inform our engagement with other systems of thought?
+2. Are there any benefits to thinking existentially? Why or why not? If yes, are there ways you can practice thinking from an existentialist, and yet Christian, point of view?
+3. How is chapter 7 of Ecclesiastes a plot twist? Based on this reading, what does God want you to feel about your life? And how can you live differently as a result?
+4. What are some of the challenges the couple in the song face prior to marriage? Are these similar or different to challenges couples face in the modern world?
+5. Why are the strange metaphors significant? How do they speak to the need for creativity in speaking romantically to your partner?
+6. Look back at the ways we can apply the Song of Songs today. Which application is most important in your life? If applicable, how can you implement this practice with your spouse?
 
 ## So what for my faith?
 
 If this life were all there is, Ecclesiastes would be right: nothing would really matter. But God will judge every deed, so my choices, words and relationships carry eternal weight. That includes marriage: the Song calls me to keep romance alive through faithfulness, attention and tenderness, not to let love fade into routine.
 
-## Answer key
-
-1. If death ends everything and there is no God or afterlife, then nothing we do, good or bad, has lasting meaning.
-2. Everything is meaningless: wisdom, pleasure, work, success, wealth and even long life, because death comes to all.
-3. A tempting but misleading alternative; Ecclesiastes presents life without judgment or afterlife so we feel its emptiness.
-4. “Fear God and keep his commandments, for God will bring every deed into judgment”; judgment means life is not meaningless after all.
-5. A courtship with temptations and anxious dreams, a wedding in the middle, and a honeymoon at the end.
-6. Any four of: exclusive and faithful; staying attracted to one person; acting as one flesh; sex only in marriage; preserving romance; pure and permanent.
 
 ---
 

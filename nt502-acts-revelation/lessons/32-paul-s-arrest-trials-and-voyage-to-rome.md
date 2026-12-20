@@ -53,32 +53,17 @@ Acts 9:15 · Acts 20:4, 17–38 · Acts 21:10–40 · Acts 22:22–30 · Acts 23
 
 ## Review questions
 
-1. Why did Paul take a vow in Jerusalem?
-2. What was the accusation in the temple?
-3. How did Paul’s citizenship protect him?
-4. How did Paul divide the Sanhedrin?
-5. Why did Paul appeal to Caesar?
-6. What does Agrippa’s verdict contribute to Luke’s purpose?
-7. How does Acts end, and why is that fitting?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul obeyed God's call to Jerusalem knowing suffering awaited. Where might obedience lead you into hardship, and do you tend to avoid it?
-2. Paul respected the authorities even when mistreated. What can you learn from his example?
+1. Though Paul is warned of what may await him (flogging and imprisonment), he is still obedient to go to Jerusalem. What adversity might befall you should you live obediently to what God’s called you to? In what ways do you tend to avoid adversity? In what ways might God be calling you to embrace it?
+2. Despite ill treatment at the hands of the Romans, Paul still respects his authorities. What can you learn about respecting your authorities? What correctives might need you consider in your life?
+3. It’s very evident that God orchestrated every detail of Paul’s life, down to his Roman citizenship, to uniquely equip him for his role as Apostle to the Gentiles. Examine your own life — what are some ways that you see that God has uniquely equipped you for Kingdom work in your spheres?
+4. Luke makes it a point to emphasis the innocence of Jesus, Peter, and Paul in his writing, indicating the importance of Christians maintaining a life that is above question. If Luke were giving an account of your life and ministry, would be able to assert your innocence regarding the way your conduct yourself? Why or why not?
 
 ## So what for my faith?
 
 Paul walked toward trouble because he trusted God’s call. God used chains, courts and shipwreck to bring the gospel to Rome. My setbacks may be the very road God uses to put me where he wants me to speak for Christ.
 
-## Answer key
-
-1. To dispel rumors that he taught Jews to abandon the law and to show he still respected Jewish customs.
-2. That he brought a Gentile (Trophimus) into the inner temple courts and taught against the people, the law and the temple.
-3. It stopped an illegal flogging and led the tribune to protect him and send him under guard to the governor.
-4. By declaring that he was on trial for the hope of the resurrection, setting Pharisees against Sadducees.
-5. To avoid being sent to Jerusalem where a plot awaited, and to get a fair hearing.
-6. It is another Roman verdict that Paul was innocent.
-7. With Paul in Rome preaching openly and unhindered, fulfilling Acts 1:8’s “ends of the earth.”
 
 ---
 

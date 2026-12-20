@@ -55,30 +55,16 @@ Job 40:19 · Gen 1:1–2 · Gen 1:24–25 · Prov 8:22–31 · Col 1:16 · Rev 1
 
 ## Review questions
 
-1. What does the second line of 40:19 tell us about Behemoth?
-2. Give three reasons Behemoth is not the animals of Genesis 1:24.
-3. Why doesn’t Lady Wisdom in Proverbs 8 fit as a parallel?
-4. How does Genesis 1:2 shed light on Behemoth as “the beginning of the ways of God”?
-5. How is the beast of Revelation 13 similar to Behemoth?
-6. How does Garrett use Mao’s China to illustrate the beast?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What does it mean that God made even Behemoth, and so rules over it?
-2. Where do you see God's sovereignty over powers that seem out of control?
+1. What are the two examples that Dr. Garrett says that Behemoth is NOT an allusion to? What reasons does he give?
+2. What connection does Dr. Garrett make between Behemoth as the beginning of the ways of God with the beginning of the account of creation in Genesis 1:1-2?
+3. What are some examples of individuals and tyrannical governments that have attempted to take the place of God and have opposed and persecuted the Church? In what ways has it seemed like God is not in control in these situations? In what ways is there evidence that God is still in control in these situations?
 
 ## So what for my faith?
 
 Whenever a government or leader demands the loyalty that belongs to God, I am seeing the old pattern of the beast. I need not be surprised or despair. From the beginning God has faced down chaos, and he still holds the sword against every power that sets itself in his place.
 
-## Answer key
-
-1. Behemoth is dangerous, and God himself must bring his sword to subdue or slay it.
-2. Those animals are ordinary, not a sentient hostile power; they were not the beginning of God’s works; and God called them good.
-3. Lady Wisdom is the good moral order built into creation, while Behemoth is a dangerous beast that God must fight.
-4. Before creation there was a formless, dark, lifeless chaos; Behemoth is a creature of that kind of chaos and death that God must bring under control.
-5. Both are single composite beasts representing oppressive power with demonic power behind it, which only God can overthrow.
-6. Mao was elevated to god-like status, his book treated like scripture, his rule killed millions and persecuted the church: an example of the beast pattern.
 
 ---
 

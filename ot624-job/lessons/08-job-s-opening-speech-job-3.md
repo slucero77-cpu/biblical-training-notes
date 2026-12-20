@@ -44,30 +44,15 @@ Job 3 · Genesis 1:1–19 · Ecclesiastes 6:3–5
 
 ## Review questions
 
-1. What are the three parts of Job 3?
-2. How does Job’s curse echo the days of creation in reverse?
-3. What does Leviathan represent in Job 3:8?
-4. Why does the collapse of retribution theology explain Job’s radical words?
-5. What does Job say about the grave in 3:11–19, and how does it compare with Ecclesiastes 6:3?
-6. Why is Job’s misery more than physical?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job curses the day of his birth. Is it all right to bring our deepest pain to God in strong words?
-2. What does Job 3 teach about honest lament?
+1. When Job curses the day of his birth, what does he mean that is deeper and more comprehensive than wishing he had never been born? Describe a time when you have experienced suffering and/or depression, and you have been overwhelmed and experienced despair. What verses, songs, quotes, people, etc., help you put your situation in perspective to help you overcome? How will that help you in the future? How does it give you insight to help others when they experience similar feelings?
+2. Why does Job’s experience cause him to be disillusioned with the doctrine of retribution? What does he do in response? What is a time in your life where you or someone you know has experienced something similar to Job? What was your response? How has it affected your relationship to God today?
 
 ## So what for my faith?
 
 Job’s lament shows that faith can be shaken to the foundation when life stops fitting my explanations. Scripture does not hide that kind of anguish; it gives it words. When my framework for understanding God cracks, I can bring that honest pain to him instead of pretending everything still makes sense.
 
-## Answer key
-
-1. His birth and the reversal of creation (1–10); stillbirth preferred to birth (11–19); death better for the miserable (20–26).
-2. He calls for darkness on that day (day one), for it to drop out of days and months, and for its stars to go dark (day four).
-3. The monster of chaos and darkness, opposed to ordered creation; Job wants it roused to swallow the day.
-4. Job’s whole worldview rested on God rewarding the righteous; now, righteous and suffering, the world seems absurd, so he wishes it gone.
-5. In the grave kings and stillborn infants are equal and the weary rest; Ecclesiastes says a stillborn child is better off than one who never enjoys good.
-6. His way of making sense of the world has collapsed.
 
 ---
 

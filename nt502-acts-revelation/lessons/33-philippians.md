@@ -48,30 +48,17 @@ Phil 1:1–30 · Phil 2:1–30 · Phil 3:1–4:1 · Phil 4:2–23 · 1 Cor 15:32
 
 ## Review questions
 
-1. What three places have been suggested for Paul’s imprisonment, and which does Stein prefer?
-2. How does Stein answer the objection about distance?
-3. Why could Paul rejoice when others preached from rivalry?
-4. Why does Paul quote the Christ hymn in chapter 2?
-5. What does “emptied himself” mean, and what don’t we know about it?
-6. What does Philippians 4:13 mean in context?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Philippians is full of joy in hard circumstances. Where are you facing adversity, and are you meeting it with joy or grumbling?
-2. Paul points to Christ's humility (2:5–11). Where is God calling you to take the lower place?
+1. One of the themes of Philippians is joy in the midst of adversity. Why is joy in the midst of adversity an important theme of the Christian life? How does joy in the midst of adversity glorify God? Where are you currently experiencing adversity? Are you traversing adversity with joy or grumbling?
+2. In his teaching about humility, Paul references a hymn about Jesus to demonstrate Christ’s humility. Why is humility important in the Christian life? How did Jesus demonstrate humility? Where might you need to be humbled today?
+3. In the same hymn we see a high Christology displayed. What does “high Christology” mean? What does this hymn referenced teach us about the early church’s understanding of Jesus? Does the way that you live your life testify to a high Christology or a low Christology? Explain.
+4. In Philippians 4:4–6 Paul exhorts the church to not only rejoice, but not to be anxious about anything. What brings you anxiety in life? Look up and read this passage — what is Paul’s remedy to anxiety? What requests are you holding back from God?
 
 ## So what for my faith?
 
 Jesus did not cling to his rights but gave himself away; that is the mind I am to have toward others. And joy does not depend on my circumstances: Paul rejoiced in chains. Through Christ I can be content whether I have much or little.
 
-## Answer key
-
-1. Caesarea, Ephesus, Rome; Stein prefers Rome.
-2. Paul was in Rome at least two years, and sea travel took only about two weeks, so several trips were possible.
-3. Because they preached the true Christ; only their motives were wrong, not their message.
-4. To teach humility by Christ’s example.
-5. Christ laid aside his privileges and took the form of a servant; Paul does not say exactly what he emptied himself of.
-6. Christ gives strength to be content in any circumstance, plenty or need.
 
 ---
 

@@ -53,32 +53,17 @@ Titus 1:1–10 · Titus 2:11–14 · Titus 3:4–7 · Titus 3:12 · 1 Tim 3:1–
 
 ## Review questions
 
-1. Where was Paul probably when he wrote Titus, and why?
-2. How does Titus 1 show that elders and bishops are the same office?
-3. How does Titus 2:11–14 combine the “already” and the “not yet”?
-4. What is the Granville Sharp rule, and how does it apply to Titus 2:13?
-5. Give two further reasons that “our great God and Savior” refers to Jesus.
-6. Why is the Trinity a natural result of the biblical evidence?
-7. How does Stein interpret “the washing of regeneration and renewal of the Holy Spirit”?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Titus 3:5–7 links salvation with renewal by the Spirit. Where have you seen baptism over-emphasized or under-emphasized?
-2. What is the “blessed hope” of Titus 2:13, and how does it shape godly living now?
+1. Dr. Stein elaborated on Titus 3:5–7 in regards to present day misunderstandings concerning baptism. According to him, what is the primary source of confusion in regards to New Testament teaching on baptism? Where have you seen the rite of baptism over-emphasized in its role in salvation? Where have you seen baptism under-emphasized? In your own personal experience, how did baptism correlate to renewal by the Holy Spirit?
+2. What is the blessed hope that Paul refers to in 2:11–14? How is this a clear reference to the deity of Jesus? What problems does this provoke given that God is one, yet Jesus is God?
+3. How would Paul define hope? How does Paul’s definition of hope give us confidence and encouragement to continue following Christ with endurance?
+4. While the subject of false teachers is not as dominant a factor in Paul’s letter to Titus as it is in his first letter to Timothy, Paul definitely expresses his concerns to Titus. (See Titus 1:10–16 & 3:9–11) What similarities do you find with the false teachers described in 1 Timothy? What differences do you see?
 
 ## So what for my faith?
 
 The next thing I am waiting for is not a new revelation or a secret event but the appearing of Jesus, my great God and Savior. That hope is meant to train me now to say no to ungodliness and yes to self-controlled, upright living. Looking forward to his coming shapes how I live today.
 
-## Answer key
-
-1. At or heading to Nicopolis, since he tells Titus to meet him there where he plans to winter (3:12).
-2. Paul tells Titus to appoint elders (1:5) and then gives the qualifications saying “a bishop must be blameless” (1:7).
-3. God’s grace has already appeared and trains believers to live godly lives now, while they wait for the not-yet appearing of Christ.
-4. When two nouns are joined by “and” under a single article, they refer to one entity; so “the blessed hope and appearing” is one event and “great God and Savior” is one person, Jesus Christ.
-5. In Paul’s letters “appearing” is always used of Jesus, never of the Father; and “god and savior” was a common single title in the Greek world.
-6. The New Testament, written by Jews committed to one God, also clearly calls Jesus God; holding both truths together leads to the Trinity.
-7. One preposition governs both, so they are one experience; in the early church, faith, repentance, baptism and receiving the Spirit happened together at conversion.
 
 ---
 

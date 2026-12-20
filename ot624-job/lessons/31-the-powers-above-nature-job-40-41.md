@@ -54,30 +54,17 @@ Job 40:6–14 · Job 24:1–12 · Job 21:7–13 · Ps 101:1–8 · Gen 18:22–2
 
 ## Review questions
 
-1. What did the ancient Near East expect of kings and those in authority?
-2. What advice does Ptahhotep give a leader about people who plead before him?
-3. Summarize the story and main appeal of the Eloquent Peasant.
-4. How does Psalm 101 express Israel’s ideal of kingship?
-5. How does Abraham’s plea in Genesis 18 connect to Job’s complaint?
-6. What is God really asking Job in 40:7–14, according to Garrett?
+*From the official course guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God, not Job, rules justice in the world. How does that free you from having to fix everything?
-2. Where do you need to trust God's justice right now?
+1. What was the situation of the, “eloquent peasant?” How did his advice to the magistrate illustrate the assumption that it was the duty of rulers to uphold justice?
+2. In Genesis 18, when God tells Abraham about destroying Sodom, what does Abraham say that indicates he expects God to act justly, just like he would expect a human ruler to act justly?
+3. When Job speaks about why weak and poor people suffer and why evil people prosper, how is that inconsistent with his view of how God should behave based on his view of how human rulers should behave? How does God answer Job?
+4. Why does judging all the evil in the world involve more than just the power to do it?
 
 ## So what for my faith?
 
 I often wonder why God doesn’t just wipe out evil right now. God’s challenge to Job reminds me that true justice for the whole world takes more than power; it takes a wisdom I don’t have. I can cry out for justice and still trust the Judge of all the earth to do right in his way and time.
 
-## Answer key
-
-1. To uphold justice, protect the weak and powerless, and curb evil wherever they found it.
-2. To listen calmly and let the person pour out his heart, since a distressed person wants to be heard even more than to win.
-3. A peasant robbed by an aristocrat repeatedly pleads before a magistrate, urging him to punish robbers, save sufferers, and be like fair scales; in the end he receives justice.
-4. The king vows to live blamelessly, honor the faithful, exclude deceivers, and silence the wicked in the land.
-5. Both expect God, as Judge of all the earth, to act justly and not treat the righteous like the wicked.
-6. Whether Job understands what it would take to execute justice for the whole world: the power and wisdom needed to bring down evil without destroying everything.
 
 ---
 
