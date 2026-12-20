@@ -47,16 +47,32 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What evidence connects 1 John with the apostle John and the Gospel of John?
+2. Why does Stein reject the “Johannine school” explanation?
+3. When and where was 1 John likely written?
+4. What does 2:18–19 reveal about the readers’ situation?
+5. Who were the “antichrists,” and what did they teach about Christ?
+6. What is Docetism, and how can it appear today?
+7. What ethical error did John confront, and how was it linked to dualism?
 
-1. What are the two extremes of Gnosticism? Which of the two extremes appear to be addressed by John? Which of the extremes seems to be most prevalent in the Church today?
-2. Dr. Stein supported the traditional view that the apostle John wrote both the Gospel of John and 1 John. What similarities do you see between the two in terms of theology, terminology, and purpose?
-3. The absence of the typical salutation would seem to indicate that this was intended as a general epistle. Where do you see evidence that this may have originated as a letter to a specific church or group of churches? In addressing the “Antichrists”, what clues does John give that these false prophets held Gnostic type beliefs of dualism?
+## For discussion
+
+1. Which error about Jesus' humanity or deity does John confront, and which form of it is most common today?
+2. What similarities do you see between John's Gospel and 1 John?
 
 ## So what for my faith?
 
 John insists that Jesus truly came in the flesh, seen, heard and touched. My faith is not in an idea but in a real person who entered our world and died a real death for real sins. And because he was truly human, he understands my weakness, and I cannot pretend that what I do with my body does not matter.
 
+## Answer key
+
+1. The author claims to be an eyewitness; early church writers (Papias, Irenaeus) name John; and it closely matches the Gospel of John in style, vocabulary, theology and purpose.
+2. Followers thoroughly steeped in John’s thought and style could not be distinguished from John himself, so the theory cannot be tested.
+3. In the AD 90s, from Ephesus, when John was an old man.
+4. A group had left the community; their leaving showed they never truly belonged, and the remaining believers needed reassurance.
+5. Proto-Gnostic false teachers (linked by tradition to Cerinthus) who denied that Jesus is the Christ and that Jesus Christ came in the flesh.
+6. The teaching that Jesus only seemed to be human; today it appears when people stress Christ’s deity so much that they deny his real human limitations.
+7. Claiming fellowship with God while living in sin and denying one’s sin; since the body was seen as unimportant, some felt free to indulge it.
 
 ---
 

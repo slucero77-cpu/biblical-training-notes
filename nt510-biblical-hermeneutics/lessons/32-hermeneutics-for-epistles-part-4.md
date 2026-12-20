@@ -48,16 +48,30 @@ Romans 13:1–7 · Mark 12:17 · Acts 15:23 · James 1:1 · Romans 1:1–15 · R
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the theological and practical grounds Paul gives for submitting to authorities?
+2. What does “he does not bear the sword in vain” mean?
+3. How might Christians apply Romans 13 under an evil government?
+4. List the usual parts of an ancient letter.
+5. Why is Romans 1:1–7 so long?
+6. What is significant about Galatians 1:6?
 
-1. What are the parts of a typical ancient letter? How does Paul deviate from that pattern in Galatians 1:6-9? What was the point he was trying to make to the Galatians? How could that apply to you individually or your church? How should you live differently?
-2. How would you summarize the arguments that Paul presents in Romans 13:1-7? How do you think it applied to Christians living in Rome at that time? How do you think it applies to you? Is there something that the Spirit is leading you to change in your life as a result of this passage?
-3. What can we learn from an introduction of a letter? How does studying an introduction help us better understand a letter as a whole?
+## For discussion
+
+1. Paul skips his usual thanksgiving in Galatians. What does that tell us about his concern in Galatians 1:6–9?
+2. How should we apply Romans 13 on governing authorities wisely in our own setting?
 
 ## So what for my faith?
 
 God has given government for our good, so respect, taxes and honor are part of my obedience to him. Yet my ultimate loyalty is to God, and no ruler can demand what he forbids. I also notice how Paul nearly always begins with thanks for fellow believers. That’s a good habit for my own prayers and letters.
 
+## Answer key
+
+1. Theological: authority comes from God, so resisting it resists God. Practical: rulers reward good and punish evil.
+2. The ruler holds God-given power to punish wrongdoers, even with death.
+3. Paul describes government that punishes evil; one that rewards evil and punishes good isn’t the government in view, and Christians have responded in various ways.
+4. Greeting (salutation), thanksgiving or prayer, body, exhortation and instruction, conclusion.
+5. Paul hadn’t founded the church, so he explains his authority and purpose: his apostleship to all nations.
+6. Paul omits the usual thanksgiving and goes straight to rebuke, showing a crisis in those churches.
 
 ---
 

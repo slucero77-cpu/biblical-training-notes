@@ -41,15 +41,28 @@ Rom 1:1–15 · Rom 15:14–29 · Gal 2:6–10 · Isa 52:15
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is Stein’s main explanation for why Paul wrote Romans?
+2. How does the salutation support this?
+3. Why does Paul mention the resurrection in his opening?
+4. What practical reason for the letter appears in chapter 15?
+5. Why is Romans more like an “epistle” than Paul’s other letters?
 
-1. Dr. Stein presented a theory for the occasion of the letter to the Romans in view of Paul’s unique view of his apostleship. How does his salutation in Romans differ from his typical salutation? How does it explain/defend his claim to be the Apostle to the Gentiles? Where do you see Paul assuming responsibility for this church? Paul was writing to a group of believers that he had not personally evangelized or previously taught. How does this affect the content of his message?
-2. Dr. Stein pointed out that Romans should not be considered as a summary of Paul’s systematic theology, as it does not cover all the major doctrines (e.g. Christology). Yet, it is a uniquely crafted statement on his theology. Most point to Romans 1:16–17 as the main theme in Romans. Based on this, what is the major doctrine that Paul addresses in this letter? Why would this be his priority over other essential doctrines?
+## For discussion
+
+1. How does Paul's unique calling as apostle to the Gentiles help explain why he wrote Romans?
+2. How does writing to a church he had not founded shape what Paul says?
 
 ## So what for my faith?
 
 Paul felt responsible before God for people he had never met. Spiritual leadership is a stewardship. And Romans, written to establish believers in the gospel, is meant to establish me too: the gospel is not only for beginners but the foundation for all of life.
 
+## Answer key
+
+1. As the apostle to the Gentiles, he was responsible for the Gentile church in Rome, which no other apostle had founded.
+2. Its long, unusual opening establishes his apostolic calling “among all the Gentiles, including you.”
+3. Because his apostleship came from the risen Christ.
+4. He wanted their support for his mission to Spain.
+5. He had not taught them before, so he explained the gospel carefully and systematically rather than relying on shared background.
 
 ---
 

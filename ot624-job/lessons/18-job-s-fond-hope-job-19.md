@@ -48,19 +48,30 @@ Job 19 · Job 9:33 · Job 16:19 · Isaiah 44:6 · Isaiah 48:12 · Isaiah 9:6–7
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How is Job 19 structured, and why does that make the confession stand out?
+2. Why do the friends keep attacking Job?
+3. What image does Job use for God’s treatment of him in 19:7–12?
+4. What does Garrett mean by translating “the Last One will rise against the dust”?
+5. How does 19:25–27 bring together Job’s earlier hopes?
+6. How does messianic hope in Job differ from the rest of the Old Testament?
 
-1. Why do Job’s friends continue to try to force him to repent? What is Job’s response in 19:2-6?
-2. Who does Job say has abandoned him and not been compassionate to him? What is a time in your life where you felt abandoned during a time when you were suffering? Who is a person that is in your sphere of influence that is suffering that you can be an encouragement to?
-3. How does the way that Job experienced “righteous” suffering relate to examples in the New Testament?
-4. In Job’s confession of faith in God, why does he proclaim his hope and faith in God even though he has just spoken about how he is completely miserable and broken and considers himself to be attacked and treated unjustly by God?
-5. What are the two universal human needs that Job points to throughout the book? What is the answer to these needs?
-6. How is the messianic theology of Job different from the rest of the Bible? What is the problem and the solution according to Job?
+## For discussion
+
+1. "I know that my Redeemer lives." How does Job 19 point to Christ?
+2. Where do you need to hold on to that hope today?
 
 ## So what for my faith?
 
 Job’s greatest words came at his lowest point. When everything was gone, he said, “I know that my Redeemer lives,” and that I will see God for myself, not as a stranger. I know that Redeemer by name. Whatever I lose, Jesus has already risen against the dust, and my hope is to see him face to face.
 
+## Answer key
+
+1. Two appeals for mercy enclose a catalog of misery; the speech then rises to the confession, so it bursts out of the darkest point.
+2. Fear that their doctrinal world will collapse, and anger at being contradicted; they want to win.
+3. A city under siege, surrounded by God’s troops with no escape.
+4. The Redeemer, the divine “Last One,” will rise up and overcome death and mortality.
+5. It joins the hope of an intercessor (9:33; 16:19) with hope beyond death in one Redeemer who brings resurrection.
+6. Elsewhere it comes through Israel’s election and David’s line; Job reaches it through the human condition, God’s nature and death, without mentioning Israel.
 
 ---
 

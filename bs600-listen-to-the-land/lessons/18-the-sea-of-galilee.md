@@ -57,29 +57,30 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is a freshwater lake called a “sea”?
+2. How might Galilee’s wide horizons have shaped the people’s response to Jesus?
+3. What evidence suggests Capernaum’s basalt synagogue foundations date to Jesus’s time?
+4. Why was Capernaum a strategic base for Jesus’s ministry?
+5. Why did Jesus say “tell no one” in Galilee but “go tell everyone” in the Decapolis?
+6. How did Jesus use the local horizon in Matthew 5 and Luke 14?
 
-1. Why is the Sea of Galilee named a “sea” since it is fresh water?
-2. In what ways did Josephus describe the area around Gennesaret and the Sea of Galilee as an ideal place?
-3. In what ways is the geography around the Sea of Galilee different from Jerusalem? How might this make a difference in the mindset of the people living in these places? What are some examples in the Gospels showing how this plays out?
-4. What is the Rosh Pina Sil? Where is it located? How was it formed? How does it affect the Jordan River and the Sea of Galilee?
-5. Why does David marry a woman from Gesher? Who is her son? Why does it make sense that her son runs “north” when he is in conflict with David?
-6. Why does the location of the roads change from the time of the Hebrew Bible to New Testament times? What are some noticeable changes around the Sea of Galilee?
-7. Who built Tiberias? Where does this city get its name?
-8. What are the clues from archaeology that Capernaum was a diverse community?
-9. When you compare the geography of Nazareth and Capernaum, what are the differences that would cause people in these cities to have different attitudes, mindsets and theologies? What are some examples from the ministry of Jesus that indicate that he was spending more time in the area of Capernaum than Nazareth?
-10. In John 7:1, should it be translated that the, “Jews” were seeking to kill Jesus or that the, “Judeans” were trying to kill Jesus? Why? Why does it make a difference?
-11. What were the three different worldview populations that Jesus had easy access to from Capernaum? As Jesus takes his disciples to these places, how does it prepare them for taking the gospel throughout the world after he is gone? What different people groups are you purposefully engaging with in your sphere of influence? Who are you choosing to partner with to disciple in this process?
-12. In Matthew 4:16 when Jesus goes from Nazareth to Capernaum, why does Matthew see a connection to Isaiah 9:1,2? What are you doing to help people in your sphere of influence to make this connection today?
-13. What was there about the different backgrounds of the disciples that would have made it challenging to get along and develop relationships? Why do you think Jesus chose people from such diverse backgrounds? How is that a model for you today in how you interact with and value others in your church, your community and the world?
-14. In what geographical areas does Jesus tell people to not spread the word that he is the Messiah? In what areas does Jesus tell people to tell everyone? Why the difference?
-15. How does Jesus use local geography to illustrate and emphasize different points that he is making in the Sermon on the Mount? How does seeing these connections make the Sermon on the Mount more meaningful to you?
-16. What two parables did Jesus tell that were likely referring to bad decisions that Herod Antipas had made? What scriptural principal could you teach in a similar way by referring to an example in current events?
+## For discussion
+
+1. Capernaum stood where different worldviews met. Where in your life do worldviews meet, and how can you shine there?
+2. How does knowing the lake's geography deepen the storm stories?
 
 ## So what for my faith?
 
 Jesus gathered fishermen, a tax collector and a Zealot and taught them to live together. I’m called to that same kind of community with people I’d never naturally choose. And Jesus pointed at real things, salt, a city, a tower, to say what my life should look like; I can let ordinary sights around me preach too.
 
+## Answer key
+
+1. To ancient Israelites “yam” meant any large body of water beyond human control, not only salt water.
+2. Living on busy roads with wide views made Galileans used to newcomers and change, so they were more curious and open than Jerusalem’s closed-in, conservative population.
+3. Under the floor of the later limestone synagogue, archaeologists found first-century coins above an older basalt foundation.
+4. It sat by the international road and the lake at the meeting of three political and cultural zones, letting Jesus reach Jews, Hellenists and mixed populations and train his disciples to do the same.
+5. Jewish hopes for a Messiah were political, so he needed time to reshape them; in the Gentile Decapolis no such expectation existed, so testimony could spread freely.
+6. Salt from Magdala’s fish industry and Hippos’s lights on its hill illustrated discipleship; Antipas’s unfinished projects and failed war illustrated counting the cost.
 
 ---
 

@@ -47,17 +47,30 @@ Acts 8:14–17 · Acts 9:31 · Acts 10:1–48 · Acts 11:1–18 · Acts 13:16, 2
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is puzzling about the Samaritans’ reception of the Spirit?
+2. Which two events does Luke tell three times, and why?
+3. Who were the God-fearers, and what kept them from full conversion?
+4. What did Peter’s vision mean, and how did he learn its meaning?
+5. What shows that Cornelius’s experience of the Spirit was his conversion?
+6. How did the Jerusalem church respond to Peter’s report?
 
-1. Why is it significant that Luke repeats the story of Cornelius three times?
-2. What is the importance of prayer in the story of Cornelius? How do we see prayer emphasized? What lesson might Luke want you to apply to your own prayer life?
-3. What does the story of Cornelius teach us about God’s character? About God’s love?
-4. What does this story teach us about missions and your role in missions?
+## For discussion
+
+1. Luke tells Cornelius's story three times. What does that emphasis teach about God's heart for the nations?
+2. What role does prayer play in Cornelius's story, and what might Luke want you to apply to your own prayer life?
 
 ## So what for my faith?
 
 God shows no partiality. There is no group too far outside for the gospel, and no human barrier I should put in front of people that God has removed. Like Peter, I may need God to correct my assumptions about who belongs.
 
+## Answer key
+
+1. They believed and were baptized but did not receive the Spirit until the apostles came, which fits no theological system well.
+2. Paul’s conversion and Cornelius’s conversion; both were crucial to the gospel reaching the Gentiles.
+3. Gentiles drawn to Judaism’s God and ethics who attended synagogue; circumcision, food laws and divided loyalty kept them from becoming proselytes.
+4. That God had made the unclean clean, including Gentiles; the arrival of Cornelius’s men and the events in his house explained it.
+5. It came as Peter promised forgiveness to those who believe and was followed immediately by baptism.
+6. They fell silent, then praised God that he had granted repentance unto life to the Gentiles too.
 
 ---
 

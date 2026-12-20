@@ -117,15 +117,30 @@ Luke 1:1–4 · Acts 1:1–5 · Acts 4:27 · Acts 16:9–17 · Acts 20:1–5 · 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Name four things the Gospels teach us about the early church.
+2. Give three reasons for thinking Luke and Acts have the same author.
+3. What are the “we” sections, and what do they suggest about the author?
+4. How did Hobart and Cadbury differ about the language of Luke-Acts?
+5. Why is the tradition that a non-apostle wrote Luke-Acts considered reliable?
+6. What is the main reason some scholars deny Lukan authorship?
 
-1. We are given four accounts of Jesus’ life, death and resurrection in the Gospels, but only one account of the early church. Why was it important that Luke include this second installment to his Gospel account? In what ways is this record valuable in understanding scripture and the role of the Church in God’s plan of redemption?
-2. List the five sources Dr. Stein references for learning of the history of the early church. What are you eager to learn about the early church from these lectures?
-3. According to Dr. Stein, the only reason to doubt Luke’s authorship of Acts is if you approach the text with an anti-supernatural bias. Are there particularly biases that you may have that could inhibit your study as you walk through this course?
+### For discussion
+
+1. We have four Gospels but only one account of the early church. Why was it important for Luke to write this second volume?
+2. What are you most eager to learn about the early church, and why?
 
 ### So what for my faith?
 
 Luke was there for much of what he wrote, and he wrote carefully. That means I can read Acts as a trustworthy account of how God actually worked, not as legend. The same God who moved through ordinary people like Luke and Paul is at work in my church today.
+
+### Answer key
+
+1. The Old Testament was their Bible; baptism was the entry rite; the Lord’s Supper was repeated; the Lord’s Prayer marked believers (also: Greek language, the Spirit, ethics, the already/not yet kingdom, the Twelve as leaders).
+2. Both address Theophilus; Acts 1:1 refers to a former book; Acts begins where Luke ends; style, vocabulary and theology match (Acts 4:27 echoes Luke’s Herod scene).
+3. Passages where the narrator says “we” (Acts 16, 20–21, 27–28); the author traveled with Paul and is distinct from the companions named.
+4. Hobart said the medical vocabulary showed a physician wrote it; Cadbury showed educated non-doctors wrote the same way, so it is not proof.
+5. It runs against the church’s tendency to assign gospels to apostles, so no one would have invented it.
+6. An anti-supernatural bias: the belief that an eyewitness could not report miracles.
 
 ## Lesson 2: Acts – Sources
 
@@ -166,15 +181,28 @@ Luke 1:1–4 · Acts 1:1 · Acts 12:12 · Acts 17:6 · Acts 21:8 · Acts 21:17 �
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Name three people or groups Luke could have learned from.
+2. What does Luke’s prologue claim about his method?
+3. Why is the word “politarchs” important?
+4. What does Acts 27 show about the author?
+5. What happened to William Ramsay’s original thesis?
 
-1. Have you ever found something in the Bible difficult to believe? Why or why not?
-2. How does learning of Luke’s sources and credentials affect your confidence in God’s word?
-3. What questions do you have about Scripture that you may be reticent to ask? How might the story of Sir William Ramsey give you confidence to ask hard questions?
+### For discussion
+
+1. Have you ever found something in the Bible hard to believe? How does Luke's careful use of sources affect your confidence?
+2. What hard questions about Scripture have you been reluctant to ask? How might honest study strengthen rather than weaken faith?
 
 ### So what for my faith?
 
 The details of Acts have been tested by skeptics and held up. My faith rests on events that happened in real places to real people. I can share the story of the early church with confidence, not embarrassment.
+
+### Answer key
+
+1. Any three: Paul, Philip, the Jerusalem church, the Antioch church, John Mark.
+2. That he researched carefully, used eyewitness sources, and wrote an orderly account so Theophilus could know the truth.
+3. Critics said Luke invented the title; inscriptions later proved it was the real title in Thessalonica, showing first-hand accuracy.
+4. Precise first-hand knowledge of first-century sailing.
+5. He set out to prove Acts late and unreliable, and the evidence convinced him it was early, by Luke, and accurate.
 
 ## Lesson 3: Acts – Purposes
 
@@ -209,15 +237,28 @@ Luke 1:1–4 · Luke 2:1–2 · Luke 3:1–2 · Luke 23:4, 14, 22 · Acts 1:21�
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Name the five kinds of proof Luke gives for the truth of his account.
+2. How does Suetonius support Acts 18:2?
+3. What were the qualifications for replacing Judas?
+4. How does Gamaliel’s speech set up Luke’s theme of church growth?
+5. List three Roman officials who declared Paul or Jesus innocent.
 
-1. Which of Luke’s proofs of truthfulness do you find most compelling? Why? Which do you find most wanting? Why?
-2. Luke points to the growth of the Church as a truth of the Christian movement. Do you think this remains true today? How so or why not? If this remains true, what story does your local church tell today?
-3. In an attempt to assure his readers, Luke points to the innocence of Christians time and time again. Does your life reflect a life of innocence? Are there any specific areas of your life that could be called to question?
+### For discussion
+
+1. Luke points to the growth of the church as evidence for the truth of the gospel. What story does your own church tell today?
+2. Luke stresses that Christians were innocent of wrongdoing. Does your life give outsiders reason to trust the gospel?
 
 ### So what for my faith?
 
 Gamaliel was right: what is from God cannot be stopped. When the church seems weak or opposed, I can remember that the gospel has kept spreading for two thousand years. Like the early Christians, I want to be a good citizen whose only “offense” is following Jesus.
+
+### Answer key
+
+1. Links to known history, eyewitness testimony, fulfilled prophecy, miracles, and the growth of the church.
+2. Suetonius records that Claudius expelled the Jews from Rome around AD 49, matching why Aquila and Priscilla came to Corinth.
+3. He had to have been with Jesus from John’s baptism to the ascension and be a witness of the resurrection.
+4. Gamaliel says a movement from God cannot fail; Luke then shows the church growing again and again, implying it is from God.
+5. Any three: Pilate, the magistrates at Philippi, Gallio, the town clerk at Ephesus, the tribune Lysias, Festus, Agrippa.
 
 ## Lesson 4: Acts – Outline and Speeches
 
@@ -258,14 +299,28 @@ Acts 1:8 · Acts 6:7 · Acts 9:31 · Acts 12:24 · Acts 16:5 · Acts 19:20 · Ac
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Quote or paraphrase Acts 1:8 and explain why it is the theme verse.
+2. List the six geographical divisions of Acts.
+3. What feature marks the end of each division?
+4. Give two arguments that Luke did not invent the speeches.
+5. What did Thucydides say about recording speeches?
 
-1. How does Acts 1:8 help us understand the structure of the whole book of Acts?
-2. Why do you think that it is important that Luke didn’t simply make up the speeches found in Acts?
+### For discussion
+
+1. How does Acts 1:8 provide a map for the whole book, and where do you fit in that map today?
+2. Why does it matter that the speeches in Acts faithfully represent what was said?
 
 ### So what for my faith?
 
 The gospel has been moving outward ever since Acts 1:8, and the book ends with the story still open. I am part of that unfinished chapter. The same Spirit who empowered Peter and Paul empowers me to be a witness where I live.
+
+### Answer key
+
+1. “You will receive power when the Holy Spirit comes on you, and you will be my witnesses in Jerusalem, Judea and Samaria, and to the ends of the earth.” The book is arranged to show that promise fulfilled step by step.
+2. Jerusalem; Judea/Samaria/Galilee; Syria; Asia Minor; Europe; Rome.
+3. A summary statement about the church or the word growing.
+4. Any two: the speeches differ by audience and content; Pauline justification appears only on Paul’s lips; good historians kept to the gist of real speeches.
+5. When he could not recall exact words, he wrote what speakers would have said, keeping as close as possible to the general sense of what was actually said.
 
 ## Lesson 5: Acts – The Jewish Nature of the Early Church
 
@@ -304,14 +359,28 @@ Acts 2:46–47 · Acts 3:1 · Acts 5:12–13, 42 · Acts 6:7 · Acts 15:5 · Act
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Give three pieces of evidence that the early church was Jewish in practice.
+2. Where was Solomon’s Portico, and why does it matter?
+3. Why did Paul take part in a vow in Acts 21?
+4. Did the early preachers stress continuity or discontinuity with Judaism? Why?
+5. What problem was waiting ahead for the church?
 
-1. What activity of the early church do you find most troublesome?
-2. How does Christianity’s continuity with the Old Testament help make some of the early church’s activity understandable?
+### For discussion
+
+1. What practice of the early church do you find most surprising, and how does its Jewish setting help explain it?
+2. How does the early church's continuity with the Old Testament shape the way you read Acts?
 
 ### So what for my faith?
 
 My faith is rooted in Israel’s story; Jesus is the fulfillment of promises God made long ago. Like Paul, I can be flexible about customs that do not matter, so long as nothing is added to Christ as a requirement for salvation.
+
+### Answer key
+
+1. Any three: daily temple attendance; prayer at the temple hours; meeting in Solomon’s Portico; priests and Pharisees becoming believers; Jerusalem believers “zealous for the law”; Paul’s vow.
+2. A covered colonnade along the temple’s east wall; the apostles preached there daily, showing the temple was the center of their ministry.
+3. To quiet rumors that he taught Jews to abandon the law and to show he was not against Jewish customs.
+4. Continuity: Jesus is the fulfillment of God’s promises to Israel, not the founder of a new religion.
+5. Whether Gentile converts had to become Jews (be circumcised and keep the law).
 
 ## Lesson 6: Acts – Early Events
 
@@ -354,15 +423,30 @@ Acts 1:4–5 · Acts 1:15–26 · Ps 69:25 · Ps 109:8 · Acts 2:1–41 · Joel 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What was the church’s first action in Acts?
+2. Why did the number twelve matter so much?
+3. What qualification did Judas’s replacement need?
+4. In what two senses is “apostle” used?
+5. How did Peter explain the events of Pentecost?
+6. What did Peter tell the crowd to do?
 
-1. What is the significance of the number twelve? What are the implications of this significance on how we are to understand Jesus’ mission?
-2. Dr. Stein notes “when Luke says they pray before, what happens is right.” Do you have the same confidence in your prayer life? What can you learn from the apostles in regard to how you pray?
-3. At Pentecost the Holy Spirit descends on the disciples and those present are told, “Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.” How should our lives look different if we’ve received the forgiveness of sins and the gift of the Holy Spirit? Are there areas in your life that you fail to reflect this distinctiveness?
+### For discussion
+
+1. In Acts, prayer comes before every important event. What can you learn from the apostles about prayer?
+2. Peter's call at Pentecost was to repent and be baptized (Acts 2:38). How would you explain that call to someone today?
 
 ### So what for my faith?
 
 The Spirit Joel promised has been poured out on all of God’s people, young and old, men and women, including me. Peter’s call still stands: repent, trust Jesus, and receive the gift of the Spirit.
+
+### Answer key
+
+1. Replacing Judas to restore the Twelve.
+2. It symbolized the twelve tribes; Jesus’ choosing of twelve signaled the regathering of Israel and the coming of the kingdom.
+3. He had to be an eyewitness of Jesus from John’s baptism through the ascension, a witness of the resurrection.
+4. The Twelve specifically, and more broadly a called witness of the resurrection (like Paul).
+5. Not drunkenness but the fulfillment of Joel’s prophecy, the outpouring of the Spirit by the risen and exalted Jesus.
+6. Repent and be baptized in Jesus’ name for the forgiveness of sins, and receive the Holy Spirit.
 
 ## Lesson 7: Conversion in the New Testament
 
@@ -407,15 +491,28 @@ Gal 3:2, 26–27 · Col 2:11–12 · Mark 1:4, 14–15 · Acts 2:37–38 · Eph 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Name the five parts of conversion and who performs each.
+2. Why can Peter say “repent and be baptized” without mentioning faith?
+3. How does Stein’s wedding illustration help explain conversion?
+4. What problem arises when baptism is separated in time from conversion?
+5. What practical counsel does Stein give about the timing of baptism?
 
-1. Define repentance, faith, confession, regeneration, and baptism in your own words.
-2. There are a number of elements that are associated with conversion. Of the five components given by Dr. Stein, which ones involve the response of the individual? Which one involves the action of God alone? Why is it important to recognize that true conversion involves a package of components when reading the NT?
-3. What did you find most difficult in this lesson? What in this lesson did you find most helpful?
+### For discussion
+
+1. Describe repentance, faith, confession, regeneration and baptism in your own words. Which part is God's work alone?
+2. Why is it helpful to see conversion as a package of responses rather than a single act?
 
 ### So what for my faith?
 
 My conversion was not just a prayer or a moment of feeling. It was turning from sin, trusting Christ, confessing him, receiving his Spirit and being joined to his people in baptism. Each of these is a gift and a reminder that I belong to him.
+
+### Answer key
+
+1. Repentance, faith and confession (the person); regeneration (God); baptism (the church).
+2. Because the parts were a package; when one is not named it is assumed.
+3. Many moments (ring, vows, pronouncement, consummation) together make up one event, just as the parts of conversion do.
+4. Passages that link baptism to salvation seem strange to us, and churches build differing theologies to fit their own practice.
+5. Keep baptism as close to conversion as possible, but always after faith, never before.
 
 ## Lesson 8: Acts – Two Languages, the Seven, and Stephen
 
@@ -455,15 +552,28 @@ Acts 6:1–7 · Acts 7:44–53 · Isa 66:1–2 · Acts 8:1–4
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What was the difference between Hellenists and Hebrews in Acts 6?
+2. How did the apostles solve the widows’ complaint, and why was it wise?
+3. Why does the existence of the Hellenists matter for the reliability of the Gospel tradition?
+4. What did Stephen say that so angered his hearers?
+5. Why did the persecution after Stephen’s death leave the apostles in Jerusalem?
 
-1. What can we learn about dealing with issues/conflict in the Church from the appointment of the first deacons?
-2. Why was Stephen’s speech so enraging to the Jews? Why were the Hellenist Christians a threat?
-3. How does persecution end up advancing the gospel? How is this a testament to the faithfulness of the Church?
+### For discussion
+
+1. What does the appointment of the Seven teach about handling conflict in the church?
+2. Persecution scattered the believers and spread the gospel (Acts 8:1–4). Where have you seen hardship advance God's work?
 
 ### So what for my faith?
 
 The early church handled conflict by listening and giving responsibility to those who felt overlooked. And God used even Stephen’s death to spread the gospel. Opposition and conflict are not the end of the story when God is at work.
+
+### Answer key
+
+1. Language: Hellenists spoke Greek; Hebrews spoke Aramaic.
+2. They had the church choose seven Spirit-filled men, all Greek-speaking, to manage the distribution, so the aggrieved group oversaw the solution and the apostles stayed with prayer and the word.
+3. Jesus’ teaching was translated into Greek very early in Jerusalem, among bilingual eyewitnesses who could check it.
+4. He downplayed the temple and accused his hearers of resisting the Spirit and killing the Righteous One, threatening the practices that united Judaism.
+5. The persecution targeted the Hellenists who challenged the temple and the law; the apostles did not raise those issues.
 
 ## Lesson 9: Paul’s Background
 
@@ -512,15 +622,30 @@ Acts 7:58–8:1 · Phil 3:4–6 · Acts 22:3 · Acts 23:6 · Gal 1:13–14 · Ac
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why could Paul take pride in being of the tribe of Benjamin?
+2. What does “a Hebrew of Hebrews” most likely mean?
+3. What did being “zealous for the law” involve?
+4. What benefits did Roman citizenship give Paul?
+5. How does the phrase “born, brought up, educated” show Paul was raised in Jerusalem?
+6. Why does this matter for interpreting Paul?
 
-1. How does understanding each of the aspects of Paul’s background help us to better understand his writing?
-2. It’s easy to see how the Lord orchestrated Paul’s background for his purposes. Think about your background — what are the experiences, gifts, and passions that Lord has given you that he might use for his purposes?
-3. How can you put your experiences, gifts and passions to work towards God’s kingdom purposes?
+### For discussion
+
+1. God shaped Paul's background for his calling. What experiences, gifts and passions has God given you, and how could he use them?
+2. How does knowing Paul's Jewish, Greek and Roman background help you read his letters?
 
 ### So what for my faith?
 
 God took a zealous persecutor and made him the apostle to the nations. My past does not disqualify me from God’s grace or his use. And God can use everything in my background, my upbringing, training and even citizenship, for his purposes.
+
+### Answer key
+
+1. Benjamin and Judah were the tribes that stayed loyal to David’s line; Paul was also probably named for King Saul, the famous Benjamite.
+2. That he was raised as a Hebrew/Aramaic speaker in a Hebrew home, not a Greek-speaking Hellenist.
+3. Fervent defense of what marked Jews as Jews: circumcision, Sabbath, food laws and the temple.
+4. Protection from flogging without trial, the right to appeal to Caesar, and exemption from crucifixion.
+5. Luke uses the same trio for Moses, where “brought up” refers to infancy; so Paul was brought up in Jerusalem from early childhood.
+6. Paul’s thought should be understood mainly from Judaism, not Greek philosophy.
 
 ## Lesson 10: Paul’s Conversion
 
@@ -556,14 +681,28 @@ Acts 9:1–19 · Rom 7:15–19 · Phil 3:5–6 · Gal 1:13–14 · 1 Tim 1:13 ·
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. List three psychological explanations offered for Paul’s conversion.
+2. How does Philippians 3:6 undercut the “guilt over the law” theory?
+3. How does Paul describe his attitude while persecuting the church?
+4. What does Paul’s question “Who are you, Lord?” reveal?
+5. What is the best explanation of his conversion?
 
-1. Read the story of Saul’s conversion in Acts chapter 9. Which of the conversion components are explicit in the account? Which ones are assumed or implied?
-2. According to Philippians 3:4–6; Paul considered himself blameless while under the law. After reading about his conversion, what appears to be the first focus of Saul’s repentance and the first sign that a radical change was underway?
+### For discussion
+
+1. Read Acts 9. Which elements of conversion are stated, and which are assumed?
+2. Paul once thought himself blameless under the law (Philippians 3:4–6). What was the first sign of real change in him?
 
 ### So what for my faith?
 
 Paul was not searching for Jesus; Jesus came looking for him. Salvation is God’s initiative. That gives me hope for people who seem far from God and content without him, because the risen Lord can still meet anyone.
+
+### Answer key
+
+1. Any three: general guilt, a struggle to keep the law, guilt over persecution, sunstroke.
+2. Paul says he was “blameless” as to righteousness under the law; he was content, not guilt-ridden.
+3. He was zealous and confident, persecuting violently and advancing in Judaism, acting in ignorance.
+4. He had no idea he was opposing the Lord; the rebuke caught him completely by surprise.
+5. He truly met the risen Jesus on the road to Damascus.
 
 ## Lesson 11: Paul’s Theology After Conversion
 
@@ -607,14 +746,28 @@ Deut 6:4–5 · Gen 1:1 · Rom 5:12 · Acts 9:4–5 · Phil 3:6 · 2 Cor 4:6
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why did so much of Paul’s theology remain unchanged after his conversion?
+2. Name four beliefs that stayed the same.
+3. How did the voice on the Damascus road point toward Jesus’ deity?
+4. How did Paul’s experience contain the heart of justification by faith?
+5. Which words of Jesus suggest the idea of the church as Christ’s body?
 
-1. How does understanding what Paul believed prior to his conversion help you better understand the Old Testament? How does it better help you understand the gospel?
-2. Did any areas of continuity between the Old Testament and New Testament surprise you? Why or why not?
+### For discussion
+
+1. How does knowing what Paul believed before his conversion help you understand both the Old Testament and the gospel?
+2. Which points of continuity between Paul's Jewish faith and his Christian faith surprised you?
 
 ### So what for my faith?
 
 The Old Testament is my story too, now fulfilled in Christ. And when believers are mistreated, Jesus takes it personally: “Why are you persecuting me?” I am united to him, and so are my brothers and sisters.
+
+### Answer key
+
+1. Christianity is the fulfillment of Judaism, and Paul’s Bible remained the Old Testament.
+2. Any four: one God; God as Creator; humanity in God’s image and fallen; sin and death; the Old Testament as revelation; Israel’s calling; need for righteousness; sacrifice; resurrection hope; future judgment; the moral law.
+3. A voice from heaven is God’s voice; Paul addressed it as “Lord” (kyrios), and it identified itself as Jesus.
+4. A law-keeper who was God’s enemy was forgiven entirely by grace, not by his law-keeping.
+5. “I am Jesus, whom you are persecuting.”
 
 ## Lesson 12: Chronology of Paul’s Life
 
@@ -664,15 +817,28 @@ Acts 11:27–30 · Acts 12:20–23 · Acts 18:2 · Acts 18:12–17 · Gal 1:15�
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Name the four anchor events used to date Paul’s life.
+2. What chronological question does Galatians 2:1 raise?
+3. What probably happened in Arabia, and how do we know?
+4. What are Paul’s “silent years”?
+5. How does the order of names on the first journey change, and what does it signal?
 
-1. Paul has six to ten “silent years” that we don’t know anything about and the assumption is that nothing too great must have happened because Luke doesn’t record anything. Yet, we know that the Lord used these years to prepare Paul for future work. Have you experienced, or are you currently experiencing, silent years? How might the Lord be using or have used silent years to prepare and grow you?
-2. Why is identifying the chronology of Paul’s life and ministry a helpful exercise?
-3. How does identifying key historical events recorded in Acts help provide confidence in the truthfulness of Scripture?
+### For discussion
+
+1. Paul had several “silent years” before his public ministry. Have you had seasons like that, and how might God use them to prepare you?
+2. Why is it helpful to know the order of events in Paul's life when reading his letters?
 
 ### So what for my faith?
 
 Paul spent years in obscurity before his great ministry. If I am in a quiet season, God is not wasting it. Faithfulness in hidden years prepares me for whatever he has next.
+
+### Answer key
+
+1. The famine under Claudius; the death of Herod Agrippa I; Claudius’s expulsion of Jews from Rome; Paul’s appearance before Gallio.
+2. Whether the fourteen years are counted from his conversion or added after the first three years.
+3. He likely preached; when he returned to Damascus, officials wanted to kill him, which silent meditation would not provoke.
+4. Six to ten years in Tarsus between his flight from Jerusalem and Barnabas bringing him to Antioch, with little recorded.
+5. From “Barnabas and Saul” to “Paul and his company”; Paul becomes the leader.
 
 ## Lesson 13: Samaria and the Conversion of Cornelius
 
@@ -721,16 +887,30 @@ Acts 8:14–17 · Acts 9:31 · Acts 10:1–48 · Acts 11:1–18 · Acts 13:16, 2
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is puzzling about the Samaritans’ reception of the Spirit?
+2. Which two events does Luke tell three times, and why?
+3. Who were the God-fearers, and what kept them from full conversion?
+4. What did Peter’s vision mean, and how did he learn its meaning?
+5. What shows that Cornelius’s experience of the Spirit was his conversion?
+6. How did the Jerusalem church respond to Peter’s report?
 
-1. Why is it significant that Luke repeats the story of Cornelius three times?
-2. What is the importance of prayer in the story of Cornelius? How do we see prayer emphasized? What lesson might Luke want you to apply to your own prayer life?
-3. What does the story of Cornelius teach us about God’s character? About God’s love?
-4. What does this story teach us about missions and your role in missions?
+### For discussion
+
+1. Luke tells Cornelius's story three times. What does that emphasis teach about God's heart for the nations?
+2. What role does prayer play in Cornelius's story, and what might Luke want you to apply to your own prayer life?
 
 ### So what for my faith?
 
 God shows no partiality. There is no group too far outside for the gospel, and no human barrier I should put in front of people that God has removed. Like Peter, I may need God to correct my assumptions about who belongs.
+
+### Answer key
+
+1. They believed and were baptized but did not receive the Spirit until the apostles came, which fits no theological system well.
+2. Paul’s conversion and Cornelius’s conversion; both were crucial to the gospel reaching the Gentiles.
+3. Gentiles drawn to Judaism’s God and ethics who attended synagogue; circumcision, food laws and divided loyalty kept them from becoming proselytes.
+4. That God had made the unclean clean, including Gentiles; the arrival of Cornelius’s men and the events in his house explained it.
+5. It came as Peter promised forgiveness to those who believe and was followed immediately by baptism.
+6. They fell silent, then praised God that he had granted repentance unto life to the Gentiles too.
 
 ## Lesson 14: Antioch and the First Missionary Journey
 
@@ -779,15 +959,30 @@ Acts 11:19–30 · Acts 12:25 · Acts 13:1–52 · Acts 14:1–28 · Acts 4:36�
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How did the church in Antioch begin, and why was the city important?
+2. Why might the team have gone first to Cyprus?
+3. What happened with John Mark, and what does Luke’s honesty about it suggest?
+4. Describe Paul’s synagogue strategy.
+5. Summarize Paul’s sermon at Pisidian Antioch.
+6. Why did the Lystrans call Paul “Hermes”?
 
-1. What role did persecution play in the initial outbreak of the gospel and subsequently during the first missionary journey? What specific instructions had Jesus given his followers concerning persecution? (See Luke 21:12–19) Why would God use suffering and hardship as a means of growing his Church?
-2. Barnabas was sent by the church in Jerusalem to Antioch where he assumed a leadership role. Early in the first journey, Paul assumed the role of leadership. Why was this shift necessary for the success of the mission? How did God use each of their strengths to accomplish the spread of the gospel?
-3. In Lystra, Paul and Barnabas were initially received as gods (Hermes and Zeus). Just a short time later, Paul was stoned and left for dead by the same crowd. What are the dangers of missions being motivated for affection toward a people group? Compare and contrast the fickleness of man and the faithfulness of God as a motivation for missions.
+### For discussion
+
+1. Jesus warned that his followers would face persecution (Luke 21:12–19). Why might God use hardship to grow his church?
+2. Barnabas gladly let Paul take the lead. What does that teach about humility in ministry?
 
 ### So what for my faith?
 
 The first missionaries were sent out by a praying church, and they faced praise one day and stones the next. Faithfulness, not popularity, is the measure. I can use the open doors God gives me, like Paul in the synagogue, to point people to Jesus.
+
+### Answer key
+
+1. Scattered believers preached to Gentiles there; it was one of the empire’s largest cities and became the base for the Gentile mission.
+2. It was Barnabas’s home, where he likely had contacts.
+3. He left at Perga; later Paul refused to take him and split from Barnabas. Luke reports conflict honestly, which supports his reliability.
+4. Go to the synagogue on the Sabbath, accept the invitation to speak, and preach Jesus as the fulfillment of the Scriptures to Jews and God-fearers.
+5. God’s dealings with Israel led to David; Jesus, David’s descendant, is the promised Savior; he was crucified and raised; through him comes forgiveness and freedom the law could not give.
+6. Hermes was the messenger of the gods, and Paul was the chief speaker.
 
 ## Lesson 15: The Jerusalem Council
 
@@ -834,15 +1029,30 @@ Acts 15:1–35 · Gen 17:9–14 · Gen 21:4 · Exod 4:25 · Acts 10:42–48 · A
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What was the circumcision party’s argument, and why was it strong?
+2. Why was the gift of the Spirit decisive in settling the question?
+3. How did James support the decision from Scripture?
+4. What was the purpose of the four requests in the decree?
+5. Why was Titus important?
+6. What happened between Paul and Peter at Antioch, and what issue did it raise?
 
-1. What circumstances precipitated the Jerusalem council? Why was it necessary to confront this issue and reach an official resolution? What was the basis for the decision reached by the apostles and elders in Jerusalem and how did they communicate this to the expanding Christian church in Syria and Asia Minor?
-2. As you read Luke’s account of Cornelius in Acts 10, the gift of the Holy Spirit was apparent and definitive. Why was it crucial for the Holy Spirit to manifest himself in such an obvious manner in this situation? What are the dangers of interpreting this account as being normative in the regeneration of converts today?
-3. It’s not often easy to determine when you should bring a matter to the point of confrontation, especially when you don’t like conflict. Reflect back on the Jerusalem Council in Acts 15 and Paul’s opposition to Peter in Galatians 2. What guidelines would you use in deciding when to confront a situation? Under what circumstances is it appropriate and desirable to avoid a conflict?
+### For discussion
+
+1. What was at stake at the Jerusalem Council, and why did the church need a clear decision?
+2. How did the council hold together truth and unity? What can churches learn from that today?
 
 ### So what for my faith?
 
 Nothing can be added to faith in Christ as a condition of belonging to God. Yet out of love I can give up freedoms that would needlessly offend others. I need to know the difference between essentials worth defending and preferences I can hold loosely.
+
+### Answer key
+
+1. Circumcision was an everlasting covenant command; all Scripture and every hero of faith supported it; there was no New Testament teaching against it.
+2. Giving the Spirit is God’s own act and cannot be wrong; it showed God had accepted uncircumcised Gentiles.
+3. He cited Amos 9:11–12, where Gentiles seek the Lord when David’s house is rebuilt.
+4. To avoid unnecessary offense to Jewish neighbors and keep the witness clear, not to earn salvation.
+5. An uncircumcised Greek believer whom the leaders did not require to be circumcised, proving the principle.
+6. Peter stopped eating with Gentiles under pressure from the circumcision party; Paul rebuked him, raising whether Jewish believers must keep the ritual law. Answer: no, justification is by faith, not works of the law.
 
 ## Lesson 16: The Second Missionary Journey
 
@@ -896,15 +1106,30 @@ Acts 15:36–18:22 · Col 4:10 · 2 Tim 4:11 · Gal 5:6 · 1 Thess 1:9 · 1 Thes
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why did Paul circumcise Timothy but not Titus?
+2. Describe Paul’s missionary strategy.
+3. Why were the Philippian magistrates afraid?
+4. Why might Paul’s stay in Thessalonica have been longer than three weeks?
+5. How did Paul adapt his message at Athens, and why did the audience reject the resurrection?
+6. Why is Gallio’s ruling important?
 
-1. Dr. Stein argues that Paul circumcises Timothy in order to be able to keep their focus on what is essential, the gospel. In other words, Paul removes distraction so they can more readily reach their audience with the gospel. Are there any aspects of your life that may be a distraction to those whom you’ve been called to share the gospel? How might you go about identifying and removing these distractions?
-2. Read the story of the Philippian jailer (Acts 16:25–40). How does this conversion story follow what Dr. Stein describes as the normal pattern of conversion?
-3. When Paul addresses the philosophers at Mars Hill he works to undermine one of the underlying flaws of their world-view: dualism (matter is bad, spirit is good). What are some of the underlying flaws of your culture’s world-view? How might we go about addressing them with the gospel?
+### For discussion
+
+1. Paul had Timothy circumcised to remove a barrier to the gospel. Is there anything in your life that distracts others from hearing the gospel?
+2. How does the Philippian jailer's conversion follow the pattern of conversion seen elsewhere in Acts?
 
 ### So what for my faith?
 
 Paul sang in prison and used every open door, a riverside prayer meeting, a jail, a philosophers’ forum. I can look for the bridge in each person’s world and lead them to Christ. When plans are blocked, the Spirit may be redirecting me.
+
+### Answer key
+
+1. Titus would have been circumcised under pressure, as if needed for salvation; Timothy’s circumcision was a voluntary, practical step for ministry among Jews.
+2. Go to major cities, start in the synagogue (to the Jew first), use the open invitation to speak, rely on hospitality, then reach Gentiles.
+3. They had beaten and jailed Roman citizens without trial, which was illegal.
+4. Paul’s letters describe a Gentile mission and say Philippi sent help twice to Thessalonica, 100 miles away.
+5. He began with their altar to an unknown god and their poets, not the Old Testament; Platonic dualism made bodily resurrection seem absurd.
+6. It shows Rome treated Christianity as a Jewish sect, sharing Judaism’s legal protection.
 
 ## Lesson 17: Introduction to Paul’s Letters
 
@@ -941,14 +1166,28 @@ Acts 15:23 · James 1:1 · 1 Cor 15:29 · Gal 1:6 · 2 Thess 3:17 · 1 Cor 16:20
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is the difference between an epistle and a letter?
+2. Why are some passages in Paul hard for us to understand?
+3. List the five parts of the normal ancient letter.
+4. How did Paul adapt the standard greeting?
+5. What is significant about the missing thanksgiving in Galatians?
 
-1. Dr. Stein made a distinction between an epistle and a letter. Look through the NT books attributed to Paul. Which would you classify as epistles? Of the remaining books attributed to Paul, which ones include all the components of a normal form of letter? What exceptions, if any, did you note?
-2. Why do you think that it is important that Paul adds “grace” to the normal Jewish greeting?
+### For discussion
+
+1. Paul added “grace” to the usual greeting of his day. What does that small change say about his whole message?
+2. How does knowing the form of an ancient letter help you read Paul's letters?
 
 ### So what for my faith?
 
 Paul’s letters were real messages to real churches he loved. When I read them, I am reading someone else’s mail, so I should first ask what it meant to them. And Paul’s greeting reminds me that grace comes before peace.
+
+### Answer key
+
+1. Epistles are formal and general; letters are personal and build on a prior relationship.
+2. They refer to shared experiences or knowledge between Paul and his readers that we don’t have.
+3. Salutation; thanksgiving/prayer; body; exhortation and instruction; conclusion.
+4. He added “grace” to the Jewish “peace.”
+5. It signals how upset Paul is with the Galatians.
 
 ## Lesson 18: 1 Thessalonians
 
@@ -993,15 +1232,30 @@ Paul’s letters were real messages to real churches he loved. When I read them,
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What prompted Paul to write 1 Thessalonians?
+2. Name the four purposes of the letter.
+3. What concern did the Thessalonians have about believers who had died?
+4. Describe the order of events in 4:16–17.
+5. Why does “we who are alive” not prove Paul expected to be alive at Christ’s return?
+6. What does 5:27 suggest about the authority of Paul’s letters?
 
-1. Even when a church was in need of much correction, Paul almost always made it a point to search for things that he can comment and praise them about. What can you learn from this practice? Can you identify any individuals in your life that you need to implement this practice with? Why is it important?
-2. Paul praises and encourages the Thessalonian church for “being imitators of us and the Lord” in the midst of persecution. He goes on to say “we had courage in our God to declare to you the gospel of God in the midst of great opposition.” Do you lack courage to declare the gospel? Do you fear opposition to sharing the gospel? Why?
-3. Define “parousia.” What was the issue surrounding “parousia”, and how did Paul assuage the Thessalonians? How does Paul’s response provide the Thessalonians, and us, hope?
+### For discussion
+
+1. Even when a church needed correction, Paul looked for things to praise. Who in your life needs that kind of encouragement from you?
+2. The Thessalonians imitated Paul and the Lord in the face of persecution. Whose faith are you imitating, and who might be imitating yours?
 
 ### So what for my faith?
 
 I do grieve when believers die, but not like those without hope. Because Jesus died and rose, those who sleep in him will rise, and we will be together with the Lord forever. These are words to comfort one another with.
+
+### Answer key
+
+1. Timothy’s return with good news about the church’s faith and love.
+2. To praise them, encourage them in persecution, defend his not returning, and clarify the Lord’s coming.
+3. That they would miss out on the Lord’s return.
+4. The Lord descends with a shout, archangel’s voice and trumpet; the dead in Christ rise; then the living are caught up together with them to meet the Lord.
+5. Paul knew believers were dying and the time was unknown; “we who are alive” is simply the natural way to distinguish the living from the dead.
+6. He saw them as authoritative words to be read to the whole church.
 
 ## Lesson 19: 2 Thessalonians
 
@@ -1049,15 +1303,30 @@ I do grieve when believers die, but not like those without hope. Because Jesus d
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Which seven letters do nearly all scholars accept as Paul’s?
+2. Give two arguments against Pauline authorship of 2 Thessalonians and Stein’s responses.
+3. What had shaken the Thessalonians?
+4. What three things must happen before the Day of the Lord?
+5. Why is 2:16 important for Christology?
+6. How should “if anyone is not willing to work, let him not eat” be applied?
 
-1. In Paul’s first letter to the Thessalonians, he addresses concerns about the fate of Christians who had died before the Parousia (1 Thessalonians 1:13–18). In his second letter, Paul confronts the false belief that the day of the Lord had already come. What sort of problems did this obsession with the end times create for the Church? What examples do you see today of Christians over emphasizing eschatology? What problems can this create today?
-2. “Second Coming fever” appears to have resulted in some Thessalonians forsaking their obligation to work and the call to walk in obedience. How does Paul’s instruction regarding idleness, traditions, and authoritative writing speak to this issue? How does it speak to the Church today?
-3. How does Paul’s description of the lost suffering the punishment of eternal destruction motivate missions? Does this description bother you? Why or why not?
+### For discussion
+
+1. The Thessalonians had “second coming fever” that led some to stop working. Where do you see unhealthy obsession with the end times today?
+2. How should the hope of Christ's return shape ordinary work and responsibility?
 
 ### So what for my faith?
 
 Expecting Christ’s return should make me faithful and steady, not frantic or idle. I can ignore date-setters and sensational claims, stand on the apostles’ teaching, and keep doing honest work while I wait.
+
+### Answer key
+
+1. Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, Philemon.
+2. Examples: contradiction with “like a thief” (but the signs are teaching they already knew, and the timing is still unknown); similar wording to 1 Thessalonians (but Paul repeats phrases in undisputed letters); the signature looks suspicious (but a forged letter was circulating, so he needed it).
+3. A vision, a report, or a forged letter claiming the Day of the Lord had already come.
+4. The rebellion, the revealing of the man of lawlessness, and the removal of the restrainer.
+5. Paul places Jesus beside God the Father as the source of comfort, a very high view of Christ from a monotheistic Jew.
+6. It applies to people who are able to work and have work available but refuse; it is not about those who cannot work.
 
 ## Lesson 20: The Third Missionary Journey
 
@@ -1098,14 +1367,30 @@ Acts 18:22–19:10 · Acts 20:31 · Col 4:12–16
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Where did Paul spend most of his time on the second and third journeys?
+2. Who were the twelve disciples in Ephesus, and what happened to them?
+3. What does Paul’s question to them reveal about how he identified a Christian?
+4. How did Paul use the hall of Tyrannus?
+5. Name three churches planted from Ephesus.
+6. Which letters did Paul write during the third journey?
 
-1. What do you find difficult about the account of the followers of John the Baptist receiving the Holy Spirit?
-2. The account of John’s followers receiving the Holy Spirit is one of only three accounts in Acts where those who receive the Holy Spirit speak in tongues. Do you think this is descriptive or prescriptive? How do we know if we have received the Holy Spirit today?
+### For discussion
+
+1. The disciples of John at Ephesus received the Spirit when they believed in Jesus. Is this account descriptive or prescriptive, and how can we know we have the Spirit today?
+2. Paul's ministry in Ephesus confronted magic and idolatry. What would that kind of gospel impact look like in your community?
 
 ### So what for my faith?
 
 Paul’s long, patient investment in one city multiplied into a whole region of churches. Deep, steady work in one place can reach far beyond it. The Spirit, not just correct information, is the mark of new life in Christ.
+
+### Answer key
+
+1. Corinth on the second; Ephesus on the third.
+2. Followers of John the Baptist who knew only his baptism; they believed in Jesus, were baptized in his name, and received the Spirit.
+3. Receiving the Holy Spirit was the decisive sign of being a Christian.
+4. He taught there daily for two years, probably during the midday break when it was empty.
+5. Colossae, Laodicea, Hierapolis.
+6. Galatians, the Corinthian letters and Romans.
 
 ## Lesson 21: Galatians – Background
 
@@ -1147,15 +1432,28 @@ Gal 1:1–9 · Gal 2:13 · Gal 3:2, 10, 24–25 · Gal 4:10–20 · Gal 5:2–12
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is the difference between the North and South Galatia hypotheses?
+2. Give three reasons Stein prefers the South Galatia view.
+3. What three things were the false teachers adding to faith?
+4. How did they attack Paul personally?
+5. What is unusual about the opening of Galatians, and what does it signal?
 
-1. Paul confronts the Galatians in regards to the doctrine of justification. He even used strong language as he proclaimed in (1:6) “I am astonished that you are so quickly deserting him who called you in the grace of Christ and are turning to a different gospel.” What specifically was he addressing? Like the Galatians we too can misrepresent the gospel. How can we prevent this same error in our own experience as Christians?
-2. Why do you think Paul had to defend his own apostleship and what defense did he use? What was significant in the way he defended himself that we too could model as we stand for the gospel?
-3. Why do you think Paul puts the emphasis on the receiving of the Spirit by faith rather than salvation, obedience to Christ or forgiveness of sin?
+### For discussion
+
+1. Paul was astonished that the Galatians were turning to “a different gospel” (1:6). How can we guard against distorting the gospel ourselves?
+2. Why did Paul need to defend his apostleship, and why does that matter for the gospel he preached?
 
 ### So what for my faith?
 
 It is easy to slide from “Christ alone” to “Christ plus” something I do. Paul’s alarm shows how serious that is: adding to the gospel destroys it. I want to rest in grace and lovingly resist anything that makes faith in Christ insufficient.
+
+### Answer key
+
+1. South: the Roman province, with churches from the first journey. North: the older ethnic territory, with churches founded later.
+2. The readers knew Barnabas; Paul uses Roman provincial names; the Galatian churches (including Gaius of Derbe) took part in the collection.
+3. Circumcision, keeping the law, and observing Jewish feasts.
+4. They said he was not a true apostle, unlike the leaders in Jerusalem.
+5. There is no thanksgiving; Paul goes straight to astonishment and a curse, showing how upset he is.
 
 ## Lesson 22: Galatians – Outline and Argument
 
@@ -1206,14 +1504,30 @@ Gal 1:1–2:21 · Gal 3:1–4:31 · Gal 5:1–6:18 · Gen 15:6 · Gen 17:9–14 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why did Paul have to defend his apostleship in order to defend his gospel?
+2. List three facts Paul gives to show he did not receive his apostleship from the Jerusalem leaders.
+3. What did the pillars in Jerusalem recognize about Paul?
+4. How does the timing of Genesis 15 and 17 support justification by faith?
+5. What does Paul say is the purpose of the law?
+6. Why does Paul emphasize receiving the Spirit?
 
-1. Why is it important that Paul’s apostleship been understand as independent? How does it affect his ministry?
-2. How does Paul make an argument for Abraham having been justified by faith? What role does the law play if not justification? Have you ever found yourself tempted to take comfort in the law? How so?
+### For discussion
+
+1. Paul shows that Abraham was justified by faith. Are you ever tempted to find comfort in your own law-keeping?
+2. If the law does not justify, what is its role in the Christian life?
 
 ### So what for my faith?
 
 “I have been crucified with Christ; it is no longer I who live, but Christ who lives in me.” The law shows me my need; it cannot meet it. I live now by faith in the Son of God who loved me and gave himself for me, and that frees me to serve others in love.
+
+### Answer key
+
+1. He received his gospel and his apostleship at the same time from Christ; doubting one undermines the other.
+2. Any three: he went to Arabia, not Jerusalem, after conversion; he waited three years; he saw only Peter (fifteen days) and James; he was unknown to Judean churches for years; the leaders added nothing to him.
+3. That God had entrusted him with the gospel to the Gentiles as he had Peter to the Jews; they gave him the right hand of fellowship.
+4. Abraham was declared righteous by faith in Genesis 15, before circumcision was commanded in Genesis 17.
+5. To reveal sin and lead us to Christ; a temporary guardian until Christ came.
+6. The Spirit is God’s own seal that he has accepted a person, received by faith, not by law.
 
 ## Lesson 23: Corinthians – Introduction
 
@@ -1258,15 +1572,30 @@ Acts 18:11, 18 · 1 Cor 1:11–12 · 1 Cor 5:9 · 1 Cor 7:1, 25 · 1 Cor 8:1 · 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How many letters did Paul write to Corinth, and which do we have?
+2. What is the difference between authorship and integrity?
+3. What theory divides 2 Corinthians into parts, and what is its main weakness?
+4. Where was Paul when he wrote 1 Corinthians?
+5. What two sources of information prompted 1 Corinthians?
+6. What was the problem of the “spiritual” elite?
 
-1. How does the question of integrity affect the question of inspiration?
-2. Paul addresses the idea of some members of the Corinthian church being on a higher spiritual plane by rebuking the assumption of a hierarchy. How do we allow this assumption creep into our thinking today?
-3. Does the idea that a “1/2 Corinthians” or “1 1/2 Corinthians” may have existed bother you? How does inspiration give us confidence in the Biblical canon?
+### For discussion
+
+1. Some in Corinth thought they were on a higher spiritual plane. Where do similar spiritual hierarchies creep into churches today?
+2. Does the possibility of other lost letters to Corinth trouble you? Why or why not?
 
 ### So what for my faith?
 
 Paul kept writing, visiting and even sending painful letters because he loved this messy church. Problems in a church are not a reason to give up on it. I want to love God’s people enough to speak truth to them patiently.
+
+### Answer key
+
+1. At least four: the previous letter, 1 Corinthians, the severe letter, 2 Corinthians; we have 1 and 2 Corinthians.
+2. Authorship asks who wrote it; integrity asks whether it was written as one unified letter.
+3. That 2 Corinthians combines parts of three letters (6:14–7:1 and 10:1–13:10 from others); it can’t explain why only fragments survived.
+4. In Ephesus.
+5. A letter of questions from the church and oral reports from visitors (Chloe’s people, Stephanas and others).
+6. Some believed they had higher knowledge or gifts and even that the resurrection had already happened spiritually, which caused division.
 
 ## Lesson 24: 1 Corinthians
 
@@ -1321,17 +1650,32 @@ Paul kept writing, visiting and even sending painful letters because he loved th
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. In what sense are the Corinthians “sanctified”?
+2. Summarize the Baur hypothesis and three arguments against it.
+3. What is the difference between rationalism and the use of reason?
+4. What is the purpose of church discipline in chapter 5?
+5. What does Paul mean by “not I but the Lord” and “I, not the Lord”?
+6. How should a believer handle food offered to idols?
+7. What was wrong at the Lord’s Supper in Corinth?
 
-1. Even in the midst of a lot problems within the Corinthian church, Paul leads out with a positive word. What can you learn from this in dealing with others? How should it change the way you think about shortcomings within your own local church?
-2. Dr. Stein spoke about the Tubingen Hypothesis of F. C. Bauer which understood the history of church theology as an ongoing evolutionary process. How is this hypothesis discredited by Paul’s letter to the Corinthians? How is the notion that theology evolves contrary to the very nature of Scripture? Where do you see pressure being exerted today to make allowance for an evolving interpretation of Scripture?
-3. In 1 Corinthians 1: 18ff; Paul describes the wisdom of God as being folly to the world. What appeared to be the biggest stumbling block for the Jews? Why was it folly to the Gentiles? What is the necessary ingredient for either group to accept the wisdom of God?
-4. What is the difference between rationalism and reason? Which does Paul advocate?
-5. What is church discipline? What purpose does it serve? If you look at your church, is there correct discipline of the church, in any way?
+### For discussion
+
+1. Paul opens 1 Corinthians with thanksgiving despite the church's problems. How should that change the way you speak about your own church's shortcomings?
+2. Which of the problems in Corinth (division, immorality, lawsuits, worship, the resurrection) is most relevant in your setting?
 
 ### So what for my faith?
 
 My freedom in Christ is real, but love decides how I use it. Gifts, knowledge and preferences should never divide the body. And even in a messy church, I can thank God for his grace at work and pursue unity and holiness together.
+
+### Answer key
+
+1. They are set apart as God’s people in Christ, a status, not a description of their behavior.
+2. It held that early Christianity grew from conflict between Jewish (Peter) and Gentile (Paul) Christianity. Against it: Paul criticizes his own group; he says all leaders belong to the church; the apostles preach one gospel (15:11); the pillars gave him fellowship; he collected money for Jerusalem; the earliest church fathers show no such conflict.
+3. Rationalism says reason alone can reach God; reason understands what God has revealed in Scripture, though only the Spirit convinces us it is true.
+4. To bring the sinner to repentance and to keep the church pure.
+5. Paul is passing on Jesus’ own teaching versus giving his own apostolic instruction on a matter Jesus did not address; both carry authority.
+6. Eat freely, since idols are nothing, but give up the freedom if it would harm a weaker believer or appear as idolatry.
+7. The meal before it was divisive: the rich ate and drank to excess while the poor went hungry.
 
 ## Lesson 25: 2 Corinthians
 
@@ -1379,14 +1723,30 @@ My freedom in Christ is real, but love decides how I use it. Gifts, knowledge an
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Reconstruct the sequence of visits and letters between Paul and Corinth.
+2. What does the image of “earnest money” teach about the Holy Spirit?
+3. Why did Paul refuse financial support from the Corinthians?
+4. Why does Paul “boast,” and what does he boast about?
+5. What was God’s answer to Paul’s prayers about his thorn?
+6. What is significant about 2 Corinthians 13:14?
 
-1. Despite being perfectly within his rights to receive pay from every church he worked with, there’s only one church that we know of that Paul accepted money from — the Philippians — so that he could better serve them. What rights do you cling to that may inhibit ministry possibility?
-2. Paul prays three times that the Lord would remove the thorn in his flesh, but the Lord does not remove it. What does this teach us about prayer? Do you think that the Lord still uses “thorns in the flesh”? Why or why not?
+### For discussion
+
+1. Paul gave up his right to be paid in order to serve better. What rights do you hold onto that may limit your service?
+2. God did not remove Paul's thorn in the flesh but gave sufficient grace (12:7–10). What does that teach you about prayer and weakness?
 
 ### So what for my faith?
 
 God’s power shows up best in my weakness, not my strength. My limitations are not obstacles to God’s work but places where his grace is sufficient. And the Spirit in me is God’s down payment and promise that everything else he has promised will come.
+
+### Answer key
+
+1. Founding visit; previous letter; 1 Corinthians; Timothy’s bad report; painful visit; severe letter via Titus; Titus’s good news in Macedonia; 2 Corinthians; planned third visit.
+2. The Spirit is both part of our inheritance now and the guarantee that the rest will come.
+3. To avoid any accusation that he preached for money and to set an example.
+4. His rivals boasted and the Corinthians were impressed, so he “boasts as a fool” about his sufferings and weaknesses.
+5. “My grace is sufficient for you, for my power is made perfect in weakness.”
+6. It names the Lord Jesus Christ, God and the Holy Spirit side by side, an early Trinitarian formula.
 
 ## Lesson 26: Romans – Introduction
 
@@ -1426,14 +1786,28 @@ Rom 1:5–13 · Rom 2:17, 25 · Rom 3:1 · Rom 4:1 · Rom 7:1 · Rom 9:3 · Rom 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is it unlikely that Peter founded the church in Rome?
+2. Give evidence for both Jewish and Gentile members.
+3. How does the collection help date Romans?
+4. What clues point to Corinth as the place of writing?
+5. What does 1 Corinthians 16:2 suggest about the day of Christian worship?
 
-1. According to Romans 15:22–24, Paul had desired to visit the church in Rome for many years and still had plans to make that a reality. In light of his typical mission strategy, what does that tell us about the church in Rome? It is apparent from his letter (epistle) that Paul’s audience was a diverse congregation that included both Jews and Gentiles. In what ways was Paul uniquely qualified to minister to this church?
-2. What questions do you have regarding the book of Romans? How might understanding the audience help you better understand this book?
+### For discussion
+
+1. Paul's audience in Rome included Jews and Gentiles. How was he uniquely suited to write to them?
+2. What questions do you bring to Romans, and how might knowing its audience help answer them?
 
 ### So what for my faith?
 
 The gospel spread to Rome through ordinary believers, not a famous apostle. God uses everyday Christians who carry the message home. Romans also shows Jews and Gentiles in one church, a picture of the unity the gospel creates across very different backgrounds.
+
+### Answer key
+
+1. Paul would not have worked where another apostle had built, and he plans to visit Rome; at most, Roman pilgrims heard Peter at Pentecost.
+2. Jewish: 2:17; 3:1; 4:1; 7:1; chapters 9–11; kinsmen in chapter 16. Gentile: 1:5–6, 13; Paul’s distinction in 9:3.
+3. Paul is about to deliver the completed collection to Jerusalem, which 1 and 2 Corinthians describe as still in progress, placing Romans just after them, about AD 56.
+4. Phoebe of Cenchreae, Gaius his host, and Erastus the city treasurer, all linked with Corinth.
+5. That the Corinthian church met on Sunday.
 
 ## Lesson 27: Romans – Integrity of the Letter
 
@@ -1473,14 +1847,28 @@ Rom 1:7, 15 · Rom 16:1–27 · 1 Cor 16:19 · Col 1:3–9 · Col 4:15–17
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why do some think Romans 16 was sent to Ephesus?
+2. What manuscript evidence complicates the ending of Romans?
+3. Why might Paul greet many people in a church he never visited?
+4. How do Priscilla and Aquila’s movements fit a Roman destination?
+5. What role did Marcion play in the textual history?
 
-1. What can you learn from Paul’s intentionality with names? Is learning names and making personal connection something you are intentional about? How can you improve in this area?
-2. It is thought that many of the names Paul references were individuals that were expelled from Rome and have since returned. Have you ever considered how the gospel moves as God moves people throughout the world? What displaced people groups are prominent in your area? Take time to look this up — how can you work to intentionally engage these people groups with the gospel?
+### For discussion
+
+1. Paul greets many people by name in Romans 16. How intentional are you about knowing people personally?
+2. Many of these believers had been displaced and returned. How might God be moving people into your area so they can hear the gospel?
 
 ### So what for my faith?
 
 Paul’s long list of names reminds me the church is made of real people, each known and valued. Relationships carry the gospel. I can use my connections to build bridges for the work of Christ in places I have never been.
+
+### Answer key
+
+1. Paul greets 28 people he had supposedly never met, and some (Priscilla and Aquila, Epaenetus) were associated with Ephesus.
+2. The doxology appears in different places, and a few manuscripts omit “in Rome.”
+3. To establish a relationship with a church he had not founded, as he also did with Colossae.
+4. They were from Rome, expelled under Claudius, and would naturally return home after his death in AD 54.
+5. He cut chapters 15–16, contributing to variant endings in the manuscripts.
 
 ## Lesson 28: Romans – Occasion
 
@@ -1523,14 +1911,28 @@ Rom 1:1–15 · Rom 15:14–29 · Gal 2:6–10 · Isa 52:15
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is Stein’s main explanation for why Paul wrote Romans?
+2. How does the salutation support this?
+3. Why does Paul mention the resurrection in his opening?
+4. What practical reason for the letter appears in chapter 15?
+5. Why is Romans more like an “epistle” than Paul’s other letters?
 
-1. Dr. Stein presented a theory for the occasion of the letter to the Romans in view of Paul’s unique view of his apostleship. How does his salutation in Romans differ from his typical salutation? How does it explain/defend his claim to be the Apostle to the Gentiles? Where do you see Paul assuming responsibility for this church? Paul was writing to a group of believers that he had not personally evangelized or previously taught. How does this affect the content of his message?
-2. Dr. Stein pointed out that Romans should not be considered as a summary of Paul’s systematic theology, as it does not cover all the major doctrines (e.g. Christology). Yet, it is a uniquely crafted statement on his theology. Most point to Romans 1:16–17 as the main theme in Romans. Based on this, what is the major doctrine that Paul addresses in this letter? Why would this be his priority over other essential doctrines?
+### For discussion
+
+1. How does Paul's unique calling as apostle to the Gentiles help explain why he wrote Romans?
+2. How does writing to a church he had not founded shape what Paul says?
 
 ### So what for my faith?
 
 Paul felt responsible before God for people he had never met. Spiritual leadership is a stewardship. And Romans, written to establish believers in the gospel, is meant to establish me too: the gospel is not only for beginners but the foundation for all of life.
+
+### Answer key
+
+1. As the apostle to the Gentiles, he was responsible for the Gentile church in Rome, which no other apostle had founded.
+2. Its long, unusual opening establishes his apostolic calling “among all the Gentiles, including you.”
+3. Because his apostleship came from the risen Christ.
+4. He wanted their support for his mission to Spain.
+5. He had not taught them before, so he explained the gospel carefully and systematically rather than relying on shared background.
 
 ## Lesson 29: Romans – The Problem (1:16–3:20)
 
@@ -1576,16 +1978,30 @@ Rom 1:16–32 · Rom 2:1–29 · Rom 3:1–20 · Hab 2:4 · Ps 14:1–3 · Ps 5:
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. State the theme of Romans in 1:16–17.
+2. Why does Paul describe the problem before the remedy?
+3. What three things did God “give them up” to?
+4. How does Paul show that Jews too are guilty?
+5. How should Romans 2:7 and 10 be understood in light of justification by faith?
+6. What is Paul’s conclusion in 3:9–20?
 
-1. Paul begins his detailed explanation of the gospel by first presenting the problem of man. Describe the problem.
-2. Paul first addresses the Gentiles and then turns to the Jews. Why is it important to start with the problem?
-3. How does he elaborate on the primary problem of the Gentiles? How does he explain the primary problem of the Jews? In what ways is it different and in what ways is it the same?
-4. We now live in a world that can be described as “post-truth” — we all make our own truth and nobody has any right to question it. How do we help a post-truth world see the problem of sin that Paul lays out? Desribe how you would explain it.
+### For discussion
+
+1. Paul begins with humanity's problem: all have sinned. Why must the bad news come before the good news?
+2. In a culture that says each person defines their own truth, how does Romans 1–3 speak?
 
 ### So what for my faith?
 
 I cannot appreciate grace until I see how deep my need is. It is easy to cheer when sin is exposed in others; Romans 2 turns the mirror on me. Every mouth is stopped, mine included, and that is exactly where the good news begins.
+
+### Answer key
+
+1. The gospel is God’s saving power for all who believe, Jew and Greek, revealing a righteousness from God received by faith.
+2. People only value a cure when they know how serious their condition is.
+3. Idolatry and impurity; dishonorable passions; a debased mind leading to social sins.
+4. They do many of the same social sins, presume on God’s kindness and covenant, and break the law they possess.
+5. They describe those who seek God and, hearing the gospel, believe and follow Christ, not people earning salvation by works.
+6. Jews and Gentiles alike are under sin; no one is righteous; the law brings knowledge of sin, not justification.
 
 ## Lesson 30: Romans – The Remedy (3:21–4:25)
 
@@ -1632,15 +2048,30 @@ Rom 3:21–4:25 · Gen 15:6 · Gen 17:9–14 · Ps 32:1–2
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What two senses of “law” appear in Romans 3:21?
+2. Explain the debate over “faith of Jesus Christ.”
+3. What is the difference between propitiation and expiation?
+4. How does the cross show that God is both just and the justifier?
+5. Why is boasting excluded?
+6. How does Abraham demonstrate justification by faith?
 
-1. What are the arguments for “faith in Jesus” meaning the faithfulness of Jesus? What are the arguments for it meaning Jesus as the object of faith for a believer? Which does Dr. Stein argue? Why? Do you agree?
-2. What is the significance of the word “reckon” in Paul’s argument?
-3. What’s the difference between justification and sanctification?
+### For discussion
+
+1. What does it mean that righteousness is “reckoned” or credited to the believer?
+2. What is the difference between justification and sanctification, and why does it matter in daily life?
 
 ### So what for my faith?
 
 I stand before God with a verdict of “not guilty,” not because of my record but because Christ’s death covered my sin. I have nothing to boast about except him. And my standing with God is settled even while my growth in holiness is still in progress.
+
+### Answer key
+
+1. Law as a legalistic means of earning righteousness, and the Law (with the Prophets) as Scripture.
+2. It could mean Christ’s own faithfulness (subjective) or our faith in Christ (objective); the context favors faith in Christ.
+3. Propitiation turns away God’s wrath; expiation covers or removes sin.
+4. God did not ignore sin but dealt with it in Christ’s death, so he is righteous in declaring believers righteous.
+5. Justification is by faith, which trusts another’s work, not by works one could boast about.
+6. He was counted righteous by believing (Gen 15) before circumcision (Gen 17), so as an uncircumcised man he is father of all who believe.
 
 ## Lesson 31: Romans – The Results (5–16)
 
@@ -1692,16 +2123,32 @@ Rom 5:1–21 · Rom 6:1–23 · Rom 7:1–25 · Rom 8:1–39 · Rom 12:1–2 · 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does justification by itself not determine how a believer lives, yet believers still live differently?
+2. What does “peace with God” mean in Romans 5:1?
+3. How does Stein understand “because all sinned” in 5:12?
+4. Explain the relationship between the indicative and the imperative in Romans 6.
+5. Who is the “I” in Romans 7:14–25, according to Stein, and why?
+6. How does Romans 8:4 describe the law being fulfilled?
+7. What kind of government does Romans 13 describe?
 
-1. What’s the difference between justification and conversion?
-2. What is the relationship between the indicative and the imperative? What is the indicative that Paul provides in Roman 6? What is the imperative? What sin continues to reign in your life?
-3. How does the law act as an x-ray in the Christian’s life? Do you tend to shy away from studying the Old Testament in your bible study? What benefits would studying the law provide in your life?
-4. Have you ever considered peace as the objective reality that war with God has ended? Have you experienced this peace? If not, what’s holding you back? If so, how does this motivate you toward missions?
+### For discussion
+
+1. In Romans 6 the indicative (you died with Christ) grounds the imperative (do not let sin reign). Where is God calling you to live out who you already are?
+2. How can the law act like an X-ray in the Christian life?
 
 ### So what for my faith?
 
 I am not just forgiven; I am made new. Because I died with Christ, I can say no to sin, not to earn God’s love but because of who I already am in him. When I fail, the law shows me the X-ray, but the Spirit gives me power, and nothing can separate me from God’s love.
+
+### Answer key
+
+1. Justification is a legal verdict only, but conversion also brings new birth and the Spirit, which transform life.
+2. Objective reconciliation: the war between God and the sinner has ended.
+3. Adam’s sin brought sin into the world and influences all to sin; all die because all actually sin.
+4. The indicative (what God has done: “you died to sin”) is always the basis for the imperative (“do not let sin reign”); commands help us live out now what is already true in Christ.
+5. An idealized person under the law without the Spirit, who wants to obey but cannot; the Spirit is absent and it does not match Paul’s own self-description before conversion.
+6. Those who walk by the Spirit are actually enabled to fulfill its requirements.
+7. One that rewards good and punishes evil, acting as God’s servant.
 
 ## Lesson 32: Paul’s Arrest, Trials and Voyage to Rome
 
@@ -1756,16 +2203,32 @@ Acts 9:15 · Acts 20:4, 17–38 · Acts 21:10–40 · Acts 22:22–30 · Acts 23
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why did Paul take a vow in Jerusalem?
+2. What was the accusation in the temple?
+3. How did Paul’s citizenship protect him?
+4. How did Paul divide the Sanhedrin?
+5. Why did Paul appeal to Caesar?
+6. What does Agrippa’s verdict contribute to Luke’s purpose?
+7. How does Acts end, and why is that fitting?
 
-1. Though Paul is warned of what may await him (flogging and imprisonment), he is still obedient to go to Jerusalem. What adversity might befall you should you live obediently to what God’s called you to? In what ways do you tend to avoid adversity? In what ways might God be calling you to embrace it?
-2. Despite ill treatment at the hands of the Romans, Paul still respects his authorities. What can you learn about respecting your authorities? What correctives might need you consider in your life?
-3. It’s very evident that God orchestrated every detail of Paul’s life, down to his Roman citizenship, to uniquely equip him for his role as Apostle to the Gentiles. Examine your own life — what are some ways that you see that God has uniquely equipped you for Kingdom work in your spheres?
-4. Luke makes it a point to emphasis the innocence of Jesus, Peter, and Paul in his writing, indicating the importance of Christians maintaining a life that is above question. If Luke were giving an account of your life and ministry, would be able to assert your innocence regarding the way your conduct yourself? Why or why not?
+### For discussion
+
+1. Paul obeyed God's call to Jerusalem knowing suffering awaited. Where might obedience lead you into hardship, and do you tend to avoid it?
+2. Paul respected the authorities even when mistreated. What can you learn from his example?
 
 ### So what for my faith?
 
 Paul walked toward trouble because he trusted God’s call. God used chains, courts and shipwreck to bring the gospel to Rome. My setbacks may be the very road God uses to put me where he wants me to speak for Christ.
+
+### Answer key
+
+1. To dispel rumors that he taught Jews to abandon the law and to show he still respected Jewish customs.
+2. That he brought a Gentile (Trophimus) into the inner temple courts and taught against the people, the law and the temple.
+3. It stopped an illegal flogging and led the tribune to protect him and send him under guard to the governor.
+4. By declaring that he was on trial for the hope of the resurrection, setting Pharisees against Sadducees.
+5. To avoid being sent to Jerusalem where a plot awaited, and to get a fair hearing.
+6. It is another Roman verdict that Paul was innocent.
+7. With Paul in Rome preaching openly and unhindered, fulfilling Acts 1:8’s “ends of the earth.”
 
 ## Lesson 33: Philippians
 
@@ -1815,16 +2278,30 @@ Phil 1:1–30 · Phil 2:1–30 · Phil 3:1–4:1 · Phil 4:2–23 · 1 Cor 15:32
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What three places have been suggested for Paul’s imprisonment, and which does Stein prefer?
+2. How does Stein answer the objection about distance?
+3. Why could Paul rejoice when others preached from rivalry?
+4. Why does Paul quote the Christ hymn in chapter 2?
+5. What does “emptied himself” mean, and what don’t we know about it?
+6. What does Philippians 4:13 mean in context?
 
-1. One of the themes of Philippians is joy in the midst of adversity. Why is joy in the midst of adversity an important theme of the Christian life? How does joy in the midst of adversity glorify God? Where are you currently experiencing adversity? Are you traversing adversity with joy or grumbling?
-2. In his teaching about humility, Paul references a hymn about Jesus to demonstrate Christ’s humility. Why is humility important in the Christian life? How did Jesus demonstrate humility? Where might you need to be humbled today?
-3. In the same hymn we see a high Christology displayed. What does “high Christology” mean? What does this hymn referenced teach us about the early church’s understanding of Jesus? Does the way that you live your life testify to a high Christology or a low Christology? Explain.
-4. In Philippians 4:4–6 Paul exhorts the church to not only rejoice, but not to be anxious about anything. What brings you anxiety in life? Look up and read this passage — what is Paul’s remedy to anxiety? What requests are you holding back from God?
+### For discussion
+
+1. Philippians is full of joy in hard circumstances. Where are you facing adversity, and are you meeting it with joy or grumbling?
+2. Paul points to Christ's humility (2:5–11). Where is God calling you to take the lower place?
 
 ### So what for my faith?
 
 Jesus did not cling to his rights but gave himself away; that is the mind I am to have toward others. And joy does not depend on my circumstances: Paul rejoiced in chains. Through Christ I can be content whether I have much or little.
+
+### Answer key
+
+1. Caesarea, Ephesus, Rome; Stein prefers Rome.
+2. Paul was in Rome at least two years, and sea travel took only about two weeks, so several trips were possible.
+3. Because they preached the true Christ; only their motives were wrong, not their message.
+4. To teach humility by Christ’s example.
+5. Christ laid aside his privileges and took the form of a servant; Paul does not say exactly what he emptied himself of.
+6. Christ gives strength to be content in any circumstance, plenty or need.
 
 ## Lesson 34: Colossians
 
@@ -1884,15 +2361,32 @@ Col 1:1–2 · Col 1:7 · Col 1:15–20 · Col 1:23 · Col 2:1 · Col 2:3 · Col
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the main arguments against Paul writing Colossians, and how does Stein answer them?
+2. Who founded the church at Colossae, and how did Paul hear about its problems?
+3. List four features of the Colossian false teaching.
+4. How did later Gnosticism view matter, Christ and salvation?
+5. What is Paul’s main answer to the Colossian danger?
+6. How is the hymn in 1:15–20 arranged, and what does it say about Christ?
+7. What does “firstborn” mean when applied to Christ?
 
-1. Paul addresses the Colossians by providing a number of warnings. Which of these warnings do you think your local church body could benefit from most? If you were writing a letter to the Church today, what dangers would you warn of?
-2. What makes Gnosticism heretical? What does it matter if Jesus had a real body or only appeared to be human? How does the idea of “special knowledge” undermine the gospel?
-3. How does Christ’s sufficiency speak to each of the dangers Paul addresses? How does Christ’s sufficiency and complete salvation speak to the proto-Gnosticism found in Colossai?
+### For discussion
+
+1. If you wrote a letter to the church today, what dangers would you warn about?
+2. How does Christ's sufficiency answer each of the dangers Paul names in Colossians?
 
 ### So what for my faith?
 
 The Colossians were tempted to add things to Jesus: special knowledge, rituals, food rules, spiritual experiences. Paul’s answer is that Christ is enough, and in him I am already full. When I feel I need some extra rule or secret insight to be truly spiritual, I can come back to Christ himself and grow deeper in what I already have in him.
+
+### Answer key
+
+1. Objections: unusual vocabulary, style, an advanced Christology, the universal church, missing themes. Answers: the letter’s own claim and autograph, uniquely Pauline phrases and theology, normal letter form, strong ties to Philemon, and a quoted hymn plus special subject that explain the new words.
+2. Epaphras, probably during Paul’s ministry in Ephesus. Epaphras brought news to Paul in prison, and Tychicus carried the letter back.
+3. Any four: elemental spirits, worship of angels, festivals/new moons/Sabbaths, food laws, asceticism (“do not handle, taste, touch”), human philosophy.
+4. Matter is evil and made by a lesser god; Christ had no real body and did not truly rise; salvation is by secret knowledge that frees the soul to pass the hostile powers.
+5. Christ is all-sufficient: the fullness of deity dwells in him bodily, all wisdom is in him, he defeated the powers, and believers are already full in him.
+6. Two parallel stanzas: Christ as Lord of creation (image of God, firstborn of creation, all things made through him) and Lord of the new creation (head of the church, firstborn from the dead, reconciling all things by his cross).
+7. Supremacy and priority of rank, not that he was created; he is over all creation and first to rise from the dead.
 
 ## Lesson 35: Indicative and Imperative
 
@@ -1937,17 +2431,30 @@ Col 3:1–10 · Rom 6:6 · Rom 6:11–14 · Rom 6:17–19 · Rom 8:9–13 · 1 C
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Define the indicative and the imperative in Paul’s letters.
+2. Give two examples of the indicative and imperative appearing together.
+3. What logical problem does this pairing raise?
+4. Which comes first, and which is based on which?
+5. Explain Stein’s “two Bob Steins” solution.
+6. Why does Stein say Christians “hope” rather than “wish” for the resurrection?
 
-1. Define indicative.
-2. Define imperative.
-3. Why does the imperative not bring about the indicative? Why must the indicative be the basis of the imperative?
-4. How does the relationship between indicative and imperative speak to the already, not dynamic?
-5. How does the indicative provide hope and encouragement in our pursuit of obedience to the imperative?
+### For discussion
+
+1. Why must the indicative (what God has done) come before the imperative (what we must do)?
+2. How does the indicative give you hope when you struggle to obey?
 
 ### So what for my faith?
 
 I do not obey in order to become God’s child; I obey because I already am one. When I am told to put sin to death, it is because in Christ sin has already lost its claim on me. That frees me to fight sin from a place of security rather than fear, and to treat each command as an invitation to live out who God says I am.
+
+### Answer key
+
+1. The indicative states what is true (what God has done and who we are in Christ); the imperative commands how to live.
+2. Any two: Col 3:1 (raised with Christ / seek things above); Rom 6:11–13 (dead to sin / do not let sin reign); 1 Cor 5:7 (you are unleavened / cleanse out the old leaven); Gal 5:25 (live by the Spirit / walk by the Spirit).
+3. If believers have truly died to sin and are not in the flesh, why do they need to be commanded not to sin or not to live by the flesh?
+4. The indicative comes first; the imperative is always based on it, never the other way around.
+5. The indicatives describe the whole believer in Christ as God sees him, including what will be fully realized at the resurrection; the imperatives are addressed to the believer living now, before the resurrection, when sin is still possible.
+6. Because the resurrection is guaranteed; hope is confident expectation, while a wish might not come true.
 
 ## Lesson 36: Ephesians, Introduction
 
@@ -2002,15 +2509,32 @@ Eph 1:1 · Eph 1:3–23 · Eph 2:1–3 · Eph 2:6 · Eph 2:11–20 · Eph 3:1–
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does Stein answer the vocabulary argument against Pauline authorship?
+2. Why might Ephesians and Colossians be so similar?
+3. How is the church described differently in Ephesians compared with most of Paul’s letters?
+4. Give three arguments for Pauline authorship.
+5. Why does Stein think pseudonymity would be deception in the case of Ephesians?
+6. What manuscript evidence suggests the letter was not written only to Ephesus?
+7. What is the main occasion and theme of the letter?
 
-1. Describe the qualifications for pseudonymous authorship to be accepted as a legitimate literary genre. How does the early church’s acceptance of Pauline literature go against the rules of pseudonymity?
-2. Why is the unity of the church important? How does unity further the mission and identity of the church? In your assessment, what is one way that the local churches in your community could improve in striving for unity?
-3. Which of the arguments against Pauline authorship do you find most compelling? Which of the arguments for Pauline authorship do you find most compelling?
+### For discussion
+
+1. Why is the unity of the church so important to its mission? What could help churches in your community grow in unity?
+2. Which arguments about the authorship of Ephesians do you find most persuasive?
 
 ### So what for my faith?
 
 Ephesians lifts my eyes from my own congregation to the whole church across the world and across history. I belong to one body in which Jew and Gentile, and every other division, are made one in Christ. That should shape how I treat believers who are different from me.
+
+### Answer key
+
+1. Philippians and 2 Corinthians, which all accept as Paul’s, have more once-only words per page than Ephesians; and some critics even call Ephesians too Pauline, which shows how weak the test is.
+2. Both were written during the same imprisonment to the same area and sent by the same messenger, so Paul’s thoughts ran along similar lines.
+3. Ephesians speaks mainly of the universal church, while most letters speak of the local church.
+4. Any three: it claims Paul as author; unanimous early tradition; the writer is a Jew writing to Gentiles; he knows Tychicus; the vocabulary is mostly Pauline; a circular letter explains the differences; personal touches like “least of all the saints.”
+5. Because the letter was accepted as Paul’s from the beginning; unlike Enoch, no one knew it was pseudonymous, so it would have misled readers, and the church disciplined known forgers.
+6. “In Ephesus” is missing from Sinaiticus, Vaticanus and P46, and the letter reads as if many readers did not know Paul personally.
+7. A circular letter to churches in Asia Minor stressing the unity of the universal church, Jew and Gentile together in Christ.
 
 ## Lesson 37: Ephesians, Specific Comments
 
@@ -2073,17 +2597,34 @@ Eph 1:1 · Eph 1:9 · Eph 1:13–23 · Eph 2:1–10 · Eph 3:1–19 · Eph 4:1�
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How is Paul’s use of “mystery” different from that of the mystery religions, and what is the mystery in Ephesians?
+2. What does it mean that believers are “sealed” with the Spirit?
+3. What does total depravity mean, and what does it not mean?
+4. In 2:8, what does “this” refer to, and why?
+5. List the seven “ones” of 4:4–6.
+6. According to 4:11–12, what is the purpose of spiritual gifts?
+7. What three things does Stein note about the command “be filled with the Spirit”?
+8. Why does Stein place 5:21 with the preceding verses?
 
-1. How would Paul define the word “mystery”? What is the mystery that he refers to in Ephesians?
-2. Define total depravity. Why is total depravity an important doctrine? Read Ephesians 2:4–7 then describe the results of total depravity (what is owed to us?) and the results of grace.
-3. Dr. Stein argues that spiritual gifts, according to Paul, are given for the sake of the church, not for the sake of the individual. What gifting do you have? How might you use your gifting for the sake of the church?
-4. Prior to this lecture, what was your understanding of Paul’s command to be filled with the Spirit? How does Dr. Stein relate being filled with the Spirit and grieving the Spirit? How does our emphasis on individualism hinder our understanding of being filled with the Spirit?
-5. Review the list of participles pertaining to being filled with the Spirit — What is your local church doing well in regards to being filled with the Spirit and what is one way it can improve?
+### For discussion
+
+1. Read Ephesians 2:1–10. What do we deserve apart from grace, and what does God give instead?
+2. Spiritual gifts are given for the good of the church. What gifts do you have, and how are you using them for others?
 
 ### So what for my faith?
 
 Being filled with the Spirit is not about twisting God’s arm; he is eager to fill me, and my part is to stop getting in his way. And it happens together: as my church sings, gives thanks and submits to one another, we are filled as a body. That changes how I approach worship and how I treat my brothers and sisters.
+
+### Answer key
+
+1. In the mystery religions, a mystery was a secret for initiates only; for Paul, it is something once hidden and now openly proclaimed to all. The mystery is that Gentiles are fellow heirs and members of one body with Jews (3:6).
+2. The Spirit marks believers as belonging to God, protects them, and guarantees their future inheritance until the day of redemption.
+3. Sin affects every part of a person (body, mind, conscience); it does not mean people are as bad as they could possibly be.
+4. The whole idea of being saved by grace through faith; “this” is neuter in Greek while “faith” is feminine.
+5. One body, one Spirit, one hope, one Lord, one faith, one baptism, one God and Father.
+6. To equip the saints for the work of ministry and to build up the body of Christ.
+7. It is a present imperative (keep on being filled), not a one-time experience; “filled” speaks of the Spirit’s control, contrasting with being drunk; and it is plural, addressed to the church as a body.
+8. Because “submitting” in 5:21 is the last in a string of participles that depend on “be filled”; 5:22 begins a new form and subject.
 
 ## Lesson 38: Philemon
 
@@ -2132,16 +2673,32 @@ Philem 1–25 · Col 4:7–17 · 1 Cor 7:17–24
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What evidence shows that Philemon and Colossians were written and sent at the same time?
+2. What was the occasion of the letter?
+3. What pun does Paul make with Onesimus’ name?
+4. How does Paul prepare Philemon for his request, and what is the request?
+5. Why does Paul appeal rather than command?
+6. How did Roman household slavery differ from American slavery, according to Stein?
+7. What principle in Philemon undermines slavery?
 
-1. Paul wrote to Philemon concerning the return and status of Philemon’s slave, Onesimus. How did slavery in the first-century Greco-Roman world differ from slavery in North American history? Why was Paul able to send Onesimus back with confidence in a positive solution?
-2. How does Paul’s command to treat Onesimus as a brother in Christ speak to his situation as a slave? How does it inform the fact that Christians were known for freeing their slaves?
-3. Take time to think about what issues Paul’s command to treat Onesimus as a brother in Christ might speak to today. Where could you apply this principle in your life?
-4. Paul aggressively defended his authority as an apostle in many of his letters. Why did Paul refuse to lean on his authority in this instance? What is different in this occasion from other occasions in which he asserted his authority? What can we learn from Paul’s approach to Philemon when we deal with fellow believers in difficult situations? How did Paul put his appeal to Philemon into a gospel perspective?
+### For discussion
+
+1. Paul asked Philemon to receive Onesimus as a brother. How does the gospel reshape relationships that the world divides?
+2. Is there someone you need to welcome back or reconcile with as a brother or sister in Christ?
 
 ### So what for my faith?
 
 Paul did not just lecture Philemon; he reminded him who Onesimus now was: a brother. The gospel changes how I see people, especially those society ranks below me. When I see someone as a brother or sister in Christ, old categories of status, debt and grievance have to give way to welcome.
+
+### Answer key
+
+1. The same people appear in both: Archippus, Onesimus, Epaphras, Mark, Aristarchus, Demas and Luke; Tychicus carried Colossians, with Onesimus going along.
+2. Onesimus, Philemon’s runaway slave, had become a Christian through Paul, and Paul was sending him back.
+3. Onesimus means “useful”: once he was useless to Philemon, but now he is truly useful.
+4. He praises Philemon’s love and appeals for love’s sake, as an aging prisoner, for his spiritual child, building up to verse 17: receive Onesimus as you would receive Paul, and charge any debt to Paul’s account.
+5. So that Philemon’s goodness would be freely given, not forced.
+6. Roman household slavery was economic, not racial; slaves were often educated, could earn and save money, and were commonly freed after some years. American slavery was racial and far more degrading.
+7. A slave who is a believer is a brother in Christ, and a brother cannot simply be treated as property.
 
 ## Lesson 39: The End of Paul’s Life
 
@@ -2187,15 +2744,32 @@ Acts 1:8 · Acts 28:30–31 · Rom 15:24 · Rom 15:28 · 2 Tim 4:7 · 2 Tim 4:13
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. According to tradition, what happened to Paul after Acts 28?
+2. Give three explanations for why Acts does not tell us how Paul died.
+3. What is Stein’s explanation, and how does Acts 1:8 support it?
+4. What does 1 Clement 5:7 say, and why does it likely point to Spain?
+5. What do the Muratorian Canon and Eusebius add?
+6. How do the Pastoral Letters support Paul’s release?
+7. How did Peter and Paul die, according to tradition, and why differently?
 
-1. According to Dr. Stein, why doesn’t Luke speak to the end of Paul’s life in the book of Acts? What was Luke’s point in writing?
-2. While we don’t know for certain the details of the end of Paul’s life, tradition has it that he was beheaded under Nero. What is your gut reaction to his fate? What can we learn from Paul’s zeal and commitment to the advancement of the gospel?
-3. If someone were to write an account of your life, what would your legacy be? Have you ever prayed for God to use you like he used Paul? Why or why not?
+### For discussion
+
+1. Tradition says Paul was executed under Nero. What can you learn from his zeal to the end?
+2. If someone wrote an account of your life, what would your legacy be?
 
 ### So what for my faith?
 
 Luke’s story is not finally about Paul; it is about the unstoppable spread of the gospel. Paul’s life ends offstage, but the word keeps going. My life too is a small part of a larger story. What matters most is not how my own chapter ends but that Christ is made known through it.
+
+### Answer key
+
+1. He was released after two years, went to Spain, was arrested again, imprisoned in Rome a second time, and martyred under Nero.
+2. Any three: Acts was written before anything more happened; Luke planned a third volume; Luke avoided ending on a negative note; Luke’s purpose was finished once the gospel reached Rome.
+3. Acts is about the gospel spreading to the ends of the earth (Acts 1:8), not a biography; once Paul proclaims the gospel in Rome, the book’s goal is met, just as Peter drops out after his part is done.
+4. Paul reached “the limits of the west” before he died; since Clement wrote from Rome, the west beyond Rome is most naturally Spain.
+5. The Muratorian Canon mentions Paul leaving Rome for Spain; Eusebius records that he was released, preached again, returned to Rome and was martyred under Nero.
+6. They describe travels and events that cannot fit into Acts, so Paul must have been released and active afterward.
+7. Peter was crucified; Paul, as a Roman citizen, was beheaded, sparing him the shameful death given to non-citizens.
 
 ## Lesson 40: The Pastoral Letters, Authorship
 
@@ -2247,14 +2821,32 @@ Luke’s story is not finally about Paul; it is about the unstoppable spread of 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. List four arguments against Pauline authorship of the Pastorals.
+2. How does Stein answer the argument from church organization?
+3. Why is Marcion’s omission of the Pastorals not decisive? What about P46?
+4. Which early writers knew the Pastorals?
+5. Why does Stein find the personal reminiscences so persuasive?
+6. What are the four main views of authorship?
+7. What problem does the “genuine fragments” theory face?
 
-1. Dr. Stein pointed out a number of passages from the Pastoral Letters that are very personal in nature. After reviewing them, which would you say would offer the most credible evidence that Paul, our perhaps his secretary, actually wrote these letters; rather than a pseudo-author.
-2. Do you think that it is important that Paul wrote the pastoral epistles? Why or why not?
+### For discussion
+
+1. Which personal details in the Pastoral Letters most convince you that Paul wrote them?
+2. Why might it matter that these letters come from Paul himself?
 
 ### So what for my faith?
 
 In these letters I hear an old apostle, abandoned by some, cold, wanting his cloak and his books, yet certain that “the Lord stood by me.” Real faith is lived in ordinary, sometimes lonely circumstances. When I feel deserted, I can remember that Paul did too, and that he finished the race trusting Christ.
+
+### Answer key
+
+1. Any four: vocabulary, style, no place in Paul’s life as recorded in Acts, a supposed second-century heresy, developed church order, un-Pauline theology, pseudonymity was common, absence from Marcion’s canon and P46.
+2. Jewish communities such as Qumran were well organized, and the “bishop” of the Pastorals is a local leader, not the later regional monarchical bishop.
+3. Marcion rejected anything that honored the Old Testament or the law, which the Pastorals do. P46 is missing its final pages, so the Pastorals may well have been there.
+4. Clement of Rome (AD 95–96) and Polycarp (AD 110–135).
+5. They are full of specific, personal details (names, places, the cloak and parchments, Paul calling himself the chief of sinners) that no admirer would invent and that fiction of that time could not produce so convincingly.
+6. Paul wrote them; Paul wrote them with a secretary given freedom; they are not Paul’s but contain genuine Pauline fragments; they are completely pseudonymous.
+7. It cannot explain how only the personal fragments survived while the rest of those letters disappeared.
 
 ## Lesson 41: 1 Timothy
 
@@ -2312,16 +2904,34 @@ In these letters I hear an old apostle, abandoned by some, cold, wanting his clo
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does the list of sinners in 1:9–10 reflect the Ten Commandments?
+2. Why does Stein favor “all people” in 2:4?
+3. How does Stein separate the cultural from the universal in 2:8–10?
+4. What reason does Paul give in 2:13–14 for his instruction in 2:12, and how does Stein apply it?
+5. What evidence shows that “elder” and “bishop” are the same office?
+6. What are the possible meanings of “husband of one wife”?
+7. Recite the six lines of the creed in 3:16. Why do such creeds matter?
+8. What is notable about the quotation “the laborer deserves his wages” in 5:18?
 
-1. One of Paul’s primary concerns in his letter to Timothy is the problem of false teachers. (E.g. 1:4–10; 1:19–20; 4:1–3; 6:3–10; 6: 20–21) Reviewing these verses, what are some of the identifying characteristics of these false teachers? What indicators do you see that these false teachers came from within the church? How is this substantiated by Paul’s prediction in Acts 20: 28–33? It is likely that these false teachers were assuming positions of leadership within the church. How would this explain the personal address of this letter and Paul’s emphasis on leadership qualifications?
-2. Paul addresses some practical issues in 1 Timothy 2:8–13. How do you distinguish between universal principals and cultural issues of the day? 1 Timothy 2:15 is a difficult verse. How do you interpret Paul’s meaning of the statement “yet she will be saved through childbearing — if they continue in the faith…”?
-3. Paul ends this letter abruptly, perhaps to communicate a sense of urgency to Timothy. How does Paul summarize his instructions to Timothy in 6:20–21? How would you apply that advice today?
-4. What do you find most difficult about 1 Timothy? Why?
+### For discussion
+
+1. What marks of false teachers does Paul describe in 1 Timothy, and how can a church recognize them today?
+2. Paul gives qualifications for church leaders. Which of them do you most need to grow in, whether or not you lead?
 
 ### So what for my faith?
 
 Paul says a leader must first manage his own household, and Stein’s story of the pastor whose son came to resent the church is a warning. Ministry, work and good causes can crowd out the people closest to me. My family is my first mission field, and loving them well is part of serving God, not a distraction from it.
+
+### Answer key
+
+1. After sins against God, it follows the second table: murderers of fathers and mothers (5th), manslayers (6th), the sexually immoral (7th), kidnappers (8th), liars and perjurers (9th).
+2. The Greek word is generic, meaning human beings; many readers today may not hear “men” as including women, so “people” best conveys the meaning.
+3. The universal is prayer without anger and modest, sensible dress; the posture of lifted hands and the specific items (braids, gold, pearls) are cultural expressions.
+4. Adam was formed first, and Eve was deceived; since this rests on creation, Stein sees it as universal and applies it to the authoritative teaching-and-ruling role such as senior pastor.
+5. In Titus 1:5–7 Paul speaks of appointing elders and then says “a bishop must be blameless”; in 1 Timothy both terms are used of those who manage or rule the church (3:5; 5:17).
+6. No polygamy, no remarriage after a wife’s death, no remarriage after divorce, or that he must be married.
+7. Manifested in the flesh, vindicated by the Spirit, seen by angels, proclaimed among the nations, believed on in the world, taken up in glory. They show the church already held a high view of Christ before Paul’s letters.
+8. It matches Luke 10:7 and is placed beside an Old Testament quotation under “Scripture says,” showing that Jesus’ sayings were treated as authoritative Scripture very early.
 
 ## Lesson 42: Titus
 
@@ -2376,16 +2986,32 @@ Titus 1:1–10 · Titus 2:11–14 · Titus 3:4–7 · Titus 3:12 · 1 Tim 3:1–
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Where was Paul probably when he wrote Titus, and why?
+2. How does Titus 1 show that elders and bishops are the same office?
+3. How does Titus 2:11–14 combine the “already” and the “not yet”?
+4. What is the Granville Sharp rule, and how does it apply to Titus 2:13?
+5. Give two further reasons that “our great God and Savior” refers to Jesus.
+6. Why is the Trinity a natural result of the biblical evidence?
+7. How does Stein interpret “the washing of regeneration and renewal of the Holy Spirit”?
 
-1. Dr. Stein elaborated on Titus 3:5–7 in regards to present day misunderstandings concerning baptism. According to him, what is the primary source of confusion in regards to New Testament teaching on baptism? Where have you seen the rite of baptism over-emphasized in its role in salvation? Where have you seen baptism under-emphasized? In your own personal experience, how did baptism correlate to renewal by the Holy Spirit?
-2. What is the blessed hope that Paul refers to in 2:11–14? How is this a clear reference to the deity of Jesus? What problems does this provoke given that God is one, yet Jesus is God?
-3. How would Paul define hope? How does Paul’s definition of hope give us confidence and encouragement to continue following Christ with endurance?
-4. While the subject of false teachers is not as dominant a factor in Paul’s letter to Titus as it is in his first letter to Timothy, Paul definitely expresses his concerns to Titus. (See Titus 1:10–16 & 3:9–11) What similarities do you find with the false teachers described in 1 Timothy? What differences do you see?
+### For discussion
+
+1. Titus 3:5–7 links salvation with renewal by the Spirit. Where have you seen baptism over-emphasized or under-emphasized?
+2. What is the “blessed hope” of Titus 2:13, and how does it shape godly living now?
 
 ### So what for my faith?
 
 The next thing I am waiting for is not a new revelation or a secret event but the appearing of Jesus, my great God and Savior. That hope is meant to train me now to say no to ungodliness and yes to self-controlled, upright living. Looking forward to his coming shapes how I live today.
+
+### Answer key
+
+1. At or heading to Nicopolis, since he tells Titus to meet him there where he plans to winter (3:12).
+2. Paul tells Titus to appoint elders (1:5) and then gives the qualifications saying “a bishop must be blameless” (1:7).
+3. God’s grace has already appeared and trains believers to live godly lives now, while they wait for the not-yet appearing of Christ.
+4. When two nouns are joined by “and” under a single article, they refer to one entity; so “the blessed hope and appearing” is one event and “great God and Savior” is one person, Jesus Christ.
+5. In Paul’s letters “appearing” is always used of Jesus, never of the Father; and “god and savior” was a common single title in the Greek world.
+6. The New Testament, written by Jews committed to one God, also clearly calls Jesus God; holding both truths together leads to the Trinity.
+7. One preposition governs both, so they are one experience; in the early church, faith, repentance, baptism and receiving the Spirit happened together at conversion.
 
 ## Lesson 43: 2 Timothy
 
@@ -2439,17 +3065,34 @@ The next thing I am waiting for is not a new revelation or a secret event but th
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How is 2 Timothy different from 1 Timothy and Titus?
+2. What do we know about Timothy’s family, and why might Paul have felt especially close to him?
+3. What three images does Paul use in 2:3–6, and where else does he use them?
+4. How does Stein interpret “if we are faithless, he remains faithful”?
+5. About how old was Timothy, and why does it matter for 2:22?
+6. What does “God-breathed” mean, and which Scriptures did Paul have in mind?
+7. How does Paul’s outlook in 4:6–8 differ from his outlook in Philippians?
+8. What did Paul ask Timothy to bring, and what might the parchments have been?
 
-1. Take time to read through the four chapters of 2 Timothy. What would you say is the thrust of Paul’s message to Timothy? In other letters, written from an earlier time in prison, Paul expected to be released (Philippians 1:24, 2:24; Philemon 22). What is Paul’s expectation concerning the outcome of this imprisonment? How would this have affected his message?
-2. Paul had to endure the burden of desertion (1:15; 4:9–12), even as he faced the end of his life. Do you find any hints of despair in his letter? How would explain his courage and faith in light of these circumstances? How would you use this letter to encourage someone who faces a hopeless situation?
-3. In his exhortation to Timothy, Paul uses the analogies of a soldier, an athlete, and a farmer. How does Paul use each of these illustrations to prepare Timothy for the challenges that lay ahead?
-4. In the body of this letter, there are three distinct appeals calling for loyalty to the gospel as Paul had deposited it (1:6-2:13; 2:14-3:9; & 3:10-4:8). Each of these follows an “A-B-A” pattern. The center appeal follows this structure: [opposition-loyalty-opposition]. Even in this long section that focuses on false teachers, how does Paul offer hope to those who remain faithful? How does this offer hope to today’s church in the midst of culture that is routinely rejecting the Word of God?
-5. God being faithful to his character would include the judgment of the unrighteous — does that bother you? How does God always being faithful to his own character motivate missions?
+### For discussion
+
+1. Paul faced death and desertion in 2 Timothy, yet he was not in despair. What sustained him?
+2. Paul urged Timothy to pass the faith on to faithful people (2:2). Who are you investing in?
 
 ### So what for my faith?
 
 Paul’s last words are not regrets but “I have kept the faith.” I want to live so that I can say something like that at the end. That means steady endurance like a soldier, athlete and farmer, rooted in the God-breathed Scriptures, and continuing to grow even late in life, as Paul still wanted his books in prison.
+
+### Answer key
+
+1. It contains no church-order instructions about elders, deacons or households; it is personal counsel and a farewell.
+2. His grandmother Lois and mother Eunice were believers; his father was a Greek, apparently not a believer. Paul became his spiritual father.
+3. A soldier, an athlete and a farmer; Paul uses the same three in 1 Corinthians 9.
+4. As a warning: God stays faithful to his own character and word, so if we are faithless he will deny us; he cannot be faithless himself.
+5. He was a disciple at least 16 years earlier, so he was likely in his mid-30s or older; “youthful passions” is not addressed to a teenager.
+6. Scripture is breathed out by God; Paul means the Jewish Scriptures (our Old Testament) that Timothy learned as a child, probably without the Apocrypha.
+7. In Philippians he expected release; here he expects to die soon.
+8. His cloak, the books and above all the parchments; the parchments may have been Scripture scrolls or copies of his own letters.
 
 ## Lesson 44: Hebrews, Introduction
 
@@ -2502,15 +3145,32 @@ Heb 1:1–2 · Heb 2:1–5 · Heb 3:1 · Heb 5:11 · Heb 6:9–12 · Heb 9:5–1
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is the authorship of Hebrews not a test of orthodoxy?
+2. List four reasons Hebrews does not seem to be by Paul.
+3. Why does Stein consider Hebrews 2:3 the strongest argument?
+4. Name three people who have been proposed as the author.
+5. What is the strongest evidence for dating Hebrews before AD 70?
+6. Who were the original readers, and where did they likely live?
+7. Why might Hebrews be considered a sermon?
 
-1. As you look over the arguments against Pauline authorship, which ones do you find most convincing? Dr. Stein pointed out that this writer emphasized purification, perfection and sanctification; whereas Paul tended to emphasize justification. What does this tell us about the probable original recipients of this letter?
-2. Why was this letter likely to have been written prior to AD 70?
-3. How do different needs and audiences affect emphases in communication? What can you apply from the communications in Hebrews to how you address fellow believers in your life?
+### For discussion
+
+1. Hebrews stresses purification and perseverance. What does that suggest about its first readers?
+2. How do different audiences and needs shape the way we communicate the gospel?
 
 ### So what for my faith?
 
 We do not know who wrote Hebrews, yet God has spoken through it for centuries. The message matters more than the messenger. The author’s urgent concern, that believers not drift back from Christ to something lesser, is a warning I need too when the old ways of life look easier.
+
+### Answer key
+
+1. The book makes no claim about who wrote it, so concluding that Paul did not write it contradicts nothing in the text.
+2. Any four: no Pauline salutation; no claim to be by Paul; a different arrangement; different style and better Greek; different theological emphases; the author received the gospel secondhand (2:3).
+3. The author places himself among those who received the message from eyewitnesses, while Paul insisted he received his gospel directly from Christ and had seen the risen Lord.
+4. Any three: Luke, Clement of Rome, Apollos, Barnabas, Priscilla and Aquila, Priscilla.
+5. The temple sacrifices are described as still going on, and the destruction of the temple, which would have strengthened the argument greatly, is never mentioned.
+6. Wavering Jewish Christians, probably in Italy (likely Rome), since “those from Italy” send greetings.
+7. It calls itself a “word of exhortation” and repeatedly speaks of “speaking” and “saying,” as a preacher would.
 
 ## Lesson 45: Hebrews, Content and Warnings
 
@@ -2569,16 +3229,32 @@ Heb 1:1–4 · Heb 1:8 · Heb 2:1–3 · Heb 3:1–19 · Heb 4:1–13 · Heb 5:1
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the main divisions of Hebrews?
+2. List five ways Hebrews 1:1–3 shows the Son is greater than the prophets.
+3. Why should Hebrews 1:8 be translated “Your throne, O God”?
+4. How is Jesus greater than Moses?
+5. Give three ways Jesus is a better high priest.
+6. List the experiences described in Hebrews 6:4–5.
+7. How might a Calvinist and an Arminian each understand the warnings, and where do they agree?
 
-1. It is obvious that the supremacy of Christ is a major theme in Hebrews. Both the person of Christ (superior to the prophets, angels, and Moses) and the work of Christ (as the ultimate high priest and as the ultimate sacrifice) are emphasized. How does the supremacy of Christ point to the fulfillment of God’s plan of salvation?
-2. The supremacy of Christ serves as a foundation for perseverance in the face of trials as well. How do you account for the numerous warnings that are dispersed among the exhortations? Read through the warnings (2:1–3; 3:6–19; 4:1–13; 6:4–9). Would you say they are often ignored or overlooked by the modern church? Why?
-3. How do you interpret the difficult passage concerning apostasy in 6:4–9? How do Calvinists and Arminians differ in their interpretations of this passage? At what point are they in full agreement?
-4. What is the role of endurance in the Christian life?
+### For discussion
+
+1. How does the supremacy of Christ give you strength to persevere?
+2. How should you respond to the warning passages in Hebrews?
 
 ### So what for my faith?
 
 Jesus’ sacrifice is complete; there is nothing I can add to it. That is my assurance. But Hebrews also warns me not to drift. I need both: rest in Christ’s finished work, and serious attention to my own heart, so that I never outlive my love for him.
+
+### Answer key
+
+1. Jesus is greater (1:1–4:13); Jesus is better (4:14–10:18); hold fast to Jesus (10:19–13:17); conclusion (13:18–25).
+2. Any five: he is the Son; heir of all things; creator; radiance of God’s glory and imprint of his nature; upholder of the universe; made purification for sins; seated at God’s right hand.
+3. Grammatically it is an address, and Jewish interpretation always read Psalm 45:6 as an address to God, not a statement that “God is your throne.”
+4. Moses was a faithful servant in God’s house; Jesus is the Son over the house and, as builder, deserves more honor than the house.
+5. Any three: he is sinless and needs no sacrifice for himself; he lives forever and never needs replacing; he always intercedes; he offered one sacrifice once for all.
+6. Enlightened, tasted the heavenly gift, shared in the Holy Spirit, tasted the goodness of God’s word, tasted the powers of the age to come.
+7. A Calvinist says such people were never truly saved and that the warnings are God’s means to keep the elect; an Arminian says they were saved and lost it. Both agree that those who fall away and do not return are lost.
 
 ## Lesson 46: James
 
@@ -2635,16 +3311,32 @@ Jas 1:1–27 · Jas 2:14–26 · Jas 3:1–12 · Jas 4:13 · Jas 5:1–12 · Gal
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Which James most likely wrote the letter, and why can the others be ruled out?
+2. What are the objections to this authorship, and what supports it?
+3. Why must the letter be dated before AD 62?
+4. How does James use the same word differently in 1:2 and 1:13, and what lesson does this teach about word meanings?
+5. What is “pure and undefiled religion” according to James?
+6. How do James and Paul use “faith” and “works” differently?
+7. Who are the “rich” condemned in 5:1–6?
 
-1. We’ve been talking about the importance of biblical context when understanding scripture. How does Paul and James’ use of the words “works & faith” (same Greek words) bring this important principle into play?
-2. In studying the scripture how can just using a concordance to look words up and assume the words means the same thing every time, lead us to misinterpretation? Cite an example(s) from James where the same word has different meanings.
-3. How does James describe true ministry? Is James’ description of true ministry consistent with the way you live your life and seek out ministry?
-4. How does James speak about trials? Can you identify any trials in your life that proved to be growth provoking experiences? List them and reflect below.
+### For discussion
+
+1. James and Paul use “faith” and “works” in different ways. How does context resolve the apparent conflict?
+2. James says true religion cares for orphans and widows and stays unstained by the world (1:27). How are you practicing it?
 
 ### So what for my faith?
 
 James will not let me settle for a faith that only talks. If I see a brother or sister in need and offer nothing but kind words, something is wrong. Real trust in Christ moves my hands and guards my tongue. I want my faith to show up in how I treat the poor, how I speak, and how I endure hard times.
+
+### Answer key
+
+1. James the brother of Jesus; two of the others are too obscure to sign simply “James,” and James son of Zebedee died about AD 44, too early.
+2. Objections: slow acceptance into the canon, polished Greek, few direct references to Jesus. Support: the letter’s claim, its Jewish character, many echoes of Jesus’ teaching, and a greeting like the Jerusalem letter of Acts 15.
+3. James the brother of Jesus was martyred in AD 62.
+4. In 1:2 it means trials that build character; in 1:13 it means temptation to evil. Words have a range of meaning, and context determines which is meant.
+5. Visiting orphans and widows in their affliction and keeping oneself unstained from the world, along with bridling the tongue.
+6. For James, “faith” is mere claimed belief without action and “works” are deeds of love and trust; for Paul, “faith” is wholehearted trust in God’s grace and “works” are works of the law like circumcision.
+7. The wealthy oppressing class of that society, who cheated workers and abused the poor, not every person with money.
 
 ## Lesson 47: 1 Peter, Introduction
 
@@ -2688,15 +3380,30 @@ James will not let me settle for a faith that only talks. If I see a brother or 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does the letter say about its author?
+2. What are three objections to Petrine authorship, and how does Stein answer each?
+3. Who were the original readers, and what evidence shows they were mostly Gentiles?
+4. How does the meaning of “dispersion” differ between James and 1 Peter?
+5. Where was “Babylon,” and why?
+6. Give the main outline of the letter.
 
-1. Dr. Stein pointed out that the intended audience for 1 Peter was mostly Gentiles yet Peter highlighted the continuity between the OT and NT (1:10) and used numerous OT references in 2:4–8. What does this tell us about the early Gentile Christians in regard to their knowledge of the OT Scriptures? What implication does this have for how today’s church should approach the study of the Bible?
-2. What is an amanuensis? How does the use of an amanuensis affect the word choices and phrases of an author? How does this assuage the concerns of the Greek in 1 Peter being too good?
-3. In addressing his audience, Peter says “once you were no people, but now you are God’s people.” That is true of the Gentiles Peter is addressing, and it’s true of you if you’re a follower of Jesus Christ. Reflect on being a “no people” and the hope and joy of being God’s people. What has changed in your life? What are a few major ways God’s hand has been evident since being his people? How can you practice thankfulness for being made his people this week?
+### For discussion
+
+1. Peter wrote to mostly Gentile believers yet used many Old Testament texts. What does that say about how today's church should study the Bible?
+2. How does knowing Peter used a secretary help explain the style of 1 Peter?
 
 ### So what for my faith?
 
 Peter tells former pagans that they are now God’s own people, exiles who belong to him even while scattered in a world that does not understand them. When I feel out of place because of my faith, that is not a sign something is wrong; it is part of being God’s people in a foreign land.
+
+### Answer key
+
+1. It claims to be from Peter, an apostle of Jesus Christ (1:1), a fellow elder and witness of Christ’s sufferings (5:1).
+2. Greek too good: Silvanus helped, and Peter’s skill likely grew over decades. Too Pauline: it reflects the shared faith of the church, and Silvanus worked with Paul. State persecution: it looks unofficial and local, and the letter views authorities positively.
+3. Christians in Pontus, Galatia, Cappadocia, Asia and Bithynia; “once you were not a people” (2:10) and leaving behind “what the Gentiles want to do” (4:3) show they were Gentiles.
+4. In James it refers to Jewish Christians scattered abroad; in 1 Peter it refers to Gentile believers who are now part of God’s scattered people.
+5. Most likely Rome, since Babylon is a code name for Rome elsewhere (Revelation), and Mark, who was with Peter, is traditionally tied to Rome.
+6. Salutation; the identity of God’s people; responsibilities of God’s people; responsibilities of the church and elders; conclusion.
 
 ## Lesson 48: 1 Peter, Content
 
@@ -2750,15 +3457,32 @@ Peter tells former pagans that they are now God’s own people, exiles who belon
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Give three passages in 1 Peter that speak of Christ’s sacrificial death.
+2. Why shouldn’t the ransom metaphor be pressed to ask who received the payment?
+3. What three Old Testament “stone” texts does Peter use, and what does their reuse elsewhere suggest?
+4. What is Stein’s caution about “What would Jesus do?”
+5. How does 3:18 support a substitutionary view of the atonement?
+6. What are the two main interpretations of Christ preaching to the spirits in prison?
+7. How does Stein understand “baptism now saves you”?
 
-1. In his book, Systematic Theology by Wayne Grudem, he elaborates on the following four views, or theories, of the atonement: Penal Substitution; Ransom to Satan; Moral Influence; Governmental View. Which of the views is most clearly taught by Peter in this letter? Explain your answer by citing specific verses. How does Dr. Stein refute the second view even though “ransom” is frequently used to describe Christ’s sacrifice? (Matthew 20:28, Mark 10:45, 1 Timothy 2:6)
-2. What are the two common interpretations concerning the passages on preaching to the spirits (3:19–20 & 4:6)? In what way is the first interpretation further complicated in regards to the nature of the message preached?
-3. 1 Peter is primarily a letter of encouragement in spite of unfavorable circumstances. The Church today needs this encouragement just as much as the Church in the first century. What specific verse(s) do you find in 1 Peter that offers encouragement for today’s Church that finds itself in a time of almost global hostility?
+### For discussion
+
+1. Which view of the atonement does 1 Peter teach most clearly, and which verses show it?
+2. Peter calls believers to suffer for doing good as Christ did (2:21–24). How does that shape your response to mistreatment?
 
 ### So what for my faith?
 
 I was bought not with money but with Christ’s precious blood, the righteous for the unrighteous, to bring me to God. That gives me a living hope that cannot fade. And it gives me a pattern: when I suffer unjustly, I can follow in his steps, trusting God as he did.
+
+### Answer key
+
+1. Any three: sprinkling with his blood (1:2); ransomed by the precious blood of Christ (1:18–19); he bore our sins on the tree (2:24); he suffered once for sins, the righteous for the unrighteous (3:18).
+2. A metaphor makes one main point (freedom from slavery to sin); the New Testament never says to whom a ransom was paid, and pushing further leads to speculation like payment to Satan.
+3. Isaiah 28:16, Psalm 118:22 and Isaiah 8:14; their use in the Gospels, Acts and Romans suggests the early church collected Old Testament prophecies about Christ.
+4. Some aspects of Jesus’ life were unique (his atoning death, being unmarried), so “What would Jesus have me do?” is a better question.
+5. “The righteous for the unrighteous” describes Christ dying on behalf of, in place of, sinners.
+6. Either Christ, after his death, descended to the dead to proclaim victory/judgment or offer salvation; or the Spirit of Christ preached through Noah to people then alive who are now dead (Stein’s preference).
+7. In the early church baptism was part of conversion along with repentance, faith and confession, so Peter can speak of it as saving.
 
 ## Lesson 49: 2 Peter, Authorship
 
@@ -2803,14 +3527,32 @@ I was bought not with money but with Christ’s precious blood, the righteous fo
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does Stein call 2 Peter the hardest New Testament book to defend in terms of authorship?
+2. List three arguments against Petrine authorship.
+3. What does 2 Peter claim about its author?
+4. Why does Stein reject Bauckham’s “transparent fiction” view?
+5. What are the antilegomena, homologoumena and notha, and where did 2 Peter fit?
+6. What are four possible explanations for the similarities between 2 Peter and Jude?
+7. What is the latest possible date for 2 Peter, and why?
 
-1. Petrine authorship of 2 Peter is widely disputed, even among conservative commentaries such as The Word Biblical Commentary. Does it bother you that Petrine authorship is so highly disputed? Why is pseudepigrapha doubtful in this situation? What questions does is raise for you?
-2. Which of the arguments for Petrine authorship do you find most convincing?
+### For discussion
+
+1. Does the debate over who wrote 2 Peter trouble you? Why or why not?
+2. Which arguments for Peter's authorship do you find most convincing?
 
 ### So what for my faith?
 
 Stein models honest faith: he admits questions he cannot fully answer, yet gives weight to what the text itself claims. I do not need every difficulty solved to trust God’s Word. I can hold my questions honestly while standing on what Peter says he saw: Christ’s majesty on the holy mountain.
+
+### Answer key
+
+1. Its style and vocabulary differ sharply from 1 Peter, it seems to treat a collection of Paul’s letters as Scripture, it parallels Jude, and it was slow to be accepted; even conservative commentators deny Petrine authorship.
+2. Any three: very different style and vocabulary; Paul’s letters called Scripture; dependence on Jude; considered a transparent pseudepigraph; slow acceptance into the canon.
+3. It claims to be from Simon Peter, an apostle and eyewitness of the transfiguration, writing his second letter to these readers.
+4. No one in the early church treated it as an open fiction; the debate was whether Peter wrote it or it was a fraud, and pseudepigraphy only worked when the claimed author had been dead for centuries.
+5. Antilegomena were disputed books, homologoumena were accepted by all, and notha were rejected; 2 Peter was among the disputed books but was never rejected.
+6. Jude used 2 Peter; 2 Peter used Jude; both used a common source; the same author wrote both.
+7. About AD 135, because the Apocalypse of Peter, written then, alludes to it.
 
 ## Lesson 50: 2 Peter, Content
 
@@ -2860,15 +3602,32 @@ Stein models honest faith: he admits questions he cannot fully answer, yet gives
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does the Greek grammar of 1:1 show that Jesus is called God?
+2. Why are 1:11, 3:18 and 1:2 important for interpreting 1:1?
+3. What is unusual about the doxology in 3:18?
+4. What do 1:20–21 teach about the origin of Scripture?
+5. What kind of person is described in 2:20–22?
+6. How does Peter explain the delay of the Lord’s return?
+7. What are the two possible meanings of “hastening” in 3:12?
 
-1. In what ways does Peter make a strong argument for the deity of Christ?
-2. Describe the warning passages found in 2 Peter in your own words. How does Dr. Stein differentiate between denouncing Christ and falling away?
-3. What is the parousia? Does your faith tradition hold the an interpretation of 2 Peter 3:11–12 as hastening the day of the Lord? How have you been taught to hasten the day of the Lord? Do you think that’s what Peter has in mind in this passage? Why or why not?
+### For discussion
+
+1. How does 2 Peter make a strong case for the deity of Christ?
+2. How should the promise of Christ's return (3:11–13) shape the way you live now?
 
 ### So what for my faith?
 
 The Lord’s apparent delay is not slowness; it is patience, giving more people time to repent. That changes how I view waiting. Instead of growing cynical, I can use the time well: living a holy life, longing for his coming, and praying for those who still need to turn to him.
+
+### Answer key
+
+1. One article governs both “God” and “Savior,” so both titles refer to the one person, Jesus Christ.
+2. In 1:11 and 3:18 the same construction (“Lord and Savior”) clearly refers to one person; in 1:2 two articles distinguish God from Jesus, showing that the single article in 1:1 is deliberate.
+3. It is addressed to Jesus, while almost all New Testament doxologies are addressed to God.
+4. Prophecy did not originate from the prophets’ own ideas but from God, as the Holy Spirit carried them along.
+5. Someone who came to know Christ and escaped the world’s corruption, then deliberately turned back and renounced him.
+6. A day is like a thousand years to the Lord, and he is patient, wanting all to come to repentance.
+7. Actually speeding the day’s arrival, or earnestly desiring and longing for it.
 
 ## Lesson 51: 1 John, Introduction
 
@@ -2917,15 +3676,32 @@ The Lord’s apparent delay is not slowness; it is patience, giving more people 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What evidence connects 1 John with the apostle John and the Gospel of John?
+2. Why does Stein reject the “Johannine school” explanation?
+3. When and where was 1 John likely written?
+4. What does 2:18–19 reveal about the readers’ situation?
+5. Who were the “antichrists,” and what did they teach about Christ?
+6. What is Docetism, and how can it appear today?
+7. What ethical error did John confront, and how was it linked to dualism?
 
-1. What are the two extremes of Gnosticism? Which of the two extremes appear to be addressed by John? Which of the extremes seems to be most prevalent in the Church today?
-2. Dr. Stein supported the traditional view that the apostle John wrote both the Gospel of John and 1 John. What similarities do you see between the two in terms of theology, terminology, and purpose?
-3. The absence of the typical salutation would seem to indicate that this was intended as a general epistle. Where do you see evidence that this may have originated as a letter to a specific church or group of churches? In addressing the “Antichrists”, what clues does John give that these false prophets held Gnostic type beliefs of dualism?
+### For discussion
+
+1. Which error about Jesus' humanity or deity does John confront, and which form of it is most common today?
+2. What similarities do you see between John's Gospel and 1 John?
 
 ### So what for my faith?
 
 John insists that Jesus truly came in the flesh, seen, heard and touched. My faith is not in an idea but in a real person who entered our world and died a real death for real sins. And because he was truly human, he understands my weakness, and I cannot pretend that what I do with my body does not matter.
+
+### Answer key
+
+1. The author claims to be an eyewitness; early church writers (Papias, Irenaeus) name John; and it closely matches the Gospel of John in style, vocabulary, theology and purpose.
+2. Followers thoroughly steeped in John’s thought and style could not be distinguished from John himself, so the theory cannot be tested.
+3. In the AD 90s, from Ephesus, when John was an old man.
+4. A group had left the community; their leaving showed they never truly belonged, and the remaining believers needed reassurance.
+5. Proto-Gnostic false teachers (linked by tradition to Cerinthus) who denied that Jesus is the Christ and that Jesus Christ came in the flesh.
+6. The teaching that Jesus only seemed to be human; today it appears when people stress Christ’s deity so much that they deny his real human limitations.
+7. Claiming fellowship with God while living in sin and denying one’s sin; since the body was seen as unimportant, some felt free to indulge it.
 
 ## Lesson 52: 1 John, Chapters 1–3
 
@@ -2977,15 +3753,32 @@ John insists that Jesus truly came in the flesh, seen, heard and touched. My fai
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does 1 John 1:1–4 echo the Gospel of John?
+2. How do the opening verses answer the false teachers?
+3. What does 1:8–10 teach against perfectionism?
+4. Why does the tense of the verbs in 2:1 matter?
+5. List John’s four signs of genuine faith.
+6. Where could John’s readers find the commandments they were to keep?
+7. How can 3:6 (“no one who abides in him keeps on sinning”) be reconciled with 1:8 and 2:1?
 
-1. How does John distinguish between acts of sin and practicing sin? Are there any areas of persistent sin in your life? On the contrary, where do you see God’s grace in providing freedom from previous patterns of sin in your life?
-2. What is the importance of John emphasizing his senses (seen, touched, heard, etc.) when describing his first hand experience of Jesus?
-3. What are the four signs of Christian faith that John provides? How do you draw encouragement from these signs? Where do these signs inflict conviction?
+### For discussion
+
+1. John distinguishes occasional sins from a life of practicing sin. Where do you see God freeing you from old patterns?
+2. John stresses what he saw, heard and touched. Why does eyewitness testimony matter for faith?
 
 ### So what for my faith?
 
 John gives me both comfort and a mirror. When I sin, I have an advocate, and confession brings real cleansing. But the direction of my life matters: am I keeping his commands, loving my brothers and sisters, and sensing his Spirit? I should also measure others’ growth with grace, from where they started.
+
+### Answer key
+
+1. “From the beginning” echoes “In the beginning”; “word of life” echoes “in him was life”; “with the Father” echoes “with God”; and light and darkness appear in both.
+2. John and the apostles personally heard, saw and touched Jesus, so they know he truly came in the flesh, unlike those who were not there.
+3. Anyone who claims to have no sin is self-deceived; believers must confess their sins and receive forgiveness.
+4. The aorist refers to individual acts of sin, which Christians do commit and for which Christ is their advocate.
+5. Keeping God’s commandments; loving fellow believers; practicing righteousness together with love; the witness of the Spirit.
+6. In the Old Testament, the oral sayings of Jesus, the apostles’ teaching, and the letter itself.
+7. 3:6 uses the present tense for continual, habitual sin; believers commit acts of sin (1:8; 2:1) but do not live in ongoing practice of sin.
 
 ## Lesson 53: 1 John, Chapters 4–5
 
@@ -3036,16 +3829,32 @@ John gives me both comfort and a mirror. When I sin, I have an advocate, and con
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What two tests does John give in chapter 4, and why did they work in his day?
+2. What four guides does Stein suggest for judging teaching today?
+3. What is the Johannine Comma, and how did it enter the KJV?
+4. What is the strongest historical argument that it was not original?
+5. What does “water and blood” likely mean in 5:6, and whom is John answering?
+6. How does Stein explain the “sin that leads to death”?
+7. Why does Stein think 5:20 calls Jesus “the true God”?
 
-1. The purpose of John’s letter is clearly stated in 5:13. How would you summarize the tests that John teaches in order for the true church to know that they are in the faith?
-2. John teaches that correct belief is a critical test for Christians yet the false teachers actually came from within the church. What are some reliable means by which the church can determine the orthodoxy of a teacher? What are some current examples of false teaching within church?
-3. How would you describe the textual problem in 1 John 5:7 to a local church member? How do the Greek manuscripts play into the issue? How would you explain that our English translations are reliable and that our Bibles are still trustworthy?
-4. How does Dr. Stein describe sins that are mortal and sins that are not mortal (1 John 5)? What was your understanding of “unforgivable sin” prior to this lesson? What are some examples of mortal sin that Dr. Stein gives? Does the idea of mortal sins make you uncomfortable? Why or why not?
+### For discussion
+
+1. John wrote so believers could know they have eternal life (5:13). How do his tests give you assurance?
+2. How can a church discern whether a teacher is faithful?
 
 ### So what for my faith?
 
 Knowing that a verse was added later does not shake the Trinity, since the church formed that doctrine without it. Honest study of Scripture’s history strengthens trust rather than threatening it. And John reminds me to test what I hear by Scripture and the church’s long witness, not just by what is new or exciting.
+
+### Answer key
+
+1. Confessing that Jesus Christ has come in the flesh, and listening to the apostles’ teaching; both exposed the Gnostic teachers of his time.
+2. Scripture (which judges creeds), the church’s long tradition, the historic creeds, and the life and character of the teacher.
+3. The added words “the Father, the Word, and the Holy Ghost, and these three are one”; Erasmus added them to a later edition of his printed Greek text after a single late manuscript with them was produced, and the KJV followed that text.
+4. No one cited it during the centuries-long Trinitarian debates, which is unthinkable if it had been in their Bibles.
+5. Christ came through his baptism and through his death; John is answering the Gnostic idea that the divine Christ left Jesus before the cross.
+6. Not a sin beyond God’s willingness to forgive, but sin that so hardens a person that they cannot repent.
+7. “This” most naturally refers to the nearest antecedent, Jesus Christ, and 1:2 already calls him “the eternal life.”
 
 ## Lesson 54: Revelation, Introduction
 
@@ -3099,16 +3908,32 @@ Rev 1:1–9 · Rev 2:10 · Rev 2:13 · Rev 5:12 · Rev 22:7–10 · Dan 7–12 �
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does the author say about himself, and what does tradition add?
+2. Why did Dionysius doubt that the apostle wrote Revelation?
+3. Why does a date in the mid-90s fit better than the time of Nero?
+4. List five characteristics of apocalyptic literature.
+5. How do prophecy and apocalyptic literature differ, and why is the line not sharp?
+6. Give examples of symbolic numbers, colors and figures in Revelation.
+7. Where does most of Revelation’s imagery come from?
 
-1. The apostle John probably wrote the book of Revelation during a period of widespread persecution by the Emperor Domitian, in the mid-90’s AD. How does knowing this historical context help in accurately interpreting this book?
-2. Who is the main character and primary focus of John’s vision? What role does this main character play in fulfilling the purpose of the book?
-3. What are some of the features of apocalyptic literature? Why is it important to be familiar with this genre and its interpretive rules before setting out to read and understand the book of Revelation?
-4. What questions do you have about the book of Revelation? What do you find most difficult about the book? Have these introductory lessons caused you to re-evaluate your understanding of the primary emphases found in this book? If yes, explain.
+### For discussion
+
+1. How does knowing that Revelation was written to persecuted churches help you read it?
+2. Who is the central figure of Revelation, and how does that shape the way you read the book?
 
 ### So what for my faith?
 
 Revelation was first read by Christians facing prison and death, and its message is “be faithful unto death, and I will give you the crown of life.” The bizarre images are not puzzles for speculation but pictures to strengthen faith. When life is hard, this book tells me who really rules history and how the story ends.
+
+### Answer key
+
+1. He calls himself simply John, a fellow sufferer exiled on Patmos; tradition from the mid-second century identifies him as the apostle John, son of Zebedee.
+2. Its style, vocabulary and emphases differ greatly from John’s Gospel.
+3. Nero’s persecution stayed mostly in Rome, while Revelation reflects persecution in Asia; Domitian demanded divine titles; Laodicea had recovered from its earthquake; and the church in Smyrna apparently began after Paul’s time.
+4. Any five: world divided between God and Satan; moral dualism; often pseudonymous; the end is near; written for persecution; cosmic events; fantastic symbols; angelic intervention; predictions of the end.
+5. Prophecy focuses on this-worldly political events; apocalyptic on other-worldly, end-time events. Revelation calls itself prophecy, and apocalyptic passages appear in prophetic books.
+6. Numbers: seven, twelve, four, six, three-and-a-half. Colors: purple, black, white. Figures: woman, horns, wings, eyes, trumpets, sword.
+7. From the Old Testament.
 
 ## Lesson 55: Revelation, Key Issues for Interpretation
 
@@ -3155,16 +3980,32 @@ Rev 1:4–5 · Rev 1:14–20 · Rev 2:1–29 · Rev 3:1–22 · Rev 6:12–17 ·
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Describe the four schools of interpreting Revelation. Which does Stein favor?
+2. Why does Stein reject the church-historical approach?
+3. What are three ways to relate the seals, trumpets and bowls?
+4. What evidence suggests the series repeat rather than follow one another?
+5. Why are the seven churches listed in that order, and why seven?
+6. How does each letter connect to the vision of chapter 1?
+7. What does it mean to “conquer” in Revelation?
 
-1. There is no reason to believe that the letters to the seven churches (chapters 2 & 3) were not written to actual churches, about real issues. What are some of the problems that are addressed? Which issues do you find still relevant in today’s Church?
-2. Which school of interpretation do you most align with when it comes to interpreting Revelation? Why?
-3. Reflect on Dr. Stein’s discussion on conquering. How could dying be consider conquering? If not protecting us from death, what does the Lord promise to us when we face affliction?
-4. Why would it seem strange to think that the way you read this book and identify with it is by sitting at a desk with large sheets of paper to diagram out the end times? How does context help us understand how to respond to this book properly? How might one respond to the book of Revelation properly?
+### For discussion
+
+1. Which problems in the letters to the seven churches are most relevant to the church today?
+2. How can dying be “conquering” in Revelation, and what does the Lord promise those who overcome?
 
 ### So what for my faith?
 
 Revelation is not mainly a code to crack or a chart to draw; it is a call to hold on. Christ promises the one who conquers life, a new name and a place with him. For the first readers, conquering meant staying faithful to the point of death. I need that same steady loyalty in whatever pressure I face.
+
+### Answer key
+
+1. Church-historical (eras of church history), spiritual (timeless good vs. evil), futurist (chapters 4–22 still future), preterist (events of John’s day). Stein favors a combination of preterist and futurist.
+2. Its interpreters never agree on which church or event matches which period, showing it is speculative.
+3. Consecutive (21 events); the seventh seal contains the trumpets, which are then repeated in the bowls; or a threefold repetition of the same events.
+4. The trumpets and bowls closely parallel each other, and each series seems to reach the very end before the story starts again.
+5. They follow a geographical circuit through Asia; seven, the number of completeness, shows the message is for all churches.
+6. Each letter introduces Christ using a detail from the vision of chapter 1, such as the seven stars, the sword, or eyes like fire.
+7. Remaining faithful to Christ, even if it means dying for him.
 
 ## Lesson 56: Revelation, Chapters 1–12
 
@@ -3227,16 +4068,34 @@ Rev 1:4–8 · Rev 3:5 · Rev 4:1–11 · Rev 5:5–6 · Rev 6:1–17 · Rev 7:1
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What do Revelation 1:4–5 and similar threefold formulas suggest about Jesus?
+2. How should we understand the “book of life”?
+3. Why does John hear of a Lion but see a Lamb?
+4. What do the first four seals depict, and how do seals five and six differ?
+5. What comfort do the two scenes of chapter 7 offer?
+6. How do trumpets five and six differ from the first four, and how do people respond?
+7. What do the measuring of the temple and the two witnesses represent?
+8. What gospel story does chapter 12 retell, and how do believers conquer the accuser?
 
-1. John describes his vision of Jesus in the midst of the seven churches in Revelation 1:12–16. In the historical context, how would this scene have impacted the original recipients of this letter? How is it relevant today? What leaves the most striking impression on you as you consider the imagery of the heavenly Christ is this passage?
-2. The Lion of the tribe of Judah is found to be the only one worthy to open the scroll containing the eternal decrees of God (chapter 5). Why is it significant that only Christ could open this scroll? Why did John weep until this was revealed to him? Rather than a vision of a lion, John sees the Lamb of God opening the scroll. What does this tell us about how God executes his eternal plan?
-3. John inserts an interlude (chapter 7) after the dramatic scenes of judgment revealed in the first six seals. What two visions are included in this interlude? Why did John include this before moving to the seventh seal?
-4. What does Dr. Stein mean by reading Revelation in a cyclical nature rather than a linear nature? What are the challenges associated with this given our linear culture?
+### For discussion
+
+1. What strikes you most about John's vision of the risen Christ (1:12–16)?
+2. Only the Lamb is worthy to open the scroll (Revelation 5). Why is that significant for history and for your life?
 
 ### So what for my faith?
 
 The Lion of Judah won by becoming a slain Lamb. That is how his people win too: not by force, but by the blood of the Lamb and faithful testimony, even when it costs everything. God does not promise to keep me from all suffering, but he does promise that no accusation and no persecution can separate me from him.
+
+### Answer key
+
+1. Jesus is placed alongside the Father and the Spirit as a source of grace, something no mere human could be.
+2. As a metaphor: there is no literal book, but God truly knows who his people are.
+3. Christ conquers not by violence like a lion but through his sacrificial death as the Lamb.
+4. War and its results (conquest, bloodshed, famine, death); seals five and six shift to heaven, with the martyrs crying for justice and then God’s judgment coming.
+5. God’s people are sealed and protected, and the redeemed multitude enjoys heaven’s bliss, free from hunger, thirst and tears.
+6. The first four are natural disasters; five and six are demonic torments on unbelievers. Even so, the survivors refuse to repent.
+7. The people of God, protected spiritually, and the church in its witness; they may be killed but will rise.
+8. Christ’s birth, Satan’s attempt to destroy him, and his ascension; believers conquer by the blood of the Lamb and the word of their testimony.
 
 ## Lesson 57: Revelation, Chapters 13–22
 
@@ -3306,16 +4165,34 @@ Rev 13:1–18 · Rev 14:1–20 · Rev 15:1–16:21 · Rev 17:9–14 · Rev 18 ·
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does the beast from the sea represent?
+2. How does 666 point to Nero, and why use a code?
+3. Why must Babylon in chapter 17 be Rome?
+4. How does Christ defeat his enemies in 19:11–16?
+5. Describe postmillennialism, premillennialism and amillennialism.
+6. Why is Stein cautious about making the millennium a major doctrine?
+7. Why did Ethiopian Christians love Daniel and Revelation?
+8. Why is the new Jerusalem described with gold, jewels and twelves?
 
-1. Chapter 20 contains a reference to a 1000 year reign of Christ. What are the three main views of this millennium period in respect to the timing of Christ’s return? Which view do you find most convincing and why? How does one’s view on the millennium affect the underlying message of Revelation?
-2. Dr. Stein recounts a story of Ethiopian believers stating that their two favorite books of the Bible are Daniel and Revelation because God wins in the end. Why is this a healthy view of Revelation? What lesson or corrective can we apply from this realization to our understanding of Revelation?
-3. Previously Dr. Stein recounts the use of numbers, colors, etc. as symbolic in Revelation. Where do we see examples of this in Revelation 13–22?
-4. In discussing the millennial issue Dr. Stein states, “it’s found once in the New Testament. I usually don’t make a once-occurrence in the New Testament” and goes on to state that it’s not found in any of Paul’s writings. How does this affect the way we argue about the millennium?
+### For discussion
+
+1. Whatever view of the millennium you hold, what is the main message of Revelation 20–22?
+2. Some persecuted believers love Daniel and Revelation because God wins in the end. Why is that a healthy way to read them?
 
 ### So what for my faith?
 
 I may never settle every question about the millennium, and Stein says that is all right. What I must not lose is the living hope: Jesus is coming again, evil will be judged, and God will dwell with his people forever. If this world feels more comfortable than that hope, I may love it more than I realize. “Come, Lord Jesus” should be my prayer too.
+
+### Answer key
+
+1. The Roman Empire acting as Satan’s servant to persecute God’s people.
+2. “Nero Caesar” in Hebrew letters adds to 666; a code avoided provoking the persecuting authorities.
+3. The city sits on seven hills, which identifies Rome; Babylon is a code name for it.
+4. By his word: the sword comes from his mouth, and he judges and conquers by speaking.
+5. Post: Christ returns after the gospel brings a golden age. Pre: Christ returns before an earthly thousand-year reign. A: the millennium is the present reign of Christ, begun at his first coming.
+6. It appears only once in Scripture, in the most symbolic book, so it shouldn’t become a divisive core doctrine; all views agree Christ will return and triumph.
+7. Because God wins in the end, which gave them hope under persecution.
+8. To convey heaven’s preciousness with the best earthly images and to show completeness and the whole people of God.
 
 ## Lesson 58: The New Testament Canon, Dating and Collection
 
@@ -3367,16 +4244,32 @@ Col 4:16 · 1 Thess 5:27 · 2 Pet 3:15–16 · 1 Tim 5:17–18 · Deut 25:4 · M
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Within what span of years were the New Testament books written?
+2. Name three factors that pushed the church to define its canon, and explain each.
+3. What evidence within the New Testament shows writings being collected or treated as Scripture?
+4. What do 2 Clement, Barnabas and the Diatessaron show?
+5. What is the Muratorian Canon, and what does it contain?
+6. Define homologoumena, antilegomena and notha, with examples.
+7. When and by whom were all 27 books recognized?
 
-1. Define homologoumena, antilegomena, and notha and describe the importance of each category in defining the canon.
-2. What was the Marcion heresy and what role did it play in prompting the need for the early church to establish a canon?
-3. What role did persecution play in prompting the need for a canon? The early church was willing to die to preserve scripture, compare this to your willingness (or unwillingness) make margin to spend time in God’s word each day. What can you learn from the early church regarding your affection for God’s Word, and ultimately our affection for God?
-4. Do you have confidence in the canon of scripture we have today? Why or why not?
+### For discussion
+
+1. Why did heresy and persecution push the early church to define the canon?
+2. How does knowing the history of the canon strengthen your confidence in the New Testament?
 
 ### So what for my faith?
 
 The New Testament was not imposed by a single council; the church recognized over time the books that were already shaping its life, and believers were willing to die rather than hand them over. When I open my Bible, I hold writings that Christians treasured, tested and guarded at great cost.
+
+### Answer key
+
+1. Roughly AD 50 to 95.
+2. Marcion’s heresy (a rival, edited canon forced the church to define its own); the codex (binding books together raised the question of which belonged together with equal authority); persecution (believers had to know which books were worth dying to protect).
+3. Letters were shared among churches (Col 4:16; 1 Thess 5:27); Paul’s letters are grouped with “the other Scriptures” (2 Pet 3:16); a saying of Jesus is cited as Scripture alongside Deuteronomy (1 Tim 5:18).
+4. Matthew was being quoted as Scripture in the early second century, and by about AD 170 the four Gospels were together seen as authoritative.
+5. A late second-century list of accepted books: the four Gospels, Acts, Paul’s thirteen letters, Jude, two of John’s letters and Revelation, plus Wisdom of Solomon and the Apocalypse of Peter.
+6. Homologoumena were accepted by all (Gospels, Paul); antilegomena were disputed by some (James, 2 Peter, Jude); notha were rejected (Shepherd of Hermas, Barnabas).
+7. By about AD 400: Jerome, Augustine, and the Councils of Hippo (393) and Carthage (397).
 
 ## Lesson 59: The New Testament Canon, Criteria and Authority
 
@@ -3430,16 +4323,34 @@ The New Testament was not imposed by a single council; the church recognized ove
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What four factors guided the church in recognizing the canon?
+2. How are Mark, Luke and Acts connected to apostles?
+3. Why does the New Testament put the Gospels first, even though they were not written first?
+4. Explain the difference between “an authoritative collection of books” and “a collection of authoritative books.”
+5. When did Romans become authoritative, and why?
+6. How do Paul’s own statements support treating his letters as Scripture?
+7. If a lost letter of Paul were discovered, should it be added to the canon? Why or why not?
+8. When was the canon completed, and when was it recognized?
 
-1. What are the four criteria for recognition in the canon and why are they each important?
-2. Distinguish between “an authoritative collection of books” and “a collections of authoritative books.” Who argued each position? What is problematic about the former camp?
-3. Why should we understand the canon to be closed? How does the Lord’s superintendence of the writing and preservation of our Scriptures give us confidence in our canon?
-4. Why is it important to ask if our view of scripture is in harmony with the authors view of what they wrote?
+### For discussion
+
+1. What criteria did the church use to recognize which books were Scripture?
+2. Does the church give the books their authority, or recognize the authority they already have? Why does it matter?
 
 ### So what for my faith?
 
 The Bible’s authority does not rest on a church vote but on God, who breathed out these words and then guided his people to recognize them. That gives me confidence to read Scripture not as advice to consider but as God’s Word to trust and obey, just as Paul expected his first readers to do.
+
+### Answer key
+
+1. Apostolic authorship or connection; continual and widespread use in the church; agreement with the rest of Scripture; and the superintending guidance of the Holy Spirit.
+2. Mark preserves Peter’s memoirs; Luke and Acts come from Paul’s companion Luke.
+3. The arrangement is logical: the story of Jesus comes first, then Acts, the letters and Revelation.
+4. The first (Roman Catholic) means the church gave the books their authority; the second (Protestant) means the books were already authoritative from God and the church only recognized them.
+5. When Paul wrote it, because he wrote under the inspiration of the Holy Spirit.
+6. He told churches to read his letters publicly and share them, called his words a command of the Lord, and expected them to be obeyed.
+7. Stein thinks probably not; it would lack the long, widespread use of the church and the Spirit’s guidance through that history, though apostolic origin and agreement with Scripture would count in its favor.
+8. Completed when the last book was written (probably the AD 90s); recognized as a whole by about AD 400.
 
 ## Glossary
 

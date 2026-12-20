@@ -50,17 +50,32 @@ Col 4:16 · 1 Thess 5:27 · 2 Pet 3:15–16 · 1 Tim 5:17–18 · Deut 25:4 · M
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Within what span of years were the New Testament books written?
+2. Name three factors that pushed the church to define its canon, and explain each.
+3. What evidence within the New Testament shows writings being collected or treated as Scripture?
+4. What do 2 Clement, Barnabas and the Diatessaron show?
+5. What is the Muratorian Canon, and what does it contain?
+6. Define homologoumena, antilegomena and notha, with examples.
+7. When and by whom were all 27 books recognized?
 
-1. Define homologoumena, antilegomena, and notha and describe the importance of each category in defining the canon.
-2. What was the Marcion heresy and what role did it play in prompting the need for the early church to establish a canon?
-3. What role did persecution play in prompting the need for a canon? The early church was willing to die to preserve scripture, compare this to your willingness (or unwillingness) make margin to spend time in God’s word each day. What can you learn from the early church regarding your affection for God’s Word, and ultimately our affection for God?
-4. Do you have confidence in the canon of scripture we have today? Why or why not?
+## For discussion
+
+1. Why did heresy and persecution push the early church to define the canon?
+2. How does knowing the history of the canon strengthen your confidence in the New Testament?
 
 ## So what for my faith?
 
 The New Testament was not imposed by a single council; the church recognized over time the books that were already shaping its life, and believers were willing to die rather than hand them over. When I open my Bible, I hold writings that Christians treasured, tested and guarded at great cost.
 
+## Answer key
+
+1. Roughly AD 50 to 95.
+2. Marcion’s heresy (a rival, edited canon forced the church to define its own); the codex (binding books together raised the question of which belonged together with equal authority); persecution (believers had to know which books were worth dying to protect).
+3. Letters were shared among churches (Col 4:16; 1 Thess 5:27); Paul’s letters are grouped with “the other Scriptures” (2 Pet 3:16); a saying of Jesus is cited as Scripture alongside Deuteronomy (1 Tim 5:18).
+4. Matthew was being quoted as Scripture in the early second century, and by about AD 170 the four Gospels were together seen as authoritative.
+5. A late second-century list of accepted books: the four Gospels, Acts, Paul’s thirteen letters, Jude, two of John’s letters and Revelation, plus Wisdom of Solomon and the Apocalypse of Peter.
+6. Homologoumena were accepted by all (Gospels, Paul); antilegomena were disputed by some (James, 2 Peter, Jude); notha were rejected (Shepherd of Hermas, Barnabas).
+7. By about AD 400: Jerome, Augustine, and the Councils of Hippo (393) and Carthage (397).
 
 ---
 

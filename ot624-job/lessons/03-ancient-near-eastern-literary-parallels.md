@@ -39,14 +39,30 @@ Job 1–2 · Job 3 · Job 29–31 · Job 38–42
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does the *Prayer to Marduk* resemble Job, and how does it differ?
+2. What parallels does *Ludlul bel nemeqi* share with Job?
+3. What do *King Keret* and *The Eloquent Peasant* contribute to the background of Job?
+4. What are the three main differences between Job and these texts?
+5. Why should parallels with pagan literature not trouble believers?
+6. What does Job do that the other texts do not?
 
-1. Why is it not surprising that other cultures in the ancient near east had stories dealing with the question of human suffering? What is unique about the story of Job that makes it profound compared to similar stories in other cultures at the time?
+## For discussion
+
+1. How is Job both like and unlike other ancient laments about suffering?
+2. What makes the Bible's answer to suffering unique?
 
 ## So what for my faith?
 
 People in every culture have cried, “Why is this happening to me?” Their gods stayed silent. The God of Job speaks. When I suffer, I am not left to guess at the mood of an unknown power; I can bring my questions to a God who answers and who, in the end, has shown his heart in Christ.
 
+## Answer key
+
+1. A sufferer prays to his god in pain and asks why; but he assumes some unknown sin, while Job knows he is righteous.
+2. A once-honored man loses everything, wrestles with why, and is restored after his god appears.
+3. Keret loses seven sons and is restored; the Peasant protests that the poor suffer while the wicked powerful prosper.
+4. No other sufferer is declared righteous; no god appears to answer; and Job is far more structured and profound.
+5. The Bible was not written in a vacuum; Job uses its world’s forms but answers the question they only raise.
+6. It gives a real answer from God about justice and evil.
 
 ---
 

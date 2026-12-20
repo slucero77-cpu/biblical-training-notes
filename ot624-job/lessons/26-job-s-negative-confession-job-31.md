@@ -61,17 +61,30 @@ Job 31:1–40 · Job 22:6–9, 24–25 · Gen 1:27 · Matt 5:28 · Matt 6:19–2
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is a negative confession, and where does the term come from?
+2. How does the oath formula work, and how should we read “may my wife grind another man’s grain”?
+3. Why does Job begin with lust rather than outward sins?
+4. What does 31:15 teach about the dignity of servants, and why was that distinctive in the ancient world?
+5. What does “raising my hand against the fatherless” in court refer to?
+6. Why does Garrett insist Job’s negative confession is true and important for reading the book?
 
-1. What are the sins that Job says that he has not committed? In what ways has the Lord helped you to become the kind of person that acts with honesty and integrity? What areas has the Spirit convicted you about? What are you doing to change?
-2. What are examples of Job treating people fairly and kindly who are subordinates to him? How do you treat people fairly and kindly that are in a lower class, either economically, socially or professionally?
-3. How is the Bible distinctive from ancient cultures in teaching that all people have equal value before God? How is this illustrated today in the contrast of laws and cultures of countries based on Judeo-Christian values from countries that are based on other world religions?
-4. In conclusion, Dr. Garrett said that it’s likely that Job gave his negative confession because he thinks he may die soon. What do you think would be important for you to say to people before you die?
+## For discussion
+
+1. Job's oaths in chapter 31 cover even hidden sins like lust. What does integrity of heart look like for you?
+2. Which of Job's commitments challenges you most?
 
 ## So what for my faith?
 
 Job’s integrity reached into hidden places: his eyes, his attitude toward enemies, how he treated people with no power. Real righteousness is not just avoiding public scandal; it is living before a God who sees every step, and treating every person as made by the same Creator.
 
+## Answer key
+
+1. A list of sins the speaker swears he did not commit; the term comes from Egyptian texts in which the dead claim innocence before the gods.
+2. “If I did this, may that disaster happen to me” is a solemn way of saying “I absolutely did not do it”; the curse is not meant literally.
+3. Lust is an easy, hidden sin of the heart; guarding against it shows his integrity reached even where only God could see.
+4. Master and servant were formed by the same God, so servants deserve justice; elsewhere people were ranked as more or less human, with only the king as the god’s image.
+5. Swearing falsely, using one’s influence in court, to seize a poor person’s land or enslave them under cover of law.
+6. God never accuses Job of any of these sins, so the book is not about hidden sin; the chapter reminds the reader Job is righteous and serves as his last testament.
 
 ---
 

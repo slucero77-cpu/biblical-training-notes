@@ -48,23 +48,30 @@ Joshua 10:1–27 · Judges 19:10–15 · 2 Samuel 5:5–9 · 2 Samuel 15:30 · P
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What natural barriers protect Jerusalem, and what is the cost of that protection?
+2. Why was the low, narrow Eastern Hill the city’s ancient core?
+3. How does Jerusalem’s geography explain the Levite’s choice in Judges 19?
+4. Give two reasons David might have moved his capital to Jerusalem.
+5. Trace the movement of God’s glory in Ezekiel and the river in Ezekiel 47.
+6. How did the Valley of Hinnom come to stand for hell?
 
-1. Where is Jerusalem located in relation to Engedi, Hebron and Jerusalem?
-2. What is the geological barrier to the west of Jerusalem? Describe why it is a barrier. What is the geological barrier to the east and what is beyond it?
-3. What town was Jeremiah from? How does that explain the imagery that he uses?
-4. What are the main valleys in Jerusalem and where are they located?
-5. Where are the two major hills in Jerusalem located? How does Dr. Parker describe them? Why is the Eastern hill more popular to live on than the Western hill?
-6. What is the difference in the terrain and the Philistine coastal plain? How is this reflected in the way people in these areas view and treat outsiders?
-7. What geographical feature is the dividing line between Benjamin and Judah? What are some of the possible reasons that David chose Jerusalem as the capital city of the nation?
-8. What are the parallels that Dr. Parker makes with David leaving and reentering Jerusalem and Ezekiel’s prophecy in Ezekiel 9? What landmarks are mentioned that help you visualize what is happening in each situation?
-9. How does understanding the geography around Jerusalem help you understand the meaning of the prophecy in Ezekiel 47? What imagery does this passage use to show the power of living water? In what ways are you currently experiencing God’s living water in your life?
-10. How did the Valley of Hinnom develop connotations that associated it with hell? Why is it used to show the contrast between times when the people of Israel were faithful to God and times when they were unfaithful? What is a current area of your life in which God wants you to return to being faithful to him?
+## For discussion
+
+1. How does Jerusalem's setting among higher hills shed light on Psalm 125?
+2. Why do you think God chose such an isolated city for His name?
 
 ## So what for my faith?
 
 Jerusalem was not impressive by nature; God’s presence made it great. The same is true of me. And Ezekiel’s river reaches even the Dead Sea, so no place in my life is too lifeless for God’s living water to heal. The memory of Hinnom also warns me how far I can drift when I give my heart to other gods.
 
+## Answer key
+
+1. The Sorek wadis to the west and the Mount of Olives to the east, plus its position off the ridge road; the cost is isolation and difficult access to the main roads.
+2. The only spring, the Gihon, flows in the Kidron Valley beside it, and water decides where people can live.
+3. Jebus sat hidden off the main road among foreigners, so he would have had to turn aside; he chose to push on to an Israelite town, Gibeah.
+4. It sat on the border of Judah and Benjamin, easing tension with Saul’s tribe and outdoing Saul, who never took it, and it was more central for all the tribes.
+5. The glory moves east from the Holy of Holies to the threshold, the east gate and the Mount of Olives, then returns from the east; the river flows from the temple down the Kidron, east through the wilderness, and heals the Dead Sea.
+6. Kings offered child sacrifices there, so it became the memory of Israel’s worst unfaithfulness and the image Jesus used for judgment.
 
 ---
 

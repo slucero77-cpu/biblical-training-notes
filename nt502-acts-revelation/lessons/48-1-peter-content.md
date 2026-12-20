@@ -52,16 +52,32 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Give three passages in 1 Peter that speak of Christ’s sacrificial death.
+2. Why shouldn’t the ransom metaphor be pressed to ask who received the payment?
+3. What three Old Testament “stone” texts does Peter use, and what does their reuse elsewhere suggest?
+4. What is Stein’s caution about “What would Jesus do?”
+5. How does 3:18 support a substitutionary view of the atonement?
+6. What are the two main interpretations of Christ preaching to the spirits in prison?
+7. How does Stein understand “baptism now saves you”?
 
-1. In his book, Systematic Theology by Wayne Grudem, he elaborates on the following four views, or theories, of the atonement: Penal Substitution; Ransom to Satan; Moral Influence; Governmental View. Which of the views is most clearly taught by Peter in this letter? Explain your answer by citing specific verses. How does Dr. Stein refute the second view even though “ransom” is frequently used to describe Christ’s sacrifice? (Matthew 20:28, Mark 10:45, 1 Timothy 2:6)
-2. What are the two common interpretations concerning the passages on preaching to the spirits (3:19–20 & 4:6)? In what way is the first interpretation further complicated in regards to the nature of the message preached?
-3. 1 Peter is primarily a letter of encouragement in spite of unfavorable circumstances. The Church today needs this encouragement just as much as the Church in the first century. What specific verse(s) do you find in 1 Peter that offers encouragement for today’s Church that finds itself in a time of almost global hostility?
+## For discussion
+
+1. Which view of the atonement does 1 Peter teach most clearly, and which verses show it?
+2. Peter calls believers to suffer for doing good as Christ did (2:21–24). How does that shape your response to mistreatment?
 
 ## So what for my faith?
 
 I was bought not with money but with Christ’s precious blood, the righteous for the unrighteous, to bring me to God. That gives me a living hope that cannot fade. And it gives me a pattern: when I suffer unjustly, I can follow in his steps, trusting God as he did.
 
+## Answer key
+
+1. Any three: sprinkling with his blood (1:2); ransomed by the precious blood of Christ (1:18–19); he bore our sins on the tree (2:24); he suffered once for sins, the righteous for the unrighteous (3:18).
+2. A metaphor makes one main point (freedom from slavery to sin); the New Testament never says to whom a ransom was paid, and pushing further leads to speculation like payment to Satan.
+3. Isaiah 28:16, Psalm 118:22 and Isaiah 8:14; their use in the Gospels, Acts and Romans suggests the early church collected Old Testament prophecies about Christ.
+4. Some aspects of Jesus’ life were unique (his atoning death, being unmarried), so “What would Jesus have me do?” is a better question.
+5. “The righteous for the unrighteous” describes Christ dying on behalf of, in place of, sinners.
+6. Either Christ, after his death, descended to the dead to proclaim victory/judgment or offer salvation; or the Spirit of Christ preached through Noah to people then alive who are now dead (Stein’s preference).
+7. In the early church baptism was part of conversion along with repentance, faith and confession, so Peter can speak of it as saving.
 
 ---
 

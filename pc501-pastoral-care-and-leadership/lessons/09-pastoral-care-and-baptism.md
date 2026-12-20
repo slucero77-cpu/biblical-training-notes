@@ -50,22 +50,30 @@ Matthew 28:19 · Titus 3:5 · Acts 22:16 · Romans 6:3–4 · 1 Corinthians 12:1
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What three truths does baptism picture?
+2. What are the three main historical debates about baptism?
+3. What four elements make up a clear baptism testimony?
+4. Why should baptism be public rather than private?
+5. What guideline helps decide when a child is ready?
+6. What are the arguments for immediate baptism versus a season of discipleship first?
 
-1. What are the Biblical arguments for and against infant baptism? What are the Biblical arguments for and against baptism for someone who has confessed faith in Jesus?
-2. What is your church’s policy on baptism? Do you agree with it? If so why and how will you encourage people to participate? If not, why not, and how will you encourage your staff, leaders and congregation to change their position?
-3. Do you agree with Dr. Johnson that baptism is a means of grace that sanctifies but does not justify? If so, why? If not, why not?
-4. How do you explain the purpose for baptism to candidates? How do you check to determine what they understand?
-5. What are the elements that you recommend that people include in their testimony? What is your procedure for having them write it out and having someone go over it with them? What are the advantages that Dr. Johnson gives for recording someone’s testimony and presenting it as a video at the baptismal service? What process would you set up to make this happen?
-6. Why is it appropriate to create an atmosphere of enthusiasm, intensity and excitement, as well as dignity and reverence, at a public baptism? How will you structure the components of the service to promote these elements?
-7. What Biblical reasons does Dr. Johnson give for baptism being a requirement for church membership? Is baptism a requirement for membership in your church? How do you handle situations where people have been baptized in other denominations and/or using various modes?
-8. What are some of the risks involved in baptizing children? What criteria do you have for having a conversation with a child and their parents regarding the baptism of the child?
-9. How does Dr. Johnson explain the tension between someone getting baptized immediately when they come to faith, or waiting a while to confirm that their faith is real? What criteria do you have in place to have a conversation with someone about when they should be baptized?
+## For discussion
+
+1. What does baptism picture about cleansing, union with Christ, and joining His body?
+2. How can a church make a baptism a meaningful moment for the whole congregation?
 
 ## So what for my faith?
 
 My baptism declared that my old life died and I rose with Christ into his family. I can live from that identity today, and if I’ve never been baptized as a believer, I can lay aside pride and obey.
 
+## Answer key
+
+1. Cleansing, identification with Christ, and initiation into his body.
+2. Who should be baptized (infants or believers), the mode (immersion, sprinkling, pouring), and whether it saves or is a means of sanctifying grace.
+3. Life before Christ, realizing your need for a Savior, how you came to Christ, and how your life has changed.
+4. It is a public declaration and a corporate act of the church; private baptisms can also rob families of the moment.
+5. When the child can articulate a faith they own, not just a desire to please parents.
+6. Immediate baptism follows Acts 8 and announces conversion boldly; waiting allows discipleship and visible life change.
 
 ---
 

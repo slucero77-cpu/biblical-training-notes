@@ -54,16 +54,30 @@ Malachi 1:2–5 · Malachi 1:6–14 · Malachi 2:13–16 · Malachi 3:1 · Malac
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. List the main elements of the “latter days” in the prophets. Which are already underway?
+2. In what ways was restoration “barely underway” when prophecy ended?
+3. Describe Malachi’s disputation style using 1:2–5.
+4. What does “I have loved Jacob, but Esau I have hated” mean in context?
+5. Why did the priests of Malachi’s day accept blemished animals?
+6. What were Nehemiah’s main accomplishments, and why was intermarriage a problem?
 
-1. What are the latter days? Why is it important to clarify this concept for Christians today? How can you help others understand this concept?
-2. What does the disputation style in Malachi reveal about God’s patience with his people? How is this disputation style comforting to God’s people? If God were to dispute with you what might he prove you wrong on?
-3. Describe the achievement of Ezra and Nehemiah. What is taking place under their leadership? How can their leadership characteristics be a good and poor example of leadership strategy?
+## For discussion
+
+1. The Old Testament ends with restoration only begun. How does that set the stage for Jesus?
+2. What does Malachi's rebuke of careless worship say to you?
 
 ## So what for my faith?
 
 Malachi’s questions still fit: Do I give God my best or my leftovers? Do I honor my commitments? Do I give generously? The Old Testament ends looking ahead, and I live in the last days it anticipated, with the Messiah come and the Spirit given, so I can be faithful with confidence.
 
+## Answer key
+
+1. Tribulation, return to the Lord, the Messiah’s victory, resurrection of the saints, a new covenant, a new Davidic kingdom, and Gentiles saved; all but the resurrection are underway.
+2. Spiritually the people were lax, politically they were under Persia, and economically times were hard; Jerusalem was still largely in ruins.
+3. God asserts (“I have loved you”), the people object (“How?”), God responds (by contrasting Israel with Edom), and draws the implication (you will see the Lord is great beyond Israel).
+4. It is covenant language about nations: God chose Israel as his ally and opposed Edom as an enemy.
+5. They received a share of every offering, so accepting more animals, even poor ones, meant more income, and the farmers were glad to unload them.
+6. He rebuilt the walls, stopped economic exploitation, restored worship, joined Ezra in a covenant renewal and repopulated Jerusalem; intermarriage was a problem because it brought idolatry into Israel’s homes.
 
 ---
 

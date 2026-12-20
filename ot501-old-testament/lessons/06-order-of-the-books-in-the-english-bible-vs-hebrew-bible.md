@@ -45,19 +45,39 @@ Ruth 1:1 · Ruth 3:11 · Ruth 4:17–22 · Prov 31:10–31 · Gen 2:18 · Isa 1�
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What organizes the English Old Testament, and where did that order come from?
+2. What three covenantal categories organize the Hebrew Bible?
+3. Name the three locations of Ruth and the reason for each.
+4. How does the principle of exposition and illustration explain the order of Psalms–Job and Proverbs–Ruth?
+5. What do Esther and Daniel have in common?
 
-1. What criteria was used to arrange the order of the books in the English Old Testament? Why was Jerome instrumental in popularizing this order? What three reasons does Miles give for NOT using this arrangement?
-2. What criteria was used to arrange the order of the books in the Hebrew Old Testament? What are the three main categories that Miles uses?
-3. What are the three places that the book of Ruth has “lived” in the order of the Old Testament canon? What was the reason for each of them? Why does Miles think that the best place is for Ruth is the order in the Hebrew Bible?
-4. What is the order of the Writings in the Hebrew Bible? How does the content of each book and the order reflect the covenant structure? How will it help you to know what to look for as you read each one?
-5. What connection does Miles make between Proverbs 31 and Genesis 2? In what ways is the book of Ruth a practical example? How is the message of Song of Songs similar to the message of Proverbs 31 and the book of Ruth?
-6. What did the, “Canonicler” do? Who was it? Does it make a difference in determining the inspiration of the Old Testament to know who this was? Why or why not?
+## From the course handouts
+
+The course handout sets the two arrangements side by side:
+
+| English Bible (Septuagint order) | Hebrew Bible (Tanak) |
+|---|---|
+| **Pentateuch:** Genesis–Deuteronomy | **Law:** Genesis–Deuteronomy |
+| **History:** Joshua, Judges, Ruth, 1–2 Samuel, 1–2 Kings, 1–2 Chronicles, Ezra, Nehemiah, Esther | **Prophets (Former):** Joshua, Judges, Samuel, Kings |
+| **Poetry:** Job, Psalms, Proverbs, Ecclesiastes, Song of Songs | **Prophets (Latter):** Isaiah, Jeremiah, Ezekiel, the Twelve |
+| **Prophets:** Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, the twelve Minor Prophets | **Writings:** Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes, Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles |
+
+## For discussion
+
+1. Ruth, Proverbs 31 and the Song of Songs sit side by side in the Hebrew order. How does reading them together shape your view of character and marriage?
+2. Does it matter who arranged the books of the Old Testament? Why or why not?
 
 ## So what for my faith?
 
 Life between God’s promise and its fulfillment includes suffering, which is why so many psalms are laments. I can bring my grief to God in worship, and I can learn from Ruth that true excellence is about faithfulness to the Lord, not background.
 
+## Answer key
+
+1. Genre for the large divisions, with chronology and authorship inside them; it came through Josephus’s groupings and Jerome’s Latin Vulgate.
+2. Covenant (Law), covenant history (Prophets) and covenant life (Writings).
+3. After Judges for chronology; before Psalms because its genealogy leads to David; after Proverbs because Ruth illustrates the excellent wife of Proverbs 31.
+4. Each book gives a teaching (the theology of suffering in Psalms; wisdom and the excellent wife in Proverbs) and the next shows it lived out (Job; Ruth).
+5. Both are faithful exiles who rise to prominence, are endangered, risk their lives and by God’s help save his people.
 
 ---
 

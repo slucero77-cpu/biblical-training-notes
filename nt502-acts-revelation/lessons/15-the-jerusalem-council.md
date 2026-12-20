@@ -45,16 +45,30 @@ Acts 15:1–35 · Gen 17:9–14 · Gen 21:4 · Exod 4:25 · Acts 10:42–48 · A
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What was the circumcision party’s argument, and why was it strong?
+2. Why was the gift of the Spirit decisive in settling the question?
+3. How did James support the decision from Scripture?
+4. What was the purpose of the four requests in the decree?
+5. Why was Titus important?
+6. What happened between Paul and Peter at Antioch, and what issue did it raise?
 
-1. What circumstances precipitated the Jerusalem council? Why was it necessary to confront this issue and reach an official resolution? What was the basis for the decision reached by the apostles and elders in Jerusalem and how did they communicate this to the expanding Christian church in Syria and Asia Minor?
-2. As you read Luke’s account of Cornelius in Acts 10, the gift of the Holy Spirit was apparent and definitive. Why was it crucial for the Holy Spirit to manifest himself in such an obvious manner in this situation? What are the dangers of interpreting this account as being normative in the regeneration of converts today?
-3. It’s not often easy to determine when you should bring a matter to the point of confrontation, especially when you don’t like conflict. Reflect back on the Jerusalem Council in Acts 15 and Paul’s opposition to Peter in Galatians 2. What guidelines would you use in deciding when to confront a situation? Under what circumstances is it appropriate and desirable to avoid a conflict?
+## For discussion
+
+1. What was at stake at the Jerusalem Council, and why did the church need a clear decision?
+2. How did the council hold together truth and unity? What can churches learn from that today?
 
 ## So what for my faith?
 
 Nothing can be added to faith in Christ as a condition of belonging to God. Yet out of love I can give up freedoms that would needlessly offend others. I need to know the difference between essentials worth defending and preferences I can hold loosely.
 
+## Answer key
+
+1. Circumcision was an everlasting covenant command; all Scripture and every hero of faith supported it; there was no New Testament teaching against it.
+2. Giving the Spirit is God’s own act and cannot be wrong; it showed God had accepted uncircumcised Gentiles.
+3. He cited Amos 9:11–12, where Gentiles seek the Lord when David’s house is rebuilt.
+4. To avoid unnecessary offense to Jewish neighbors and keep the witness clear, not to earn salvation.
+5. An uncircumcised Greek believer whom the leaders did not require to be circumcised, proving the principle.
+6. Peter stopped eating with Gentiles under pressure from the circumcision party; Paul rebuked him, raising whether Jewish believers must keep the ritual law. Answer: no, justification is by faith, not works of the law.
 
 ---
 

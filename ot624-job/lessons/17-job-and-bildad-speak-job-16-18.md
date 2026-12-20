@@ -50,17 +50,30 @@ Job 16–18 · Job 9:33 · Hosea 14:9 · Hebrews 7:25 · Proverbs 26:27
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Describe the chiastic structure of Job 16–17 and its center.
+2. What does Job say he would do if he were in his friends’ place?
+3. Why can Job not simply call corruption his father and accept death?
+4. How do the mob, the friends and the righteous each respond to Job’s suffering?
+5. What does Job confess in 16:19–21, and how is it fulfilled in Christ?
+6. How does Bildad’s portrait of the wicked man point at Job?
 
-1. As Job begins, how does he characterize what his friends have said to him? What does he say he would say to them if they were in his situation? How can you be an encouragement to someone you know who is going through trials?
-2. What is the central thought of Job’s confession of faith in 16:18-21? How does Jesus meet this need? How have you experienced this in your life?
-3. What is the central metaphor that Bildad uses in his speech? How does he think it applies to Job?
-4. Why does Job say that the righteous are appalled when they see what is happening to him? Why does Bildad think that the righteous are appalled when they see what is happening to Job?
+## For discussion
+
+1. "My witness is in heaven." What does that confession mean for Job, and for you?
+2. How does Job's hope grow even as his suffering continues?
 
 ## So what for my faith?
 
 Job, abandoned by friends, said, “My witness is in heaven.” I can say that with even more confidence: Jesus is my advocate with the Father. When people misunderstand me or accuse me falsely, I do not have to win every argument. I have someone on high who speaks for me.
 
+## Answer key
+
+1. Paired sections (the friends’ and Job’s speech; enemies against him; lament and readiness to die) surround the center, Job’s confession of a heavenly witness.
+2. He would encourage and comfort them, not argue.
+3. Giving up would abandon any hope of vindication; he must hold onto hope beyond death.
+4. The mob jeers; the friends’ minds are closed and they will not triumph; the righteous are appalled but hold to their ways.
+5. That he has a witness and advocate in heaven pleading his case before God; Jesus is our advocate and intercessor.
+6. The skin-devouring disease, fire, withered roots, no offspring and lost name all match Job’s losses.
 
 ---
 

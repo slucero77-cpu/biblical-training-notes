@@ -47,16 +47,30 @@ Job 1–3 · Job 7:17–21 · Job 28 · Job 42:7–17 · Genesis 1–3 · Psalm 
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does Garrett reject both the “oldest book” view and the exile view of Job’s date?
+2. What clues suggest Job was written during the monarchy?
+3. List the main sections of Job in order.
+4. What is a chiasm, and how is Job arranged chiastically?
+5. Why is chapter 28 the pivot of the book?
+6. How does Garrett answer those who think the prologue, epilogue and Elihu speeches were added later?
 
-1. Why is it likely that Job was written after David lived and before the Babylonian exile?
-2. What is significant about the position of the poem about wisdom in the structure of the book of Job?
-3. Does Dr. Garrett think that the book of Job was written by one author? Why or why not?
+## For discussion
+
+1. How does the careful structure of Job help us follow its argument?
+2. Why might it be fitting that Job's author is unknown?
 
 ## So what for my faith?
 
 At the very center of Job stands a poem saying true wisdom is beyond human reach. That is humbling, and freeing. I do not have to figure out every hard thing before I trust God; the path to understanding starts by admitting that his wisdom is greater than mine.
 
+## Answer key
+
+1. The “oldest book” claim is only tradition; the book never alludes to the exile, and the exile was punishment for sin while Job is innocent.
+2. It alludes to Genesis 1–3 and Psalm 8, and fits Israel’s flowerings of wisdom under Solomon or Hezekiah.
+3. Prologue (1–2); Job’s curse (3); three debate cycles (4–27); wisdom poem (28); speeches of Job, Elihu and God (29:1–42:6); intercession (42:7–9); restoration (42:10–17).
+4. A structure whose second half mirrors the first in reverse; affliction, curse and debates are mirrored by speeches, intercession and restoration around the wisdom poem.
+5. It has no parallel and declares God’s wisdom beyond human reach, turning the book toward its answer.
+6. Without the prologue and epilogue the book makes no sense and the Job of the speeches is the same righteous man; Elihu voices the reader’s unease and prepares for God’s speeches.
 
 ---
 

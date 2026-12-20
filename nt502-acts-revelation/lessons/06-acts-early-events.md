@@ -41,16 +41,30 @@ Acts 1:4–5 · Acts 1:15–26 · Ps 69:25 · Ps 109:8 · Acts 2:1–41 · Joel 
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What was the church’s first action in Acts?
+2. Why did the number twelve matter so much?
+3. What qualification did Judas’s replacement need?
+4. In what two senses is “apostle” used?
+5. How did Peter explain the events of Pentecost?
+6. What did Peter tell the crowd to do?
 
-1. What is the significance of the number twelve? What are the implications of this significance on how we are to understand Jesus’ mission?
-2. Dr. Stein notes “when Luke says they pray before, what happens is right.” Do you have the same confidence in your prayer life? What can you learn from the apostles in regard to how you pray?
-3. At Pentecost the Holy Spirit descends on the disciples and those present are told, “Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.” How should our lives look different if we’ve received the forgiveness of sins and the gift of the Holy Spirit? Are there areas in your life that you fail to reflect this distinctiveness?
+## For discussion
+
+1. In Acts, prayer comes before every important event. What can you learn from the apostles about prayer?
+2. Peter's call at Pentecost was to repent and be baptized (Acts 2:38). How would you explain that call to someone today?
 
 ## So what for my faith?
 
 The Spirit Joel promised has been poured out on all of God’s people, young and old, men and women, including me. Peter’s call still stands: repent, trust Jesus, and receive the gift of the Spirit.
 
+## Answer key
+
+1. Replacing Judas to restore the Twelve.
+2. It symbolized the twelve tribes; Jesus’ choosing of twelve signaled the regathering of Israel and the coming of the kingdom.
+3. He had to be an eyewitness of Jesus from John’s baptism through the ascension, a witness of the resurrection.
+4. The Twelve specifically, and more broadly a called witness of the resurrection (like Paul).
+5. Not drunkenness but the fulfillment of Joel’s prophecy, the outpouring of the Spirit by the risen and exalted Jesus.
+6. Repent and be baptized in Jesus’ name for the forgiveness of sins, and receive the Holy Spirit.
 
 ---
 

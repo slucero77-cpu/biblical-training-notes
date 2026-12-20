@@ -55,27 +55,30 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why must a pastor model financial integrity before teaching on money?
+2. What is the difference between good and bad debt?
+3. Why should pastors preach on money without apology?
+4. Name the five wealth themes the lecturer teaches.
+5. Why does he say Christian giving isn’t bound to the tithe?
+6. How can a church give its general offering more dignity?
 
-1. In what ways do you manage your household finances that models how to manage church finances well? In what ways do you manage your household finances poorly? How can you improve? What steps will you take to improve?
-2. Have you established a budget for your household? What is your process for creating a budget and sticking to it? How often do you evaluate your spending patterns?
-3. What items have you purchased on credit that are appreciating assets? What items have you purchased on credit that are depreciating assets?
-4. What are your priorities and goals for your long-term financial planning? What strategies are you implementing to achieve them? How often do you re-evaluate? What criteria do you use to choose a financial adviser?
-5. When is the last time that you preached a sermon and taught something about giving and/or managing your money as part of the central idea of the text? What specifically did you teach? What did you learn as a result? How did people in your congregation respond?
-6. What is a passage of scripture that you plan to preach in the future that has an element related to giving and/ or managing your money? What is the main point of the passage? How do you plan to apply it to your life? How will you encourage others to apply it?
-7. How have you invested wisely in the past? How have you invested poorly in the past? What can you invest in right now that looks like a wise investment?
-8. Of the five wealth themes that Dr. Johnson mentions, which are taught and illustrated by a passage of scripture that you have been reading or studying recently? What is God teaching you? How will you incorporate it into your preaching?
-9. In what ways would you describe your giving as regular and sacrificial? In what ways does God want you to change your giving patterns? How are you incorporating this concept into your preaching?
-10. What would you teach if you had a seminar at your church focusing on finances? What curriculum and strategies would you use to teach them? When will you schedule your next one?
-11. What do you say and do to encourage people to view giving with dignity? What can you do differently to improve in this area?
-12. What are your guidelines for special offerings? How do your guidelines help you to respond to needs pro-actively rather than reactively? What changes should you make in your current policy?
-13. What is a gift you made recently that required you to give up something else? What is the Lord asking you now to give toward something that will require sacrifice on your part? What passages of scripture teach sacrificial giving? How will you preach this principle?
-14. What debt do you have that is limiting what you can give? Is the Lord prompting you to pay it off? What is your strategy to do it?
+## For discussion
+
+1. How does your handling of your own money affect your credibility in teaching others about giving?
+2. What would it look like for your giving to be truly sacrificial?
 
 ## So what for my faith?
 
 What I do with money shows where my heart is. I can review my budget, set aside God’s portion first, cut a bad-debt habit, and ask whether my giving costs me anything.
 
+## Answer key
+
+1. A leader who can’t manage his own finances has no credibility leading the church’s.
+2. Good debt finances things that hold or gain value; bad debt buys depreciating things on credit at high interest.
+3. Scripture speaks about money often, and teaching it helps people obey, trust God, escape idolatry and store treasure in heaven.
+4. Money is dangerous; it has limits; it is fragile; God owns it; and it reveals our heart.
+5. Grace calls for generous, sacrificial, systematic giving rather than a legal percentage (and the Old Testament total was well above ten percent).
+6. Treat it as a joyful act of worship and celebration, explaining why we give, rather than apologizing for it.
 
 ---
 

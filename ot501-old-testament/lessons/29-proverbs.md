@@ -64,23 +64,39 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Where did Solomon’s wisdom come from?
+2. Name the main sections of Proverbs.
+3. What is the motto of the book, and what does “fear” mean here?
+4. What is the three-part pattern of the “My son” poems?
+5. Why does Proverbs climax with the excellent wife?
+6. How can Prov 26:4 and 26:5 both be true?
+7. Why are proverbs not promises? Use Prov 22:6.
+8. How does Proverbs 8 point to Christ?
 
-1. Who is the author of Proverbs? Where did he get the wisdom and understanding necessary to write the book of Proverbs?
-2. In your own words, describe the purpose of Proverbs as it is stated in 1:2-6.
-3. What is the first principle of wisdom? What does this phrase mean? What does Miles mean when he says that, “wisdom and folly are presented in a theological concept and characterized as being found in relationship?”
-4. Why are the 15 “my son” wisdom poems put in the context of fathers and mothers teaching the sons, even though they also apply to daughters? What is the form for each of these poems? Choose another poem besides Proverbs 3:1-10 and show how each of the elements is present.
-5. What does it mean that many of the proverbs, especially in chapters 10-31, use “poetic contrast by antithesis.” What does this mean? Write out a couple examples.
-6. Some proverbs are only contextually true. What does that mean? Explain the example Miles uses as an illustration. Find one other example and explain it.
-7. What does Miles mean when he says that the proverbs are not promises, but rather that they indicate the best route to a desired end. What is a proverb that people sometimes take as a promise even though it is not meant to be one? What is a proverb that has been helpful in your life to keep you headed in the right direction?
-8. How does Matthew 12:42 indicate that Jesus is the true and better wisdom? What are some examples in the ministry of Jesus where people were astounded at his wisdom?
-9. What is the connection between Proverbs 8 and Colossians 1?
-10. How does 1 Corinthians 1:24 and James 3:17-18 describe Jesus as the embodiment of wisdom? What is a way that you can be the embodiment of wisdom in your life today?
+## From the course handouts
+
+The handout lists the fifteen "my son" wisdom poems of Proverbs 1–9: avoid sinful enticement (1:10–33); acquire wisdom (2); trust in the Lord with all your heart (3:1–10); the value of discipline (3:11–20); the Lord your confidence (3:21–35); wisdom is supreme (4:1–9); the way of the wicked is darkness (4:10–19); guard your heart (4:20–27); the adulteress's path leads to death (5:1–6); in full view of the Lord (5:7–23); the ant and the sluggard (6:1–19); the fire, the thief and the adulterer (6:20–35); Lady Folly (7:1–23); Lady Wisdom (7:24–8:31); and wisdom, folly and the fear of the Lord (8:32–9:18).
+
+## For discussion
+
+1. Proverbs points to the best route to a desired end; it is not a list of guarantees. Which proverb have you heard treated as a promise, and how should it be read?
+2. Some proverbs are true only in the right situation (compare Proverbs 26:4–5). How do you decide which wise word fits the moment?
+3. Jesus is “greater than Solomon” and the wisdom of God (Matthew 12:42; 1 Corinthians 1:24). Where do you most need his wisdom this week?
 
 ## So what for my faith?
 
 Wisdom starts with fearing God, not with being clever. Proverbs won’t make my life perfect, but it can keep me from adding pain I don’t need. And when I need wisdom, I can look at Jesus, who is God’s wisdom in person, and ask him to make me pure, peaceable and gentle like him.
 
+## Answer key
+
+1. It was God’s gift in answer to Solomon’s request for an understanding mind (1 Kings 3).
+2. Introduction; “My son” poems (1–9); Proverbs of Solomon (10–22); Words of the Wise (22–24); Hezekiah’s collection (25–29); Agur (30); Lemuel and the excellent wife (31).
+3. “The fear of the LORD is the beginning of knowledge.” Fear means reverent trust and submission to the Creator, not terror or mere respect.
+4. Exhortation with a reason, the lesson, and a warning about the consequences.
+5. Wisdom is rooted in creation, and creation reached “very good” with the woman and marriage; so a good wife is wisdom’s climax.
+6. Wisdom applies truth to the situation: sometimes answering a fool drags you down; sometimes silence leaves him proud.
+7. They describe what usually happens, all else being equal, in a fallen world. Godly parenting is wise, but a child may still go astray; the verse is not a guarantee.
+8. Wisdom is pictured as present and delighting in God’s creation work; Colossians says all things were created through Christ, who is the wisdom of God.
 
 ---
 

@@ -55,31 +55,30 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does “building capital before change” mean?
+2. Why does a theology of worship reduce worship wars?
+3. How can a church reduce conflict over the budget?
+4. Why can claiming “God told me” escalate conflict?
+5. What critical questions should leaders ask in conflict?
+6. What is pulpit abuse, and why should it be avoided?
 
-1. What specific actions have you taken to create “capital deposits” so that when you suggest or implement change, you have enough to “withdraw” to cover the relational and emotional costs that you will incur in the process?
-2. What’s a change you made where you planned ahead and managed it well? What were the short and long-term effects? What would you do the same? What would you do differently?
-3. What’s a change you made where you did not plan or manage it well? What were the short and long-term effects? What would you do differently? What would you do the same?
-4. What situations in the history of your church have caused people to feel hurt and betrayed? What are you doing to build trust over a period of years?
-5. What are some priorities that you have for mission or vision that are different than ones that your elders or congregation have articulated so far? How will you convince them of the importance of your priorities so they will agree with you and support you before you begin planning and implementing them?
-6. What is a strategy that was effective in growing your church to this point but will not be effective in helping your church to grow to the next stage? How will get the support of your board and congregation to make the transition to a new strategy?
-7. What are events and people of the past of your church that should be celebrated and honored? How are you structuring your ministry to include and build on these?
-8. What are events and people of the past that left a legacy that needs to be overcome? How are you structuring your ministry to recognize and deal with these?
-9. What are elements of your church and its culture that should not be changed, at least for a while? How do these elements advance the mission and vision of your church?
-10. What are the strengths of your leadership style and gifts? What are your weaknesses? How do your leadership style and gifts fit with leading the staff, board and congregation of your church? What fits well? What do you need to work on? What are you doing on an ongoing basis to improve your leadership skills?
-11. What is your theology of worship? How will you communicate that to your staff, board and congregation? What procedures will you put in place to work out the practical implications?
-12. What is your plan for you and your staff to read and study together the book, “5 Dysfunctions of a Team,” by Patrick Lencioni? What activities are you planning to build a team identity?
-13. How do you structure your congregational business meeting to focus on mission and vision so your congregation has a context in which to understand your budget?
-14. When there is a conflict in your church and one or both parties claim that their position is, “God’s will,” why does that often escalate the conflict? What can you do that is helpful in situations like this? (27:35)
-15. What is a conflict that you have been avoiding? What can you do today to set a specific time and strategy to deal with it?
-16. What is a situation in your church that the board made a decision based on consensus, not unanimity? How are they doing in supporting that decision as a group? How will you advise and encourage them in the future when these types of issues arise?
-17. What is a conflict you have had where the real issue isn’t what the conversations have been about? What can you do in a conflict you are having right now, or in future conflicts, to clarify what the real issue is?
-18. What is a time that you have considered preaching in a way that would be directed at one person or group? What do you do to avoid that urge?
+## For discussion
+
+1. What does it mean to build trust before making changes?
+2. How can you ground a disagreement in Scripture rather than personal preference?
 
 ## So what for my faith?
 
 In my own disagreements, I can slow down, ask what the real issue is, consider what I might be doing wrong, watch for the enemy’s schemes, and refuse to wound others, even when I’m right.
 
+## Answer key
+
+1. Earn trust through competent, caring, consistent ministry before making changes, which always cost trust.
+2. It moves the debate from personal taste to shared biblical principles, such as worship as response to revelation.
+3. Involve people early, frame the meeting around mission and vision, celebrate results, explain strategy, then show the cost.
+4. It forces others to argue with God, turning disagreements into black-and-white battles.
+5. What’s the aim? What’s the real issue? What am I doing to provoke this? What is the adversary doing?
+6. Using sermons to target a critic; it misuses God’s Word and neglects the whole congregation.
 
 ---
 

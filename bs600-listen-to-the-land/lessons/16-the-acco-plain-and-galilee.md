@@ -55,22 +55,30 @@ Joshua 19:10–39 · Judges 5:21 · 2 Kings 15:29 · Isaiah 7:14 · Isaiah 9:1�
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why didn’t Israel make much use of Acco’s harbor?
+2. How do Upper and Lower Galilee differ?
+3. What did the Horns of Hattin contribute to eastern Lower Galilee?
+4. How might Sepphoris have shaped Jesus’s upbringing?
+5. Why did Isaiah call the region “Galilee of the Gentiles”?
+6. What new challenge did Alexander’s empire bring to the Jewish people?
 
-1. What nations near Israel were known for using the sea for transporting goods for trade? In the writings of the people of Israel, how do they describe the sea?
-2. What is alluvial soil? Why is alluvial soil abundant on the Acco Plain?
-3. What is the difference in elevation of the two Galilees? What is the geographical feature that separates these two areas?
-4. What is the weather and vegetation like in Upper Galilee? Why?
-5. What type of geographical feature is the Horns of Hittim? How did it affect the area of Lower Galilee?
-6. What factors in Lower Galilee make it a productive place for agriculture? Why is it a good place for roads? What makes it such a desirable place to live and travel compared to Judah and upper Galilee?
-7. What are the three major valleys in Lower Galilee? What are the ridges that define them?
-8. How did Assyria influence “gentile Galilee?” In what time period did this happen? What were the promises that Isaiah prophesied that were fulfilled during that time? How was the fulfillment in Isaiah’s time similar to the way Christ fulfilled them in his ministry? What are you doing in your life and in your faith community to live in a way that continues to bring the light of God into the lives of people in the world around you?
-9. Why was the influence of the Greek empire on the people of Israel different from the influence of the Egyptian, Assyrian, Babylonian and Persian Empires? What is one example in the New Testament of Greek influence on the culture of the people of Israel? In what areas are you currently challenged in how to live by faith in your culture? What is one thing that God has revealed to you recently that you have put into practice?
+## For discussion
+
+1. Galilee was rich and open to the nations. Why might Jesus have chosen to minister there?
+2. How can open crossroads be opportunities for the gospel?
 
 ## So what for my faith?
 
 Galilee’s abundance came with constant pressure from outside cultures. My life has a lot of open roads too, and I have to choose what I let shape me. Yet the darkest places were promised the first light: God’s light came first to the region that had suffered first and longest.
 
+## Answer key
+
+1. Israel was land-oriented and saw the sea as chaos; seafaring belonged to the Phoenicians.
+2. Upper Galilee is high, rainy and forested with few roads or stories; Lower Galilee has lower ridges, broad fertile valleys and many roads.
+3. Basalt: rich black soil and durable stone for building and grinding.
+4. Joseph likely worked there, so Jesus would have seen a city built on a Roman pattern with a strong Jewish population, a different way of life from his village.
+5. Assyria conquered Naphtali and Zebulun first, deporting Israelites and bringing in Gentiles.
+6. Hellenism, a Western culture with new language, philosophy, religion and entertainment, forced Jews to decide how far to adapt.
 
 ---
 

@@ -47,19 +47,30 @@ James 2:1–4
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What problems can designated giving cause?
+2. Why does the lecturer question separate faith-promise budgets?
+3. When can church debt be appropriate?
+4. What controls help prevent embezzlement?
+5. What are the arguments for and against a pastor knowing what people give?
+6. How should a church handle the pastor’s salary in budget reporting?
 
-1. What is your current policy on designated gifts? Why does Dr. Johnson say that it is better for the church to determine their priorities in the budget then people give to the general budget? Are there changes that you can make to your church budget to reflect this approach?
-2. What is the purpose of “faith-promise” offerings? What are the advantages? What are the disadvantages? Would you encourage or discourage the use of this approach in your church? Why?
-3. What is the process in your church for proposing, creating and approving a budget? What is your process for soliciting and evaluating input so that people feel heard and you are considering accurate and relevant information? How do you determine and communicate which budget items will get paid first?
-4. What are your policies for spending the church’s money? What are your policies for reporting expenditures? How often and by whom are these expenditures audited?
-5. Who handles money in your church? What are your procedures for making deposits and balancing the accounts? How often and by whom are the accounts audited?
-6. What are the pros and cons of not knowing as a pastor, how much people in your church give to the church? What are the pros and cons of knowing? What is your position as a pastor on whether or not to know, and why?
+## For discussion
+
+1. Why might giving to the general budget serve the church better than designating gifts?
+2. How can a church handle money in a way that builds trust?
 
 ## So what for my faith?
 
 Giving to my church is an act of trust in God and in the leaders he has placed there. I can give faithfully to the general work, not only to causes I like, and support careful accountability so God’s money is handled honorably.
 
+## Answer key
+
+1. It bypasses shared budget decisions, can circumvent leaders, and leaves basic operating costs underfunded.
+2. It can make one kind of giving seem more spiritual, when all giving should be faith-filled and promised.
+3. When it serves the mission, is manageable, and is paid off with discipline, as with a needed building.
+4. Prompt deposits, two signatures on checks, term limits for treasurers, verifying systems, and periodic audits.
+5. Not knowing guards against favoritism; knowing lets a pastor shepherd, since giving reveals the heart.
+6. Present total staff costs rather than individual salaries, and explain the guidelines used to set pay.
 
 ---
 

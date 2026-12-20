@@ -43,16 +43,30 @@ Jonah 3:4, 10 · Jonah 4:2 · Jeremiah 18:5–11 · Micah 3:12 · Jeremiah 26:16
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why wasn’t Jonah a false prophet when Nineveh was spared?
+2. Where is the rule of conditional judgment stated directly?
+3. Why did Jonah run away?
+4. What is Isaiah 13 actually about, and how do we know?
+5. Name three other passages using cosmic language for historical judgments.
+6. What is literal and what is figurative in prophetic cosmic language?
 
-1. What is the first rule of prophecy mentioned that deals with judgment prophecies? How does that indicate God’s mercy? What has the Lord been speaking to you about recently that you need to repent of?
-2. What does Dr. Stein mean by saying that the prophets used, “Cosmic” language? How did they use it? Why did they use it? Why is it helpful to understand these passages in a poetic context? What is the core message that the prophets are trying to get across? How does this message apply to you personally and in the world today?
-3. What have you found particularly challenging about the genre of prophecy? How did this lecture help you better understand prophecy?
+## For discussion
+
+1. How should we read prophecies of judgment that seem to come with conditions attached?
+2. Why do the prophets so often use vivid, larger-than-life language? What were they trying to make their hearers feel?
 
 ## So what for my faith?
 
 God’s warnings are acts of mercy. He announces judgment so that people will turn and live. That should humble me when I’m tempted, like Jonah, to want God’s enemies punished. And it gives me hope: it is never too late to repent, because the God who rules the stars is quick to show mercy.
 
+## Answer key
+
+1. Judgment prophecy carries an unstated condition: if they repent, judgment won’t come. Nineveh repented.
+2. Jeremiah 18:7–10 (the potter and the clay).
+3. He knew God was merciful and would spare Nineveh if it repented, and he wanted it judged.
+4. Babylon’s fall to the Medes; the context names Babylon (13:1, 19) and the Medes (13:17).
+5. Any three: Jeremiah 4:23–28 (Jerusalem); Ezekiel 32:7–8 (Egypt); Jeremiah 15:9; Amos 8:9; Isaiah 24:23; Habakkuk 3:11.
+6. The imagery of heavenly signs is figurative; that God will truly bring judgment is literal.
 
 ---
 

@@ -52,17 +52,34 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What four factors guided the church in recognizing the canon?
+2. How are Mark, Luke and Acts connected to apostles?
+3. Why does the New Testament put the Gospels first, even though they were not written first?
+4. Explain the difference between “an authoritative collection of books” and “a collection of authoritative books.”
+5. When did Romans become authoritative, and why?
+6. How do Paul’s own statements support treating his letters as Scripture?
+7. If a lost letter of Paul were discovered, should it be added to the canon? Why or why not?
+8. When was the canon completed, and when was it recognized?
 
-1. What are the four criteria for recognition in the canon and why are they each important?
-2. Distinguish between “an authoritative collection of books” and “a collections of authoritative books.” Who argued each position? What is problematic about the former camp?
-3. Why should we understand the canon to be closed? How does the Lord’s superintendence of the writing and preservation of our Scriptures give us confidence in our canon?
-4. Why is it important to ask if our view of scripture is in harmony with the authors view of what they wrote?
+## For discussion
+
+1. What criteria did the church use to recognize which books were Scripture?
+2. Does the church give the books their authority, or recognize the authority they already have? Why does it matter?
 
 ## So what for my faith?
 
 The Bible’s authority does not rest on a church vote but on God, who breathed out these words and then guided his people to recognize them. That gives me confidence to read Scripture not as advice to consider but as God’s Word to trust and obey, just as Paul expected his first readers to do.
 
+## Answer key
+
+1. Apostolic authorship or connection; continual and widespread use in the church; agreement with the rest of Scripture; and the superintending guidance of the Holy Spirit.
+2. Mark preserves Peter’s memoirs; Luke and Acts come from Paul’s companion Luke.
+3. The arrangement is logical: the story of Jesus comes first, then Acts, the letters and Revelation.
+4. The first (Roman Catholic) means the church gave the books their authority; the second (Protestant) means the books were already authoritative from God and the church only recognized them.
+5. When Paul wrote it, because he wrote under the inspiration of the Holy Spirit.
+6. He told churches to read his letters publicly and share them, called his words a command of the Lord, and expected them to be obeyed.
+7. Stein thinks probably not; it would lack the long, widespread use of the church and the Spirit’s guidance through that history, though apostolic origin and agreement with Scripture would count in its favor.
+8. Completed when the last book was written (probably the AD 90s); recognized as a whole by about AD 400.
 
 ---
 

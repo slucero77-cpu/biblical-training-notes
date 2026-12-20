@@ -47,16 +47,30 @@ Luke 1:1–4 · Acts 1:1–5 · Acts 4:27 · Acts 16:9–17 · Acts 20:1–5 · 
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Name four things the Gospels teach us about the early church.
+2. Give three reasons for thinking Luke and Acts have the same author.
+3. What are the “we” sections, and what do they suggest about the author?
+4. How did Hobart and Cadbury differ about the language of Luke-Acts?
+5. Why is the tradition that a non-apostle wrote Luke-Acts considered reliable?
+6. What is the main reason some scholars deny Lukan authorship?
 
-1. We are given four accounts of Jesus’ life, death and resurrection in the Gospels, but only one account of the early church. Why was it important that Luke include this second installment to his Gospel account? In what ways is this record valuable in understanding scripture and the role of the Church in God’s plan of redemption?
-2. List the five sources Dr. Stein references for learning of the history of the early church. What are you eager to learn about the early church from these lectures?
-3. According to Dr. Stein, the only reason to doubt Luke’s authorship of Acts is if you approach the text with an anti-supernatural bias. Are there particularly biases that you may have that could inhibit your study as you walk through this course?
+## For discussion
+
+1. We have four Gospels but only one account of the early church. Why was it important for Luke to write this second volume?
+2. What are you most eager to learn about the early church, and why?
 
 ## So what for my faith?
 
 Luke was there for much of what he wrote, and he wrote carefully. That means I can read Acts as a trustworthy account of how God actually worked, not as legend. The same God who moved through ordinary people like Luke and Paul is at work in my church today.
 
+## Answer key
+
+1. The Old Testament was their Bible; baptism was the entry rite; the Lord’s Supper was repeated; the Lord’s Prayer marked believers (also: Greek language, the Spirit, ethics, the already/not yet kingdom, the Twelve as leaders).
+2. Both address Theophilus; Acts 1:1 refers to a former book; Acts begins where Luke ends; style, vocabulary and theology match (Acts 4:27 echoes Luke’s Herod scene).
+3. Passages where the narrator says “we” (Acts 16, 20–21, 27–28); the author traveled with Paul and is distinct from the companions named.
+4. Hobart said the medical vocabulary showed a physician wrote it; Cadbury showed educated non-doctors wrote the same way, so it is not proof.
+5. It runs against the church’s tendency to assign gospels to apostles, so no one would have invented it.
+6. An anti-supernatural bias: the belief that an eyewitness could not report miracles.
 
 ---
 

@@ -50,17 +50,30 @@ Matthew 20:1–16 · Luke 15:1–2, 11–32 · Luke 18:2 · Mark 12:29–31 · M
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why do “God is sovereign” and “justification by faith” fail as the main point of the vineyard parable?
+2. What are the three sub-rules for finding the main characters and point?
+3. How does reversing the order of payment show the parable’s emphasis?
+4. Whom were these two parables aimed at, and why?
+5. Name two vivid details in the picture part of the prodigal son.
+6. Why can’t Tertullian’s allegory be Jesus’ meaning?
 
-1. What is the Rule of End Stress? How does this help us interpret difficult parables?
-2. How does evaluating direct discourse help us in interpreting parables?
-3. When interpreting the parable of the workers, what are some of the problems with the allegorical interpretation? How would you interpret it using the four principles? How does the Rule of the End Stress used in this parable? How is direct discourse used? What did you learn about God and how will you live differently?
-4. When interpreting the parable of the workers, what are some of the problems with the allegorical interpretation? How would you interpret it using the four principles? How does the Rule of the End Stress used in this parable? How is direct discourse used? What did you learn about God and how will you live differently?
+## For discussion
+
+1. What did Jesus' first hearers understand when they heard the parable of the tenants in the vineyard?
+2. How does knowing the original setting of a parable keep us from reading our own ideas into it?
 
 ## So what for my faith?
 
 Can I rejoice when someone who lived far from God is welcomed home, or do I keep score? These parables expose the older brother in me. God’s generosity is not unfair to me; it is the only reason I’m in the house at all. The party is going on, and the Father is inviting me in.
 
+## Answer key
+
+1. The owner isn’t free with the first workers (he must pay them fairly), and the first workers are paid for work, not by grace.
+2. Who the main characters are (usually two or three), what comes at the end, and where direct discourse and the most space fall.
+3. Told Jesus’ way, it ends with grumbling and the owner’s question, putting the focus on the resentful first-hour workers.
+4. At Pharisees and scribes who grumbled that Jesus welcomed sinners.
+5. Any two: feeding pigs for a Gentile; craving the pigs’ food; the father running; the robe and ring; “this son of yours.”
+6. His hearers could not have understood those details as baptism or the Lord’s Supper.
 
 ---
 

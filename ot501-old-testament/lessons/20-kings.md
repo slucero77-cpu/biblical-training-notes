@@ -54,25 +54,31 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What three purposes does Kings serve?
+2. How is Solomon’s reign structured, and where does it turn?
+3. Which of Deuteronomy 17’s restrictions did Solomon break?
+4. What standard is used to evaluate the later kings?
+5. Why was idolatry treated more severely than other sins?
+6. How do Elijah and Elisha act out exile and return?
 
-1. After David dies, which king’s reign does the book of Kings begin with? What event is the high point of Israel’s monarchy? What is the low point of Israel’s monarchy? At the low point, what ends in Israel for all time?
-2. What is the first purpose of Kings? How is it partially fulfilled in Solomon? How is it ultimately fulfilled in Jesus?
-3. What is the second purpose of the book of Kings? Why is this important in understanding God’s character and how he is faithful to keep his covenant? How does this give you assurance that God will be faithful in his relationship to you, even when circumstances are difficult?
-4. What is the third purpose of the book of Kings? In what ways is Solomon a type of the first Adam?
-5. What did Solomon do in the first 20 years of his reign that demonstrated his wisdom? What celebration culminated the first 20 years of Solomon’s reign? Why was this the high point for the nation of Israel?
-6. What was the purpose of Yahweh appearing to Solomon at the beginning of the second 20 years of his reign? What does Solomon do to violate each of the three restrictions that God had set up for kings in Deuteronomy 17:14-20? What happens as a result? What is something in your life that the Lord is speaking to you about? How are you responding?
-7. Before he became king of the northern 10 tribes, what did God offer Jeroboam in I Kings 11:38? What did Jeroboam do in response to God’s offer?
-8. What is different about the sins of David and the sins of Jeroboam that causes God to keep a descendant of David on the throne, but judge Jeroboam by removing the inheritance from his family? How do you apply this principle to your relationship to God today?
-9. In Elijah’s last trip, how is the route that he takes symbolic of the exile that is coming?
-10. How do Elisha’s ministry and miracles prepare people for a return from exile? How do they point forward to Jesus?
-11. As the people of Israel lived in exile, what was their ultimate hope? How did God communicate this to Daniel? As you live through the experiences of your life, why do you have hope because of what Jesus did? How does that give you encouragement to live your life each day as you wait?
-12. How did Solomon’s life and the temple he built point forward to Jesus as the ultimate seed of David and the true and better temple?
+## For discussion
+
+1. Kings shows God keeping his covenant promises even while judging his people. How does that give you assurance in your own failures?
+2. Jeroboam was offered a lasting house if he obeyed (1 Kings 11:38), but he turned to idols. What “calves” are we tempted to set up to secure our own future?
+3. Elisha's miracles hinted at a return from exile. How do they point forward to Jesus?
 
 ## So what for my faith?
 
 Solomon knew more Scripture and wisdom than anyone, yet his heart drifted after many loves. I need more than knowledge; I need a heart wholly devoted to God. God keeps his word to bless and to curse, and because the curse fell on Christ, my blessing is sure. Resurrection is my true homecoming.
 
+## Answer key
+
+1. To show the Davidic promise fulfilled typologically in Solomon, to explain that exile came from Israel’s idolatry, and to show the Mosaic covenant was temporary and pointed to a better king.
+2. Two 20-year halves, each beginning with a dream; the first is positive (wisdom, temple) and the second turns to warning and decline (1 Kings 11).
+3. All three: many horses from Egypt, many wives and great wealth.
+4. Whether he walked in the ways of David or of Jeroboam son of Nebat.
+5. Sacrifices covered ordinary sins, but idolatry broke the covenant relationship itself, like marital unfaithfulness.
+6. Elijah leaves the land by parting the Jordan (exile); Elisha returns across it (return), and both are linked to resurrection.
 
 ---
 

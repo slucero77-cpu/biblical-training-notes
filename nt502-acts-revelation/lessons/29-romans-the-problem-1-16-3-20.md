@@ -44,17 +44,30 @@ Rom 1:16–32 · Rom 2:1–29 · Rom 3:1–20 · Hab 2:4 · Ps 14:1–3 · Ps 5:
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. State the theme of Romans in 1:16–17.
+2. Why does Paul describe the problem before the remedy?
+3. What three things did God “give them up” to?
+4. How does Paul show that Jews too are guilty?
+5. How should Romans 2:7 and 10 be understood in light of justification by faith?
+6. What is Paul’s conclusion in 3:9–20?
 
-1. Paul begins his detailed explanation of the gospel by first presenting the problem of man. Describe the problem.
-2. Paul first addresses the Gentiles and then turns to the Jews. Why is it important to start with the problem?
-3. How does he elaborate on the primary problem of the Gentiles? How does he explain the primary problem of the Jews? In what ways is it different and in what ways is it the same?
-4. We now live in a world that can be described as “post-truth” — we all make our own truth and nobody has any right to question it. How do we help a post-truth world see the problem of sin that Paul lays out? Desribe how you would explain it.
+## For discussion
+
+1. Paul begins with humanity's problem: all have sinned. Why must the bad news come before the good news?
+2. In a culture that says each person defines their own truth, how does Romans 1–3 speak?
 
 ## So what for my faith?
 
 I cannot appreciate grace until I see how deep my need is. It is easy to cheer when sin is exposed in others; Romans 2 turns the mirror on me. Every mouth is stopped, mine included, and that is exactly where the good news begins.
 
+## Answer key
+
+1. The gospel is God’s saving power for all who believe, Jew and Greek, revealing a righteousness from God received by faith.
+2. People only value a cure when they know how serious their condition is.
+3. Idolatry and impurity; dishonorable passions; a debased mind leading to social sins.
+4. They do many of the same social sins, presume on God’s kindness and covenant, and break the law they possess.
+5. They describe those who seek God and, hearing the gospel, believe and follow Christ, not people earning salvation by works.
+6. Jews and Gentiles alike are under sin; no one is righteous; the law brings knowledge of sin, not justification.
 
 ---
 

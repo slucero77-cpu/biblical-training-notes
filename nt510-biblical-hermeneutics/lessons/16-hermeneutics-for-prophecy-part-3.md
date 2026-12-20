@@ -48,18 +48,30 @@ Acts 2:16–21 · 2 Chronicles 7:14 · Psalm 22:1 · Isaiah 7:14 · Mark 13:1–
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is Stein cautious about sensus plenior?
+2. How might 2 Chronicles 7:14 apply today?
+3. What does the “impressionistic painting” image teach about reading Revelation?
+4. Which parts of Mark 13 refer to the fall of Jerusalem, and how can we tell?
+5. What was the original “desolating sacrilege”?
+6. What about Christ’s return is certain, whatever the imagery?
 
-1. Define sensus plenior. Do you agree with Stein’s assessment of seeking sensus plenior in a text? Why or why not?
-2. Has studying the figurative nature of prophecy alleviated some of the challenge of interpreting prophecy? Why or why not?
-3. What are some elements of the prophecy in Mark 13 that were fulfilled in the fall of Jerusalem in 70 a.d.? In what ways could this prophecy also refer to the second coming of Christ?
-4. In 1 Thessalonians when Paul refers a trumpet blowing to announce the second coming of Jesus, do you think it’s figurative or literal? Why? When you read prophetic passages, why is it important to be aware of the tension between viewing the language as “impressionistic” or “scientific?”
-5. What are a couple prophecies that were made in the Bible that were later fulfilled? How does this give us confidence in God’s faithfulness and power? How does this encourage you to live by faith and trust God in your life today?
+## For discussion
+
+1. Can a prophecy carry a fuller meaning than its human author understood? How would you guard that idea from abuse?
+2. How does Mark 13 mix near events and far events, and how should that shape the way we talk about the end times?
 
 ## So what for my faith?
 
 Wars and headlines are not a countdown clock; Jesus said not to be alarmed. My job is to stay faithful, endure and share the Gospel. I may not know how literal the trumpet is, but I know the One who is coming. When he does, no one will miss it.
 
+## Answer key
+
+1. Only inspired writers can see such meanings, after the fact; we couldn’t have found them on our own, and a passage that applies to the present event needs no hidden meaning.
+2. As an implication: God will heal any nation that truly humbles itself and repents.
+3. Don’t press the details; step back and see the overall impression (security, glory, God’s victory).
+4. Verses 14–23 and 28–31: fleeing to the mountains, winter, and “this generation” fit AD 70.
+5. Antiochus Epiphanes’ desecration of the temple in 167 BC.
+6. That he will come and everyone will know it.
 
 ---
 

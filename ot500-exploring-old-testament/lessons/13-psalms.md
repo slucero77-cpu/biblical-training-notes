@@ -45,16 +45,30 @@ Psalm 1 · Psalm 3 · Psalm 12 · Psalm 22 · Psalm 23 · Psalm 110 · Psalm 119
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the four kinds of misery described in lament psalms, and why is the language standardized?
+2. What are the six elements of a lament (ACTDAP)?
+3. How should we understand imprecatory psalms?
+4. What are the parts of a thanksgiving psalm and of a hymn?
+5. What is biblical wisdom, and how do wisdom psalms teach it?
+6. Why should we be cautious about the historical notes in psalm headings?
 
-1. Why are the psalms so full of lament? How could practicing lament change your prayer life?
-2. What is the structure of a thanksgiving Psalm? Why is it important to not forget the second element in a thanksgiving Psalm? How can you implement this in your prayer life?
-3. Which Psalm types have both individual and corporate elements? How could you find a way to pray some of these Psalms in a corporate gathering?
+## For discussion
+
+1. Which type of psalm fits your life right now: lament, thanksgiving, praise, or trust?
+2. How could knowing the psalm types help you pray them?
 
 ## So what for my faith?
 
 No matter what I am facing, the psalmists have been there, or worse, and they invite me to put my own trouble in the blank and bring it to God. Even when I am pleading for help, I can also trust, expect rescue and praise him. And when he answers, I should come back with thanks and tell others what he did.
 
+## Answer key
+
+1. Enemies about to kill you, facing death, confinement and drowning; the standard language lets any sufferer apply the psalm to their own trouble.
+2. Address, complaint, trust, deliverance plea, assurance and praise.
+3. As vivid pleas for God to destroy the believer’s troubles (the “enemies”); Psalm 137 is a special case asking God to repay Babylon.
+4. Thanksgiving: introduction, misery, appeal, rescue, testimonial. Hymn: summons, reasons, recapitulation.
+5. The ability to make right choices; wisdom psalms contrast the good way and the bad way, as in Psalm 1.
+6. The headings differ widely among the Hebrew, Greek, Latin and Syriac versions, showing that many were added later.
 
 ---
 

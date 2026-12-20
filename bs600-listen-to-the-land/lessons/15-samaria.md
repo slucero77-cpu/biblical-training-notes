@@ -51,20 +51,30 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why did Omri move the capital to Samaria?
+2. Why did Assyria deport conquered peoples, and what did it do with the land?
+3. How did the Babylonian exile shape Jewish identity?
+4. How did the split between Jews and Samaritans develop?
+5. Why does the Samaritan argument for Gerizim make sense from the Pentateuch alone?
+6. What does John 4 reveal when read with this background?
 
-1. What were some advantages of Omri changing the capital city to Samaria? What did Herod the Great build there? Why?
-2. When Assyria conquered an area, what was their strategy for subjugating it? How does this affect the way people worshipped God in this area?
-3. Why was it difficult for the people of Israel to preserve their worship of God and religious practices during their captivity in Babylon? What did they do about it? What do you do to worship God authentically while living in a secular culture?
-4. Why was there a conflict between the tribe of Judah and the northern tribes of Israel when Persia allows the Judeans to return and rebuild the temple in Jerusalem?
-5. Who was the leader that began to rebuild the temple in Samaria? How did he persuade a priest from Judah to help him? What were the similarities and differences of the religious heritage of the Samaritans and the people of Judah?
-6. What do the Jews cite as two references to Jerusalem in the Torah? Why do the Samaritans disagree? How does this affect the belief of each group about where the temple to God should be built?
-7. Why was it unusual that Jesus would walk through Samaria? Why was the woman at the well in the middle of the day? What can we learn from the conversation that she has with Jesus?
+## For discussion
+
+1. How does the history of Samaria explain the tension between Jews and Samaritans?
+2. How does Jesus' welcome of Samaritans challenge your prejudices?
 
 ## So what for my faith?
 
 Centuries of hurt divided Jews and Samaritans, each sure they were God’s true people. Jesus walked straight into that divide, sat down with a hurting woman, and offered living water. I’m called to cross the lines my group draws, and to see people whose pain makes them avoid others, as Jesus did.
 
+## Answer key
+
+1. It looked toward the coast and the international road, letting a strong king reach beyond the hills.
+2. Land holds memory that fuels revolt; Assyria scattered the people and brought in other peoples, who blended God’s worship with their own gods.
+3. Without land or temple they collected and edited Scripture, formed synagogues, and defined Jewish practice; Judeans became “Jews.”
+4. Returnees rejected northern help in rebuilding the temple, a priestly marriage led to an expulsion, and the Samaritans built their own temple on Gerizim; hostility grew for about 400 years.
+5. In the Pentateuch Shechem and Gerizim are central and Jerusalem barely appears, and they read Moriah as Gerizim.
+6. Jesus deliberately crossed a deep ethnic and religious divide, treated a hurting woman with respect, and spoke to her questions about worship and the Messiah, and a Samaritan town came to believe.
 
 ---
 

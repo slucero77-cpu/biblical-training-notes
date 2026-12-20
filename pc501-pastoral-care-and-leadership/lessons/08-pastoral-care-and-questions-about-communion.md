@@ -43,19 +43,30 @@ Acts 2:42 · Acts 20:7 · 1 Corinthians 11:17–34 · 1 Corinthians 11:29–30
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What biblical evidence suggests communion should be frequent?
+2. Describe the range of positions on “fencing the table.”
+3. Why does the lecturer question using 1 Corinthians 11 to bar unbelievers?
+4. Why does he discourage communion at weddings?
+5. How should someone struggling with sin approach the table?
+6. How might a pastor address corporate division through communion?
 
-1. What does Dr. Johnson think the Biblical model is for how often we should celebrate communion? Do you agree? If not, why not. If so, why? Will you change how often you celebrate communion at your church? If so, how will you work with your leadership and congregation to make that change?
-2. Who can currently participate in communion at your church? Do you think you should change your policy? If not, why not? If so, why, and how will you work with your leadership and congregation to make that change?
-3. What are the pro’s and con’s of celebrating the Lord’s Supper as part of a wedding ceremony.
-4. What are the pro’s and con’s of serving wine and/or grape juice in the Lord’s Supper? Do you think your church should change what they are currently doing?
-5. What are some creative ways you could celebrate communion in your church that would encourage people deepen their participation in community? How will you include the staff, leadership and congregation in adding this variation?
-6. What can you do as a pastor to preach about the Lord’s Supper and write out your position? How will you integrate this so people at different entry points for your church will understand the importance and significance of the Lord’s Supper?
+## For discussion
+
+1. Where Scripture is silent on communion practice, how can believers hold their views with charity?
+2. Why should the table stay central in the life of the church?
 
 ## So what for my faith?
 
 The table is not for the perfect but for the forgiven. Instead of staying away when I feel unworthy, I can use communion to confess, make things right with others, and celebrate grace, while asking whether my church family is truly at peace.
 
+## Answer key
+
+1. Acts 2:42, Acts 20:7 and 1 Corinthians 11 show it as part of the church’s regular gatherings.
+2. Members only; believers walking with God; any believer; or everyone present.
+3. The passage addresses the church’s own conduct, especially its divisions, not outsiders.
+4. Communion should be shared by all present, and a wedding with mixed guests watching a couple partake treats it as something it is not.
+5. Not by abstaining, but by using the moment to confess, repent and then celebrate forgiveness.
+6. With humility and grounded in 1 Corinthians 11, he might pause corporate communion until people work at reconciliation.
 
 ---
 

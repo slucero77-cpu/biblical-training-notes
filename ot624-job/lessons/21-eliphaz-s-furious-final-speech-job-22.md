@@ -43,18 +43,30 @@ Job 22 · Job 21:14–16 · Job 7:19 · Job 10:6, 14 · Job 14:3, 6 · Job 1:16 
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does Eliphaz’s claim that righteousness does not benefit God undercut his own argument?
+2. How is “Is it for your piety that he rebukes you?” ironically true?
+3. What sins does Eliphaz accuse Job of, and why were they serious in Israel?
+4. How does Job’s actual speech contradict the claim that he thinks God doesn’t see?
+5. How does Eliphaz twist Job’s words from chapter 21?
+6. What is the irony in Eliphaz’s final promise about intercession?
 
-1. How does it benefit God when you live your life in a righteous way?
-2. How does Dr. Garrett summarize the nihilist theology of the, “night spirit?”
-3. What does Eliphaz say to twist Job’s words, be cruel to him and attribute things to Job that Job did not say? How do you respond to people when they do that to you?
-4. When someone who was poor was forced to borrow money to survive, what did they often offer as collateral? Why did Jewish law require that it be returned each night? Who is there in your sphere of influence that God wants you to help? How does he want you to do it in a way that is productive and compassionate? [12 minutes]
-5. How was the Jewish essence of the concept of righteousness more than avoiding certain activities? What does Eliphaz accuse Job of not being righteous?
+## For discussion
+
+1. Eliphaz invents sins to fit his theory. When are we tempted to make facts fit our assumptions?
+2. What does this teach about humility in counseling others?
 
 ## So what for my faith?
 
 God is not indifferent to my righteousness. He takes joy in it, as a father in his child. And Eliphaz warns me how far anger can carry me: from kind counsel to outright falsehood about a friend. The humbling twist is that the man Eliphaz accused became the one who prayed for him.
 
+## Answer key
+
+1. If righteousness doesn’t matter to God, then sin shouldn’t either, and retribution collapses.
+2. God did allow Job’s suffering precisely because Job was righteous, to prove his faith.
+3. Taking poor men’s cloaks, refusing food and water to the needy, neglecting widows and orphans; righteousness required generosity and protection of the weak.
+4. Job repeatedly complains that God watches him too closely and will not look away.
+5. He quotes Job’s description of the wicked as if it were Job’s own view, and takes Job’s “I stand aloof” for himself.
+6. Job will indeed pray for a guilty man and see him forgiven: Eliphaz himself.
 
 ---
 

@@ -53,22 +53,30 @@ Genesis 14:14–15 · Joshua 11:10–13 · Joshua 19:40–48 · Judges 4:2 · Ju
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is the Huleh basin so well watered, and why was its center hard to farm?
+2. What made Hazor such an important city?
+3. What does the story of the wise woman of Abel reveal about Israelite society?
+4. How did the tribe of Dan end up in the far north?
+5. Why does Genesis 14 say Abraham chased the kings “as far as Dan”?
+6. How does the setting of Caesarea Philippi shape the meaning of Matthew 16:13–23?
 
-1. What are the sources of water in the Huleh Basin? How is the soil formed there? What is the challenge for growing crops here and managing the ecosystem here?
-2. What biblical stories involve the city of Hazor? How do these stories indicate the economic and strategic importance of Hazor?
-3. What is there about the location of Abel-bet Maacah that makes it strategic?
-4. What can we learn from the story in 2 Samuel 20:15ff about Abel-bet Maacah in particular and the culture of the people of Israel in general?
-5. When the people of Israel first came to the promised land, where was the allotment for the tribe of Dan? Why didn’t it work out well? What did the people of the tribe of Dan do about it?
-6. What is unique about the design of the gate at Dan that was built about the time of Abraham? What does it tell you about the writers of the Hebrew Bible that the city is referred to as Dan in Genesis 14:14-15?
-7. In Matthew 16 when Jesus asks the disciples who people say that he is, why is it significant that they are in Caesarea Phillippi? When Jesus says about his church that, “the gates of Hades will not overcome it,” who is on the offense? Why does this make a difference? How does this make a difference as you interact with people in your sphere of influence and participate in your community of faith?
-8. What rabbinical practice is Jesus referring to by “binding and loosing?” Why was this a critical teaching for the disciples when they later were forming the church?
-9. What is the contrast that Jesus is making in Matthew 16 between the human power and authority symbolized in the buildings in Caesarea Phillippi and the suffering servant Messiah that he came to be and is modeling as a lifestyle for the disciples?
+## For discussion
+
+1. At Caesarea Philippi, a center of pagan worship, Peter confessed Jesus as the Christ. Where is your "Caesarea Philippi"?
+2. Why is it significant that Jesus asked "Who do you say I am?" in that place?
 
 ## So what for my faith?
 
 Jesus chose the most Roman place around to ask who he is, and to say that the gates of Hades will not hold out against his church. I’m not called to hunker down but to push into dark places with his self-giving love. And like Peter, I can confess Jesus rightly yet still want him to be the Messiah I expect; I need to let him define his kingdom.
 
+## Answer key
+
+1. It gets heavy rain, runoff from Upper Galilee and Bashan, and four huge springs; the basalt sill traps the water, making the middle swampy.
+2. It guarded the international road north toward Damascus at the head of the basin, with trade ties reaching Mesopotamia.
+3. Israel had recognized women leaders and a structure of larger “mother” cities that settled disputes for the villages around them.
+4. It could not hold its allotment near the Philistines, so it sought new land and conquered Laish, renaming it Dan.
+5. The writer used the name his readers knew, though in Abraham’s day the city was still called Laish.
+6. Surrounded by temples to Caesar and Pan and a “gate of Hades,” Jesus declared himself Messiah, promised his church would overcome Hades, and redefined messiahship as suffering love rather than Roman-style power.
 
 ---
 

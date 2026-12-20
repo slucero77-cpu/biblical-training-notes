@@ -54,24 +54,37 @@ Prov 12:4 · Prov 31:10 · Ruth 1:16–17, 20–21 · Ruth 2:1, 12 · Ruth 3:9�
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does it matter that Ruth follows Proverbs in the Hebrew Bible?
+2. Where does the phrase “woman of valor” appear, and who is the only woman given it?
+3. What three laws form the background of the story?
+4. Why is it shocking that Ruth is a Moabite?
+5. How does Ruth’s pledge in 1:16–17 contrast with Elimelech’s choices?
+6. What is the significance of “wings” in 2:12 and 3:9?
+7. Who is *peloni almoni*, and why is he not named?
+8. How does the book trace a movement from curse to blessing?
+9. What does the final genealogy show?
 
-1. Why does Ruth follow Proverbs in the Hebrew Bible order? What are the possible English translations of the Hebrew words, “esheth chayil”?
-2. In what ways is the plot of the story of Ruth similar to the plot of the story of Job?
-3. What nationality is Ruth? Why would this be shocking to readers in the Jewish culture?
-4. What does Leviticus 25:23ff teach about ownership of the land and redeeming land that someone has sold?
-5. How does Deuteronomy 25:1-10 describe the role of kinsman redeemer? Why would this be appropriate and important during the time Ruth lived?
-6. What does Deuteronomy 24:19-22 teach about the practice of gleaning?
-7. When Elimelech, Naomi and their sons went to Moab and their sons married Moabite women, what does this likely indicate about their future plans? Why is this consistent with the fact that this happened during the time of the Judges? How is this contrary to the importance that God placed on the Promised Land?
-8. Why does Miles say that Ruth 1: 16-17 is a statement of Ruth’s conversion? How is this opposite of what Elimelech did?
-9. In Ruth 2:12, what does it mean when it says that, “the God of Israel, under whose wings you have come to take refuge?” What are other references in Scripture where wings are associated with God’s presence?
-10. In chapter 3 what is Ruth asking when she requests that Boaz, “spread your wings over your servant?” How does Boaz respond?
-11. Why must Boaz go to the elders of the city before he marries Ruth? What genealogy is Ruth included in since she is married to Boaz? How does this point forward to Jesus and the gospel? Who do you know that God has unexpectedly redeemed from unexpected circumstances?
+## For discussion
+
+1. Ruth, a Moabite, took refuge under the wings of Israel's God (Ruth 2:12). What does her story say about who belongs in God's family?
+2. Boaz acted as kinsman-redeemer at a cost to himself. How does he point to Christ, and how can you show that kind of costly kindness?
+3. Naomi's story moves from emptiness to fullness. Where are you waiting for God to turn bitterness into blessing?
 
 ## So what for my faith?
 
 Ruth shows that no one is too much of an outsider to come under God’s wings. Like Naomi, I can feel that God has “brought me back empty” when he is actually working through people and events I overlook. Boaz points to Jesus, my Redeemer, who paid the price to bring me into his family and inheritance.
 
+## Answer key
+
+1. It presents Ruth as the living example of the woman of valor described in Prov 31; the book reads as a wisdom narrative.
+2. Prov 12:4; 31:10; Ruth 3:11. Ruth is the only woman called this.
+3. Redemption of land (Lev 25), levirate marriage (Deut 25), and gleaning (Deut 24).
+4. Moab began in incest and opposed Israel; Moabites were barred from the assembly. Yet Ruth becomes an ancestor of David and Jesus.
+5. Ruth leaves her land and gods to join God’s people; Elimelech left God’s land and gave his sons to Moab.
+6. The same word is “wings” and “corner of a garment.” Ruth seeks refuge under the Lord’s wings by asking Boaz to cover her in marriage, as God covered Israel in covenant.
+7. The nearer redeemer who refused to redeem; he is left nameless as a mark of shame, the opposite of Boaz.
+8. Naomi’s complaint (ch. 1) gives way to Boaz’s blessings (chs. 2–3), Ruth’s status as woman of valor, and the town’s blessing and Naomi’s restoration (ch. 4).
+9. God’s promised line runs from Perez to David through unexpected people, including a Moabite, leading to Christ.
 
 ---
 

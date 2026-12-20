@@ -50,18 +50,30 @@ Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Rut
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is Job confident he would be acquitted if he could meet God?
+2. What does Job mean by “when he has tested me, I shall come out as gold”?
+3. How is Job’s experience compared with the young Martin Luther’s?
+4. List several kinds of injustice Job describes in chapter 24.
+5. What partial answer to the problem of delayed judgment does Garrett offer?
+6. What are the three main failings of the friends’ theology?
 
-1. Why does Job want to state his case before God? How would you state your case before God for the way you are living your life? In what ways does God want you to improve?
-2. Why does Job describe God as a, “terror?” What is the solution that Job is hoping for?
-3. What are some of the examples Job gives of how evil people take advantage of others? What are some examples of ways that evil people have tried to exploit you? How do you deal with the emotions you experience when they aren’t punished right away?
-4. If God judged all evil immediately, there would be no more opportunities for anyone to repent. Who do you know that is not living in relationship to God right now? Are you praying for them? What are you doing to cultivate a relationship and show that you care about them?
-5. How does Dr. Garrett summarize what is wrong with the arguments of the three friends?
+## For discussion
+
+1. Job longs to meet God face to face. When has God seemed hidden from you?
+2. How did you keep seeking Him in that time?
 
 ## So what for my faith?
 
 Job felt God had become a terror. Many believers have felt the same. The answer is not to pretend God is small or that evil isn’t real, but to find the mediator who reconciles me to God. Because of Christ, the God who sees everything is not my terror but my Father, and I can face the world’s injustice honestly while waiting for his final judgment.
 
+## Answer key
+
+1. Because he truly is righteous, and he believes God is just and would find no sin.
+2. God’s testing will prove him pure, like refined gold, because he has kept God’s way.
+3. Both experienced God as a terrifying power they could not appease; both needed reconciliation through a mediator.
+4. Moving boundary stones, stealing flocks, seizing orphans’ and widows’ animals, debt slavery, unpaid laborers, murder, adultery and theft in the dark.
+5. Judging the whole world now would leave no future generations and no room for repentance.
+6. They make God hate his creation, reduce humans to worms, and produce a God no one could love.
 
 ---
 

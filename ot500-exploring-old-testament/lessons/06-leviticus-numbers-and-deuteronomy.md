@@ -45,21 +45,30 @@ Exodus 20:5–6 · Genesis 4:24 · Job 33:14 · Proverbs 6:16 · Proverbs 30:15�
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does numerical parallelism help explain “the third and fourth generation” in Exodus 20:5–6?
+2. What did “love” mean in ancient treaty language, and how does that shape the two great commandments?
+3. What does “Jacob I loved, Esau I hated” mean?
+4. What is the main goal of Leviticus, and what are some of its emphases?
+5. Why did Israel wander for forty years in Numbers?
+6. Why is Deuteronomy so important, and how is it structured?
 
-1. Discuss the doctrinal viewpoint which is often referred to as generational sin. Why is Exodus not referring to this concept in Exodus 20:5, and 34:7?
-2. How did your understanding of the term love change as a result of this lecture? Love has to do with action, how can you put this into practice in your life?
-3. Why is God concerned with the Israelites achieving holiness? What does this reveal about God’s heart for righteousness in his people? In other words, is the point of the holiness codes for God to illicit arbitrary moral obedience, or a way for fellowship between him and his people?
-4. Is God interested in the holiness of his people only in worship, or in regular life as well? How does this make you feel about your daily activities? What might you need to change?
-5. Why is it significant that the people are moving in divisions? What are they beginning to think about themselves? What does this say about God’s people cooperating to accomplish a mission?
-6. Why do the people doubt God’s leading? In your life how do you doubt God’s leading? What do you need to trust God more with?
-7. How might Deuteronomy be understood as the most important book of the Torah?
-8. Why does Deuteronomy have an extensive prologue? How does the content of this prologue remind us that God will be faithful to us? And therefore we should respond in faithfulness to him?
+## For discussion
+
+1. God wants to bless thousands of generations. How does that encourage you about your family's future?
+2. What does Israel's wilderness failure teach about trusting God?
 
 ## So what for my faith?
 
 God’s warning about the “third and fourth generation” turns out to be a promise: his heart is to bless thousands of generations. And loving him and my neighbor is not about working up a feeling; it is about loyal, practical action. I can obey the great commandments today, even on days my emotions lag behind.
 
+## Answer key
+
+1. “Three or four” is set against “thousands”: God limits punishment to generations that keep sinning, while his desire is to show steadfast love to thousands of generations who love him.
+2. Loyal action and alliance; so loving God and neighbor means doing acts of love, not just having feelings.
+3. God chose Israel for his covenant and did not make a covenant with Edom; it is the language of favor and alliance, not personal spite.
+4. Holiness; it covers sacrifices, priesthood, clean and unclean, atonement, sexual purity and food laws.
+5. Because the people doubted God and refused to enter the land, so that generation died off and their children entered instead.
+6. It restates the whole covenant for a new generation and is foundational for the rest of the Bible; it follows covenant structure (prologue, preamble, stipulations, document clauses, sanctions, witnesses) and ends with an epilogue introducing Joshua.
 
 ---
 

@@ -52,18 +52,34 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How is 2 Timothy different from 1 Timothy and Titus?
+2. What do we know about Timothy’s family, and why might Paul have felt especially close to him?
+3. What three images does Paul use in 2:3–6, and where else does he use them?
+4. How does Stein interpret “if we are faithless, he remains faithful”?
+5. About how old was Timothy, and why does it matter for 2:22?
+6. What does “God-breathed” mean, and which Scriptures did Paul have in mind?
+7. How does Paul’s outlook in 4:6–8 differ from his outlook in Philippians?
+8. What did Paul ask Timothy to bring, and what might the parchments have been?
 
-1. Take time to read through the four chapters of 2 Timothy. What would you say is the thrust of Paul’s message to Timothy? In other letters, written from an earlier time in prison, Paul expected to be released (Philippians 1:24, 2:24; Philemon 22). What is Paul’s expectation concerning the outcome of this imprisonment? How would this have affected his message?
-2. Paul had to endure the burden of desertion (1:15; 4:9–12), even as he faced the end of his life. Do you find any hints of despair in his letter? How would explain his courage and faith in light of these circumstances? How would you use this letter to encourage someone who faces a hopeless situation?
-3. In his exhortation to Timothy, Paul uses the analogies of a soldier, an athlete, and a farmer. How does Paul use each of these illustrations to prepare Timothy for the challenges that lay ahead?
-4. In the body of this letter, there are three distinct appeals calling for loyalty to the gospel as Paul had deposited it (1:6-2:13; 2:14-3:9; & 3:10-4:8). Each of these follows an “A-B-A” pattern. The center appeal follows this structure: [opposition-loyalty-opposition]. Even in this long section that focuses on false teachers, how does Paul offer hope to those who remain faithful? How does this offer hope to today’s church in the midst of culture that is routinely rejecting the Word of God?
-5. God being faithful to his character would include the judgment of the unrighteous — does that bother you? How does God always being faithful to his own character motivate missions?
+## For discussion
+
+1. Paul faced death and desertion in 2 Timothy, yet he was not in despair. What sustained him?
+2. Paul urged Timothy to pass the faith on to faithful people (2:2). Who are you investing in?
 
 ## So what for my faith?
 
 Paul’s last words are not regrets but “I have kept the faith.” I want to live so that I can say something like that at the end. That means steady endurance like a soldier, athlete and farmer, rooted in the God-breathed Scriptures, and continuing to grow even late in life, as Paul still wanted his books in prison.
 
+## Answer key
+
+1. It contains no church-order instructions about elders, deacons or households; it is personal counsel and a farewell.
+2. His grandmother Lois and mother Eunice were believers; his father was a Greek, apparently not a believer. Paul became his spiritual father.
+3. A soldier, an athlete and a farmer; Paul uses the same three in 1 Corinthians 9.
+4. As a warning: God stays faithful to his own character and word, so if we are faithless he will deny us; he cannot be faithless himself.
+5. He was a disciple at least 16 years earlier, so he was likely in his mid-30s or older; “youthful passions” is not addressed to a teenager.
+6. Scripture is breathed out by God; Paul means the Jewish Scriptures (our Old Testament) that Timothy learned as a child, probably without the Apocrypha.
+7. In Philippians he expected release; here he expects to die soon.
+8. His cloak, the books and above all the parchments; the parchments may have been Scripture scrolls or copies of his own letters.
 
 ---
 

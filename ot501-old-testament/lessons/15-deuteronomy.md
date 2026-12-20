@@ -56,20 +56,45 @@ Deut 1:1–5 · Deut 5:1–21 · Exod 20 · Deut 10:14–16 · Deut 17:18–19 �
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is Deuteronomy called a covenant renewal document?
+2. What are the parts of the ancient treaty form, and how does Deuteronomy follow it?
+3. What does “no other gods before me” mean in its setting?
+4. What is the real “problem of the law”?
+5. Name and explain the three uses of the law.
+6. How is the church like Israel on the Plains of Moab?
 
-1. What is the purpose of the book of Deuteronomy? Why was this an important time for this message?
-2. What are the elements of the covenant that form the structure of the book of Deuteronomy? Why is this an argument for a date it was written of about 1400 BC rather than 640 BC?
-3. What is the theme of the prologue? What are some examples that are used in the prologue to make this point?
-4. What is different about the account of the ten commandments in Deuteronomy from the account of the ten commandments in Exodus. Give one example for each commandment.
-5. What is the problem with the Law? When and how does Moses say that the problem will be solved? How does the crucifixion of Christ solve this problem?
-6. What does the Decalogue reveal? What does John Calvin describe as the three uses of the Law? Describe and give an example for each of them.
-7. In what way does Deuteronomy help you understand that Jesus did that we can’t do for ourselves? How is Jesus a prophet like Moses only better? How does Deuteronomy give us a picture of what our ultimate salvation will be like?
+## From the course handouts
+
+A course handout compares the parts of a second-millennium BC international treaty with Israel's covenant documents:
+
+| Treaty section | What it does | Exodus–Leviticus | Deuteronomy | Joshua 24 |
+|---|---|---|---|---|
+| Preamble | Names the great king | Exod 20:2a | 1:1–5 | 2a |
+| Historical prologue | Recalls past kindness | Exod 20:2b | 1:6–3:29 | 2b–13 |
+| Stipulations | The vassal's obligations | Exod 20:1–17; 20:22–23:19 | 4–26 | 14–15 |
+| Document clause | Storing and reading the text | Exod 24:12; 25:16 | 27:2–3; 32:44–47 | 25–26 |
+| Witnesses | Called to witness the oath | Exod 24:4 | 4:26; 30:19; 31:28 | 22–23, 27 |
+| Blessings and curses | Response to loyalty or betrayal | Lev 26 | 27–28 | 19–20 |
+| Oath and ratification | Sealing the covenant | Exod 24 | 31–32 | 16–18, 21, 24 |
+
+## For discussion
+
+1. Calvin spoke of three uses of the Law: as a mirror, a restraint and a guide. Give an example of each in your own experience.
+2. How is Jesus a prophet like Moses, only better? What does he do for us that the Law could not?
+3. Deuteronomy calls Israel to remember what God has done. What practices help you remember his faithfulness?
 
 ## So what for my faith?
 
 The law shows me how good God’s way is and how far I fall short, so it drives me to Christ, whose death circumcised my heart. Now I can read God’s commands as a path of wisdom and gratitude, not a ladder to earn his favor.
 
+## Answer key
+
+1. It renews the Sinai covenant for the second generation before they enter the land.
+2. Preamble, historical prologue, stipulations, document clause, witnesses, blessings and curses, oath and ritual; Deuteronomy’s chapters follow this order.
+3. No rival gods may be placed in God’s presence, as conquerors put captured idols in their temples.
+4. Not the law itself, which is perfect, but the uncircumcised human heart that cannot obey it.
+5. Pedagogical (a mirror that leads to Christ), civil (restraining evil in society) and normative (guiding believers in grateful obedience).
+6. We’ve been redeemed and have God’s presence but still wait to enter our inheritance in the new creation.
 
 ---
 

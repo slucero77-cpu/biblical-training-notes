@@ -38,15 +38,28 @@ Rom 1:5–13 · Rom 2:17, 25 · Rom 3:1 · Rom 4:1 · Rom 7:1 · Rom 9:3 · Rom 
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is it unlikely that Peter founded the church in Rome?
+2. Give evidence for both Jewish and Gentile members.
+3. How does the collection help date Romans?
+4. What clues point to Corinth as the place of writing?
+5. What does 1 Corinthians 16:2 suggest about the day of Christian worship?
 
-1. According to Romans 15:22–24, Paul had desired to visit the church in Rome for many years and still had plans to make that a reality. In light of his typical mission strategy, what does that tell us about the church in Rome? It is apparent from his letter (epistle) that Paul’s audience was a diverse congregation that included both Jews and Gentiles. In what ways was Paul uniquely qualified to minister to this church?
-2. What questions do you have regarding the book of Romans? How might understanding the audience help you better understand this book?
+## For discussion
+
+1. Paul's audience in Rome included Jews and Gentiles. How was he uniquely suited to write to them?
+2. What questions do you bring to Romans, and how might knowing its audience help answer them?
 
 ## So what for my faith?
 
 The gospel spread to Rome through ordinary believers, not a famous apostle. God uses everyday Christians who carry the message home. Romans also shows Jews and Gentiles in one church, a picture of the unity the gospel creates across very different backgrounds.
 
+## Answer key
+
+1. Paul would not have worked where another apostle had built, and he plans to visit Rome; at most, Roman pilgrims heard Peter at Pentecost.
+2. Jewish: 2:17; 3:1; 4:1; 7:1; chapters 9–11; kinsmen in chapter 16. Gentile: 1:5–6, 13; Paul’s distinction in 9:3.
+3. Paul is about to deliver the completed collection to Jerusalem, which 1 and 2 Corinthians describe as still in progress, placing Romans just after them, about AD 56.
+4. Phoebe of Cenchreae, Gaius his host, and Erastus the city treasurer, all linked with Corinth.
+5. That the Corinthian church met on Sunday.
 
 ---
 

@@ -58,23 +58,37 @@ Eccl 1:1–3, 12–15 · Eccl 2:1–11, 18–23 · Eccl 12:8–14 · 1 Kings 8:1
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does *Qoheleth* mean, and why is Solomon the best candidate for author?
+2. What is the difference between the book’s message and its approach?
+3. What does *hebel* mean, and where is the theme line found?
+4. What does “under the sun” signal?
+5. What is the book’s main question, and what answer does the experiment give?
+6. How does Ecclesiastes’ mode of instruction differ from Proverbs?
+7. How does Psalm 73 parallel Ecclesiastes?
+8. How is the book’s outline marked?
+9. How does the New Testament answer Ecclesiastes’ futility?
 
-1. Which verses in chapter 1 indicate that Solomon was the author of Ecclesiastes? Why?
-2. What is the basic message of Ecclesiastes? What is the approach used to communicate the message?
-3. What is the theme of Ecclesiastes? What are the possible English translations of the Hebrew word, “hevel?”
-4. What is the perspective of Ecclesiastes? What phrase is used to illustrate this perspective?
-5. What is the main question of Ecclesiastes that is found in 1:3? What is the answer?
-6. What is the mode of instruction in Ecclesiastes? How is this different from Proverbs?
-7. How is the message of Psalm 73 similar to that of Ecclesiastes? What does the Psalmist do to change their perspective? What is a situation in your life or in the world that you have been struggling with recently? What can you do to apply the message of Psalm 73?
-8. What is the main point in the prologue of 1:1-11? How does this prepare you for what the author will say in the rest of Ecclesiastes?
-9. What is the conclusion of the Epilogue in Ecclesiastes? What does this teach you about God’s character? How will this change the way you live this week?
-10. How does Ecclesiastes look forward to the message of the gospel?
+## For discussion
+
+1. Psalm 73 and Ecclesiastes both wrestle with life that doesn't make sense. Where are you struggling with life “under the sun,” and what changes when you look to God?
+2. Ecclesiastes ends with “fear God and keep his commandments” in light of coming judgment (12:13–14). How would that change the way you spend this week?
+3. How does Ecclesiastes' honesty about futility prepare you to hear the gospel's hope?
 
 ## So what for my faith?
 
 Ecclesiastes asks me what I’m really living for. If my life is only about work, pleasure and success “under the sun,” it will feel like chasing wind. But in Christ my labor is not in vain, and ordinary things like eating, drinking and working can be done for God’s glory. Fearing God isn’t a burden; it’s what I was made for.
 
+## Answer key
+
+1. “The one who assembles.” The author is called son of David and king over Israel in Jerusalem, which fits only Solomon.
+2. The message is to fear God and keep his commands; the approach suspends that belief to test life without God.
+3. Breath or vapor: life without God is empty, fleeting, futile. The line “Vanity of vanities” frames the book (1:2; 12:8).
+4. A perspective limited to this world, without God.
+5. “What profit does a person have from all his toil under the sun?” Answer: none.
+6. Proverbs teaches through received instruction; Ecclesiastes through personal experience and observation.
+7. The psalmist despairs over the prosperous wicked until he enters God’s sanctuary and sees their end; Ecclesiastes leads from under-the-sun despair to the fear of God.
+8. Third-person prologue and epilogue frame a first-person wisdom experiment.
+9. Creation’s futility (Rom 8:20) is answered by Christ’s resurrection and new creation; our labor in the Lord is not in vain.
 
 ---
 

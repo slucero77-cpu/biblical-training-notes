@@ -47,17 +47,32 @@ Philem 1–25 · Col 4:7–17 · 1 Cor 7:17–24
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What evidence shows that Philemon and Colossians were written and sent at the same time?
+2. What was the occasion of the letter?
+3. What pun does Paul make with Onesimus’ name?
+4. How does Paul prepare Philemon for his request, and what is the request?
+5. Why does Paul appeal rather than command?
+6. How did Roman household slavery differ from American slavery, according to Stein?
+7. What principle in Philemon undermines slavery?
 
-1. Paul wrote to Philemon concerning the return and status of Philemon’s slave, Onesimus. How did slavery in the first-century Greco-Roman world differ from slavery in North American history? Why was Paul able to send Onesimus back with confidence in a positive solution?
-2. How does Paul’s command to treat Onesimus as a brother in Christ speak to his situation as a slave? How does it inform the fact that Christians were known for freeing their slaves?
-3. Take time to think about what issues Paul’s command to treat Onesimus as a brother in Christ might speak to today. Where could you apply this principle in your life?
-4. Paul aggressively defended his authority as an apostle in many of his letters. Why did Paul refuse to lean on his authority in this instance? What is different in this occasion from other occasions in which he asserted his authority? What can we learn from Paul’s approach to Philemon when we deal with fellow believers in difficult situations? How did Paul put his appeal to Philemon into a gospel perspective?
+## For discussion
+
+1. Paul asked Philemon to receive Onesimus as a brother. How does the gospel reshape relationships that the world divides?
+2. Is there someone you need to welcome back or reconcile with as a brother or sister in Christ?
 
 ## So what for my faith?
 
 Paul did not just lecture Philemon; he reminded him who Onesimus now was: a brother. The gospel changes how I see people, especially those society ranks below me. When I see someone as a brother or sister in Christ, old categories of status, debt and grievance have to give way to welcome.
 
+## Answer key
+
+1. The same people appear in both: Archippus, Onesimus, Epaphras, Mark, Aristarchus, Demas and Luke; Tychicus carried Colossians, with Onesimus going along.
+2. Onesimus, Philemon’s runaway slave, had become a Christian through Paul, and Paul was sending him back.
+3. Onesimus means “useful”: once he was useless to Philemon, but now he is truly useful.
+4. He praises Philemon’s love and appeals for love’s sake, as an aging prisoner, for his spiritual child, building up to verse 17: receive Onesimus as you would receive Paul, and charge any debt to Paul’s account.
+5. So that Philemon’s goodness would be freely given, not forced.
+6. Roman household slavery was economic, not racial; slaves were often educated, could earn and save money, and were commonly freed after some years. American slavery was racial and far more degrading.
+7. A slave who is a believer is a brother in Christ, and a brother cannot simply be treated as property.
 
 ---
 

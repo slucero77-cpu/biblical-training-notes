@@ -55,17 +55,30 @@ Job 41:1–34 · Job 1:6–12 · Job 2:1–7 · Ps 74:12–15 · Ps 104:26 · Is
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. List four features of Leviathan that rule out a crocodile.
+2. What does it mean that sling stones are “like chaff” to Leviathan?
+3. How is Leviathan used in Psalm 104:26 compared with Job 41?
+4. What does Ugaritic literature say about Lotan, and why does it matter?
+5. What does Leviathan represent in Isaiah 27:1 and its context?
+6. Why does Garrett identify Leviathan in Job with Satan?
 
-1. What are the unique characteristics of Leviathan that indicate it is not a typical animal?
-2. What are different ways the word Leviathan is used in the Bible?
-3. What does Leviathan represent in Ugaritic literature?
-4. How is Satan and his challenge addressed in the book of Job by how God deals with Leviathan?
+## For discussion
+
+1. Leviathan pictures a supernatural force of chaos. How does Revelation pick up this image?
+2. How does knowing God rules over evil powers encourage you?
 
 ## So what for my faith?
 
 The evil behind the world’s suffering is stronger than any human weapon, and I cannot defeat it. But the book of Job does not leave Satan’s challenge hanging. God himself takes on Leviathan, and my hope rests on the One who alone can slay the dragon.
 
+## Answer key
+
+1. Any four: invulnerable to all weapons; eyes and nostrils flash light; breathes fire and smoke; covered in impenetrable armor; rules over all the proud; implied to speak.
+2. Weapons are as insubstantial to it as the light husk blown away during threshing; it hardly notices them.
+3. In Psalm 104 it is simply a large sea creature God made to play in the sea; in Job 41 it is a supernatural monster of chaos.
+4. Lotan is a seven-headed, twisting serpent defeated by Baal; it shows the name and idea of a chaos dragon was known in the ancient world.
+5. The destructive Assyrian empire, a force of chaos that God promises to slay with his sword.
+6. Satan disappears after chapter 2, and Leviathan, “king over all the proud,” fits him as head of all rebels; God must defeat him to deal with evil.
 
 ---
 

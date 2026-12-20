@@ -55,30 +55,30 @@ Deuteronomy 8:7–10 · Deuteronomy 11:14 · Deuteronomy 32:2 · Jeremiah 2:13 �
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why are the western slopes wet and the eastern slopes dry?
+2. State the three rules of rainfall.
+3. Compare springs, wells and cisterns. Why is “living water” so prized?
+4. Trace the agricultural year from early rains to olives.
+5. What does the calendar suggest about the season of Jesus’ birth?
+6. Why did Jesus’ words in John 7:37–38 hit so hard at the Feast of Booths?
 
-1. What areas in Israel get more rainfall? Why? What limits the areas that are good for agriculture besides rainfall? What strategies do people use to overcome these limitations?
-2. What do people raise in areas that don’t have enough rainfall for agricultural crops? Why does this work?
-3. What are the rules of rainfall? What areas have more rainfall and which have less? What causes this? What difference does this make in the way people live in these areas?
-4. Why is the calendar drawn in a circular shape? What does this tell you about how the ancient people viewed the passing of time? How is that different from modern cultures?
-5. How many seasons are in the ancient calendar? What are they? What characterizes the weather during these seasons? What happens during the transitions between the seasons? Why is this important?
-6. What is the meaning of Jeremiah 5:24? How does understanding the ancient calendar help you to understand the meaning of the passage?
-7. How is a spring formed? Why is it referred to as “living water?” Why is this a metaphor that Jesus chose to describe himself? In what ways is this true of your relationship with God?
-8. How did people create a well? In what ways was it significant to a community?
-9. How did people make cisterns? How are they designed? What are the risks involved in the way the water is collected and in the way that the use of the water is managed? How is that a different mindset from people who have an abundance of running water available to them? How does this help you understand the power of the imagery that Jeremiah uses in Jeremiah 2:13?
-10. In what ways did it benefit both the people who raised crops and the people who raised animals to work together?
-11. What is the agricultural benefit of the dew that comes in late summer? How is this used as imagery in a positive way in Deuteronomy chapter 32? How is it used in a negative way by some of the prophets? Can you think of a specific verse that is meaningful to you that uses “dew” as a metaphor?
-12. In Deuteronomy 8:7-10, how does Moses use references to the agricultural calendar to indicate how God will bless the people of Israel? In what ways has God blessed you? In what ways has it motivated you to seek him and serve him?
-13. How does an understanding of the agricultural calendar help you to use the details in Luke 2:8 to determine in what time of year Jesus was likely born?
-14. What is happening in the agricultural calendar during the feast of Passover? How is this related to the first Passover?
-15. What is happening in the agricultural calendar during the feast of Shavuot? What event is this feast related to in the history of the people of Israel?
-16. What is happening in the agricultural calendar during the feast of Succoth? What part of the history of the people of Israel is this related to? What did they do to celebrate it?
-17. How does understanding the agricultural calendar and the way that the people of Israel celebrate Succoth give you a more complete understanding of John 8:37-38? How have you experienced in your life, this promise that Jesus made?
+## For discussion
+
+1. How do rain and the farming seasons shape the Bible's picture of God's provision?
+2. Which biblical image drawn from rain or harvest speaks to you most?
 
 ## So what for my faith?
 
 In a thirsty land, God calls himself living water. I can ask myself where I am drawing from: God himself, or broken cisterns of my own making. Jesus still offers a source that never runs dry, even at the end of my driest season.
 
+## Answer key
+
+1. Clouds from the sea drop rain as they rise over the crest; on the far side the land falls away and warms, so little rain falls.
+2. North is wetter than south, west wetter than east, and higher ground wetter than lower ground.
+3. Springs flow year-round with fresh water; wells reach the water table; cisterns store runoff that grows stale. Living water is always available and pure.
+4. Early rains, plowing and sowing; winter rains; latter rains; barley then wheat harvest; dry summer with heavy dew; grapes, figs, pomegranates and dates; olives last.
+5. Shepherds stayed out at night only when it was dry and the fields were empty, pointing to late in the dry season, not winter.
+6. At the end of the dry season everyone was thirsty and praying for rain; Jesus offered living water, a role Scripture gives to God.
 
 ---
 

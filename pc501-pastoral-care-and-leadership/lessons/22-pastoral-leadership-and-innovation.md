@@ -46,21 +46,30 @@ Acts 17:6
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why must churches keep innovating?
+2. How did believing and belonging change from the early church to Christendom to post-Christendom?
+3. Name four of Murray’s categories of believing and belonging.
+4. What steps help close a church’s back door?
+5. What three paradigm shifts does a post-Christendom church need?
+6. What does an “ancient-future” church look like?
 
-1. What publications do you read to keep track of current trends and events in the world? What is an article you read recently that you incorporated into a sermon or as part of a strategy to implement your mission and vision? How did it make a difference?
-2. What books are you reading about Christian leaders and/ or ministries that are having a positive impact in their community and the world? What is an idea you used to incorporate into a sermon or as part of a strategy to implement your mission and vision? How did it make a difference?
-3. How did Stuart Murray describe what it meant for believers to, “believe and belong” in the historical eras of the early Church, Christendom and post-Christendom?
-4. How does Dr. Johnson describe people who attend your church who belong but don’t believe, or belong and partially believe? How do you identify the people that fit into this group? How does your mission and vision address the priority of moving these people into the category of believing and belonging? What strategies are you using to accomplish this? What metric will you use to determine if it’s happening?
-5. How does Dr. Johnson describe people who attend your church who believe but don’t belong, or believe and partially belong? How do you identify the people that fit into this group? How does your mission and vision address the priority of moving these people into the category of believing and belonging? What strategies are you using to accomplish this? What metric will you use to determine if it’s happening?
-6. How does Dr. Johnson describe people who attend your church who don’t believe or belong? How do you identify the people that fit into this group? How does your mission and vision address the priority of moving these people into the category of believing and belonging? What strategies are you using to accomplish this? What metric will you use to determine if it’s happening?
-7. Why does Dr. Johnson recommend that you focus your energies on a small number of innovations at one time? What are one or two innovations that are dynamic and likely to succeed in a short amount of time your church? How will they help you succeed in your mission and vision? What strategies will you use to implement them? How will you measure their effectiveness?
-8. How do you consciously structure your church services and ministries by including both traditional elements and innovative elements? What are the elements that help people value the authors, song writers, preachers, theologians and traditions of the past? What are the elements that create a sense of freshness, innovation and expectancy?
+## For discussion
+
+1. How can a church engage its culture without becoming like the world?
+2. What new approach might help your church reach people today?
 
 ## So what for my faith?
 
 I can be both rooted and fresh. Holding firmly to the faith handed down, I can ask how to live and share it in today’s world, and I can reach out to someone who has drifted from church rather than let them slip away unnoticed.
 
+## Answer key
+
+1. Culture keeps changing; methods that once worked lose effectiveness, so churches must find better ways to reach people.
+2. Early church: both essential for survival. Christendom: both mandated by the state. Post-Christendom: both optional.
+3. Any four: believe and belong; belong without believing; belong but partly believe; believe but partly belong; belong but not yet believe; believe but not ready to belong; neither.
+4. Pursue leavers, listen humbly in exit interviews, and assess and respond to the reasons people leave.
+5. From maintenance to mission, from institution to movement, and from the center to the margins.
+6. A church that honors historic tradition, liturgy and preaching while offering freshness and genuine engagement with today.
 
 ---
 

@@ -48,16 +48,30 @@ Exodus 17:8–16 · Exodus 30:11–16 · Deuteronomy 17:14–20 · Deuteronomy 2
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why was Saul’s failure against the Amalekites so serious?
+2. What does “to obey is better than sacrifice” mean for us today?
+3. How should we understand the “evil spirit” that troubled Saul?
+4. What happened at Endor, and why did the medium scream?
+5. Why was David’s census sinful, and how did God bring good out of it?
+6. In what ways did Solomon break the law of the king in Deuteronomy 17?
 
-1. What lessons can be drawn from the way Saul lost the kingship? How should Christians feel about his fall? And how can we reorient our lives to be more in line with God’s ways as a result of reading these narratives?
-2. While David was a great leader he also seemed to lose allegiance from those around him. What can explain this? What lessons might be drawn from this apparent failure of leadership?
-3. How does the self-centeredness of Solomon eventually become his downfall? How does living in a self-centered way negatively impact our personal lives? What can we practically do to avoid self-centeredness?
+## For discussion
+
+1. Why did Saul's "partial obedience" cost him so much?
+2. Where might ambition push you beyond what God allows?
 
 ## So what for my faith?
 
 God is more pleased by obedience than by impressive religious activity. Saul offered sacrifices while ignoring a clear command; I can do the same with busy service that covers up disobedience. Solomon’s story warns that even great gifts and blessings do not protect me if my priorities drift toward myself. And the temple standing on the site of David’s failure shows that God can build something good where I have failed.
 
+## Answer key
+
+1. It was a clear, centuries-old command from God, given through a prophet, and Saul knowingly disobeyed it.
+2. God values a heart that obeys him more than outward religious acts, service or success.
+3. As a harmful spirit, likely an angel or a troubling mood, sent by God as judgment, not a morally evil spirit living in heaven; and this case does not mean all mental illness is punishment.
+4. Saul asked a medium to call up Samuel; she expected to fake it, but God actually showed her Samuel, so she was shocked. Samuel confirmed that Saul had lost the kingdom.
+5. A census of soldiers meant planning war, likely to build an empire beyond the promised land, which holy war did not allow; God stopped the plague at Araunah’s threshing floor, which became the temple site.
+6. He multiplied horses (from Egypt), wives and silver and gold, and his wives turned his heart to other gods.
 
 ---
 

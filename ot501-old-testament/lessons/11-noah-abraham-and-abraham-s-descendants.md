@@ -48,24 +48,31 @@ Gen 5:28–29 · Gen 6:1–4, 18 · Gen 9:1–17 · Gen 11:1–9 · Gen 12:1–3
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the three views of the “sons of God” in Genesis 6?
+2. What new provisions are given in the covenant of Genesis 9?
+3. What is significant about who passes through the pieces in Genesis 15?
+4. Why is circumcision a fitting covenant sign?
+5. How does Genesis 22 preview the gospel?
+6. How does Genesis 50:20 summarize Genesis and the Bible?
 
-1. In what ways does Noah function as a prophetic covenant mediator?
-2. What are the three basic views that explain the sons of God and the daughters of man?
-3. In what way is the Flood a suspension of common grace? When did God re-institute common grace? What were the terms? Who was it with? Why is it universal and nonredemptive?
-4. What are the covenant signs of God’s covenant with Noah in Genesis 9?
-5. What are the elements of the promise that God gives Abraham in Genesis 12:1-3? What is a way that each of these have been fulfilled already? What is a way that this will be fulfilled in the future?
-6. Later covenants begin with, “I am Yahweh, the God that brought you out of the land of Egypt.” What did God say as the prologue to the covenant with Abraham?
-7. How were animals involved in making a covenant? What does God do to make the covenant when Abraham is in a deep sleep? Why is it shocking that Abraham doesn’t participate? What are the symbols that indicate that it’s God? What is the significance of the metaphor of the shield? Besides your salvation, how has God been a shield to you in your life?
-8. What is the sign of the Abrahamic covenant? What are two reasons for this sign?
-9. What was the cost to Abraham of the covenant? How did God provide to preserve Isaac? How is this similar to what Jesus did?
-10. Why was it significant that Jacob gave Joseph a coat? Why did it make Reuben mad? Why did Joseph give clothing to his brothers when they came to Egypt to get food?
-11. What is the verse that Miles identifies as the theme of the Joseph narrative? How is this similar to the theme of Genesis and the theme of the Bible?
+## For discussion
+
+1. God passed between the pieces alone while Abraham slept (Genesis 15). What does that teach about who keeps the covenant?
+2. God provided a ram in place of Isaac. How does that scene help you understand what God did for you in Christ?
+3. Joseph said God meant for good what his brothers meant for evil (Genesis 50:20). Where have you seen God do that in your own story?
 
 ## So what for my faith?
 
 God is my shield: he took the curse I deserved so his promise to me cannot fail. When people mean evil against me, or I cause harm myself, God is able to bring good out of it, just as he did at the cross.
 
+## Answer key
+
+1. The line of Seth marrying the line of Cain; tyrant kings taking harems; or heavenly beings corrupting humanity.
+2. Renewed command to fill the earth; meat allowed but not blood; capital punishment for murder; a universal covenant signed by the rainbow.
+3. Only God passes through, taking the self-curse on himself; Abraham does not, so fulfillment rests on God alone.
+4. It is a self-curse of being cut off for unbelief, on the organ through which the covenant line is produced.
+5. God provides a substitute so the son of promise lives, and Abraham trusts in resurrection.
+6. Human sin meant for evil is turned by God into salvation for many, supremely in Jesus’ death.
 
 ---
 

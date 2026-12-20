@@ -41,16 +41,30 @@ Job 1:1–3, 13–17 · Job 2:11 · Job 32:2 · Genesis 11:28 · Jeremiah 25:20�
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Who were the Sabeans and Chaldeans, and why is it hard to place them?
+2. What tension exists in the description of Job’s homeland?
+3. Where were Job’s friends and Elihu from, as best we can tell?
+4. Why does the lack of historical setting not hinder interpreting Job?
+5. What are the four theories for Job’s difficult Hebrew, and what is Garrett’s view?
+6. What does Job’s spelling suggest about its date, and why is the Septuagint shorter?
 
-1. What are some of the clues from the book of Job about its geographical and historical background?
-2. What are four possible explanations for the type of Hebrew that the author of Job used to write the book? What is Dr. Garrett’s conclusion about the language it was written in?
-3. How does being uncertain about the specific geographical and historical background of the book of Job become an advantage, rather than a limitation, when interpreting and implying the message of the book?
+## For discussion
+
+1. Why might the book leave Job's time and place vague?
+2. How does that vagueness make Job's story speak to every reader?
 
 ## So what for my faith?
 
 Job’s story is not tied to a particular nation or century, so it belongs to everyone. Suffering and the question of God’s justice are human problems, not just ancient Israelite ones. I can read Job as speaking directly into my own world.
 
+## Answer key
+
+1. Sabeans came from Sheba in Arabia or from Cush; Chaldeans are known as Babylon’s later rulers and appear only around 900 BC; both came from far away and fit no known event.
+2. Uz seems linked to Edom, in the south, yet Job is called the greatest of the people of the East.
+3. Eliphaz from Teman (Edom or Arabia), Bildad from Shuah (perhaps the Euphrates region), Zophar from an unknown Naamah, Elihu from Buz in Arabia.
+4. Its message about God’s justice does not depend on a historical setting, unlike books such as Isaiah.
+5. A dialect, an artificial literary language, a mix with other languages, or a translation; Garrett says it is biblical Hebrew by a poet with a huge vocabulary.
+6. Its few vowel letters suggest about 1000–700 BC; the Greek translator abbreviated difficult passages, especially Elihu’s speech.
 
 ---
 

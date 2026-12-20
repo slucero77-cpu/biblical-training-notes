@@ -52,16 +52,30 @@ Acts 15:36–18:22 · Col 4:10 · 2 Tim 4:11 · Gal 5:6 · 1 Thess 1:9 · 1 Thes
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why did Paul circumcise Timothy but not Titus?
+2. Describe Paul’s missionary strategy.
+3. Why were the Philippian magistrates afraid?
+4. Why might Paul’s stay in Thessalonica have been longer than three weeks?
+5. How did Paul adapt his message at Athens, and why did the audience reject the resurrection?
+6. Why is Gallio’s ruling important?
 
-1. Dr. Stein argues that Paul circumcises Timothy in order to be able to keep their focus on what is essential, the gospel. In other words, Paul removes distraction so they can more readily reach their audience with the gospel. Are there any aspects of your life that may be a distraction to those whom you’ve been called to share the gospel? How might you go about identifying and removing these distractions?
-2. Read the story of the Philippian jailer (Acts 16:25–40). How does this conversion story follow what Dr. Stein describes as the normal pattern of conversion?
-3. When Paul addresses the philosophers at Mars Hill he works to undermine one of the underlying flaws of their world-view: dualism (matter is bad, spirit is good). What are some of the underlying flaws of your culture’s world-view? How might we go about addressing them with the gospel?
+## For discussion
+
+1. Paul had Timothy circumcised to remove a barrier to the gospel. Is there anything in your life that distracts others from hearing the gospel?
+2. How does the Philippian jailer's conversion follow the pattern of conversion seen elsewhere in Acts?
 
 ## So what for my faith?
 
 Paul sang in prison and used every open door, a riverside prayer meeting, a jail, a philosophers’ forum. I can look for the bridge in each person’s world and lead them to Christ. When plans are blocked, the Spirit may be redirecting me.
 
+## Answer key
+
+1. Titus would have been circumcised under pressure, as if needed for salvation; Timothy’s circumcision was a voluntary, practical step for ministry among Jews.
+2. Go to major cities, start in the synagogue (to the Jew first), use the open invitation to speak, rely on hospitality, then reach Gentiles.
+3. They had beaten and jailed Roman citizens without trial, which was illegal.
+4. Paul’s letters describe a Gentile mission and say Philippi sent help twice to Thessalonica, 100 miles away.
+5. He began with their altar to an unknown god and their poets, not the Old Testament; Platonic dualism made bodily resurrection seem absurd.
+6. It shows Rome treated Christianity as a Jewish sect, sharing Judaism’s legal protection.
 
 ---
 

@@ -45,16 +45,30 @@ Genesis 2:24 · Genesis 15:16 · Numbers 27:1–11 · Numbers 35 · Deuteronomy 
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the six stages of redemptive history in the lecturer’s scheme, and which stage are we in now?
+2. What are the two main parts of Joshua, and what were the three campaigns?
+3. Why do the boundary lists matter even though they are dull to read?
+4. What were the cities of refuge for, and how do they show God as a “culture buster”?
+5. Why did Joshua call the people to renew the covenant, and what did he mean by “you are not able to serve the Lord”?
+6. What was the real spiritual danger facing Joshua’s generation?
 
-1. Reflect on how the book of Joshua reveals the progress of biblical history as Israel conquers the promised land in fulfillment of God’s promise in Genesis. How should God’s fulfillment of his promises impact our faith? And what might faith in God’s promises generate in terms of our behavior?
-2. When Israel fails to capture Ai how should that be interpreted by readers? What is the proper emotional response to reading of this failure? And how should God’s people live their lives in order to remain within his sphere of blessing?
-3. Why does Joshua renew the covenant with the next generation? How does this renewal speak to our own need to choose whom we will serve? And how might we put into practice disciplines for remaining faithful to the LORD?
+## For discussion
+
+1. Israel received a land they did not earn. What have you received from God that you did not earn?
+2. What does Joshua teach about faithfulness in a new season?
 
 ## So what for my faith?
 
 I cannot ride on my parents’ faith; every generation, and every person, has to choose whom they will serve. Joshua’s challenge is the same one Jesus makes: following God is exclusive, with no side gods of money, comfort or reputation. I also see that God is willing to break my culture’s habits, like revenge, when they stand in the way of holiness.
 
+## Answer key
+
+1. Creation and prehistory; the patriarchs; the creation of Israel; Israel under blessing; Israel under curse (exile); restoration blessing and new creation. We are in the last stage, the “last days” that began with Christ.
+2. Conquest (chapters 1–11) and land allotment (12–21, with an epilogue); the central or entry campaign, the southern campaign and the northern campaign.
+3. They are like a deed to property: they record God’s gift of the land to each tribe.
+4. They protected people who killed someone accidentally from blood avengers; God overruled the deeply rooted custom of blood feuds, as he overruled other cultural norms.
+5. A new generation needed to make the covenant its own; his “you are not able” was a customary challenge inviting the people to commit firmly.
+6. Syncretism: worshiping Yahweh while also keeping other gods.
 
 ---
 

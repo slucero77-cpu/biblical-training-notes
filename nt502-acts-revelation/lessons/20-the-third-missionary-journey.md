@@ -39,15 +39,30 @@ Acts 18:22–19:10 · Acts 20:31 · Col 4:12–16
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Where did Paul spend most of his time on the second and third journeys?
+2. Who were the twelve disciples in Ephesus, and what happened to them?
+3. What does Paul’s question to them reveal about how he identified a Christian?
+4. How did Paul use the hall of Tyrannus?
+5. Name three churches planted from Ephesus.
+6. Which letters did Paul write during the third journey?
 
-1. What do you find difficult about the account of the followers of John the Baptist receiving the Holy Spirit?
-2. The account of John’s followers receiving the Holy Spirit is one of only three accounts in Acts where those who receive the Holy Spirit speak in tongues. Do you think this is descriptive or prescriptive? How do we know if we have received the Holy Spirit today?
+## For discussion
+
+1. The disciples of John at Ephesus received the Spirit when they believed in Jesus. Is this account descriptive or prescriptive, and how can we know we have the Spirit today?
+2. Paul's ministry in Ephesus confronted magic and idolatry. What would that kind of gospel impact look like in your community?
 
 ## So what for my faith?
 
 Paul’s long, patient investment in one city multiplied into a whole region of churches. Deep, steady work in one place can reach far beyond it. The Spirit, not just correct information, is the mark of new life in Christ.
 
+## Answer key
+
+1. Corinth on the second; Ephesus on the third.
+2. Followers of John the Baptist who knew only his baptism; they believed in Jesus, were baptized in his name, and received the Spirit.
+3. Receiving the Holy Spirit was the decisive sign of being a Christian.
+4. He taught there daily for two years, probably during the midday break when it was empty.
+5. Colossae, Laodicea, Hierapolis.
+6. Galatians, the Corinthian letters and Romans.
 
 ---
 

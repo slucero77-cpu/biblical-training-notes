@@ -48,19 +48,30 @@ Isaiah 11:1–9 · Isaiah 35:1–2, 8–10 · Isaiah 65:25 · Revelation 21:1–
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What did the Reformers mean by the “literal sense”?
+2. Will there be lions in God’s paradise? How does Isaiah’s imagery answer that question?
+3. What do the thick walls and always-open gates of the new Jerusalem both teach?
+4. Why does Stein reject splitting Joel’s prophecy in Acts 2 into two fulfillments?
+5. What does “release to the captives” mean in Luke 4:18, and how do we know?
+6. How does Stein explain Matthew’s use of Hosea 11:1?
 
-1. What is Isaiah describing in chapter 65? How does he describe it? What is different about the descriptions? Why is Isaiah’s message consistent even though the descriptions are different? How does this example of the use of poetry give you a different perspective as you determine the message in other prophetic books?
-2. In the description of the wall in Revelation 21, what is John trying to teach about heaven and our relationship to God? How does he do it by using two aspects of the wall that seem to be contradictory?
-3. What is John trying to communicate when he says that the streets of heaven are made from gold? As you think about that, what does that tell you about who God is and the place he has made for us to be in his presence?
-4. In what way is Pentecost an example of the use of cosmic language in Joel showing that prophecies are often fulfilled multiple times in different contexts? How is that prophecy still actively being fulfilled today? How have you experienced it in your life?
-5. Since Luke 3:4-6 does not refer to actual changes in geography, what is it teaching? How does that help you understand what God has done for you? What difference does that make in how you treat others as you live your daily life?
-6. What is another example of figurative language used in a prophecy to teach us about God and his character? Why is figurative language sometimes more effective than literal language? In what way could you use figurative language in a conversation or a note to encourage someone?
+## For discussion
+
+1. When prophets describe the sun darkening or stars falling, what might this cosmic language be meant to convey?
+2. How do passages like Isaiah 65 and Revelation 21 give you hope for the future God has promised?
 
 ## So what for my faith?
 
 When life feels unsafe, Revelation gives me a picture to hold: walls no enemy can breach, gates that never need closing, God’s people at peace. The point is not a timetable but a promise: God wins. And Jesus’ “release to the captives” is for me too: freedom from the guilt of my sin.
 
+## Answer key
+
+1. The meaning the author intended, even when expressed figuratively.
+2. The question misses the point: whether lions are tamed or absent, each picture portrays the same peace and safety.
+3. Complete security and peace in God’s presence.
+4. Peter says Pentecost is what Joel spoke of; the cosmic signs describe God’s great act then and there.
+5. Forgiveness of sins; the same word means forgiveness throughout Luke and Acts.
+6. As an implication: just as God brought Israel his son out of Egypt, how much more would he bring back his only Son.
 
 ---
 

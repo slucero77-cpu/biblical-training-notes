@@ -50,16 +50,30 @@ Genesis 1:1–2:3 · Genesis 1:14–19 · Genesis 1:26–28 · Genesis 2:4 · Ge
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What three origins does Genesis describe, and which takes the most space?
+2. How does Moses structure Genesis, and what formula marks each section?
+3. How do days 1–3 correspond to days 4–6 in Genesis 1, and what does this suggest about the passage?
+4. What does the Hebrew word tselem tell us about being made in God’s image?
+5. What does the “knowledge of good and evil” mean, and why was it forbidden?
+6. In what sense did Adam and Eve die on the day they ate?
 
-1. If all human beings are made in the image of God, what does that say about their inherent worth? How should that effect the way you treat others? Especially people who are very different than you?
-2. According to the lecture, why is Israel significant? Why is it important for our personal faith to recognize the importance of Israel?
-3. If someone asked you whether the bible describes how old the earth is, how might you respond? What level of intellectual certainty would you be able to respond with?
+## For discussion
+
+1. What does Genesis teach about the goodness of God's creation and what went wrong?
+2. How do the "origin stories" of Genesis help explain your own world?
 
 ## So what for my faith?
 
 Being made in God’s image means my life has a job description: to represent God and do his will on earth as it is done in heaven. That gives every person, including me, real dignity. Genesis also reminds me that God rests and wants me to rest; refusing a Sabbath is not extra devotion. And since God worked through liars and schemers in Genesis, I cannot say I am too flawed for him to use.
 
+## Answer key
+
+1. The origins of the world, of humanity, and of Israel; Israel’s origins (from Abraham in chapter 12 on) take up the most space.
+2. A prologue (1:1–2:3) followed by ten origin stories, each introduced by “This is the account (toledoth) of...”
+3. Day 1 (light) matches day 4 (sun, moon and stars), day 2 (sky and seas) matches day 5 (birds and sea creatures), and day 3 (land and plants) matches day 6 (land animals and humans). It is a stylized account of three stages, more like a prose poem than a scientific sequence.
+4. Tselem is the usual word for an idol, a representative of a god. Humans are meant to be God’s only representatives on earth, assigned to rule and care for the world as he would. The image is a job assignment.
+5. It is a merism meaning knowledge of everything. Humans gained more knowledge than they can morally handle, so they are able to use their skills for evil as well as good.
+6. They lost immortality: they were barred from the tree of life and became mortal, so death became certain for every human.
 
 ---
 

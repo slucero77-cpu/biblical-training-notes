@@ -54,19 +54,30 @@ Job 28:1–28 · Job 9:5–10 · Prov 1:7 · Prov 1:20–33 · Prov 6:6–8 · P
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does Garrett think Job 28 should not be read as Job’s own speech?
+2. What is the point of the long description of mining in 28:1–11?
+3. How does the wisdom of Job 28 differ from Lady Wisdom in Proverbs 8?
+4. Name and explain the three types of wisdom.
+5. How does 1 Corinthians 1 illustrate type 3 wisdom?
+6. How does the closing line “The fear of the Lord, that is wisdom” fit a poem about hidden wisdom?
 
-1. What is the word picture that begins chapter 28? What remarkable activities are people described as doing? How is this contrasted to the descriptions of animals?
-2. Where are the places that wisdom is not found? How is this related to Proverbs 8:22-31?
-3. How does Dr. Garrett use the examples of promiscuity and laziness to show how we are made according to wisdom? What is another example of a character trait that either helps or hinders people to flourish? How are each of these characteristics demonstrated in God’s character?
-4. How is the type of wisdom in Job 28 different from the kind of wisdom found in Proverbs?
-5. Why is the description of, “Christ, the wisdom of God” in 1 Corinthians an example of the wisdom described in Job 28?
-6. What does the last verse in Job 28 instruct us to do when we don’t understand God’s plan for our life or the world? What is a situation for you that is difficult to do that? What will you do to accomplish the instruction of Job 28?
+## For discussion
+
+1. Job 28 says true wisdom is found only in fearing the Lord. Where are you searching for wisdom?
+2. How does this poem reset the whole book?
 
 ## So what for my faith?
 
 There are questions about my life that I cannot dig my way to answering, no matter how hard I try. God has not asked me to solve them; he has asked me to keep fearing him and turning from evil while I wait for him to show what he is doing.
 
+## Answer key
+
+1. It is unattributed, unlike every other speech, and it functions as the poet’s interlude dividing the book and pointing to its key theme.
+2. To show human ingenuity: people go where no animal goes and uncover hidden treasures, which sets up the contrast that wisdom cannot be found this way.
+3. Proverbs’ wisdom is built into creation and obvious to anyone; Job 28’s wisdom is hidden from every creature and known only to God.
+4. Type 1: learnable skills; Type 2: moral and practical wisdom for living, visible in creation; Type 3: God’s secret plan, which only he can reveal.
+5. God redeeming the world through his crucified Son confounded everyone, even the apostles; no one could have figured it out until God acted.
+6. It tells us how to live while God’s wisdom stays hidden: keep reverence and integrity, trusting God until he reveals his purposes.
 
 ---
 

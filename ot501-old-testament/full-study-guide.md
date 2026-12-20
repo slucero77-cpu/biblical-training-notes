@@ -163,24 +163,29 @@ Exod 3–4 · Acts 28:23, 30–31 · Col 1:16–17 · 2 Cor 1:20 · Matt 1:23
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does the Bible’s diversity make finding a center difficult?
+2. What evidence shows the Old Testament’s claim to divine authorship?
+3. Why does Van Pelt prefer “covenant history” to “redemptive history”?
+4. What does Acts 28:23–31 show about Paul’s teaching?
+5. What does the word-counting game suggest about the Old Testament’s main character?
 
-1. How would you explain the content and structure of the Bible to someone in 15-30 seconds? Compare your answer after listening to this lecture.
-2. What are some of the ways in which the content of the Bible is diverse? Why is this a challenge in identifying a theological center?
-3. What is the three-word phrase that indicates that God is communicating his message in the Old Testament? How many times is it used? Why does this give you a theological center for the Old Testament?
-4. What is the three-word phrase that Jesus is recorded as using 76 times in the New Testament when he is teaching? Why would a Jewish audience recognize this as Jesus claiming to be God in the flesh?
-5. What are some ideas people have proposed as being a theological center for the Old Testament and for the Bible as a whole? Choose one and give a few reasons why it would be a valid consideration?
-6. What does Miles say is the theological center of the Old Testament and the whole Bible? What are the phrases in Acts 28:23, 30-31 that describe Paul’s ministry? Why does this also show that Jesus is the theological center of the Old Testament and the Bible? How do you think this will affect the way you understand the meaning of passages in the Old Testament?
-7. Dr. House suggests, “redemptive history” as a theological theme of the Old Testament. Why does Miles suggest that, “covenant history” is a more accurate term?
-8. What is Graeme Goldsworthy’s argument for Jesus being the theological center of the Bible? What verses can you think of that support this position?
-9. What is Motyer’s argument for Christ being the theological center of the Bible? When Jesus validates the Old Testament, what authority does he have that gives more weight than the circular argument that the Bible is inspired because it says it is?
-10. What is the difference in meaning between the terms, Christo-centric, Christo-telic and Christo-pantic?
-11. What proper nouns occur most in the Old Testament? What does that indicate about the themes of the Old Testament?
-12. What proper nouns occur most in the New Testament? What does that indicate about the themes of the New Testament?
+### For discussion
+
+1. Try summing up what the whole Bible is about in 30 seconds. How does your answer compare with Van Pelt's?
+2. Which proposed “center” for the Old Testament (covenant, kingdom, promise and so on) do you find most attractive, and why does the person of Christ hold them all together?
+3. What Old Testament passages come to mind that fit the claim that Jesus is the Bible's theological center?
 
 ### So what for my faith?
 
 Jesus is the one person who can bear the weight of all my needs. Anything I add to him as a second source of meaning becomes an idol. Reading the Old Testament as the works of the Lord keeps him at the center of my study and my life.
+
+### Answer key
+
+1. It spans three languages, about 66 books, many authors (some anonymous), many genres and 1,500 years.
+2. “Thus says the LORD” and similar formulas, about 472 explicit claims to be God’s words, far more than any human attribution.
+3. Covenant history includes both blessings for obedience and curses for disobedience; it is not redemptive for everyone.
+4. For two years Paul taught the kingdom of God and Jesus from the Law of Moses and the Prophets.
+5. Yahweh is by far the most-named figure (about 19% of proper names), so the Old Testament is really “The Works of Yahweh.”
 
 ## Lesson 3: Biblical Testimony That Jesus Is the Theological Center
 
@@ -223,22 +228,29 @@ Luke 24:25–27, 44–45 · John 5:36–47 · Rom 1:1–3 · 2 Sam 7 · Ps 89 ·
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What did Jesus teach the Emmaus disciples about the Old Testament?
+2. According to John 5, why did the Pharisees’ Bible study fail to give them life?
+3. What three phrases in Romans 1:2–3 describe the gospel promised beforehand?
+4. How does Jesus use Jonah and Solomon in Luke 11?
+5. Why are the people of Hebrews 11 called “witnesses” rather than examples?
 
-1. What did Jesus teach the disciples on the road to Emmaus? What changed in their biblical interpretation as a result of their conversation with Jesus? How do you understand and interpret the Bible differently based on your understanding of who Jesus is and your relationship to him?
-2. In John 5: 36-40 what did Jesus say are the two witnesses that testify about who he is? Why should the Pharisees have known this? What is something that God has revealed to you recently from a familiar Bible verse that you did not realize before? How did it affect your relationship with God and make a difference in how you live your life?
-3. In John 5: 45-47, who does Jesus say writes about him? What are some examples that Miles gives?
-4. How does Paul describe the Old Testament in Romans 1:1-3? What are the three prepositional phrases in that Miles says are key to understanding how Paul views the Old Testament? What is the meaning and significance of each phrase?
-5. What does Paul say in 2 Corinthians 1:20 about how many of the Old Testament promises Christ fulfilled? What are some examples of these promises? Why does this give you confidence that both the Old Testament and New Testament are inspired by God? How does this make a difference in your motivation to read and understand the Bible and also to apply to your life?
-6. In John 1:1, 14 what metaphor does John use to describe the nature and existence of Jesus? Why is Jesus uniquely qualified to quote passages from the Old Testament? How does Jesus’ honor and use of the Old Testament help you to see the Old Testament as being important in your spiritual walk?
-7. Why does Stuart Olyott say that a key feature of preaching is Christ-centeredness? What New Testament verses indicate that this includes the Old Testament?
-8. In Luke 11:29-32, what two Old Testament people does Jesus use as “types” of himself? How does he describe himself as being the, “true and better” version of them?
-9. Why is it significant that the author of Hebrews refers to the people in chapter 11 as a great cloud of “witnesses” not a great cloud of “examples?” Which one of these people is an encouragement to you to live by faith at this time in your life? Why?
-10. How does Paul summarize the message of his preaching in 1 Corinthians 2:2 and Galatians 6:14? How would you explain this message to someone who is not a believer? What Old Testament passages also teach or prophesy this message?
+### For discussion
+
+1. How has knowing who Jesus is changed the way you read a familiar Old Testament passage?
+2. Hebrews 11 calls the faithful “witnesses,” not just examples. Which of them encourages you most right now, and why?
+3. How would you explain to a non-Christian Paul's summary of his message, “Christ and him crucified” (1 Corinthians 2:2)?
 
 ### So what for my faith?
 
 In most Old Testament stories I am not the hero; I am Israel in bondage or Nineveh needing mercy. That frees me from trying to be the savior and points me to fix my eyes on Jesus, who is the true and better one.
+
+### Answer key
+
+1. That all the Law, the Prophets and the Psalms were written about him, his sufferings and glory; he opened their minds to understand.
+2. They knew the text but would not come to the one it testifies about.
+3. Through his prophets, in the Holy Scriptures, concerning his Son.
+4. As types of himself: he is the greater Jonah and the greater Solomon, and his hearers should identify with those who repented and sought wisdom.
+5. Their faith testifies and points beyond themselves to Jesus, the author and perfecter of faith.
 
 ## Lesson 4: Thematic Framework Is the Kingdom of God
 
@@ -291,26 +303,31 @@ Matt 4:17 · Matt 10:7 · Acts 1:3 · Acts 8:12 · Col 1:16 · John 17:4 · Eph 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does Jesus’ use of “kingdom of God” show it is the Bible’s framework?
+2. What is the covenant of redemption, and what texts support it?
+3. What did the covenant of works require of Adam?
+4. How do the two Noahic covenants differ?
+5. How do the Mosaic and new covenants each fulfill the Abrahamic covenant?
+6. How do baptism and the Lord’s Supper parallel circumcision and the Sabbath?
 
-1. What are some of the examples that Miles gives to show that the Kingdom of God is the over-arching theme of the Bible? How does this help you understand the connection between the Old Testament and the New Testament?
-2. How does Miles describe the covenant of redemption? When was it inaugurated? What are the roles of each member of the covenant? What are some examples from the Old Testament and the New Testament that show how they fulfilled their roles in the covenant?
-3. Who was the covenant of works between? What were the terms? Were the terms fulfilled? What was the result?
-4. Who was the covenant of grace between? What were the terms? What was the result?
-5. What does Miles mean when he says that, “Every person in humanity is in covenant with God.” What is the difference in how you live in each covenant and the final result of each one?
-6. What were the signs of the covenant of works? When was each one given and what was the significance of each one?
-7. What does Miles mean when he says that there are different, “administrations” in the covenant of grace? Why is it significant that there is one covenant with different administrations rather than separate covenants?
-8. What are the characteristics of the first Noahic covenant in Genesis chapter 6? Why is it significant to the covenant of grace that God preserves humans by saving Noah and his family?
-9. What is common grace? How is it different from the covenant of grace? Why does Miles consider the Flood as an event where common grace was suspended?
-10. What chapter in Genesis is the second Noahic covenant found? What are the characteristics of this covenant? When does it end? What is the symbolism of the rainbow?
-11. What are the characteristics of the Abrahamic covenant? What are the two stages of fulfillment? How does each stage fulfill the covenant? What are the signs of the covenant?
-12. What are the characteristics of the Mosaic covenant? What part of the Bible is it found in? What are the two signs of this covenant? How do they work together? Since there is an principle of works involved, why does that make it complicated? What are the parallels of the Mosaic covenant to the covenant with Adam? Is it possible to gain eternal life by fulfilling the Mosaic covenant? Why or why not?
-13. What are the characteristics of the Davidic covenant? What did the Davidic covenant establish?
-14. What are the documents of the New covenant? How are the signs of the New covenant parallel to signs of the Mosaic covenant in the Old Testament? How is the principle of works part of each of the covenants?
+### For discussion
+
+1. If every person is in covenant with God, either in Adam or in Christ, what difference does that make to how you live each day?
+2. Why does it matter that the covenant of grace is one covenant with several administrations rather than separate, unrelated deals?
+3. Where do you see God's common grace at work in the world around you this week?
 
 ### So what for my faith?
 
 Every person is either in Adam or in Christ. My hope rests on a covenant made before the world began, which Christ kept for me. Each rainbow and each Lord’s Supper reminds me that God keeps his covenant promises.
+
+### Answer key
+
+1. It summarizes his preaching, his disciples’ mission and his 40 days of teaching after the resurrection, assuming hearers already knew it from the Old Testament.
+2. An eternal agreement in which the Father elects, the Son redeems and the Spirit applies salvation; John 17:4, Eph 1:4 and 1 Pet 1:20.
+3. To fill and rule the earth, to work and keep the garden, and not to eat from the tree of the knowledge of good and evil.
+4. Noah 1.0 is bilateral and redemptive, preserving the seed through the flood; Noah 2.0 is unilateral, universal and non-redemptive, restoring common grace.
+5. The Mosaic covenant is the temporary, typological shadow; the new covenant is the eternal substance in Christ.
+6. Baptism marks entrance into the covenant community like circumcision; the Lord’s Supper is a regular reminder like the weekly Sabbath.
 
 ## Lesson 5: Order of the Books of the Old Testament
 
@@ -356,18 +373,28 @@ Acts 28:23 · Luke 24:44 · Gen 1:1–2 · Luke 11:49–51 · Matt 23:35 · Gen 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does the Lego illustration teach about the Bible’s structure?
+2. What are the three sections of the Hebrew Bible, and what are they called in Hebrew?
+3. How does the English order differ from the Hebrew order?
+4. What does “from Abel to Zechariah” tell us about Jesus’ Bible?
+5. What does Sirach’s prologue contribute to the case?
 
-1. Give some examples that demonstrates that an essential part of God’s character is to form things from chaos to cosmos. Give some practical examples of how you do that in your daily life. Give an example of how God is doing that in your personal life.
-2. Why is the description of the Old Testament as the, “Law and the Prophets” a hint at a three-fold division? Why does Miles say that it reflects the covenantal structure of the Christian canon?
-3. Why is understanding the order of the books of the Old Testament important in determining context and meaning? Why does Freedman think that this was done purposefully?
-4. Why is the Hebrew Bible referred to as the Tanak? How did Jesus refer to the Scriptures in Luke 24:44? Why is that significant?
-5. What are the differences in the order of the books for the Hebrew Bible and English Bible? How does Jesus confirm this in Luke 11:49-51?
-6. What are two extra-biblical writings that Miles refers to that confirm the order of books in the Hebrew Bible and what do they say about them?
+### For discussion
+
+1. God brings order out of chaos in creation. Where is he doing that in your life right now?
+2. How might paying attention to the order of the books change the way you read a familiar one?
 
 ### So what for my faith?
 
 God is a God of order who brings cosmos out of chaos, even in how he gave his word. As his image bearer, I can trust his design in Scripture and in my life, and bring order to the chaos in my home and work.
+
+### Answer key
+
+1. Position determines function: the same books arranged differently can be read differently, so the arrangement matters.
+2. Law (Torah), Prophets (Nevi’im) and Writings (Ketuvim), together the Tanakh.
+3. The English order groups by genre and chronology in four parts; the Hebrew has three covenantal sections, with Former and Latter Prophets and with Ruth, Daniel and Chronicles among the Writings.
+4. It ran from Genesis to Chronicles in canonical order, the first martyr to the last.
+5. It shows the threefold division existed and was already an old tradition by about 132 BC.
 
 ## Lesson 6: Order of the Books in the English Bible vs. Hebrew Bible
 
@@ -414,18 +441,39 @@ Ruth 1:1 · Ruth 3:11 · Ruth 4:17–22 · Prov 31:10–31 · Gen 2:18 · Isa 1�
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What organizes the English Old Testament, and where did that order come from?
+2. What three covenantal categories organize the Hebrew Bible?
+3. Name the three locations of Ruth and the reason for each.
+4. How does the principle of exposition and illustration explain the order of Psalms–Job and Proverbs–Ruth?
+5. What do Esther and Daniel have in common?
 
-1. What criteria was used to arrange the order of the books in the English Old Testament? Why was Jerome instrumental in popularizing this order? What three reasons does Miles give for NOT using this arrangement?
-2. What criteria was used to arrange the order of the books in the Hebrew Old Testament? What are the three main categories that Miles uses?
-3. What are the three places that the book of Ruth has “lived” in the order of the Old Testament canon? What was the reason for each of them? Why does Miles think that the best place is for Ruth is the order in the Hebrew Bible?
-4. What is the order of the Writings in the Hebrew Bible? How does the content of each book and the order reflect the covenant structure? How will it help you to know what to look for as you read each one?
-5. What connection does Miles make between Proverbs 31 and Genesis 2? In what ways is the book of Ruth a practical example? How is the message of Song of Songs similar to the message of Proverbs 31 and the book of Ruth?
-6. What did the, “Canonicler” do? Who was it? Does it make a difference in determining the inspiration of the Old Testament to know who this was? Why or why not?
+### From the course handouts
+
+The course handout sets the two arrangements side by side:
+
+| English Bible (Septuagint order) | Hebrew Bible (Tanak) |
+|---|---|
+| **Pentateuch:** Genesis–Deuteronomy | **Law:** Genesis–Deuteronomy |
+| **History:** Joshua, Judges, Ruth, 1–2 Samuel, 1–2 Kings, 1–2 Chronicles, Ezra, Nehemiah, Esther | **Prophets (Former):** Joshua, Judges, Samuel, Kings |
+| **Poetry:** Job, Psalms, Proverbs, Ecclesiastes, Song of Songs | **Prophets (Latter):** Isaiah, Jeremiah, Ezekiel, the Twelve |
+| **Prophets:** Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, the twelve Minor Prophets | **Writings:** Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes, Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles |
+
+### For discussion
+
+1. Ruth, Proverbs 31 and the Song of Songs sit side by side in the Hebrew order. How does reading them together shape your view of character and marriage?
+2. Does it matter who arranged the books of the Old Testament? Why or why not?
 
 ### So what for my faith?
 
 Life between God’s promise and its fulfillment includes suffering, which is why so many psalms are laments. I can bring my grief to God in worship, and I can learn from Ruth that true excellence is about faithfulness to the Lord, not background.
+
+### Answer key
+
+1. Genre for the large divisions, with chronology and authorship inside them; it came through Josephus’s groupings and Jerome’s Latin Vulgate.
+2. Covenant (Law), covenant history (Prophets) and covenant life (Writings).
+3. After Judges for chronology; before Psalms because its genealogy leads to David; after Proverbs because Ruth illustrates the excellent wife of Proverbs 31.
+4. Each book gives a teaching (the theology of suffering in Psalms; wisdom and the excellent wife in Proverbs) and the next shows it lived out (Job; Ruth).
+5. Both are faithful exiles who rise to prominence, are endangered, risk their lives and by God’s help save his people.
 
 ## Lesson 7: Covenantal Structure of the Christian Bible
 
@@ -478,26 +526,45 @@ Gen 1–3 · Rev 20–22 · Deut 4:2 · Rev 22:18–19 · Heb 3:1–6 · Exod 32
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How do Genesis and Revelation mirror each other?
+2. What makes Exodus–Deuteronomy parallel to the four Gospels?
+3. What literary evidence separates Genesis from Exodus–Deuteronomy?
+4. Which chapters of Deuteronomy act as the “spine” of the Former and Latter Prophets?
+5. Name three canonical seams.
+6. What is the “rooms of the house” warning about?
 
-1. What books are the introduction and conclusion to the Bible? What is a chiasm? What is an inclusio? What are the parallel themes in these books and how can they be illustrated as a chiasm and an inclusio?
-2. What are the covenant books of the Old Testament? What are the covenant books of the New Testament? How is the Old Testament and New Testament content similar?
-3. What are the parallels between Moses and Jesus? Why is this significant?
-4. What is, “poetic intrusion?” What are some examples? What examples of poetic intrusion indicate that Genesis is part of the Law and yet distinct from Exodus to Deuteronomy?
-5. Which books are the former prophets and which are the latter prophets? How does Miles describe the content of each group?
-6. What was the job of the latter prophets? Why weren’t they popular with the people?
-7. Why are the former prophets often described as Deuteronomic history? What are the main events that happened in the history of Israel as outlined in Deuteronomy? Do you see any parallels in your relationship with God?
-8. What is the job of the latter prophets? Why weren’t they popular? What is an area of your life in which God is currently calling you to repent?
-9. What are the three apostolic speeches in the book of Acts that Miles refers to as being significant? How do each of the speeches build on passages in the Old Testament?
-10. What is the theme of the books in the Writings? What are the New Testament books with this theme?
-11. What are three literary devices that indicate a canonical seam? What are the similarities in the genealogies in Chronicles and Matthew? How are the endings of Genesis and Chronicles similar?
-12. How are the ending verses of Deuteronomy and Malachi connected to the experience of Jesus and the disciples on the mount of transfiguration? How was this a confirmation that Jesus is the Messiah?
-13. What is the similarity between Joshua 1:8 and Psalms chapter 1?
-14. What practical illustration does Miles use to explain the importance of understanding the context of each section, book and passage of the Bible?
+### From the course handouts
+
+Van Pelt's chart arranges both Testaments by covenant, following Jesus' words in Luke 24:44:
+
+| Part | Old Testament | New Testament |
+|---|---|---|
+| Covenant prologue | Genesis | |
+| **Covenant** (the covenant made through a mediator) | Exodus, Leviticus, Numbers, Deuteronomy | Matthew, Mark, Luke, John |
+| **Covenant history** (the covenant lived out, and prophets calling the people back) | Joshua, Judges, Samuel, Kings; Isaiah, Jeremiah, Ezekiel, the Twelve | Acts |
+| **Covenant life** (how to think and live as God's people) | The Writings (see below) | Paul's letters, Hebrews, James, 1–2 Peter, 1–3 John, Jude |
+| Covenant epilogue | | Revelation |
+
+The Writings divide into **life in the land** (Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes) and **life in exile** (Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles).
+
+### For discussion
+
+1. The Former Prophets trace Israel's cycle of blessing, sin and judgment. Do you see any of that pattern in your own walk with God?
+2. The Latter Prophets called Israel to repent. Is there an area where God is calling you to turn back to him?
+3. How does knowing a book's place in the covenant structure (covenant, history, life) help you read it well?
 
 ### So what for my faith?
 
 The Bible ends its first testament asking “who will go up?” and Jesus answers. I live like the Writings and Epistles teach, rooted in God’s word and looking for Christ’s return, and I can trust that the book itself was designed by God to lead me to him.
+
+### Answer key
+
+1. Creation, marriage and Satan’s entrance in Genesis 1–3 are answered in reverse by Satan’s defeat, the new marriage and the new creation in Revelation 20–22.
+2. Both are four books beginning with the covenant mediator’s birth and ending with his death, recording his life and teaching.
+3. Both Genesis 49 and Deuteronomy 33–34 close with a poetic blessing of the twelve tribes and the death of the blesser, marking two parallel parts.
+4. Deuteronomy 29–31 for the Former Prophets and Deuteronomy 32 for the Latter Prophets.
+5. Any three: Genesis and Chronicles begin with Adam and end with “visit/go up”; Chronicles and Matthew begin with genealogies; Deut 34 and Mal 4 point to Moses and Elijah; Josh 1:8 and Ps 1:2 call for meditation day and night.
+6. Each part of Scripture has its own function and genre; don’t read all of it through one section, like the Epistles or narrative.
 
 ## Lesson 8: Pentateuch Authorship and Date
 
@@ -547,18 +614,28 @@ Matt 10:16 · Gen 1–3 · 2 Kings 22–23 · Exod 17:14 · Exod 24:4 · Exod 34
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What four criteria did Wellhausen use to identify sources?
+2. Identify J, E, D and P with their proposed dates.
+3. What is the biggest weakness of the Documentary Hypothesis?
+4. Give three biblical texts that attribute the Law to Moses.
+5. How is the 1446 BC date calculated?
 
-1. What does that documentary hypothesis claim for the authorship of the first five books of the Old Testament and the date it was written?
-2. What were the criteria that Welhausen used in the Documentary hypothesis to distinguish between the four sources? What did he name each of the four sources? How did he describe the uniqueness of each one?
-3. How many of the sources in the documentary hypothesis have been discovered? Why is it inconsistent to apply modern western literary conventions to ancient middle eastern documents?
-4. What is the Old Testament evidence for Moses being the author of the first five books? What is the evidence in the New Testament for Moses being the author of the first five books? Who does Miles think is the source and the author of the Law? Why is this important?
-5. Why does estimating the date that the first five books were written depend on who that author was? What events can be considered in this discussion and when did they happen?
-6. What is the value of studying theories like the documentary hypothesis? What is one of the downsides in isolating the individual pieces? How does Miles compare this to the metaphor of a car?
+### For discussion
+
+1. What is helpful about studying theories like the documentary hypothesis, and what is lost when the Pentateuch is only taken apart?
+2. Why does it matter to your faith that Jesus himself treated Moses as the author of the Law?
 
 ### So what for my faith?
 
 How I view the Bible’s origin affects whether I submit to it. If it is only a human product, I can study it at a distance; if it is God’s word through Moses, I study it as an act of worship and obedience.
+
+### Answer key
+
+1. Divine names, double stories, double namings and differences in theology.
+2. J (Yahwist, 10th century), E (Elohist, 9th century), D (Deuteronomist, late 7th century, Josiah), P (Priestly, exilic or post-exilic).
+3. There is no concrete evidence: none of the sources has ever been found or agreed on.
+4. Any three: Exod 24:4; Deut 31:24; Josh 8:31; Neh 13:1; Mark 12:26; John 5:46; Rom 10:5.
+5. 1 Kings 6:1 puts the Exodus 480 years before Solomon’s fourth year (966 BC): 966 + 480 = 1446 BC.
 
 ## Lesson 9: Genesis, Covenants and Creation
 
@@ -612,23 +689,31 @@ Gen 1:1–2:3 · Gen 49:1, 8–10 · Rom 1:3 · Isa 46:10 · Col 1:16 · 2 Kings
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. In what sense is Genesis both protological and eschatological?
+2. What is the toledot structure of Genesis?
+3. What does “the heavens and the earth” refer to in Genesis 1:1?
+4. How do days 1–3 relate to days 4–6?
+5. Why is day six highlighted, and what is significant about day seven?
+6. What evidence suggests “heavenly days” differ from earthly days?
 
-1. What is the English translation of the Hebrew title of this book? Why does Miles describe it as the, “most covenantal book in the Bible?”
-2. What is the example that Miles gives to illustrate that the book of Genesis is eschatological? How is this fulfilled in the Old Testament and New Testament and also point to a future fulfillment in the last days? What aspects of God’s character does this demonstrate? How does this make a difference in the way you relate to him and live your life each day?
-3. What does God create in the first verse of Genesis? How is this related to Colossians 1: 16? How does this make a difference in the way you pray and live?
-4. What is unique about each day of creation? According to the chart, which days are linked and what is the link between them?
-5. What is the “dominion language” that is used throughout the process of creation? How is it applied to each kingdom?
-6. What is the eschatological purpose of the account of creation?
-7. What was unique and important about day 6 of creation? What does this teach you about the uniqueness of humans in creation, the diversity of genders and the sacredness of marriage?
-8. How does the structure of the creation account support the covenant model of the canon? How does the parallel construction support the inspiration of Scripture?
-9. What literary devices are used in the Hebrew language to emphasize the importance of the sixth and seventh days of creation?
-10. What are some verses that contrast heavenly days to earthly days? How does this affect your understanding of the days of creation described in Genesis and God’s role in the process?
-11. What explanation does Miles give to explain some apparent contradictions in the order of some parts of creation? Do you agree? Why or why not?
+### For discussion
+
+1. Genesis 1:1 and Colossians 1:16 say God made everything in heaven and on earth. How should that shape the way you pray and live?
+2. What does day six teach about the dignity of every person, male and female, and the sacredness of marriage?
+3. Genesis looks ahead to God's final purposes. Where do you see creation pointing toward the new creation?
 
 ### So what for my faith?
 
 God made the world to be ruled by his image bearers and to end in his rest. Adam failed to enter that rest, but Christ has, and in him I have rest now and will enter it fully. My work today can share in his ordering of chaos into good.
+
+### Answer key
+
+1. It tells of the beginning (“in the beginning”) and points ahead to the last days (Gen 49:1), including the coming King from Judah.
+2. A creation prologue (1:1–2:3) followed by sections introduced by “these are the generations of,” tracing the elect and non-elect lines.
+3. The two realms God created: the invisible and the visible.
+4. Days 1–3 form the realms by separation; days 4–6 fill them with rulers, day 1 with day 4, day 2 with day 5, day 3 with day 6.
+5. Day six has two creative acts, humanity in God’s image, “very good” and the definite article; day seven has no evening and morning, showing the rest still to be entered through Christ.
+6. Deut 11:21 and Ps 89:29 speak of “the days of heaven upon the earth,” and Ps 90:4 shows God’s time differs from ours.
 
 ## Lesson 10: Creation Day 6 and the Fall
 
@@ -684,18 +769,31 @@ Gen 2:4–25 · Gen 3:1–24 · Gen 15:12 · Jonah 1:5 · Rev 21–22 · Gen 6:1
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is the “crisis of shrubbery” in Genesis 2, and how is it solved?
+2. Why is the one-flesh marriage covenant unique among the acts of creation?
+3. How does Genesis 3:15 imply a delay of judgment?
+4. Why does God curse the ground rather than the man?
+5. What does Adam’s naming of Eve show?
+6. What pattern links corruption of marriage with judgment?
 
-1. In the creation narrative, what is the only thing that God said was not good? What did he do about it initially? Why wasn’t this sufficient? What did God do to ultimately solve the problem?
-2. Describe how the acts of creation involve separation. What is the one aspect of creation that involves coming together? In what way is this a picture of the eternal state? How can a good marriage be practical evangelistic tool?
-3. When God created humans in chapter 1, what was the cultural mandate he gave them? Why is the marriage covenant necessary to accomplish this? Why is it significant that marriage was established before sin entered the world?
-4. How did the serpent reverse the order of creation? How did God restore the order that he had established?
-5. What does the name, “Eve” mean? Why is it significant that Adam chooses this name?
-6. When God comes to Adam and Eve after they have sinned in 3:8, what translation does Miles suggest rather than, “the cool of the day?” Why? How does that affect the description of the setting where God pronounces judgment on the serpent, Adam and Eve?
+### For discussion
+
+1. Marriage is the one act of creation that brings things together rather than separating them. How can a good marriage, or any faithful covenant relationship, picture what God is doing in the world?
+2. The serpent reversed the created order. Where do you see that same reversal of God's order in temptation today?
+3. Adam named his wife Eve, “mother of the living,” right after the curse. What does that tell you about faith in God's promise?
 
 ### So what for my faith?
 
 My marriage, or my longing for one, is meant to point beyond itself to Christ and his bride. When it disappoints, I don’t have to crush it with ultimate expectations; I can live by faith in the promise, like Adam naming Eve.
+
+### Answer key
+
+1. Nothing grew because there was no rain and no man to cultivate; God sends mist and forms the man, then plants a garden with rivers.
+2. Everything else was created by separation; marriage is the first thing joined together, picturing the final union of heaven and earth.
+3. If the woman will have offspring, she and Adam do not die that day; judgment waits until the seed comes.
+4. Cursing the man would leave him without hope of redemption; instead his work becomes painful toil.
+5. Faith that God’s promise of a seed who brings life is true.
+6. Gen 6, Ham’s sin and Sodom all show corruption of marriage just before judgment.
 
 ## Lesson 11: Noah, Abraham and Abraham’s Descendants
 
@@ -745,23 +843,31 @@ Gen 5:28–29 · Gen 6:1–4, 18 · Gen 9:1–17 · Gen 11:1–9 · Gen 12:1–3
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the three views of the “sons of God” in Genesis 6?
+2. What new provisions are given in the covenant of Genesis 9?
+3. What is significant about who passes through the pieces in Genesis 15?
+4. Why is circumcision a fitting covenant sign?
+5. How does Genesis 22 preview the gospel?
+6. How does Genesis 50:20 summarize Genesis and the Bible?
 
-1. In what ways does Noah function as a prophetic covenant mediator?
-2. What are the three basic views that explain the sons of God and the daughters of man?
-3. In what way is the Flood a suspension of common grace? When did God re-institute common grace? What were the terms? Who was it with? Why is it universal and nonredemptive?
-4. What are the covenant signs of God’s covenant with Noah in Genesis 9?
-5. What are the elements of the promise that God gives Abraham in Genesis 12:1-3? What is a way that each of these have been fulfilled already? What is a way that this will be fulfilled in the future?
-6. Later covenants begin with, “I am Yahweh, the God that brought you out of the land of Egypt.” What did God say as the prologue to the covenant with Abraham?
-7. How were animals involved in making a covenant? What does God do to make the covenant when Abraham is in a deep sleep? Why is it shocking that Abraham doesn’t participate? What are the symbols that indicate that it’s God? What is the significance of the metaphor of the shield? Besides your salvation, how has God been a shield to you in your life?
-8. What is the sign of the Abrahamic covenant? What are two reasons for this sign?
-9. What was the cost to Abraham of the covenant? How did God provide to preserve Isaac? How is this similar to what Jesus did?
-10. Why was it significant that Jacob gave Joseph a coat? Why did it make Reuben mad? Why did Joseph give clothing to his brothers when they came to Egypt to get food?
-11. What is the verse that Miles identifies as the theme of the Joseph narrative? How is this similar to the theme of Genesis and the theme of the Bible?
+### For discussion
+
+1. God passed between the pieces alone while Abraham slept (Genesis 15). What does that teach about who keeps the covenant?
+2. God provided a ram in place of Isaac. How does that scene help you understand what God did for you in Christ?
+3. Joseph said God meant for good what his brothers meant for evil (Genesis 50:20). Where have you seen God do that in your own story?
 
 ### So what for my faith?
 
 God is my shield: he took the curse I deserved so his promise to me cannot fail. When people mean evil against me, or I cause harm myself, God is able to bring good out of it, just as he did at the cross.
+
+### Answer key
+
+1. The line of Seth marrying the line of Cain; tyrant kings taking harems; or heavenly beings corrupting humanity.
+2. Renewed command to fill the earth; meat allowed but not blood; capital punishment for murder; a universal covenant signed by the rainbow.
+3. Only God passes through, taking the self-curse on himself; Abraham does not, so fulfillment rests on God alone.
+4. It is a self-curse of being cut off for unbelief, on the organ through which the covenant line is produced.
+5. God provides a substitute so the son of promise lives, and Abraham trusts in resurrection.
+6. Human sin meant for evil is turned by God into salvation for many, supremely in Jesus’ death.
 
 ## Lesson 12: Exodus
 
@@ -815,22 +921,31 @@ Exod 1:1 · Exod 3:1–15 · Exod 4:22–23 · Exod 14–15 · Exod 17:1–7 · 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the three sections of Exodus and how is Yahweh enthroned in each?
+2. What is God’s answer to Moses’ objection in Exodus 3:12, and why does it matter?
+3. How does Van Pelt explain the meaning of the divine name?
+4. What happened at Massah and Meribah, and how does Paul interpret it?
+5. How does Exodus 34:6–7 reconcile mercy and judgment?
+6. Name three ways Jesus is “true and better” in Exodus.
 
-1. What is the main biblical theme in the book of Exodus? How is this a contrast from Genesis 3? How is this theme continued throughout the Bible? Why is this important in your relationship to God and how you live each day?
-2. What is the theme of the first 15 chapters in Exodus? What events illustrate this theme? In what situation in your life do these events give you hope and confidence in God’s power and love for you?
-3. What are the parallels of the testing in the wilderness of the people of Israel and the Sinai covenant to events at the beginning of the ministry of Jesus? How were they different?
-4. What does, “theophanic presence” mean? When does it occur in the book of Exodus? How does this emphasize each of the three themes in Exodus?
-5. How did God call Moses? How did Moses respond? What was God’s proposed solution? What did Moses do? How is this similar to God’s call of Gideon in Judges chapter 6?
-6. How does that call of Moses typify the ministry of Moses?
-7. Why is God’s name a promise of his immanence not a statement about his transcendence? What are some examples from the Pentateuch? In what way is Jesus the ultimate expression of this? What does this mean about your relationship to him and how you will live your life today?
-8. At the Masseh-Meribah even in Exodus 17, how were the people impugning the nature of God’s name? What does Miles mean about the imagery in this passage that, “the Lord was struck so his people could live?” How is Jesus an example of this metaphor?
-9. In Exodus 34:6-7, what does God say his name means in application?
-10. What is the difference between the imagery of the, “rock of salvation” and the, “rock of refuge?” How is Jesus the fulfillment of both of these?
+### For discussion
+
+1. The Red Sea and the plagues show God's power to save. In what present situation do they give you hope and confidence?
+2. God's name, Yahweh, is a promise that he will be with his people. How does Jesus, Immanuel, fulfill that promise for you?
+3. At Massah-Meribah the people tested God, and yet the rock was struck to give them water. How does that picture Christ?
 
 ### So what for my faith?
 
 God’s very name is a promise: “I will be with you.” When I feel unqualified, his presence is the answer. When I grumble “Is the Lord among us or not?”, I can remember that Christ was struck so I could drink, and I am hidden in him from judgment.
+
+### Answer key
+
+1. 1:1–15:21, warrior King over the Red Sea; 15:22–24:18, covenant King over Sinai; 25–40, God enthroned in the tabernacle.
+2. “I will be with you.” God’s presence, not Moses’ ability, accomplishes the mission; this explains the divine name.
+3. Based on *ehyeh* in context, “I will be (with you)”: the name is the promise of God’s presence, fulfilled in Immanuel.
+4. Israel put God on trial; God stood on the rock and took the blow, and water flowed. Paul says the rock was Christ.
+5. God forgives yet does not clear the guilty by taking the judgment on himself.
+6. True and better Moses, Israel and tabernacle.
 
 ## Lesson 13: Leviticus
 
@@ -885,19 +1000,31 @@ Lev 1–7 · Lev 8–10 · Lev 11–15 · Lev 16:16, 21–22, 30 · Lev 18 · Le
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is the main purpose of Leviticus?
+2. Name the five offerings and one feature of each.
+3. What happened on the Day of Atonement, and why is it central to the book?
+4. According to Hebrews 9–10, why were the old sacrifices insufficient?
+5. What does Leviticus 19 teach about neighbors and strangers?
+6. How does Jesus reverse the direction of uncleanness?
 
-1. Why does Miles describe the book of Leviticus has having, “narrative focus?” How is this different from Genesis and Exodus?
-2. What are the five types of offerings in the sacrificial system? How would you describe each one? What are the two purposes that all of them have in common?
-3. What family were the priests from? Who were Nadab and Abihu? Why were they consumed with fire? How is this consistent with God’s character?
-4. How often is the Day of Atonement observed? What is the high priest allowed to do? What is the purpose of this observance? What does this teach you about what it takes to come into God’s presence and live in relationship with him? How does Hebrews chapters 9 and 10 mean when it says that the sacrificial system of the Mosaic covenant is a shadow of this to come? How does fulfill this system by becoming the perfect sacrifice?
-5. In Leviticus 19:18 and 19:34, who are the two groups of people that the people of Israel were commanded to love as their neighbor? How were they supposed to treat them? Who are some people that God wants you to demonstrate love to during this next week? What will you do that they will see as loving?
-6. In what ways does the book of Hebrews show that Leviticus points to Jesus as the ultimate fulfillment of the sacrificial system and the Mosaic Law?
-7. What are some of the instances that Jesus healed people by touching them? How would people at that time see this as a reversal of the Mosaic Law? What is something that has God done in your life that is unexpected.
+### For discussion
+
+1. The Day of Atonement shows how costly it is to come into God's presence. How does Hebrews help you value what Jesus did as our high priest?
+2. Leviticus 19 tells Israel to love both their neighbor and the foreigner. Who are the “neighbors” and “foreigners” God is putting in front of you?
+3. Jesus touched the unclean and made them clean. Where has God done that kind of reversal in your life?
 
 ### So what for my faith?
 
 I can draw near to God with confidence because my great High Priest has entered heaven itself with his own blood, once for all. Because I have been forgiven so much, I can drop grudges and love my neighbor and the stranger as myself.
+
+### Answer key
+
+1. To promote the holiness of God’s people so a holy God can dwell among them.
+2. Burnt (wholly burned, substitution); grain (a gift, partly for priests); peace (a shared covenant meal); sin (purification from defilement); guilt (restitution plus 20%).
+3. The high priest entered the Holy of Holies, purified the sanctuary with one goat’s blood and sent the scapegoat away bearing sins; it is the center of the book’s chiastic structure.
+4. They were copies and shadows that had to be repeated and could not cleanse the conscience; Christ’s single sacrifice does.
+5. No vengeance or grudges; love your neighbor and even the foreigner as yourself, remembering you were strangers in Egypt.
+6. Normally the unclean defiled the clean; Jesus touched the unclean and made them clean.
 
 ## Lesson 14: Numbers
 
@@ -949,20 +1076,31 @@ Num 1; 26 · Num 10:11 · Num 11 · Num 13–14 · Num 20:2–13 · Num 21:4–9
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is the main purpose of the book of Numbers?
+2. What are the four sections of Numbers?
+3. Why was Moses kept out of the Promised Land?
+4. How does Van Pelt define holiness?
+5. Why are there still twelve tribes even though Levi received no land?
+6. How is the believer’s life like Israel’s wilderness wandering?
 
-1. What is the two-fold purpose of the book of Numbers? What is an example of each one? What is a recent example of each one that you can think of from your life?
-2. What was the sin of the people of Israel at Meribah? What was the sin of Moses at Meribah? What does it mean that God is holy as it relates to the people of Israel?
-3. Since there was no land allotment for Levi or for Joseph, why are there still land allotments for twelve tribes of Israel?
-4. What was the job of the Levites? How did they provide for themselves? Where did they live?
-5. What was the purpose of the cities of refuge?
-6. In Numbers 13 and 14 when the people of Israel first spied out the Promised Land, how many spies did they send? What did the spies report? Why did the Lord judge the nation? What was the judgment? What was the significance of the length of the judgment?
-7. In what instances in Numbers during their 40 years in the wilderness, did the nation of Israel fail the test of showing themselves totally devoted to God? By contrast, how did Jesus pass his test when at the beginning of his public ministry when he was in the wilderness being tempted for 40 days and 40 nights?
-8. What was the sign of God’s presence when the people of Israel were in the wilderness? How did that change at Pentecost after the resurrection of Jesus? Miles describes believers as, “wandering tabernacles of God’s presence in the wilderness of this world?” Do you agree? Why or why not?
+### For discussion
+
+1. Numbers shows both God's faithfulness and Israel's failure in the wilderness. Where have you seen each in your own life recently?
+2. Israel failed its wilderness tests, but Jesus passed his (Matthew 4). What comfort does that give you?
+3. Believers are still “wandering” toward the promised rest, now with God's Spirit dwelling in them. How does that shape the way you face hard seasons?
 
 ### So what for my faith?
 
 Israel’s problem wasn’t a lack of provision but a lack of trust in God’s presence. When I face “giants,” I can say with Joshua and Caleb, “The LORD is with us.” Holiness for me means wholehearted devotion to God, and moral change grows out of that.
+
+### Answer key
+
+1. To contrast God’s faithfulness with Israel’s faithlessness and explain why Israel spent 40 years in the wilderness.
+2. Preparing to leave Sinai (1–10); Sinai to Kadesh (10–20); Kadesh to Moab (20–25); preparing to enter the land (26–36).
+3. At Meribah he struck the rock in anger instead of speaking to it and did not uphold God as holy before the people.
+4. Consecration, being 100% devoted or set apart to someone; moral purity is the result.
+5. Joseph’s two sons, Ephraim and Manasseh, each became a tribe.
+6. We live between promise and fulfillment, with God’s presence dwelling in us by the Spirit, journeying toward the new creation.
 
 ## Lesson 15: Deuteronomy
 
@@ -1020,19 +1158,45 @@ Deut 1:1–5 · Deut 5:1–21 · Exod 20 · Deut 10:14–16 · Deut 17:18–19 �
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is Deuteronomy called a covenant renewal document?
+2. What are the parts of the ancient treaty form, and how does Deuteronomy follow it?
+3. What does “no other gods before me” mean in its setting?
+4. What is the real “problem of the law”?
+5. Name and explain the three uses of the law.
+6. How is the church like Israel on the Plains of Moab?
 
-1. What is the purpose of the book of Deuteronomy? Why was this an important time for this message?
-2. What are the elements of the covenant that form the structure of the book of Deuteronomy? Why is this an argument for a date it was written of about 1400 BC rather than 640 BC?
-3. What is the theme of the prologue? What are some examples that are used in the prologue to make this point?
-4. What is different about the account of the ten commandments in Deuteronomy from the account of the ten commandments in Exodus. Give one example for each commandment.
-5. What is the problem with the Law? When and how does Moses say that the problem will be solved? How does the crucifixion of Christ solve this problem?
-6. What does the Decalogue reveal? What does John Calvin describe as the three uses of the Law? Describe and give an example for each of them.
-7. In what way does Deuteronomy help you understand that Jesus did that we can’t do for ourselves? How is Jesus a prophet like Moses only better? How does Deuteronomy give us a picture of what our ultimate salvation will be like?
+### From the course handouts
+
+A course handout compares the parts of a second-millennium BC international treaty with Israel's covenant documents:
+
+| Treaty section | What it does | Exodus–Leviticus | Deuteronomy | Joshua 24 |
+|---|---|---|---|---|
+| Preamble | Names the great king | Exod 20:2a | 1:1–5 | 2a |
+| Historical prologue | Recalls past kindness | Exod 20:2b | 1:6–3:29 | 2b–13 |
+| Stipulations | The vassal's obligations | Exod 20:1–17; 20:22–23:19 | 4–26 | 14–15 |
+| Document clause | Storing and reading the text | Exod 24:12; 25:16 | 27:2–3; 32:44–47 | 25–26 |
+| Witnesses | Called to witness the oath | Exod 24:4 | 4:26; 30:19; 31:28 | 22–23, 27 |
+| Blessings and curses | Response to loyalty or betrayal | Lev 26 | 27–28 | 19–20 |
+| Oath and ratification | Sealing the covenant | Exod 24 | 31–32 | 16–18, 21, 24 |
+
+### For discussion
+
+1. Calvin spoke of three uses of the Law: as a mirror, a restraint and a guide. Give an example of each in your own experience.
+2. How is Jesus a prophet like Moses, only better? What does he do for us that the Law could not?
+3. Deuteronomy calls Israel to remember what God has done. What practices help you remember his faithfulness?
 
 ### So what for my faith?
 
 The law shows me how good God’s way is and how far I fall short, so it drives me to Christ, whose death circumcised my heart. Now I can read God’s commands as a path of wisdom and gratitude, not a ladder to earn his favor.
+
+### Answer key
+
+1. It renews the Sinai covenant for the second generation before they enter the land.
+2. Preamble, historical prologue, stipulations, document clause, witnesses, blessings and curses, oath and ritual; Deuteronomy’s chapters follow this order.
+3. No rival gods may be placed in God’s presence, as conquerors put captured idols in their temples.
+4. Not the law itself, which is perfect, but the uncircumcised human heart that cannot obey it.
+5. Pedagogical (a mirror that leads to Christ), civil (restraining evil in society) and normative (guiding believers in grateful obedience).
+6. We’ve been redeemed and have God’s presence but still wait to enter our inheritance in the new creation.
 
 ## Lesson 16: Former Prophets
 
@@ -1078,17 +1242,30 @@ Zech 7:7, 12 · Josh 23:14 · 1 Kings 8:56 · Deut 29:4, 12–13 · Deut 30:1–
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Which two texts frame the Former Prophets, and what do they emphasize?
+2. What five stages does Deuteronomy 29–31 predict?
+3. What did the Mosaic covenant not provide?
+4. Why does Van Pelt call Israel’s exile “plan A”?
+5. What evidence shows the return from exile fell short?
+6. What is the main theme of each of the four books?
 
-1. What are the books of the Former Prophets? What are the two events that frame the beginning and the end of the time period they cover? About how many years is this?
-2. What are the two verses that frame the Former Prophets literarily? What is the historical context of each verse? What is the key them that both of them emphasize?
-3. What are the five stages of Israel’s occupation of the land of Canaan? In what way is Israel’s occupation of the land a stage 1 fulfillment of the Abrahamic covenant? About how long after God made his covenant with Abraham did this take place? How does this give you confidence that God will fulfill his promises in the future?
-4. What did the Mosaic covenant lack that the New Covenant provides? What did the Mosaic covenant promise if the people would obey it? What is the promise of the New Covenant? How should living under the New Covenant be different than living under the Mosaic Covenant?
-5. In what ways is the experiences of the people of Israel in the Promised Land similar to Adam’s experiences in the garden of Eden? What chapters at the end of Deuteronomy predict that this will happen? When Yahweh restores his people, what will he do that will give them the ability to keep the Law? How has Jesus done that for us?
+### For discussion
+
+1. Israel's life in the land echoes Adam's life in Eden: gift, command, failure and exile. What does that pattern teach about the human heart?
+2. What does the New Covenant give that the Mosaic covenant could not, and how should that change the way you live?
 
 ### So what for my faith?
 
 Every promise God makes, he keeps. My hope isn’t in a covenant I could lose by failing; it’s in the new covenant, where God himself gives me a new heart and can’t be broken. That frees me to obey out of love rather than fear.
+
+### Answer key
+
+1. Josh 23:14 and 1 Kings 8:56; not one of God’s good promises has failed.
+2. Occupation of the land, idolatry, prophetic warning, exile and return.
+3. The power to obey (a circumcised heart) and eternal life; it offered only long life in the land.
+4. The Mosaic covenant was designed as temporary and typological, and Deuteronomy predicts the people would break it.
+5. Haggai says the rebuilt temple seemed like nothing, and Chronicles ends with Cyrus’s decree again.
+6. Joshua: the land given; Judges: Israel’s idolatry and God’s deliverers; Samuel: kingship and the Davidic covenant; Kings: the monarchy’s rise and fall.
 
 ## Lesson 17: Joshua
 
@@ -1139,22 +1316,31 @@ Matt 1:21 · Exod 17:8–16 · Num 13:16 · Deut 31:14–23 · Deut 34:5 · Josh
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does Joshua’s name mean, and how does it connect to Jesus?
+2. In what ways is Joshua a “second Moses”?
+3. What are the four verbs that structure the book?
+4. Give two reasons for holy war and its limits.
+5. What is “intrusion ethics”?
+6. What did Joshua warn Israel at the covenant renewal in chapter 24?
 
-1. What did Joshua do before he became the leader of the nation of Israel? Who changed his name? What was the difference in meaning after it was changed? Why was he allowed to enter the promised land?
-2. What were some examples in Joshua’s life where he acted like a “2nd Moses” figure? What were some examples in the life of Jesus where Jesus acted like a “2nd Moses” figure? How does this consistent and overarching theme give you confidence in God’s plan and the trustworthiness of the Bible?
-3. Whose death account appears in the last chapter of Deuteronomy and the first chapter of Joshua that links the two books? What is the crisis that this indicates?
-4. What is the purpose of the book of Joshua? Why is Israel’s possession of the land so important?
-5. What were the similarities between God’s call of Moses and God’s call of Joshua? What was unique about each call that was symbolic and prophetic about what they did as leaders?
-6. What did Achan do that was against God’s instruction? (Joshua chapter 7) What happened to him and his family as a result? What parallels do you see with the story of Ananias and Sapphira in Act chapter 5?
-7. What are the two chapters in Deuteronomy that explain the concept of Holy War? What are the purposes of Holy War? In what three ways is it limited? In what way is God suspending common grace and allowing the ethics of the eschaton to intrude? How are Noah’s flood and God’s judgment on Sodom and Gomorrah examples of this? What does miles refer to as positive intrusions of the eschaton? How does this help you explain the idea of Holy War to people who aren’t believers?
-8. Describe the two covenant renewal services in Joshua 8 and Joshua 24. What were the circumstances surrounding each one? How is the statement of the people in Joshua 24 and Joshua’s response to them proven out in the book of Judges? In what specific ways have you committed to be faithful to God? What is an area in which you have done well? What is an area in which God is calling you to do better?
-9. In what way is the occupation of the promised land by the nation of Israel a fulfillment of the promises to the Partriarchs? How long did it take between the promise and the fulfillment? How does this help you to have faith that God will fulfill his promises to you and to the world in the future?
-10. How is the Promised Land a type of the garden of Eden? How does this point to the ultimate fulfillment in the new heaven and new earth? How is the new heaven and new earth even better than the garden of Eden and the promised land?
+### For discussion
+
+1. Joshua's covenant renewal ends with “As for me and my house, we will serve the Lord” (Joshua 24:15). What would that commitment look like in your home this week?
+2. Achan's hidden sin brought trouble on the whole camp. How does that challenge the idea that sin is ever purely private?
+3. The promised land points to the new heavens and new earth. How is the final inheritance even better than Eden?
 
 ### So what for my faith?
 
 God kept a promise after 700 years, so I can trust him when his promises seem slow. My inheritance is a city I didn’t build, won by the true Joshua who saves me from my real enemy, sin.
+
+### Answer key
+
+1. “Yahweh saves”; it is the same name as Jesus, who saves his people from their sins.
+2. He is commissioned with God’s presence, parts the waters of the Jordan, and is told to remove his sandals on holy ground.
+3. Cross over, take, divide and serve.
+4. To protect Israel’s worship from corruption and to execute God’s judgment on Canaan’s sin; it was limited to that time, place and people.
+5. The suspension of common grace so that the ethics of final judgment (or blessing) break into the present age.
+6. That they were not able to serve the holy, jealous LORD; they insisted they would.
 
 ## Lesson 18: Judges
 
@@ -1208,29 +1394,41 @@ Judg 1–3 · Judg 2:10–19 · Judg 3:7–31 · Judg 4–5 · Judg 6–8 · Jud
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why are the judges called “judges”?
+2. Summarize the structure of the book in one sentence.
+3. What does Judges 2 teach about how to evaluate the judges?
+4. How does Hebrews 11 challenge negative readings of the judges?
+5. What are the seven steps of the judge cycle?
+6. What arguments support Van Pelt’s reading of Jephthah’s vow?
+7. How does Samson foreshadow John the Baptist and Jesus?
 
-1. What was the job of the judges? How did they function differently than judges in today’s court system?
-2. What is the content of the book of Judges? Why is the number of Judges significant?
-3. The book of Judges took place between the lives of what two biblical characters? What is the earliest event mentioned and the latest dateable event recorded in Judges?
-4. What is the purpose of the book of Judges? How is this different from the book of Joshua?
-5. What is Miles’ opinion about the way the Judges are portrayed in the book of Judges? How is this different from the “modern consensus?” What examples does Miles give for his view of the Judges? Do you agree? Why or why not?
-6. What other passages in the Bible and extra-biblical literature describe the judges and their conduct? What is the assessment of each one?
-7. What does Miles mean when he refers to the, “symmetry” in the outline of the content in Judges? What is a chiasm? How does this outline fit the pattern of a chiasm?
-8. Which Judge narratives does Miles describe as, “double narratives?” What characteristics of these narratives are doubled?
-9. What is significant about the account of the judge Othniel?
-10. How many parts are there to most of the judge narratives? What are they?
-11. What are the three qualities of a judge? How is that consistent with the life and ministry of Jesus?
-12. In what ways were Deborah and Barak’s deliverance from Israel similar to God’s deliverance of Israel from the Red Sea?
-13. In what ways was Gideon’s calling and actions as a judge similar to what Moses did?
-14. Why does Miles say that Jephthah’s vow is not rash and that he didn’t kill his daughter?
-15. What person in the New Testament has their birth narrative patterned after Samson? What are the similarities in their births and what they did in their lives? In what ways are Samson’s actions honorable and consistent with what the Spirit is directing him to do?
-16. How many birth narratives are there in the Bible? Whose births do they describe? What do they have in common? Why is Jesus the climax of these birth narratives?
-17. What are some examples from the lives of the judges that show that they are witnesses of what is to come?
+### From the course handouts
+
+The handout's outline of Judges is symmetrical, with the introduction and conclusion mirroring each other:
+
+1. **Introduction (1:1–3:6):** the crisis of Israel's inheritance (the land, 1:1–2:5) and the crisis of Israel's faith (idolatry, 2:6–3:6).
+2. **The judges (3:7–16:31):** first three major judges, Othniel, Ehud and Deborah/Barak (with Shamgar, a minor judge); then the second three major judges, Gideon, Jephthah and Samson, with Abimelech as an "anti-judge" and the minor judges Tola, Jair, Ibzan, Elon and Abdon.
+3. **Conclusion (17–21):** the crisis of faith (idolatry, 17–19) and the crisis of inheritance (the tribe of Benjamin, 20–21), in reverse order.
+
+### For discussion
+
+1. Van Pelt sees the judges as faithful “witnesses,” not just flawed heroes. How does that change the way you read their stories?
+2. How does each judge, in one way or another, point ahead to Jesus the true Deliverer?
+3. The birth narratives of the Bible (Isaac, Samson, Samuel, John and others) all lead to Jesus. What do they teach about God's way of bringing salvation?
 
 ### So what for my faith?
 
 The judges remind me that God saves through people who are weak and afraid but willing, and that every rescue was temporary until the true Judge came. I’m not the hero of these stories; I’m the one needing rescue, and I can fix my eyes on Jesus, who won his greatest victory in his death.
+
+### Answer key
+
+1. They were God’s officials who brought his judgment on Israel’s enemies and delivered his people.
+2. Two introductions, two conclusions, twelve judges (six major, six minor) and one anti-judge.
+3. They were raised up by God, set apart from the unfaithful people, empowered by his presence, and gave rest while they lived.
+4. It commends Gideon, Barak, Samson and Jephthah by name for their faith.
+5. Israel does evil; God sells them to oppressors; they cry out; God raises a judge; God delivers; the land has rest; the judge dies.
+6. The Spirit was on him when he vowed; she weeps for her virginity; the text adds that “she never knew a man”; death is never mentioned; offerings can be figurative.
+7. Both had announced births and lifelong Nazirite vows and began a work finished by another; Samson’s greatest victory came in his death, like Jesus.
 
 ## Lesson 19: Samuel
 
@@ -1285,23 +1483,43 @@ The judges remind me that God saves through people who are weak and afraid but w
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What was wrong with Israel’s request for a king?
+2. Which two songs frame Samuel, and what do they share?
+3. What are the qualifications, restrictions and duties of a king in Deuteronomy 17?
+4. What does “a man after his own heart” most likely mean?
+5. What did God promise in the Davidic covenant?
+6. How do the apostles apply the Davidic covenant to Jesus?
 
-1. In Judges, when it says, “In those days there was no king in Israel; every person did what was right in their own eyes,” why is this not a reference to the fact that there was not a monarchy in place at the time? How is this confirmed in 1 Samuel 8:4-8?
-2. What are the two poems that “bookend” the book of Samuel? Why are they appropriate for introducing and concluding the content of the book?
-3. What are the two primary metaphors that Hannah uses in her song? What is the significance of each one? Why is it significant that David uses the same metaphors in his poem?
-4. In David and Solomon, the man of war precedes the man of peace? How is this typologically related to the first and second coming of Jesus?
-5. What are the promises that God makes to the patriarchs regarding kingship in Genesis 17 and Genesis 49?
-6. What promises does God make about kingship in Israel in Balaam’s oracle in Numbers 24:7?
-7. What qualifications, restrictions and duties that God makes for kingship in Deuteronomy 17:14-20? What were God’s purposes in each of the restrictions and duties that he set up as guidelines for kings of Israel? How could you apply these biblical principles in your life today?
-8. What lesson can you learn about kingship from the book of Judges? What is the only way to get true continuity in leadership?
-9. In what ways did the request of the people of Israel for a king in 1 Samuel 8 indicate that they were rejecting Yahweh?
-10. What were two major tragedies in David’s reign and how did God turn them into something good? What has God done in your life to redeem a tragedy by making something out of it that is a blessing?
-11. What caused Solomon’s heart to turn away from the Lord? What refrain in 1 Kings 11 from the book of Judges describes this? Is there an area in your life where you are not living by faith? What does God want you to do about it?
+### From the course handouts
+
+The handout outlines Samuel–Kings in seven movements: Samuel and Eli (1 Sam 1–7); Samuel and Saul (1 Sam 8–15); Saul and David (1 Sam 16–2 Sam 1); David (2 Sam 2–1 Kings 2:11); Solomon (1 Kings 1–11); the divided kingdom (1 Kings 12–2 Kings 17); the southern kingdom alone (2 Kings 18–25).
+
+David's life (1 Sam 16–1 Kings 2) is arranged as a mirror:
+- **A** David anointed by Samuel (1 Sam 16–17)
+- **B** David's kingship in crisis because of Saul (1 Sam 18–2 Sam 1)
+- **C** David's kingdom established: David covenants with Israel and God covenants with David (2 Sam 2–10)
+- **B′** David's kingdom in crisis because of his own sin (2 Sam 11–21)
+- **C′** David's kingdom established again, with David's song and last words (2 Sam 22–24)
+- **A′** Solomon anointed by David (1 Kings 1:1–2:11)
+
+### For discussion
+
+1. David's reign had real tragedies that God turned into blessing. Where has God redeemed a painful chapter in your life?
+2. Solomon's heart was turned away by his foreign wives (1 Kings 11). Is there an area where your loyalty to God is being slowly divided?
+3. The man of war (David) came before the man of peace (Solomon). How does that pattern point to Christ's first and second comings?
 
 ### So what for my faith?
 
 David kept his throne not because he was better than Saul but because God chose him and bound himself by covenant. My security rests the same way on God’s choice and promise in Christ, the Son of David, not on my performance. Reading Scripture daily is a royal calling.
+
+### Answer key
+
+1. They wanted a king “like all the nations” to fight for them, rejecting Yahweh as their King and warrior.
+2. Hannah’s song (1 Sam 2) and David’s song (2 Sam 22); both are thanksgiving songs exalting the LORD’s anointed and his horn, with God as the rock.
+3. Chosen by God and an Israelite; not too many horses, wives or silver and gold; copy, read and obey the law.
+4. A man chosen according to God’s own will, contrasted with Saul, the people’s choice.
+5. A great name, a place and rest for Israel, a dynasty, an eternal throne and kingdom, and a father-son relationship with steadfast love that will not be removed.
+6. David died, but Jesus, his descendant, was raised and enthroned at God’s right hand, bringing forgiveness.
 
 ## Lesson 20: Kings
 
@@ -1357,24 +1575,31 @@ David kept his throne not because he was better than Saul but because God chose 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What three purposes does Kings serve?
+2. How is Solomon’s reign structured, and where does it turn?
+3. Which of Deuteronomy 17’s restrictions did Solomon break?
+4. What standard is used to evaluate the later kings?
+5. Why was idolatry treated more severely than other sins?
+6. How do Elijah and Elisha act out exile and return?
 
-1. After David dies, which king’s reign does the book of Kings begin with? What event is the high point of Israel’s monarchy? What is the low point of Israel’s monarchy? At the low point, what ends in Israel for all time?
-2. What is the first purpose of Kings? How is it partially fulfilled in Solomon? How is it ultimately fulfilled in Jesus?
-3. What is the second purpose of the book of Kings? Why is this important in understanding God’s character and how he is faithful to keep his covenant? How does this give you assurance that God will be faithful in his relationship to you, even when circumstances are difficult?
-4. What is the third purpose of the book of Kings? In what ways is Solomon a type of the first Adam?
-5. What did Solomon do in the first 20 years of his reign that demonstrated his wisdom? What celebration culminated the first 20 years of Solomon’s reign? Why was this the high point for the nation of Israel?
-6. What was the purpose of Yahweh appearing to Solomon at the beginning of the second 20 years of his reign? What does Solomon do to violate each of the three restrictions that God had set up for kings in Deuteronomy 17:14-20? What happens as a result? What is something in your life that the Lord is speaking to you about? How are you responding?
-7. Before he became king of the northern 10 tribes, what did God offer Jeroboam in I Kings 11:38? What did Jeroboam do in response to God’s offer?
-8. What is different about the sins of David and the sins of Jeroboam that causes God to keep a descendant of David on the throne, but judge Jeroboam by removing the inheritance from his family? How do you apply this principle to your relationship to God today?
-9. In Elijah’s last trip, how is the route that he takes symbolic of the exile that is coming?
-10. How do Elisha’s ministry and miracles prepare people for a return from exile? How do they point forward to Jesus?
-11. As the people of Israel lived in exile, what was their ultimate hope? How did God communicate this to Daniel? As you live through the experiences of your life, why do you have hope because of what Jesus did? How does that give you encouragement to live your life each day as you wait?
-12. How did Solomon’s life and the temple he built point forward to Jesus as the ultimate seed of David and the true and better temple?
+### For discussion
+
+1. Kings shows God keeping his covenant promises even while judging his people. How does that give you assurance in your own failures?
+2. Jeroboam was offered a lasting house if he obeyed (1 Kings 11:38), but he turned to idols. What “calves” are we tempted to set up to secure our own future?
+3. Elisha's miracles hinted at a return from exile. How do they point forward to Jesus?
 
 ### So what for my faith?
 
 Solomon knew more Scripture and wisdom than anyone, yet his heart drifted after many loves. I need more than knowledge; I need a heart wholly devoted to God. God keeps his word to bless and to curse, and because the curse fell on Christ, my blessing is sure. Resurrection is my true homecoming.
+
+### Answer key
+
+1. To show the Davidic promise fulfilled typologically in Solomon, to explain that exile came from Israel’s idolatry, and to show the Mosaic covenant was temporary and pointed to a better king.
+2. Two 20-year halves, each beginning with a dream; the first is positive (wisdom, temple) and the second turns to warning and decline (1 Kings 11).
+3. All three: many horses from Egypt, many wives and great wealth.
+4. Whether he walked in the ways of David or of Jeroboam son of Nebat.
+5. Sacrifices covered ordinary sins, but idolatry broke the covenant relationship itself, like marital unfaithfulness.
+6. Elijah leaves the land by parting the Jordan (exile); Elisha returns across it (return), and both are linked to resurrection.
 
 ## Lesson 21: Latter Prophets
 
@@ -1430,20 +1655,60 @@ Solomon knew more Scripture and wisdom than anyone, yet his heart drifted after 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does the prophets’ formal lawsuit begin only after 1 Kings 8?
+2. What evidence shows Moses was the first theocratic prophet?
+3. Name the six elements of a prophetic call.
+4. What is the difference between an oracle and a sign act?
+5. List the parts of the covenant lawsuit form.
+6. Why is Deuteronomy 32 called a “broken lawsuit,” and why does it matter for the prophets?
+7. Which “new” thing does each major prophet emphasize?
 
-1. In the Hebrew Bible, what are the books of the Latter Prophets? What is their purpose?
-2. When did the Latter Prophets live? What had God done by this time to fulfill his promises? What were the people in Israel doing during this time that demonstrated their unfaithfulness?
-3. What are six elements of the call of a prophet? How did Moses experience each of these? How did they apply to the call of Isaiah?
-4. Of the OT call narratives from Isaiah 6, Jeremiah 1:4-19, Ezekiel 1:1-3:11 and Amos 7;10-17, choose 1 and explain which of the 6 elements of the divine prophetic call and commission are included.
-5. What is an oracular prophecy? What words are often used to introduce an oracular prophecy? What are some types of oracular prophecies that are used?
-6. What is the definition of a sign act? What are the two components to that the form of a sign act usually takes? Give two examples of a sign act and the message the prophet was communicating with it.
-7. What are the elements of a covenant lawsuit? From either Isaiah 1:2-17 or Micah 6:1-16, write out the reference and the text of the verses that match each element of the covenant lawsuit.
-8. Instead of ending with a call for repentance, what is Yahweh’s message in Deuteronomy 32:26-43? Why is this referred to as a “broken lawsuit?” How does this affect the message of the other Latter Prophets?
+### From the course handouts
+
+Three handouts go with this lesson.
+
+**When the writing prophets ministered (approximate dates BC):**
+
+| Prophet | Date | Audience |
+|---|---|---|
+| Amos | 760 | Israel |
+| Jonah | about 760 (under Jeroboam II, 2 Kgs 14:25) | Nineveh (Assyria) |
+| Hosea | 750 | Israel |
+| Isaiah | 740–700 | Jerusalem |
+| Micah | 725 | Samaria and Jerusalem |
+| Nahum | 630 | Nineveh |
+| Jeremiah | 627–585 | Jerusalem and Egypt |
+| Habakkuk | 605 | The rise of Babylon |
+| Zephaniah | about 630 (Josiah's reign) | Judah and the nations |
+| Ezekiel | 593–571 | Jerusalem and Babylon |
+| Obadiah | 580 | Edom |
+| Haggai, Zechariah | 520 | The returned remnant |
+| Malachi | 460 | The returned remnant |
+| Joel | uncertain | |
+
+**Key dates from the timeline of the ancient Near East:** David (about 1004–965); temple built (about 962); kingdom divided (about 926); fall of Samaria to Assyria (722); Josiah killed at Megiddo (609); Babylon defeats Egypt at Carchemish (605) and the first deportation (605); second deportation (597); fall of Jerusalem (587/586); decree of Cyrus (538); temple rebuilt (516).
+
+**Covenant lawsuit worksheet:** practice finding the lawsuit elements in Deuteronomy 32:1–25: the judge identified, his testimony of past faithfulness, the charges, the document, the witnesses, the curses enacted, and the call to return. Isaiah 1 and Hosea 4 are further examples.
+
+### For discussion
+
+1. Choose one call narrative (Isaiah 6, Jeremiah 1, Ezekiel 1–3 or Amos 7). Which elements of the prophetic call can you find in it?
+2. Read Isaiah 1:2–17 or Micah 6:1–16 as a covenant lawsuit. What charges does God bring, and how might they speak to the church today?
+3. Deuteronomy 32 ends not with a call to repent but with God's promise to act. What does that “broken lawsuit” reveal about grace?
 
 ### So what for my faith?
 
 The prophets show that God is patient and fair: he keeps every promise before he brings charges. They also show that his last word is not condemnation but restoration, though it comes through judgment. For me that judgment fell on Christ, so I can hear the prophets’ warnings honestly and still rest in the hope they announce.
+
+### Answer key
+
+1. By then God had fulfilled all his promises (land, rest, temple), so Israel had no excuse for unfaithfulness.
+2. Hos 12:13 calls him a prophet; in Exod 20 the people ask him to mediate God’s word; Deut 18 promises a prophet “like” him.
+3. Vision of God; introductory word; commission; reluctance; reassurance; confirming sign.
+4. An oracle is a spoken message (“thus says the LORD”); a sign act is a commanded action that God then interprets.
+5. Identify the judge; state God’s innocence; read the charges; call witnesses; announce curses; call to repentance.
+6. It ends with God atoning for his land and people rather than a call to repent. That pattern of judgment followed by restoration shapes all the Latter Prophets.
+7. Isaiah: new heavens and new earth; Jeremiah: new covenant; Ezekiel: new temple.
 
 ## Lesson 22: Isaiah
 
@@ -1503,21 +1768,34 @@ Luke 4:14–21 · Isa 61:1–2 · Isa 40:9 · Isa 52:7 · Isa 7:3 · Isa 8:1–3
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is Isaiah called the “fifth gospel”?
+2. How do the names of Isaiah and his sons summarize his message?
+3. When did Isaiah minister, and what outside evidence confirms events of his time?
+4. What is the critical case for multiple Isaiahs, and how does the lawsuit pattern answer it?
+5. What are the three main parts of the book?
+6. What does Isaiah 6:9–10 mean, and how does the New Testament use it?
+7. Name Isaiah’s five major themes.
+8. How is the tension between a Davidic king and Yahweh as King resolved?
 
-1. In Luke 4: 14-21, what passage from Isaiah does Jesus quote from? Why was it significant to the people in the synagogue that he said, “Today, this scripture is fulfilled in your hearing?” Why is it meaningful to you when you think about who Jesus is, what he did in his ministry on earth and what he continues to do today?
-2. What were the names of Isaiah’s children? What did they mean and what was the prophetic significance of each one?
-3. Even though Isaiah’s message was to Judah, the southern kingdom, what was happening in Israel, the northern kingdom, and how did it affect his message?
-4. What are three divisions of Isaiah based on literary style? What is the theme for each section? Why is it possible, and even likely, that Isaiah was written by one author even though different sections have a different literary style?
-5. What are the seven divisions based on content? What is the theme of each one?
-6. How does Psalm 115 illustrate the principle that, “you become what you worship, either for ruin or restoration?”
-7. What passages in Jeremiah and Ezekiel use verbiage similar to Isaiah’s call in Isaiah 6:10? What is the context in each passage?
-8. In what way in Isaiah 6:10 related to the teaching of parables by Jesus and the miracles he performed? What examples can you think of in the gospels that show that this is accurate?
-9. What are five major themes in the book of Isaiah? How is each of these themes meaningful to the people that Isaiah was preaching to? How does each of them point forward to the coming of Jesus and his ministry?
+### For discussion
+
+1. Psalm 115 says we become like what we worship. What are you becoming like, and what do you need to worship more wholeheartedly?
+2. Jesus read Isaiah 61 and said, “Today this Scripture is fulfilled” (Luke 4:21). Which of Isaiah's themes most encourages you about Christ?
 
 ### So what for my faith?
 
 Isaiah 6 asks whether I have “ears to hear.” The same word that softens one heart hardens another, and I tend to become like whatever I worship. The cure is the one Isaiah received: to see the holy King, confess my sin, and receive the atonement the suffering Servant provides, so that I become more like him.
+
+### Answer key
+
+1. It stresses the good news that God will reverse the lawsuit through a new Davidic King and a new Zion; Jesus announced his own ministry from Isa 61.
+2. Isaiah: “Yahweh saves”; Shear-jashub: “a remnant will return”; Maher-shalal-hash-baz: judgment is coming quickly.
+3. About 740–700 BC under four kings of Judah. Sennacherib’s annals record his 701 BC campaign against Hezekiah.
+4. Critics point to big shifts in subject and setting (Duhm: three authors). But judgment followed by restoration is exactly the lawsuit pattern, and the NT credits both halves to Isaiah.
+5. Chs. 1–39 judgment on the old kingdom; 40–55 the new servant; 56–66 the new Zion.
+6. Isaiah’s preaching will harden an idolatrous people until only a remnant remains. Jesus uses it for his parables and miracles, and John, Paul and Revelation repeat it.
+7. Holy One of Israel; Savior and Redeemer; the remnant; the Servant of the Lord; Yahweh’s kingship.
+8. In the new covenant Yahweh himself becomes the incarnate son of David, Jesus.
 
 ## Lesson 23: Jeremiah
 
@@ -1581,21 +1859,34 @@ Jer 1:2–3 · Jer 1:4–19 · Exod 3 · Jer 16:1–4 · Jer 36:1–32 · Deut 3
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why was Jeremiah forbidden to marry?
+2. Give at least four ways Jeremiah parallels Moses.
+3. In what sense does Jeremiah reverse Moses’ work?
+4. What does Jeremiah 36 show about how the book was written?
+5. What sits at the center of the book’s chiastic structure?
+6. What does the Hebrew word *rîb* tell us about Jeremiah’s oracles?
+7. List the four main promises of the new covenant in Jer 31:31–34.
+8. What are the three stages of Jeremiah’s ministry?
 
-1. What is Jeremiah’s marital status? What prophetic significance does this have?
-2. In what ways is Jeremiah a, “second Moses” figure? In what ways does God reverse the work of Moses through Jeremiah?
-3. What are the 5 main sections in Jeremiah? How are they arranged in a chiasm?
-4. What are some examples from Jeremiah chapter 2 of what the people of Israel had done to cause Jeremiah to bring a covenant lawsuit against them?
-5. With the destruction of the temple, Jerusalem and the monarchy, what has come to an end? In the Book of Consolation, what does God tell Jeremiah he will establish with his people when they return?
-6. What is the main message of the Book of Consolation in Jeremiah 30:3? When this happens and God raises up a Davidic king, how does this point to Jesus (30:9)?
-7. What are four elements of the New Covenant? (31:31-34) How are each of these fulfilled in Jesus?
-8. What is the content of Jeremiah’s message in each of the three stages of his ministry?
-9. What are the different ways God uses and responds to, “the nations” for his purposes?
+### For discussion
+
+1. Jeremiah's message cost him marriage, friends and comfort. What has faithfulness to God cost you, and what has it given?
+2. Read the New Covenant promise in Jeremiah 31:31–34. Which of its four elements do you most need to rest in today?
 
 ### So what for my faith?
 
 The new covenant is not a better rulebook; it is God changing my heart and forgetting my sins. When I fear that I will break faith with God, Jeremiah points me to the sun, moon and stars: as long as they shine, God’s covenant with his people in Christ stands.
+
+### Answer key
+
+1. His singleness pictured the Lord’s “divorce” from unfaithful Israel as the Mosaic covenant ended.
+2. Levites; similar calls; objections about speaking; promise of God’s presence; 40-year ministries; opposition; first edition destroyed; historical appendix.
+3. Moses brought Israel out of Egypt into covenant; Jeremiah announced the covenant’s curse and was taken back into Egypt.
+4. Jeremiah dictated to Baruch; Jehoiakim burned the scroll; a second, expanded edition was written.
+5. The Book of Consolation (chs. 30–33), with the new covenant promise.
+6. They are legal charges in God’s covenant lawsuit against his people.
+7. Israel and Judah renewed and reunited; the law written on the heart; all know the Lord; sins forgiven and remembered no more (and the covenant is unbreakable).
+8. About 626–597 lawsuit and call to repent; 597–586 inevitable curse; 586 message of redemption and hope.
 
 ## Lesson 24: Ezekiel
 
@@ -1663,24 +1954,46 @@ Ezek 1:1–3 · Deut 32:8–9, 43 · Exod 40:34–35 · 1 Kings 8:10–11 · Exo
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What single theme unifies Ezekiel, according to Freedman?
+2. When and where did Ezekiel minister, and what does “the thirtieth year” probably mean?
+3. Name the three deportations and who went in each.
+4. What does “son of man” mean for Ezekiel?
+5. Give the four main sections of the book.
+6. Why is the throne chariot significant in chapter 1?
+7. How can you tell which covenant Ezekiel is referring to in chapters 36–37?
+8. What does “knowing” Yahweh mean in the Old Testament?
+9. What is the purpose of apocalyptic visions?
 
-1. What made Israel distinct from all the other nations in the world?
-2. What is the key theme?
-3. In what city does Ezekiel’s ministry begin? Why is he there?
-4. What other name is Ezekiel called by in the book?
-5. What are the four major sections in the book of Ezekiel? How does this follow the pattern in Deuteronomy 32?
-6. What is different about Ezekiel’s message after chapter 33? Why is this a timely message for the current situation in the world today?
-7. Which visions is Mark Devers referring to when says that if you understand 3 of Ezekiel’s visions, it helps you understand the book as a whole? Do you agree? Why or why not? Which vision does Miles add as a fourth? Why?
-8. What are the different administrations of the covenant of grace? What are the major themes for each one to help you identify which on a prophet is referring to?
-9. In what ways is the theme of God’s glory portrayed throughout the book of Ezekiel? How is it an encouragement to you to know that God’s glory will return?
-10. Throughout the Old Testament, how is “knowing” used in a covenantal context? Why is the phrase, “You will know that I am Yahweh” significant to the message of the book of Ezekiel? How is this idea significant in your relationship to God?
-11. What are some events in the Old Testament that illustrate the theme of creation, de-creation and new creation? How does this apply to the nation of Israel in Ezekiel’s time?
-12. What is apocalyptic literature? What are three purposes of apocalyptic literature? Choose one of Ezekiel’s apocalyptic visions and explain how it would have fulfilled those purposes for the people in his time and also for you today?
+### From the course handouts
+
+The handout (adapted from Iain Duguid) outlines Ezekiel in four parts that follow the covenant lawsuit:
+
+1. **Call and commission (1–3):** the throne-chariot vision, the call, and the watchman's charge.
+2. **Oracles of judgment on Jerusalem (4–24):** sign acts (4–5), the temple vision and the glory's departure (8–11), parables and oracles (12–24), ending with the death of Ezekiel's wife.
+3. **Oracles against the nations (25–32):** Ammon, Moab, Edom, Philistia, Tyre, Sidon and Egypt, with a word of salvation for Israel in the middle (28:24–26).
+4. **Good news, the lawsuit reversed (33–48):** the turning point (33), restoration oracles (34–37), the final test with Gog (38–39), and the new temple (40–48).
+
+### For discussion
+
+1. God's glory left the temple and later returned (Ezekiel 10–11; 43). How does that encourage you when God seems far away?
+2. “Then you will know that I am Yahweh” runs through Ezekiel. How have hard times led you to know God more truly?
+3. Where do you see the pattern of creation, de-creation and new creation in Scripture, and in your own life?
 
 ### So what for my faith?
 
 The worst thing that can happen is for God’s presence to leave, and Ezekiel watched it happen. In Jesus the glory came back, and by his Spirit God now dwells in his people. When I feel spiritually dry, Ezekiel 37 reminds me that God’s breath gives life to bones that cannot help themselves, and that the full story ends in a city named “The LORD is there.”
+
+### Answer key
+
+1. The departure of God’s glory from the temple and its return.
+2. 593–571 BC among the exiles by the Chebar canal in Babylon. Probably Ezekiel’s age, when a priest would begin serving.
+3. 605 BC (Daniel), 597 BC (Ezekiel), 586 BC (destruction of Jerusalem).
+4. He is a human admitted into God’s heavenly council, distinct from the divine beings there.
+5. Call (1–3); judgment on Judah (4–24); oracles against nations (25–32); restoration (33–48).
+6. It is God’s mobile throne, showing that he is about to leave the temple.
+7. Land, offspring and blessing = Abraham; obeying the law and the sanctuary = Moses; one shepherd-king = David; new heart, Spirit and everlasting peace = new covenant.
+8. To be bound to him in covenant relationship, not just to know facts about him.
+9. To comfort and strengthen a suffering people by showing that God rules the unseen world and will win in the end.
 
 ## Lesson 25: The Twelve
 
@@ -1759,25 +2072,37 @@ Hos 1–3 · Joel 2:28–32 · Acts 2:17–21 · Amos 1:2 · Obad 10–11 · Jon
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Give three reasons the Twelve were treated as one book.
+2. What do the names of Hosea’s children mean?
+3. How does Hosea’s charge differ from Amos’s?
+4. How does Joel’s “day of the Lord” unfold in three stages?
+5. Why was Jonah angry that Nineveh repented, and what does the book teach?
+6. What three roles do the nations play in the prophets?
+7. What does Haggai 2:9 promise, and why was the return from exile disappointing?
+8. How do Hosea and Malachi frame the Twelve?
+9. What does Malachi’s postscript lead readers to expect?
 
-1. Why are the minor prophets known as the Book of the Twelve in the Hebrew Bible?
-2. What is Hosea’s message? What does God tell him to do as a sign to the people of Israel of God’s love and redemption?
-3. What is the predominant theme of the book of Joel? What are the three sections in Joel and the theme of each one?
-4. Where does Amos prophecy? What are the two main elements of his message? How did most people respond to his message?
-5. On whom and for what does Obadiah have an oracle of judgment?
-6. Where does God call Jonah to go and preach? What empire is this city in?
-7. What is the message that Micah was called to preach? What is the key verse in Micah? What have you done lately that people would notice that you are applying this key verse to your life?
-8. What nation does Nahum celebrate because of their downfall as a result of God’s justice? Why didn’t God judge them sooner?
-9. On what nation does Habakkuk pronounce judgment?
-10. What was Zephaniah’s message of judgment? What was his message of hope?
-11. Of what two things did Haggai call for restoration?
-12. What is Malachi’s message? How is Malachi’s message related to Hosea’s message?
-13. Why would the people of Israel consider the experience on the mount of transfiguration as a confirmation that Jesus is the Messiah based on Malachi 4:4?
+### For discussion
+
+1. Hosea was told to love an unfaithful wife. How does that picture God's love for you?
+2. Micah 6:8 calls us to do justice, love mercy and walk humbly with God. Which of the three is God pressing on you right now?
+3. Nahum shows God is patient but will judge in the end. How do both truths shape your view of evil in the world?
 
 ### So what for my faith?
 
 The Twelve keep pairing judgment with hope, so I shouldn’t stop reading at the hard parts. God is a faithful husband who has felt betrayal, and he still says, “Return to me, and I will return to you.” The answer to Micah 6:8 is not just trying harder; it is living as one who has passed through judgment safely in Christ.
+
+### Answer key
+
+1. They are on one scroll; one set of Masoretic notes covers all twelve; and only three blank lines separate them instead of four.
+2. Jezreel: judgment on Jehu’s house; Lo-ruhamah: “no mercy”; Lo-ammi: “not my people.”
+3. Hosea: failure to love God (idolatry as adultery). Amos: failure to love neighbor (social injustice).
+4. The end of the old order; the Spirit poured out at Pentecost; the final coming of the Lord.
+5. Nineveh was Israel’s enemy. The book teaches that salvation belongs to the LORD, that he rules the nations, and that Israel failed to be a light to them.
+6. Instruments of God’s wrath; objects of his judgment; recipients of his grace.
+7. A future glory greater than Solomon’s temple. The rebuilt temple and city were smaller and poorer, so the true restoration was still to come.
+8. Both use marriage, adultery and divorce to picture Israel’s covenant with the Lord.
+9. A coming Elijah before the day of the Lord and a return to Moses’ law; Moses and Elijah appear with Jesus at the Transfiguration.
 
 ## Lesson 26: Introduction to the Writings
 
@@ -1826,15 +2151,34 @@ Luke 24:44 · Prov 31:10–31 · Ruth 2:1 · Ruth 3:11 · 2 Chr 36:23 · Matt 1:
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the three parts of the OT, and what does each provide?
+2. What phrase from Goldsworthy actually explains the Writings?
+3. List the six books on life in the land and the six on life in exile.
+4. How do Proverbs 31 and Ruth relate?
+5. What story do Esther and Daniel share?
+6. Why does the ending of Chronicles point to Matthew?
+7. Why did Jesus call this section “the Psalms”?
+8. What evidence shows the threefold canon existed before Christ?
 
-1. In a couple sentences for each book, summarize how they teach you how to think and live in light of the covenant.
-2. What is the theme of the first six books? What is the theme of the second group of six books?
-3. What does Miles mean when he talks about the principle of, “exposition and illustration?” Give an example from the Hebrew order of the first six books of the Writings that illustrates this principle.
+### For discussion
+
+1. Pick two of the Writings. In a sentence or two each, how do they teach you to think and live in light of the covenant?
+2. Van Pelt pairs books as “exposition and illustration,” such as Proverbs 31 and Ruth. Can you think of another pairing that helps you understand a truth better?
 
 ### So what for my faith?
 
 The Writings show that faith is lived out in worship, suffering, daily wisdom, marriage, and faithfulness far from home. Whether I feel settled “in the land” or out of place “in exile,” Scripture gives me both teaching and examples for living before God.
+
+### Answer key
+
+1. Law: covenant documents; Prophets: covenant history and its interpretation; Writings: covenant life.
+2. “Israel before her God.”
+3. Land: Psalms, Job, Proverbs, Ruth, Song of Songs, Ecclesiastes. Exile: Lamentations, Esther, Daniel, Ezra, Nehemiah, Chronicles.
+4. Proverbs 31 describes the woman of valor; Ruth is the only woman given that title, so she illustrates it.
+5. A faithful exile rises to second in the empire, faces a deadly plot, is delivered, and sees enemies destroyed.
+6. Chronicles ends asking who will “go up” to Jerusalem; Matthew answers with Jesus, the son of David.
+7. Psalms is the first book of the section, and books and sections were named by their opening.
+8. The prologue to Ben Sira (about 132 BC) refers to the Law, the Prophets and the other books as an old tradition.
 
 ## Lesson 27: Psalms
 
@@ -1898,24 +2242,54 @@ The Writings show that faith is lived out in worship, suffering, daily wisdom, m
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What do *mizmor* and *Tehillim* mean?
+2. Name at least four contributors to the Psalms besides David.
+3. Compare the form-critical, cult-functional and canonical approaches.
+4. Summarize the story told by the five books of the Psalter.
+5. Why are laments the most common type of psalm?
+6. List the parts of a lament psalm and show them in Psalm 3.
+7. What does IMART stand for, and where is an example outside the Psalter?
+8. How does Psalm 100 follow the hymn pattern?
 
-1. What is the origin of the word, “psalm?” Why is this descriptive of the content of the book?
-2. Who wrote the Psalms? How do we know?
-3. What are, “superscripts?” Give an example of one. How can they be helpful in understanding and interpreting the meaning of a psalm?
-4. What are some of the different types of psalms? How were they used?
-5. What does it mean to study the psalms using a form-critical approach? Give an example.
-6. What is the cult-functional approach to studying Psalms? Why is it difficult to categorize individual psalms like this?
-7. What is the canonical approach to studying the Psalms? What are the divisions and the themes of each division?
-8. List and describe the 10 types of Psalms and give an example for each one.
-9. What is the acronym used for understanding the lament psalms? What does each letter in the acronym stand for? Choose a lament psalm and write out each of the elements. How can you apply this to a situation in your life today?
-10. What is the acronym used for understanding the thanksgiving psalms? What does each letter in the acronym stand for? Choose a thanksgiving psalm and write out each of the elements. How can you apply this to a situation in your life today?
-11. What is the acronym used for understanding the thanksgiving psalms? What does each letter in the acronym stand for? Choose a thanksgiving psalm and write out each of the elements. How can you apply this to a situation in your life today?
-12. What is the acronym used for understanding the hymns of praise psalms? What does each letter in the acronym stand for? Choose a hymn of praise psalm and write out each of the elements. How can you apply this to a situation in your life today?
+### From the course handouts
+
+The course handouts sort the psalms into types (lists are representative):
+
+| Type | Focus | Examples |
+|---|---|---|
+| Lament (about 60) | Suffering, unanswered promises, God's seeming absence | Community: 44, 74, 80, 137. Individual: 3, 13, 22, 42–43, 88. Penitential: 6, 32, 38, 51, 102, 130, 143 |
+| Thanksgiving | Retelling God's saving acts | 30, 34, 65, 67, 107, 116, 118, 138 |
+| Hymns of praise | Who God is: Creator and Redeemer | 8, 19:1–6, 33, 100, 103, 104, 113, 145–150 |
+| Enthronement | The Lord reigns | 24, 29, 47, 93, 95–99 |
+| Royal (mostly messianic) | The king | 2, 18, 20, 21, 45, 72, 110 |
+| Songs of Zion | Longing for Jerusalem and God's presence | 46, 48, 76, 84, 87, 122 |
+| Songs of trust | An expanded trust section of a lament | 11, 16, 23, 62, 91, 121, 131 |
+| Wisdom | Choosing between two ways | 37, 49, 73, 112, 127, 128 |
+| Salvation history | Reviewing God's saving works | 78, 105, 106, 135, 136 |
+| Torah | Delight in God's law | 1, 19:7–14, 119 |
+
+Lament psalms usually move through address, complaint, trust, request (supplication), assurance and praise; Psalm 3 is a clear model.
+
+### For discussion
+
+1. Choose a lament psalm and trace its parts (address, complaint, trust, request, praise). How could it give words to your own prayers?
+2. Choose a thanksgiving psalm and retell one of God's saving acts in your own life in the same way.
+3. Which type of psalm do you naturally pray most, and which do you neglect?
 
 ### So what for my faith?
 
 The Psalms give me words when I don’t have any. When life is hard, I can pray a lament: name God, tell him the problem, choose to trust, ask for help, and end in praise. After he rescues me, I can tell the story with thanks. And on an ordinary day I can simply call my soul to praise and give the reason: “for the LORD is good.”
+
+### Answer key
+
+1. *Mizmor*: a song sung with stringed instruments. *Tehillim*: “praises.”
+2. Asaph, the sons of Korah, Solomon, Moses, Heman, Ethan.
+3. Form-critical classifies psalms by structure (Gunkel); cult-functional tries to recover their worship setting (Mowinckel); canonical reads the final arrangement of the whole book for its message (Childs, Wilson).
+4. Book 1: David and Zion established; Books 2–3: the kingdom rises and falls; Book 4: Yahweh reigns; Book 5: Yahweh brings his people home to Zion.
+5. Believers live between God’s promises and their fulfillment, so suffering and longing are constant.
+6. Address (“O LORD”), complaint (many foes), trust (“you are a shield”), salvation plea (“Arise, O LORD”), assurance (“salvation belongs to the LORD”), praise (blessing on your people).
+7. Introduction, Misery, Appeal, Rescue, Testimony; Jonah 2.
+8. Summons (“Make a joyful noise”), reason (“Know that the LORD is God”), summons (“Enter his gates”), reason (“for the LORD is good”).
 
 ## Lesson 28: Job
 
@@ -1990,27 +2364,39 @@ Job 1:1–2:13 · Job 3 · Job 6:4 · Job 9:22–23 · Job 13:15 · Job 19:25–
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What evidence points to a patriarchal setting for Job?
+2. What does the reader know that Job and his friends do not?
+3. What is theodicy, and does Job answer the “why” question?
+4. Why is Job suffering, according to the prologue?
+5. What was the friends’ mistake?
+6. Name three statements of hope Job makes during the debate.
+7. What is the answer of the wisdom poem in chapter 28?
+8. What is the point of God’s second speech?
+9. What detail in the epilogue hints at resurrection?
+10. How does Job point to Christ?
 
-1. What are two major themes in Job? Which two kinds of Psalms deal with these issues?
-2. What are the clues in the book of Job that it took place in the patriarchal era?
-3. What does, “theodicy” mean? Even though Job does not answer the question of why there is suffering, what is the message of Job about how you should respond to suffering?
-4. What is Miles’ definition of biblical wisdom literature? What is an example in your life of something you have learned from one of the first six books of the Writings that have helped you avoid unnecessary suffering in your life?
-5. What was Job’s response when he found out that he had lost his possessions and his children? Think of a recent situation in your life where you have experienced loss. Were you able to respond as Job did? Why or why not?
-6. What do Job’s three friends do when they first sat with him? What does that teach you about how you can be an encouragement to someone who is suffering? Who is someone that you are aware of that you could be present for them in a difficult time?
-7. What was the reason for Job’s suffering? How is this similar to what Jesus did when he was beaten and crucified?
-8. What are four themes of Job’s speeches? What can you learn from each one about how God works and your relationship to him.?
-9. What is the theme of Job chapter 28? What does the text say is the answer to the question that is posed?
-10. Why is Elihu upset with Job and Job’s friends?
-11. What is God’s question to Job in Job 40:1? What is Job’s response? If you read Job chapters 38 and 39, and then God asked you the question in 40:1, what would you say?
-12. What question does God ask Job in 40:8? What is the purpose of God’s second speech in 40:6-41:34? How does Job respond?
-13. What is a situation in your life where you felt like God abandoned you or let you down? How has the message of the book of Job changed the way you view God and encouraged you in your relationship to him?
-14. In what ways is Job restored at the end of the book? Why doesn’t he get double the number of children?
-15. In what ways is Job’s suffering and restoration a picture of the suffering and restoration of Jesus? How is Jesus even better than Job in suffering and restoration?
+### For discussion
+
+1. Job's friends did best when they sat with him in silence. Who is suffering near you, and how could you simply be present with them?
+2. Think of a time you felt God had let you down. How do God's speeches in Job 38–41 change the way you see that time?
+3. How is Job's suffering and restoration a picture of Christ's, and how is Jesus better than Job?
 
 ### So what for my faith?
 
 I may never learn why something painful happens, and Job shows that knowing why is not what heals. What carries me is knowing who: the God who is worthy of worship even when he takes away. Job also teaches me how to help suffering friends: show up, sit quietly, and don’t rush to explain their pain.
+
+### Answer key
+
+1. Wealth counted in livestock; Job serves as family priest; his long life and death notice resemble Abraham’s.
+2. The heavenly scene that started the trial, and that Job will be vindicated at the end.
+3. The question of how a good and sovereign God allows innocent suffering. No; God never tells Job why. The book teaches how to respond.
+4. Because he is blameless; his faithfulness vindicates God’s worth against the accuser’s charge.
+5. They spoke true principles but applied them wrongly, assuming Job’s suffering proved he had sinned.
+6. “Though he slay me, I will hope in him”; “I know that my Redeemer lives”; “I shall come out as gold.”
+7. “The fear of the Lord, that is wisdom, and to turn away from evil is understanding” (28:28).
+8. To show that God, not Job, governs the moral order of a wicked world; Job cannot condemn God to justify himself.
+9. His livestock is doubled, but he receives the same number of children as before, as if the first ten are not lost forever.
+10. Like Job, Jesus suffered innocently and was mocked; he suffered for others and was vindicated by resurrection, and his people will share a far greater restoration.
 
 ## Lesson 29: Proverbs
 
@@ -2076,22 +2462,39 @@ I may never learn why something painful happens, and Job shows that knowing why 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Where did Solomon’s wisdom come from?
+2. Name the main sections of Proverbs.
+3. What is the motto of the book, and what does “fear” mean here?
+4. What is the three-part pattern of the “My son” poems?
+5. Why does Proverbs climax with the excellent wife?
+6. How can Prov 26:4 and 26:5 both be true?
+7. Why are proverbs not promises? Use Prov 22:6.
+8. How does Proverbs 8 point to Christ?
 
-1. Who is the author of Proverbs? Where did he get the wisdom and understanding necessary to write the book of Proverbs?
-2. In your own words, describe the purpose of Proverbs as it is stated in 1:2-6.
-3. What is the first principle of wisdom? What does this phrase mean? What does Miles mean when he says that, “wisdom and folly are presented in a theological concept and characterized as being found in relationship?”
-4. Why are the 15 “my son” wisdom poems put in the context of fathers and mothers teaching the sons, even though they also apply to daughters? What is the form for each of these poems? Choose another poem besides Proverbs 3:1-10 and show how each of the elements is present.
-5. What does it mean that many of the proverbs, especially in chapters 10-31, use “poetic contrast by antithesis.” What does this mean? Write out a couple examples.
-6. Some proverbs are only contextually true. What does that mean? Explain the example Miles uses as an illustration. Find one other example and explain it.
-7. What does Miles mean when he says that the proverbs are not promises, but rather that they indicate the best route to a desired end. What is a proverb that people sometimes take as a promise even though it is not meant to be one? What is a proverb that has been helpful in your life to keep you headed in the right direction?
-8. How does Matthew 12:42 indicate that Jesus is the true and better wisdom? What are some examples in the ministry of Jesus where people were astounded at his wisdom?
-9. What is the connection between Proverbs 8 and Colossians 1?
-10. How does 1 Corinthians 1:24 and James 3:17-18 describe Jesus as the embodiment of wisdom? What is a way that you can be the embodiment of wisdom in your life today?
+### From the course handouts
+
+The handout lists the fifteen "my son" wisdom poems of Proverbs 1–9: avoid sinful enticement (1:10–33); acquire wisdom (2); trust in the Lord with all your heart (3:1–10); the value of discipline (3:11–20); the Lord your confidence (3:21–35); wisdom is supreme (4:1–9); the way of the wicked is darkness (4:10–19); guard your heart (4:20–27); the adulteress's path leads to death (5:1–6); in full view of the Lord (5:7–23); the ant and the sluggard (6:1–19); the fire, the thief and the adulterer (6:20–35); Lady Folly (7:1–23); Lady Wisdom (7:24–8:31); and wisdom, folly and the fear of the Lord (8:32–9:18).
+
+### For discussion
+
+1. Proverbs points to the best route to a desired end; it is not a list of guarantees. Which proverb have you heard treated as a promise, and how should it be read?
+2. Some proverbs are true only in the right situation (compare Proverbs 26:4–5). How do you decide which wise word fits the moment?
+3. Jesus is “greater than Solomon” and the wisdom of God (Matthew 12:42; 1 Corinthians 1:24). Where do you most need his wisdom this week?
 
 ### So what for my faith?
 
 Wisdom starts with fearing God, not with being clever. Proverbs won’t make my life perfect, but it can keep me from adding pain I don’t need. And when I need wisdom, I can look at Jesus, who is God’s wisdom in person, and ask him to make me pure, peaceable and gentle like him.
+
+### Answer key
+
+1. It was God’s gift in answer to Solomon’s request for an understanding mind (1 Kings 3).
+2. Introduction; “My son” poems (1–9); Proverbs of Solomon (10–22); Words of the Wise (22–24); Hezekiah’s collection (25–29); Agur (30); Lemuel and the excellent wife (31).
+3. “The fear of the LORD is the beginning of knowledge.” Fear means reverent trust and submission to the Creator, not terror or mere respect.
+4. Exhortation with a reason, the lesson, and a warning about the consequences.
+5. Wisdom is rooted in creation, and creation reached “very good” with the woman and marriage; so a good wife is wisdom’s climax.
+6. Wisdom applies truth to the situation: sometimes answering a fool drags you down; sometimes silence leaves him proud.
+7. They describe what usually happens, all else being equal, in a fallen world. Godly parenting is wise, but a child may still go astray; the verse is not a guarantee.
+8. Wisdom is pictured as present and delighting in God’s creation work; Colossians says all things were created through Christ, who is the wisdom of God.
 
 ## Lesson 30: Ruth
 
@@ -2147,23 +2550,37 @@ Prov 12:4 · Prov 31:10 · Ruth 1:16–17, 20–21 · Ruth 2:1, 12 · Ruth 3:9�
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does it matter that Ruth follows Proverbs in the Hebrew Bible?
+2. Where does the phrase “woman of valor” appear, and who is the only woman given it?
+3. What three laws form the background of the story?
+4. Why is it shocking that Ruth is a Moabite?
+5. How does Ruth’s pledge in 1:16–17 contrast with Elimelech’s choices?
+6. What is the significance of “wings” in 2:12 and 3:9?
+7. Who is *peloni almoni*, and why is he not named?
+8. How does the book trace a movement from curse to blessing?
+9. What does the final genealogy show?
 
-1. Why does Ruth follow Proverbs in the Hebrew Bible order? What are the possible English translations of the Hebrew words, “esheth chayil”?
-2. In what ways is the plot of the story of Ruth similar to the plot of the story of Job?
-3. What nationality is Ruth? Why would this be shocking to readers in the Jewish culture?
-4. What does Leviticus 25:23ff teach about ownership of the land and redeeming land that someone has sold?
-5. How does Deuteronomy 25:1-10 describe the role of kinsman redeemer? Why would this be appropriate and important during the time Ruth lived?
-6. What does Deuteronomy 24:19-22 teach about the practice of gleaning?
-7. When Elimelech, Naomi and their sons went to Moab and their sons married Moabite women, what does this likely indicate about their future plans? Why is this consistent with the fact that this happened during the time of the Judges? How is this contrary to the importance that God placed on the Promised Land?
-8. Why does Miles say that Ruth 1: 16-17 is a statement of Ruth’s conversion? How is this opposite of what Elimelech did?
-9. In Ruth 2:12, what does it mean when it says that, “the God of Israel, under whose wings you have come to take refuge?” What are other references in Scripture where wings are associated with God’s presence?
-10. In chapter 3 what is Ruth asking when she requests that Boaz, “spread your wings over your servant?” How does Boaz respond?
-11. Why must Boaz go to the elders of the city before he marries Ruth? What genealogy is Ruth included in since she is married to Boaz? How does this point forward to Jesus and the gospel? Who do you know that God has unexpectedly redeemed from unexpected circumstances?
+### For discussion
+
+1. Ruth, a Moabite, took refuge under the wings of Israel's God (Ruth 2:12). What does her story say about who belongs in God's family?
+2. Boaz acted as kinsman-redeemer at a cost to himself. How does he point to Christ, and how can you show that kind of costly kindness?
+3. Naomi's story moves from emptiness to fullness. Where are you waiting for God to turn bitterness into blessing?
 
 ### So what for my faith?
 
 Ruth shows that no one is too much of an outsider to come under God’s wings. Like Naomi, I can feel that God has “brought me back empty” when he is actually working through people and events I overlook. Boaz points to Jesus, my Redeemer, who paid the price to bring me into his family and inheritance.
+
+### Answer key
+
+1. It presents Ruth as the living example of the woman of valor described in Prov 31; the book reads as a wisdom narrative.
+2. Prov 12:4; 31:10; Ruth 3:11. Ruth is the only woman called this.
+3. Redemption of land (Lev 25), levirate marriage (Deut 25), and gleaning (Deut 24).
+4. Moab began in incest and opposed Israel; Moabites were barred from the assembly. Yet Ruth becomes an ancestor of David and Jesus.
+5. Ruth leaves her land and gods to join God’s people; Elimelech left God’s land and gave his sons to Moab.
+6. The same word is “wings” and “corner of a garment.” Ruth seeks refuge under the Lord’s wings by asking Boaz to cover her in marriage, as God covered Israel in covenant.
+7. The nearer redeemer who refused to redeem; he is left nameless as a mark of shame, the opposite of Boaz.
+8. Naomi’s complaint (ch. 1) gives way to Boaz’s blessings (chs. 2–3), Ruth’s status as woman of valor, and the town’s blessing and Naomi’s restoration (ch. 4).
+9. God’s promised line runs from Perez to David through unexpected people, including a Moabite, leading to Christ.
 
 ## Lesson 31: Song of Songs
 
@@ -2228,23 +2645,47 @@ Gen 1:27–28 · Gen 2:24 · Matt 19:4–6 · Mal 2:13–16 · 1 Cor 6:16 · Eph
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does it mean that marriage should be “rock solid” and “white hot”?
+2. Give Van Pelt’s definition of marriage.
+3. What evidence connects the Song with Solomon, and what problem does that raise?
+4. List the main allegorical and natural ways of reading the Song.
+5. What is the refrain, and how does it shape the book?
+6. Who arrives after each refrain in the three-person reading?
+7. What does “Baal-hamon” mean, and why does it matter?
+8. How does Song 8:6–7 teach that love endures hardship and resists temptation?
+9. How might Solomon have come to write such a book?
 
-1. In what ways is marriage established in Genesis 2 a pointer and type of the marriage in Revelation 21 and 22 and what we will experience in our eternal home?
-2. What are some examples in the Bible where the corruption of the marriage covenant brings judgment?
-3. What does Miles use as the definition of marriage? Which verses support this definition? Would you add or subtract from this definition? Why or why not?
-4. What are the five elements of the cultural mandate? How does marriage contribute to fulfilling the cultural mandate?
-5. In the Bible, in what three ways is sexual intimacy described as a covenantal act? Why does Miles say that this precludes the idea of premarital sex?
-6. In what ways can marriage be a powerful witness to what we were created for? How is this a contrast to the culture in the world around you? How can you be a witness to others in this area of your life?
-7. What are the allegorical interpretations for the Song of Songs that people have suggested?
-8. What are the “natural” interpretations that people have suggested for the Song of Songs?
-9. Why does Miles favor the “shepherd” interpretation for the Song of Songs? What is the story line? What are the four main sections in the book?
-10. What are the five characteristics of marriage described in Song of Songs? What imagery does the woman use in 8:6-10 to communicate each one?
-11. How could Solomon write about this kind of relationship when he had so many wives and concubines? What can you learn from the woman about choosing a good husband?
+### From the course handouts
+
+Van Pelt's handouts and essay on the Song (in our words):
+
+- **Setting:** most likely Solomon's harem. The "daughters of Jerusalem" are the young women gathered there (compare 6:8–9 and Esther 2). The shepherd lover cannot get past the harem wall (2:9), while Solomon arrives with his guards (3:6–11). In the end the woman rejects Solomon's "vineyard" for her own (8:11–12).
+- **Structure:** temptation in Solomon's harem (1:2–2:7); the arrival of the shepherd (2:8–3:5); the arrival of Solomon (3:6–8:4); the return of the woman (8:5–14). The refrain "do not stir up love until it pleases" marks the breaks.
+- **The message (8:6–10):** the commitment of marriage should be rock solid; its intimacy should be white hot; this love endures hardship; it resists temptation; and it brings wholeness (shalom).
+- **Authorship:** no single proof, but Solomon is the best candidate (1:1; 1 Kings 4:32).
+- **Placement:** after Proverbs 31 (the "woman of strength") and Ruth (the one woman called that, Ruth 3:11), the Song shows a good marriage, read finally in light of Christ and his bride (Ephesians 5; Revelation 19:7; 21:2).
+
+### For discussion
+
+1. Marriage is a covenant that pictures Christ and the church (Ephesians 5). How can marriages in your church be a witness to the world?
+2. The Song praises love that is committed, intense, enduring, faithful and whole (8:6–10). Which of these do you most need to grow in, in marriage or in friendship?
+3. What can the woman of the Song, who refuses Solomon's harem for her shepherd, teach about choosing wisely in love?
 
 ### So what for my faith?
 
 God designed marriage to be both faithful and passionate, and the two strengthen each other. Whether I am married or not, the Song reminds me that true love can’t be bought, that faithfulness is worth more than any luxury, and that every human love points to the greater love of Christ for his bride.
+
+### Answer key
+
+1. Firm, permanent covenant commitment joined with strong, growing intimacy; each feeds the other.
+2. A covenant; an exclusive, permanent, one-flesh relationship between one man and one woman, instituted and enacted by the Creator.
+3. The title line, references to King Solomon, his court and wealth, and his access to love poetry. Problem: Solomon had hundreds of wives and concubines, so he was not a model of faithful love.
+4. Allegorical: God and Israel; Christ and the church; Israel’s history. Natural: random love poems; wedding songs; funeral songs; two-person story; three-person drama.
+5. “Do not stir up or awaken love until it pleases” (2:7; 3:5; 8:4); it divides the book into four parts and shows its unity.
+6. First her shepherd beloved; then Solomon in his royal procession; finally the young woman herself, victorious, leaning on her beloved.
+7. “Husband of a multitude”; it is a symbolic name for Solomon’s harem, which she rejects.
+8. “Many waters cannot quench love” (it survives trouble), and offering a house’s wealth for love would be despised (it cannot be bought).
+9. Even in his indulgence his wisdom remained (Eccl 2), and he may have been struck by a woman who refused him for a faithful love.
 
 ## Lesson 32: Ecclesiastes
 
@@ -2304,22 +2745,37 @@ Eccl 1:1–3, 12–15 · Eccl 2:1–11, 18–23 · Eccl 12:8–14 · 1 Kings 8:1
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does *Qoheleth* mean, and why is Solomon the best candidate for author?
+2. What is the difference between the book’s message and its approach?
+3. What does *hebel* mean, and where is the theme line found?
+4. What does “under the sun” signal?
+5. What is the book’s main question, and what answer does the experiment give?
+6. How does Ecclesiastes’ mode of instruction differ from Proverbs?
+7. How does Psalm 73 parallel Ecclesiastes?
+8. How is the book’s outline marked?
+9. How does the New Testament answer Ecclesiastes’ futility?
 
-1. Which verses in chapter 1 indicate that Solomon was the author of Ecclesiastes? Why?
-2. What is the basic message of Ecclesiastes? What is the approach used to communicate the message?
-3. What is the theme of Ecclesiastes? What are the possible English translations of the Hebrew word, “hevel?”
-4. What is the perspective of Ecclesiastes? What phrase is used to illustrate this perspective?
-5. What is the main question of Ecclesiastes that is found in 1:3? What is the answer?
-6. What is the mode of instruction in Ecclesiastes? How is this different from Proverbs?
-7. How is the message of Psalm 73 similar to that of Ecclesiastes? What does the Psalmist do to change their perspective? What is a situation in your life or in the world that you have been struggling with recently? What can you do to apply the message of Psalm 73?
-8. What is the main point in the prologue of 1:1-11? How does this prepare you for what the author will say in the rest of Ecclesiastes?
-9. What is the conclusion of the Epilogue in Ecclesiastes? What does this teach you about God’s character? How will this change the way you live this week?
-10. How does Ecclesiastes look forward to the message of the gospel?
+### For discussion
+
+1. Psalm 73 and Ecclesiastes both wrestle with life that doesn't make sense. Where are you struggling with life “under the sun,” and what changes when you look to God?
+2. Ecclesiastes ends with “fear God and keep his commandments” in light of coming judgment (12:13–14). How would that change the way you spend this week?
+3. How does Ecclesiastes' honesty about futility prepare you to hear the gospel's hope?
 
 ### So what for my faith?
 
 Ecclesiastes asks me what I’m really living for. If my life is only about work, pleasure and success “under the sun,” it will feel like chasing wind. But in Christ my labor is not in vain, and ordinary things like eating, drinking and working can be done for God’s glory. Fearing God isn’t a burden; it’s what I was made for.
+
+### Answer key
+
+1. “The one who assembles.” The author is called son of David and king over Israel in Jerusalem, which fits only Solomon.
+2. The message is to fear God and keep his commands; the approach suspends that belief to test life without God.
+3. Breath or vapor: life without God is empty, fleeting, futile. The line “Vanity of vanities” frames the book (1:2; 12:8).
+4. A perspective limited to this world, without God.
+5. “What profit does a person have from all his toil under the sun?” Answer: none.
+6. Proverbs teaches through received instruction; Ecclesiastes through personal experience and observation.
+7. The psalmist despairs over the prosperous wicked until he enters God’s sanctuary and sees their end; Ecclesiastes leads from under-the-sun despair to the fear of God.
+8. Third-person prologue and epilogue frame a first-person wisdom experiment.
+9. Creation’s futility (Rom 8:20) is answered by Christ’s resurrection and new creation; our labor in the Lord is not in vain.
 
 ## Lesson 33: Lamentations
 
@@ -2382,20 +2838,37 @@ Ecclesiastes asks me what I’m really living for. If my life is only about work
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What do the English and Hebrew titles of Lamentations mean?
+2. Why is Jeremiah traditionally linked with the book?
+3. Describe the acrostic structure of chapters 1–5.
+4. Why would a book about chaos be so tightly ordered?
+5. What does Lam 2:17 teach about who caused Jerusalem’s fall?
+6. Who is the “man” of chapter 3, and how does he relate to Job?
+7. How might Lam 3:22 be translated, and what principle does it express?
+8. What hope appears in chapter 5?
+9. How does the New Testament complete Lamentations’ hope?
 
-1. What are some of the reasons that Jeremiah may have written Lamentations?
-2. What is an acrostic? Where do you find acrostics in Lamentations? What is the point to this structure in Lamentations?
-3. In what way was Jerusalem’s destruction and exile an act of covenant faithfulness by God and not evidence that he was too weak to protect Jerusalem from her enemies? How is this similar to the death of Jesus on the cross?
-4. What is the subject of the lament in chapter 3? In what ways is this person’s situation similar to Job’s experience? What is the message in Lamentations 3 that can help you endure suffering that you experience in this world?
-5. In what ways does the poem in chapter 4 describe the conditions for people living in a city that is besieged? What caused this to happen? In what area of your life is there sin that you need to confess and repent of?
-6. What are the passages in chapter 5 that focus on hope? In what is their hope?
-7. What is the message of Lamentations that points to the hope of the gospel? In what ways is the promise of the gospel even better than what Jerusalem had been?
-8. What causes situations in the Old Testament where God brings judgment? What are instances of God postponing judgment or providing a remnant to survive judgment? How is Christ’s death evidence of God’s love and mercy? In what ways is the final judgment more severe than the accounts of judgment in the Old Testament? How does this help you personally to understand God’s character and be motivated to worship him?
+### For discussion
+
+1. In Lamentations 3, the sufferer finds hope in God's mercies that are new every morning. What grief do you need to bring to God in honest lament?
+2. Jerusalem's fall was God keeping his covenant word, not proof of weakness. How does that change the way you think about God's discipline?
+3. How is the hope of the gospel even greater than the restoration Jerusalem longed for?
 
 ### So what for my faith?
 
 Lamentations gives me permission to grieve honestly and tell God how bad things are. It also reminds me that God is still on his throne, that his mercies are new every morning, and that the fact that I am not consumed is itself his steadfast love. My deepest longings point to a city where every tear will be wiped away.
+
+### Answer key
+
+1. English: “laments” (funeral songs). Hebrew: *Eikhah*, “How!”
+2. 2 Chronicles 35:25 says he composed laments, and he witnessed Jerusalem’s fall.
+3. Chs. 1, 2 and 4 are 22-verse acrostics (ch. 1 perfect, chs. 2 and 4 with two letters reversed; ch. 4 shorter); ch. 3 is a triple acrostic; ch. 5 has 22 verses but no acrostic.
+4. The ordered form reassures readers that God remains in control and can bring order out of chaos.
+5. The LORD himself did it, carrying out the covenant curses he had promised; it was not a sign of weakness.
+6. A representative righteous sufferer within the judged nation, the remnant; he shares about 13 features with Job.
+7. “It is the LORD’s steadfast love that we are not cut off”; the existence of a remnant is proof of God’s mercy.
+8. Confession of sin, confidence that the LORD reigns forever, and a plea for restoration.
+9. It points to the heavenly city God builds and the new Jerusalem, where mourning ends (Heb 11:10; 13:14; Rev 21:4).
 
 ## Lesson 34: Esther
 
@@ -2461,21 +2934,37 @@ Esth 1–2 · Esth 2:21–23 · Esth 3:1, 7 · Esth 4:14, 16 · Esth 5:14 · Est
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What story do Esther and Daniel share?
+2. Summarize the four parts of the book.
+3. Why was Esther’s place in the canon questioned?
+4. When and where is the story set?
+5. How does Esther 4:14 express God’s providence?
+6. What does the absence of God’s name accomplish?
+7. What is the book’s key verse on faithfulness?
+8. What does “Purim” mean, and how is it celebrated?
+9. How does Esther point to Christ?
 
-1. What is the purpose of the books of Esther and Daniel? In what ways do they share a story?
-2. Why do some people have doubts about Esther being included in the canon?
-3. In what ways does the book of Esther provide a historical context that is unique to other books of the Bible?
-4. What aspects of the story of Esther teach you about God’s providence? Explain how a recent event in your life is an example of God’s providence. How has it changed your relationship to God and made a difference in how you live each day?
-5. How is God’s presence behind the scenes in contrast to the books of the latter prophets?
-6. What is the theme of how you should live the life of faith in exile? What is the key verse in Esther that is an example of this? In what way is God calling you to live a life of faith that requires risk? How are you living your life differently as a result?
-7. What does the festival of Purim commemorate? How and when did it begin? How is it celebrated?
-8. How is the theme of the “seed” central in the book of Esther and in the life and ministry of Jesus?
-9. How is the theme of “perishing” central in the book of Esther and in the life and ministry of Jesus?
+### For discussion
+
+1. God is never named in Esther, yet he is at work everywhere. Where have you seen his providence behind the scenes recently?
+2. Esther was placed “for such a time as this” (4:14). Where might God have placed you to serve his people?
+3. How do the themes of the “seed” and “perishing” in Esther point to Jesus?
 
 ### So what for my faith?
 
 Most days, God doesn’t speak audibly or part seas; he works quietly through ordinary choices. Esther encourages me to trust that God is present even when he seems hidden, to act wisely and bravely where he has placed me “for such a time as this,” and to rest in Jesus, who laid down his life to save his people.
+
+### Answer key
+
+1. Each is an exile who rises to second in the kingdom, faces a plot, and is delivered, saving others.
+2. Esther and Mordecai placed in Persia (1–2); Haman’s threat (3–4); deliverance and Purim (5–9); epilogue of shalom (10).
+3. It never names God, is not quoted in the NT or found at Qumran, adds a festival, and seems morally and spiritually “secular.”
+4. In Susa, Persia, during Xerxes’ reign (486–465 BC), among Jews who did not return after 538 BC.
+5. Mordecai is sure deliverance will come from somewhere, and suggests Esther’s position is God’s appointment for this moment.
+6. It creates a silence that makes readers sense God’s quiet, controlling presence behind events.
+7. “If I perish, I perish” (4:16).
+8. “Lots,” after Haman’s lot-casting. It is kept a month before Passover with reading the scroll, noise at Haman’s name, and festive celebration.
+9. Like Esther, Jesus approached the King to save his people, but he went knowing he would die, and he preserved the true seed.
 
 ## Lesson 35: Daniel
 
@@ -2547,25 +3036,37 @@ Gen 37–50 · Gen 50:24–25 · Gen 31:47 · Jer 10:11 · Dan 1–6 · Dan 2:47
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is Daniel in the Writings rather than with the writing prophets in the Hebrew Bible?
+2. Name five ways Daniel’s life parallels Joseph’s.
+3. Why should we be careful about “dare to be a David” applications?
+4. How do the two halves of Daniel differ?
+5. Why is part of Daniel written in Aramaic?
+6. What does Dan 7:13–14 reveal about the Son of Man?
+7. List the confessions made by foreign kings in chapters 1–6.
+8. How do Esther and Daniel complement each other?
+9. What hope does Dan 12 give?
 
-1. How is the content of the book of Daniel different than the writing prophets?
-2. What similarities do Daniel and Ezekiel have both historically and in their content?
-3. In preparing the people of Israel for a second exodus, how was the life of Daniel modeled after the life of Joseph who prepared the people of Israel for the first exodus?
-4. What are the two sections in content of the book of Daniel? What is different about the literary style in each section?
-5. What two languages were used in writing the book of Daniel? Which sections were written in each language? What was the purpose for using a different language for each section?
-6. How are Daniel’s visions significant for understanding the book of Revelation?
-7. When Jesus referred to himself as the, “Son of Man,” why would that be significant to people in Israel who were familiar with Daniel 7:13-14? How can this passage be helpful to you today as you are talking to non-believers about Jesus being both God and man?
-8. Why was the righteousness of Daniel described as only being able to save himself? In what way is the righteousness of Jesus different?
-9. What is the ministry that Daniel and his friends have? What is their strategy for accomplishing this?
-10. Who does Miles describe as the, “evangelist of the book of Daniel?” Why? Do you agree? Why or why not?
-11. What does Beltashazaar do to provoke God? What happens as a result? How does Beltashazaar respond to the vision he sees? What is something that God has revealed to you recently? How did you respond?
-12. Give a couple examples from the visions of how they give you hope that God is in charge and will someday reign supreme. How does this give you encouragement and hope right now in what you see going on in the world and in what you are facing in your personal life?
-13. In what ways are the themes in Daniel and Esther the same? In what ways do they complement each other in the ways that they express these themes differently?
+### For discussion
+
+1. Daniel lived faithfully in a pagan court for decades. What can you learn from his strategy for living in a culture that doesn't share your faith?
+2. Jesus called himself the Son of Man (Daniel 7:13–14). What does that title tell you about who he is and what he will do?
+3. Which of Daniel's visions most assures you that God is in charge and will reign in the end?
 
 ### So what for my faith?
 
 Daniel shows that I can serve faithfully in a culture that doesn’t share my faith, working with excellence while refusing to compromise. When the world looks out of control, Daniel reminds me that God sets up and removes kings, that the Son of Man already has the kingdom, and that even if I die waiting, I will rise to receive my inheritance.
+
+### Answer key
+
+1. He is a wisdom figure and statesman, an example of covenant life in exile, rather than a prophet prosecuting the covenant lawsuit.
+2. Any five: deported young; prospered by God-given ability; handsome; interpreted kings’ dreams and rose to second in command; had their own visions; trapped for integrity and promoted; prepared the way for others; hoped to return; died in exile.
+3. Some figures (like David or Moses) did what only God’s anointed mediator could do, pointing to Christ; we should not put on ourselves what God intends to do for us.
+4. Chs. 1–6: third-person stories of faithful living; chs. 7–12: first-person visions of future hope.
+5. Aramaic was the international language, so that section addresses the nations; the Hebrew frame addresses God’s people.
+6. A heavenly figure in human form comes to God and receives an everlasting, worldwide kingdom: Jesus, both God and man.
+7. Nebuchadnezzar three times (chs. 2, 3, 4) and Darius once (ch. 6).
+8. Esther shows God hidden yet working in the visible world; Daniel shows God openly ruling and reveals the unseen realm.
+9. The faithful will be delivered and raised to everlasting life; Daniel himself will rise to his inheritance at the end.
 
 ## Lesson 36: Ezra–Nehemiah
 
@@ -2636,22 +3137,37 @@ Ezra 1:1 · 2 Chr 36:21–23 · Neh 12:23 · Ezra 2 · Neh 7 · Ezra 4:7–6:18 
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why are Ezra and Nehemiah treated as one book?
+2. Why does Ezra–Nehemiah come before Chronicles in the Hebrew Bible?
+3. Give the key dates from 538 to 445 BC.
+4. Summarize the structure of the book (return, build, reform).
+5. What are the Aramaic sections, and what do they mostly contain?
+6. What is Ezra’s threefold commitment in Ezra 7:10?
+7. Why were Ezra and Nehemiah so concerned about mixed marriages, Sabbath and tithes?
+8. Name Nehemiah’s three reforms.
+9. What is the point of all the gates, walls and foundations?
 
-1. What is the difference in the order of Ezra-Nehemiah in the English Bible and Hebrew Bible? What are the reasons for the difference?
-2. What are the arguments for and against Ezra being the author of Ezra-Nehemiah? Do you think Ezra was the author? Why or why not?
-3. How did Ezra’s background prepare and qualify him for his role in the return from exile? How does Ezra 7:10 summarize the elements that were important for him to prepare for and accomplish his responsibilities?
-4. What reform did Ezra institute? Why was this a problem for the people returning from exile? Why was Ezra concerned that this was happening? What instances in the Old Testament of God’s judgment were there that were precipitated by people of Israel intermarrying and honoring the marriage covenant?
-5. What was Nehemiah’s position in Persia? Why was this an important position? What commission did Nehemiah receive from the Persian king?
-6. What was Nehemiah’s first reform? Why was it necessary? In what ways do you see these same problems evident today? What is the Lord calling you to do to be a positive influence in these areas?
-7. What was the second reform of Nehemiah? What steps did they take to accomplish it?
-8. What was the third reform of Nehemiah? What steps did they take to accomplish it?
-9. What four words are found often in Ezra-Nehemiah and also in Revelation chapters 21 and 22?
-10. Why is Ezra-Nehemiah a good example of the inability of people to build heaven on earth? What are examples in the Old Testament of other unsuccessful attempts of people to do this? How does this make a difference in the way you share about God to others in the context of the attempts that people are still making to build heaven on earth?
+### For discussion
+
+1. Ezra set his heart to study the Law, to do it and to teach it (Ezra 7:10). Which of the three do you most need to grow in?
+2. Nehemiah's reforms dealt with real problems among God's people. Where do you see similar problems today, and how could you be part of the solution?
+3. Ezra-Nehemiah shows people can't build heaven on earth. How does that point you to the city God himself will build (Revelation 21–22)?
 
 ### So what for my faith?
 
 Ezra’s pattern of study, do and teach is a good one for my own Bible reading. Nehemiah’s zeal is admirable, but the book reminds me that I can’t build heaven on earth by effort, programs or reforms. My hope is the city God himself is building, and that frees me to serve faithfully here without expecting this world to satisfy me.
+
+### Answer key
+
+1. Hebrew manuscripts always join them, with one set of scribal notes at the end of Nehemiah.
+2. Chronicles ends by repeating Cyrus’s decree, signaling that the return recorded in Ezra–Nehemiah was not the true, final return.
+3. 538 Cyrus’s decree; 536 Zerubbabel’s return; 520–516 temple rebuilt and dedicated; 458 Ezra returns; 445 Nehemiah returns and rebuilds the wall.
+4. Return and temple (Ezra 1–6); Ezra’s reforms (Ezra 7–10); Nehemiah’s return and wall (Neh 1–7); covenant renewal (Neh 8–10); resettlement and reforms (Neh 11–13).
+5. Ezra 4:8–6:18 and 7:12–26; mostly copies of official letters and records.
+6. To study the law, to do it, and to teach it.
+7. These were the very sins (idolatry through foreign marriages, neglect of Sabbath and release years, neglect of the temple) that had led to exile.
+8. Economic justice (Neh 5); covenant pledge on marriages, Sabbath and temple support (Neh 10); purging the temple, restoring tithes, enforcing the Sabbath and confronting mixed marriages (Neh 13).
+9. They show a human attempt to rebuild God’s city, which falls short and points to the true city of Revelation 21–22.
 
 ## Lesson 37: Chronicles
 
@@ -2719,26 +3235,36 @@ Matt 23:35 · Luke 11:51 · 2 Chr 24:20–22 · 1 Chr 1:1 · Gen 50:24–25 · 2
 
 ### Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the four parts of Chronicles?
+2. How does Jesus’ saying about Abel and Zechariah show the shape of his Bible?
+3. List ways Chronicles mirrors Genesis.
+4. How does Chronicles connect to Matthew?
+5. Why does the date of writing (about 400 BC) matter, given that the book ends at 538 BC?
+6. What do the genealogies emphasize, and how are they arranged?
+7. Which two events in David’s life does the Chronicler highlight?
+8. How is Solomon portrayed differently than in Kings?
+9. What are the last words of the Hebrew Bible, and what question do they raise?
 
-1. When Jesus mentions the blood of the prophets in Matthew 23:35, why does he refer to Abel and Zechariah?
-2. What is similar about the beginning of both Genesis and Chronicles? What is similar about their endings?
-3. What is similar about Chronicles and Matthew?
-4. What time period in history does Chronicles cover?
-5. Why are the genealogies of Judah and Levi in the first chapters of Chronicles more detailed than the genealogies of the other tribes?
-6. What does Miles mean when he says that the genealogies are, “concentric?” Why is there an emphasis on this tribe?
-7. Why can the content beginning in 1 Chronicles 10 be described as “recursive narrative?” What is the purpose in presenting the material this way?
-8. What percentage of Chronicles focuses on the life of two kings? Which kings were they?
-9. What two events of David’s life does Chronicles highlight?
-10. What roles did David and Solomon each play in building the temple?
-11. How is the account of the lives of David and Solomon in Chronicles different from the account in Samuel and Kings? Why?
-12. In 1 Chronicles 10-29, what two major events in David’s life are highlighted? After each event what does David do? What are the two themes underlying these accounts? What is something that God has done in your life lately? How have you responded?
-13. What examples of wisdom does the author of Chronicles use to bracket their description of Solomon’s life?
-14. What word does the Chronicler use 3 times to describe God’s selection of Solomon to succeed David and build the temple? Why do you think that this word isn’t applied to kings after Solomon?
+### For discussion
+
+1. Chronicles retells Israel's history to give the returned exiles hope and identity. How does remembering God's past faithfulness help you face the future?
+2. Chronicles ends with a call to “go up” to rebuild God's house, and Matthew picks up the story with Jesus' genealogy. How does that link the Testaments for you?
 
 ### So what for my faith?
 
 Chronicles shows that God never lost track of his promise, even through long lists of names and centuries of failure. Its open ending, “let him go up,” is answered by Jesus, the King and Priest who leads his people home. When history feels like a long list of disappointments, I can trust that God is still moving it toward his Son and his eternal house.
+
+### Answer key
+
+1. Genealogies from Adam to Saul; David; Solomon; the kings of Judah from Rehoboam to Zedekiah.
+2. Abel is the first martyr (Genesis) and Zechariah the last (2 Chronicles), so Jesus’ Bible ran from Genesis to Chronicles.
+3. Both begin with Adam and genealogies; both end with hope of going up to the land, using the same verbs (“visit/appoint” and “go up”).
+4. They are the only books that begin with genealogies; Matthew completes the line in Jesus, the right King and Priest.
+5. By ending at 538 after the readers had already returned, the book suggests that the real return is still to come.
+6. Kingship (Judah) and priesthood (Levi); they are arranged in concentric circles from the nations to Israel to Jerusalem to the temple.
+7. The Davidic covenant and his preparations for building the temple.
+8. He is presented as wholly faithful, God’s chosen temple builder, with his sins omitted.
+9. “Let him go up” (2 Chr 36:23); it raises the question of who will lead the true return, answered by Jesus.
 
 ## Glossary
 

@@ -47,18 +47,30 @@ Job 21 · Psalm 73:3–14
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why doesn’t the book end after Job’s confession in chapter 19?
+2. What does Job mean when he tells the friends, “Don’t be stupid”?
+3. How does Job describe the life of the wicked in 21:7–16?
+4. Why does Job reject the idea that God punishes the children of the wicked?
+5. What point does Job make about death in 21:23–26?
+6. How does Job answer the friends’ appeal to the elders?
 
-1. Why is Job confident that he will ultimately be redeemed? What is Job still wrestling with and why?
-2. At the beginning of Job’s speech, what does he say is the reason that his friends should be frightened?
-3. What is the problem that Job describes in verses 7-16? In what ways do you see the same thing happening today?
-4. In Job 21:22-26, what does Job say is unfair about everyone dying and becoming food for worms?
-5. Why do the three friends consider their beliefs to be consistent with scripture? What does Job say to show that their view is incomplete?
+## For discussion
+
+1. Job's personal hope is settled, but the problem of evil in the world remains. How do you live with unanswered questions?
+2. Why do the wicked sometimes prosper?
 
 ## So what for my faith?
 
 Job refused to pretend that life is fair. Neither should I. Many who ignore God do fine, and many who love him suffer. Faith does not mean denying that; it means bringing it honestly to God and waiting for his answer, as the psalmist did when he entered God’s sanctuary and saw the end (Ps 73:17).
 
+## Answer key
+
+1. The Redeemer settles Job’s personal hope, but the broader problem of injustice in the world remains.
+2. Stop denying obvious facts; look at him and at the world, and be appalled.
+3. They live long, have many thriving children and herds, celebrate, die in peace, and still reject God.
+4. Punishing children does not punish the wicked themselves, who are already dead and do not care.
+5. Good and wicked, happy and miserable, all die and lie in the dust alike; death does not fix the unfairness.
+6. He appeals to what travelers everywhere report: corrupt rulers prosper and are honored in death.
 
 ---
 

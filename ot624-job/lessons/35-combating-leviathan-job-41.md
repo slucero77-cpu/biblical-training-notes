@@ -60,20 +60,30 @@ Job 41:1–12 · Job 3:8 · Job 11:3 · Job 1:9 · Job 28:28 · Isa 16:6 · Isa 
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What problems does Garrett see in the standard translation of 41:9–12?
+2. Summarize Garrett’s translation and who is speaking in each part.
+3. Why does Garrett understand the verb in 41:10 as “magically invoke”?
+4. How does God’s attitude toward Leviathan differ from his attitude toward wild animals?
+5. Why doesn’t God simply eliminate all evil immediately?
+6. How does Revelation 12 answer what God leaves unsaid in Job?
 
-1. How do verses 41:9-10 show that God has ultimate control over Leviathan?
-2. Who does Dr. Garrett think is doing the boasting in verses 10 and 11? Why?
-3. Why does Dr. Garrett think that in verse 12, “limbs” is not a good translation? What is the point God is making in this verse?
-4. How is God’s attitude toward Leviathan different from his attitude toward beasts of the field?
-5. Why doesn’t God eliminate every moment of wrongful suffering and put an end to injustice? What does he do instead?
-6. How is God’s interaction with Leviathan an example of, “level 3” wisdom? How did God ultimately deal with Leviathan? Job chose to live by faith even though he didn’t see God’s final solution. How does it help you to live by faith as you see what is going on in your life and the world around you?
-7. In Revelation 12, why is the dragon cast out of heaven after the child is taken up to heaven? Who does the dragon and the child represent?
+## For discussion
+
+1. God is not impressed by Leviathan's boasts. What evil powers seem impressive to you?
+2. How does God's confidence give you courage?
 
 ## So what for my faith?
 
 Satan’s boasting is loud, but God is not impressed and not afraid. At the cross, God did what Job could never imagine and threw down the accuser. When guilt or fear accuses me, I can answer with the blood of the Lamb.
 
+## Answer key
+
+1. It has God suddenly boasting about himself in mid-speech, reads a challenge to Job where God never rebukes him for approaching, and mistranslates the word for boasting as “limbs.”
+2. God says Leviathan’s hope is false and he is not so deadly; Leviathan boasts that no one can stand before him and all under heaven is his; God says he will not stay silent at that boasting.
+3. The same idea appears in 3:8, where sorcerers are ready to rouse Leviathan; the word means ritual summoning, not provoking.
+4. God feeds and sustains animals and does not consider them evil; Leviathan he regards as arrogant and hostile and does nothing to sustain.
+5. Removing every wrong at once would require destroying creation; instead he deals with the source of evil and waits for the final judgment.
+6. It shows how God defeats the dragon: through Christ’s work, Satan the accuser is thrown down, answering his accusation against Job in chapter 1.
 
 ---
 

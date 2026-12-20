@@ -49,29 +49,30 @@ Jeremiah 17:5–8 · Psalm 92:12 · 1 Samuel 23:29–24:2 · Habakkuk 3:19 · Ps
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What resources made the Dead Sea region valuable?
+2. How does the land around the Dead Sea illustrate Jeremiah 17:5–8?
+3. Why did David go to En-gedi, and what are “the rocks of the wild goats”?
+4. Give two strategic reasons for Israel taking Jericho first.
+5. How does Hosea 2 turn the Valley of Achor into a door of hope?
+6. Which leadership hand-offs happened at the Jordan near Jericho, and why does that matter for Jesus’s baptism?
 
-1. Where is the Aravah located? What conditions make it possible for caravans to travel here? What mineral was mined here? What was it used for in biblical times?
-2. Where is the Dead See located in relation to the Aravah? What imagery does Jeremiah use in Jeremiah 17:6? How is this descriptive of the land around the Dead Sea? In what ways is this the opposite of the imagery in Jeremiah 17:7? In what ways are these verses true of the way you are living your life?
-3. What trees grow near the Dead Sea? What do they produce? How are they used as a metaphor in Scripture?
-4. Where was bitumen found? What did it look like? What was it used for? Why was it a popular item in Egypt?
-5. Why was balsam considered valuable? What did the people of Israel do to attempt to prevent the Romans from getting it?
-6. Why was Masada an unlikely place to build a palace? Who built it? What features did it include that were obscenely luxurious?
-7. Where is En Gedi? What is located there? In what way is this a contrast to the surrounding area? What is a spiritual application that you can make in reference to Dr. Parker’s comment about the difference between looking at living water and being immersed in living water?
-8. What is remarkable about the ability of ibeks to thrive in the terrain they live in? How does Habakkuk use this as a metaphor to teach a spiritual truth?
-9. When you read Psalm 63, how does knowing that David is in the area of En Gedi help you better understand the meaning of the imagery he used?
-10. Why did Herod hate Cleopatra? What happened when Octavian became the emperor of Rome?
-11. Which roads connect near the city of Jericho? What are the destinations of the local roads?
-12. What is strategic about Jericho besides the roads?
-13. Where is Qumran in relation to Jericho? Why is it a significant archaeological site?
-14. What significant event happened in the Valley of Achor when the people of Israel were first entering the promised land (Joshua 7)? What is the contrast in the imagery that Hosea uses in Hosea 2?
-15. What other events in the Bible have similar imagery to the baptism of Jesus? What do they have in common?
-16. What biblical events happened earlier in the same place that Jesus was baptized? How does connecting these events bring added weight and significance to the place and the event of the baptism of Jesus?
+## For discussion
+
+1. Springs in the dry Rift Valley give Scripture its picture of living water. How has God refreshed you in a dry season?
+2. What does Ezekiel's river flowing into the Dead Sea promise about God's power to bring life?
 
 ## So what for my faith?
 
 Living water does nothing for me if I only admire it from a distance; I have to step into it. And God may not move me to an easier place, but he gives me feet fit for the cliffs I’m on. When I feel led into a wilderness, Hosea reminds me God may be wooing me back, turning my valley of trouble into a door of hope.
 
+## Answer key
+
+1. Copper in the Arabah, date palms, bitumen, balsam, and the trade routes these products traveled.
+2. Salty, barren ground with a lone shrub pictures the one who trusts in man; a tree by a stream pictures the one who trusts in the Lord.
+3. He knew the wilderness and its springs from shepherding; the phrase names the cliffs where ibex live near the oasis.
+4. Its springs and date palms gave food and water as the manna stopped, and three roads from Jericho opened access to the whole hill country.
+5. God brings his people into the barren place of past judgment and gives vineyards there, restoring the relationship so they call him husband.
+6. Moses to Joshua, Elijah to Elisha, and John the Baptist to Jesus; Jesus’s baptism stands in that line and launches a greater ministry.
 
 ---
 

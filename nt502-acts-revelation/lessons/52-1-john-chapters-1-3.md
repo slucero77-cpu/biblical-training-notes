@@ -50,16 +50,32 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does 1 John 1:1–4 echo the Gospel of John?
+2. How do the opening verses answer the false teachers?
+3. What does 1:8–10 teach against perfectionism?
+4. Why does the tense of the verbs in 2:1 matter?
+5. List John’s four signs of genuine faith.
+6. Where could John’s readers find the commandments they were to keep?
+7. How can 3:6 (“no one who abides in him keeps on sinning”) be reconciled with 1:8 and 2:1?
 
-1. How does John distinguish between acts of sin and practicing sin? Are there any areas of persistent sin in your life? On the contrary, where do you see God’s grace in providing freedom from previous patterns of sin in your life?
-2. What is the importance of John emphasizing his senses (seen, touched, heard, etc.) when describing his first hand experience of Jesus?
-3. What are the four signs of Christian faith that John provides? How do you draw encouragement from these signs? Where do these signs inflict conviction?
+## For discussion
+
+1. John distinguishes occasional sins from a life of practicing sin. Where do you see God freeing you from old patterns?
+2. John stresses what he saw, heard and touched. Why does eyewitness testimony matter for faith?
 
 ## So what for my faith?
 
 John gives me both comfort and a mirror. When I sin, I have an advocate, and confession brings real cleansing. But the direction of my life matters: am I keeping his commands, loving my brothers and sisters, and sensing his Spirit? I should also measure others’ growth with grace, from where they started.
 
+## Answer key
+
+1. “From the beginning” echoes “In the beginning”; “word of life” echoes “in him was life”; “with the Father” echoes “with God”; and light and darkness appear in both.
+2. John and the apostles personally heard, saw and touched Jesus, so they know he truly came in the flesh, unlike those who were not there.
+3. Anyone who claims to have no sin is self-deceived; believers must confess their sins and receive forgiveness.
+4. The aorist refers to individual acts of sin, which Christians do commit and for which Christ is their advocate.
+5. Keeping God’s commandments; loving fellow believers; practicing righteousness together with love; the witness of the Spirit.
+6. In the Old Testament, the oral sayings of Jesus, the apostles’ teaching, and the letter itself.
+7. 3:6 uses the present tense for continual, habitual sin; believers commit acts of sin (1:8; 2:1) but do not live in ongoing practice of sin.
 
 ---
 

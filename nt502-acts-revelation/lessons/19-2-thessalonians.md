@@ -46,16 +46,30 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Which seven letters do nearly all scholars accept as Paul’s?
+2. Give two arguments against Pauline authorship of 2 Thessalonians and Stein’s responses.
+3. What had shaken the Thessalonians?
+4. What three things must happen before the Day of the Lord?
+5. Why is 2:16 important for Christology?
+6. How should “if anyone is not willing to work, let him not eat” be applied?
 
-1. In Paul’s first letter to the Thessalonians, he addresses concerns about the fate of Christians who had died before the Parousia (1 Thessalonians 1:13–18). In his second letter, Paul confronts the false belief that the day of the Lord had already come. What sort of problems did this obsession with the end times create for the Church? What examples do you see today of Christians over emphasizing eschatology? What problems can this create today?
-2. “Second Coming fever” appears to have resulted in some Thessalonians forsaking their obligation to work and the call to walk in obedience. How does Paul’s instruction regarding idleness, traditions, and authoritative writing speak to this issue? How does it speak to the Church today?
-3. How does Paul’s description of the lost suffering the punishment of eternal destruction motivate missions? Does this description bother you? Why or why not?
+## For discussion
+
+1. The Thessalonians had “second coming fever” that led some to stop working. Where do you see unhealthy obsession with the end times today?
+2. How should the hope of Christ's return shape ordinary work and responsibility?
 
 ## So what for my faith?
 
 Expecting Christ’s return should make me faithful and steady, not frantic or idle. I can ignore date-setters and sensational claims, stand on the apostles’ teaching, and keep doing honest work while I wait.
 
+## Answer key
+
+1. Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, Philemon.
+2. Examples: contradiction with “like a thief” (but the signs are teaching they already knew, and the timing is still unknown); similar wording to 1 Thessalonians (but Paul repeats phrases in undisputed letters); the signature looks suspicious (but a forged letter was circulating, so he needed it).
+3. A vision, a report, or a forged letter claiming the Day of the Lord had already come.
+4. The rebellion, the revealing of the man of lawlessness, and the removal of the restrainer.
+5. Paul places Jesus beside God the Father as the source of comfort, a very high view of Christ from a monotheistic Jew.
+6. It applies to people who are able to work and have work available but refuse; it is not about those who cannot work.
 
 ---
 

@@ -49,16 +49,30 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What do the reign lengths of the northern and southern kings suggest?
+2. Give the three reasons the north was always heterodox.
+3. What was a high place?
+4. Why did Syria and Israel attack Judah, and how did Ahaz respond?
+5. Why does Isaiah 9 single out Zebulun and Naphtali?
+6. Name four emphases of Chronicles and why they suited its first readers.
 
-1. Why is historical context important in reading the prophets? If this historical overview helped you have a framework how can you use that to help others read the prophets?
-2. What are the high places and why did some good kings fail to deal with them? What leadership lessons can be drawn from this failure? And how can we learn to deal with the so called high places in our lives?
-3. Why is the chronicler providing a new history on the same period as Samuel and Kings? What is the point? How can the chronicler be understood as a prophet? And how might this knowledge change the way you read chronicles?
+## For discussion
+
+1. Even in Israel's darkest moments, God kept a remnant. How does that encourage you today?
+2. What causes spiritual instability in a nation or a church?
 
 ## So what for my faith?
 
 Ahaz was tempted to trust alliances instead of God, and so am I when I lean on my own arrangements. Isaiah 9 reminds me that God promised light to the very places that first fell into darkness, and kept that promise in Jesus.
 
+## Answer key
+
+1. The north had political instability, with coups and assassinations; the south had one stable dynasty.
+2. Its kings were not from David’s line, it did not worship at the Jerusalem temple, and it worshipped idols.
+3. A local pagan shrine, usually on a hill and under a tree, where sacrifices were offered to idols.
+4. Judah refused to join their anti-Assyrian alliance; Ahaz appealed to Assyria for help.
+5. They were the first northern regions to suffer, and they are where Jesus grew up (Nazareth) and did most of his ministry (around the Sea of Galilee).
+6. Any four: temple, the south, the monarchy, theocracy, priesthood, proper worship, genealogies, rebuilding around the temple, restoration, hope of reward. They encouraged exiles rebuilding their worship and identity.
 
 ---
 

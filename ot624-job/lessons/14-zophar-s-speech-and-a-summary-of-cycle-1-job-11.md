@@ -42,17 +42,30 @@ Job 11 · Job 6:5 · Job 39:5–8 · Jeremiah 13:23
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does Zophar accuse Job of, and how does he exaggerate?
+2. In what ways are Zophar’s words ironically true?
+3. What does Zophar mean by the wild donkey proverb?
+4. How does God’s description of the wild donkey contrast with Zophar’s view?
+5. How does the friends’ tone change across the first cycle?
+6. What are the four main lessons of the first cycle?
 
-1. What does Dr. Garrett mean when he says that what Zophar says is correct, but not in the way he expects?
-2. What metaphor does Zophar use to describe a stubborn fool? How does he apply this to Job?
-3. When God describes a wild donkey, what characteristics does he focus on? How is this different from Zophar?
-4. Why is Job in an intellectual crisis? What have his friends done to help him or make his situation more difficult?
+## For discussion
+
+1. Why is Zophar's anger so unhelpful?
+2. How do you respond when someone's pain makes you uncomfortable?
 
 ## So what for my faith?
 
 Zophar wanted to tame Job, to get him back in line and make the world tidy again. God, though, delights in the wild things he made and rules over what we cannot control. I can trust a God whose wisdom is bigger than my need for everything to fit neatly.
 
+## Answer key
+
+1. Of mocking God and claiming purity; Job is anguished and confused, not mocking.
+2. Job is pure in God’s sight; God will speak; God’s ways are beyond Job; but not in the way Zophar expects.
+3. A stubborn fool can never become wise, any more than a wild donkey can be born human.
+4. God praises the wild donkey’s freedom and strength as good; Zophar treats wildness as something to tame.
+5. From tactful suggestion (Eliphaz) to open doubt (Bildad) to direct hostility (Zophar).
+6. Rising hostility; the night spirit as foundation; a perversion of true doctrine mixed with truth; Job in intellectual crisis but not rejecting God.
 
 ---
 

@@ -47,24 +47,42 @@ Matthew 13:24–30 · Hebrews 4:15 · Philippians 3:12 · 2 Timothy 4:7 · Eccle
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What is the pastoral counsel on cremation versus burial?
+2. Why should memorial gifts to the church usually be undesignated?
+3. How should a pastor speak at the service of someone who died by suicide?
+4. How can the parable of the weeds help a family after a murder?
+5. What practices help a pastor stay prepared for funerals?
+6. How can believers hold grief and celebration together?
 
-1. What guidelines do you have for appropriate ways for family members to be involved in the memorial service? (e.g., comments written out or videoed ahead of time, how many people, how long for each one, etc.) What questions do you have written out that you want to ask people to determine what they want included in the service? What do you think are important elements that should be included in the service?
-2. When discussing the choice between burial and cremation, what pro’s and con’s would you suggest about each option?
-3. When people give a memorial gift to the church that is designated, what is the risk involved? How can you encourage people that want to give a memorial gift to give it to the general fund of the church?
-4. What are the pro’s and con’s of having an open or closed casket at the memorial service? How will you present these options to the family?
-5. Why is it important to have a service for an infant who died? How can you encourage the parents about the child’s eternal state?
-6. What are wills and living trusts? How can you communicate the importance of writing these out ahead of time and updating them? Do you have attorneys or estate planners that you can recommend?
-7. What remarks would you give at a memorial service for a person who committed suicide to give comfort to people and also communicate that it is a self-centered act that can cause unnecessary grief and harm to others?
-8. In a memorial service for a murder victim, what do you say to acknowledge the tragedy of the situation and maintain God’s sovereignty without making God responsible? How could the parable of the wheat and tares (weeds) in Matthew 13 help you in this situation?
-9. What record do you have of memorial services you have conducted? How can you create a file that is more complete and organized that will give you a place to remember what you have done before and to collect ideas that you can use in the future?
-10. What’s the difference in Paul’s attitude toward death in Philippians 3 and 2 Timothy 4? What kinds of things do you say to people as they are going through that change in perspective?
-11. As your church grows, how do you maintain your role of pastoral care for individuals without being overwhelmed by the responsibilities of being a manager of an organization? What are you doing in your personal spiritual life to be sensitive to the leading of the spirit in your current situation so that as your circumstances change, you can be confident that you are responding to the leading of the Spirit each day, even when your circumstances are changing?
+## From the course handouts
+
+Dr. Johnson provides a simple "Memorial Instructions" form that people can fill out ahead of time to help their family and pastor. It asks for:
+
+- **A representative** to carry out your wishes.
+- **The setting** (church, funeral home or other) and **who should lead** the service.
+- **What to remember:** key events in your life, the people and experiences that shaped you, how you came to faith and what it has meant, the convictions you cared about most, what your family has meant to you, and what you most want to be remembered for.
+- **Songs or Scripture** that touched your life most, and any **keepsakes** to display.
+- **Remembrances** (flowers or a memorial gift) and **burial or cremation** preferences.
+
+Filling it out is itself a spiritual exercise: it makes you think about how your life points to Christ, and it lifts a heavy burden from those you leave behind.
+
+## For discussion
+
+1. What would you want said at your own memorial service, and what Scripture would you choose?
+2. How can a church family carry the grieving long after the funeral is over?
 
 ## So what for my faith?
 
 I don’t have to fear these hard questions. God is both merciful and just, and one day everything will be made right. I can prepare now so my family won’t have to guess, and I can learn to sit with others in grief without rushing to clichés.
 
+## Answer key
+
+1. Burial is the biblical pattern, but cremation isn’t forbidden; present pros and cons and protect families from costly pressure.
+2. Designated gifts can override decisions the church’s leaders have made; undesignated gifts let the community use them wisely.
+3. Bring comfort and say it is not unforgivable, but make clear it is a tragedy with no glory, causing lasting harm.
+4. It names an enemy who sows evil, shows that rushing to make things right can cause more damage, and promises a harvest when God sets all right.
+5. Keep a file on each service, know good funeral homes, learn the stages of grief, and help people prepare directives in advance.
+6. Allow real mourning first (the house of mourning teaches us), and celebrate hope without bypassing grief, perhaps at a later time.
 
 ---
 

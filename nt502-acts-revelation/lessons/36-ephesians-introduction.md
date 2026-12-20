@@ -53,16 +53,32 @@ Eph 1:1 · Eph 1:3–23 · Eph 2:1–3 · Eph 2:6 · Eph 2:11–20 · Eph 3:1–
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does Stein answer the vocabulary argument against Pauline authorship?
+2. Why might Ephesians and Colossians be so similar?
+3. How is the church described differently in Ephesians compared with most of Paul’s letters?
+4. Give three arguments for Pauline authorship.
+5. Why does Stein think pseudonymity would be deception in the case of Ephesians?
+6. What manuscript evidence suggests the letter was not written only to Ephesus?
+7. What is the main occasion and theme of the letter?
 
-1. Describe the qualifications for pseudonymous authorship to be accepted as a legitimate literary genre. How does the early church’s acceptance of Pauline literature go against the rules of pseudonymity?
-2. Why is the unity of the church important? How does unity further the mission and identity of the church? In your assessment, what is one way that the local churches in your community could improve in striving for unity?
-3. Which of the arguments against Pauline authorship do you find most compelling? Which of the arguments for Pauline authorship do you find most compelling?
+## For discussion
+
+1. Why is the unity of the church so important to its mission? What could help churches in your community grow in unity?
+2. Which arguments about the authorship of Ephesians do you find most persuasive?
 
 ## So what for my faith?
 
 Ephesians lifts my eyes from my own congregation to the whole church across the world and across history. I belong to one body in which Jew and Gentile, and every other division, are made one in Christ. That should shape how I treat believers who are different from me.
 
+## Answer key
+
+1. Philippians and 2 Corinthians, which all accept as Paul’s, have more once-only words per page than Ephesians; and some critics even call Ephesians too Pauline, which shows how weak the test is.
+2. Both were written during the same imprisonment to the same area and sent by the same messenger, so Paul’s thoughts ran along similar lines.
+3. Ephesians speaks mainly of the universal church, while most letters speak of the local church.
+4. Any three: it claims Paul as author; unanimous early tradition; the writer is a Jew writing to Gentiles; he knows Tychicus; the vocabulary is mostly Pauline; a circular letter explains the differences; personal touches like “least of all the saints.”
+5. Because the letter was accepted as Paul’s from the beginning; unlike Enoch, no one knew it was pseudonymous, so it would have misled readers, and the church disciplined known forgers.
+6. “In Ephesus” is missing from Sinaiticus, Vaticanus and P46, and the letter reads as if many readers did not know Paul personally.
+7. A circular letter to churches in Asia Minor stressing the unity of the universal church, Jew and Gentile together in Christ.
 
 ---
 

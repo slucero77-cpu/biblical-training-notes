@@ -54,21 +54,60 @@
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why does the prophets’ formal lawsuit begin only after 1 Kings 8?
+2. What evidence shows Moses was the first theocratic prophet?
+3. Name the six elements of a prophetic call.
+4. What is the difference between an oracle and a sign act?
+5. List the parts of the covenant lawsuit form.
+6. Why is Deuteronomy 32 called a “broken lawsuit,” and why does it matter for the prophets?
+7. Which “new” thing does each major prophet emphasize?
 
-1. In the Hebrew Bible, what are the books of the Latter Prophets? What is their purpose?
-2. When did the Latter Prophets live? What had God done by this time to fulfill his promises? What were the people in Israel doing during this time that demonstrated their unfaithfulness?
-3. What are six elements of the call of a prophet? How did Moses experience each of these? How did they apply to the call of Isaiah?
-4. Of the OT call narratives from Isaiah 6, Jeremiah 1:4-19, Ezekiel 1:1-3:11 and Amos 7;10-17, choose 1 and explain which of the 6 elements of the divine prophetic call and commission are included.
-5. What is an oracular prophecy? What words are often used to introduce an oracular prophecy? What are some types of oracular prophecies that are used?
-6. What is the definition of a sign act? What are the two components to that the form of a sign act usually takes? Give two examples of a sign act and the message the prophet was communicating with it.
-7. What are the elements of a covenant lawsuit? From either Isaiah 1:2-17 or Micah 6:1-16, write out the reference and the text of the verses that match each element of the covenant lawsuit.
-8. Instead of ending with a call for repentance, what is Yahweh’s message in Deuteronomy 32:26-43? Why is this referred to as a “broken lawsuit?” How does this affect the message of the other Latter Prophets?
+## From the course handouts
+
+Three handouts go with this lesson.
+
+**When the writing prophets ministered (approximate dates BC):**
+
+| Prophet | Date | Audience |
+|---|---|---|
+| Amos | 760 | Israel |
+| Jonah | about 760 (under Jeroboam II, 2 Kgs 14:25) | Nineveh (Assyria) |
+| Hosea | 750 | Israel |
+| Isaiah | 740–700 | Jerusalem |
+| Micah | 725 | Samaria and Jerusalem |
+| Nahum | 630 | Nineveh |
+| Jeremiah | 627–585 | Jerusalem and Egypt |
+| Habakkuk | 605 | The rise of Babylon |
+| Zephaniah | about 630 (Josiah's reign) | Judah and the nations |
+| Ezekiel | 593–571 | Jerusalem and Babylon |
+| Obadiah | 580 | Edom |
+| Haggai, Zechariah | 520 | The returned remnant |
+| Malachi | 460 | The returned remnant |
+| Joel | uncertain | |
+
+**Key dates from the timeline of the ancient Near East:** David (about 1004–965); temple built (about 962); kingdom divided (about 926); fall of Samaria to Assyria (722); Josiah killed at Megiddo (609); Babylon defeats Egypt at Carchemish (605) and the first deportation (605); second deportation (597); fall of Jerusalem (587/586); decree of Cyrus (538); temple rebuilt (516).
+
+**Covenant lawsuit worksheet:** practice finding the lawsuit elements in Deuteronomy 32:1–25: the judge identified, his testimony of past faithfulness, the charges, the document, the witnesses, the curses enacted, and the call to return. Isaiah 1 and Hosea 4 are further examples.
+
+## For discussion
+
+1. Choose one call narrative (Isaiah 6, Jeremiah 1, Ezekiel 1–3 or Amos 7). Which elements of the prophetic call can you find in it?
+2. Read Isaiah 1:2–17 or Micah 6:1–16 as a covenant lawsuit. What charges does God bring, and how might they speak to the church today?
+3. Deuteronomy 32 ends not with a call to repent but with God's promise to act. What does that “broken lawsuit” reveal about grace?
 
 ## So what for my faith?
 
 The prophets show that God is patient and fair: he keeps every promise before he brings charges. They also show that his last word is not condemnation but restoration, though it comes through judgment. For me that judgment fell on Christ, so I can hear the prophets’ warnings honestly and still rest in the hope they announce.
 
+## Answer key
+
+1. By then God had fulfilled all his promises (land, rest, temple), so Israel had no excuse for unfaithfulness.
+2. Hos 12:13 calls him a prophet; in Exod 20 the people ask him to mediate God’s word; Deut 18 promises a prophet “like” him.
+3. Vision of God; introductory word; commission; reluctance; reassurance; confirming sign.
+4. An oracle is a spoken message (“thus says the LORD”); a sign act is a commanded action that God then interprets.
+5. Identify the judge; state God’s innocence; read the charges; call witnesses; announce curses; call to repentance.
+6. It ends with God atoning for his land and people rather than a call to repent. That pattern of judgment followed by restoration shapes all the Latter Prophets.
+7. Isaiah: new heavens and new earth; Jeremiah: new covenant; Ezekiel: new temple.
 
 ---
 

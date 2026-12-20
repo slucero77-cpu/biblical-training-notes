@@ -47,16 +47,30 @@ Acts 11:19–30 · Acts 12:25 · Acts 13:1–52 · Acts 14:1–28 · Acts 4:36�
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How did the church in Antioch begin, and why was the city important?
+2. Why might the team have gone first to Cyprus?
+3. What happened with John Mark, and what does Luke’s honesty about it suggest?
+4. Describe Paul’s synagogue strategy.
+5. Summarize Paul’s sermon at Pisidian Antioch.
+6. Why did the Lystrans call Paul “Hermes”?
 
-1. What role did persecution play in the initial outbreak of the gospel and subsequently during the first missionary journey? What specific instructions had Jesus given his followers concerning persecution? (See Luke 21:12–19) Why would God use suffering and hardship as a means of growing his Church?
-2. Barnabas was sent by the church in Jerusalem to Antioch where he assumed a leadership role. Early in the first journey, Paul assumed the role of leadership. Why was this shift necessary for the success of the mission? How did God use each of their strengths to accomplish the spread of the gospel?
-3. In Lystra, Paul and Barnabas were initially received as gods (Hermes and Zeus). Just a short time later, Paul was stoned and left for dead by the same crowd. What are the dangers of missions being motivated for affection toward a people group? Compare and contrast the fickleness of man and the faithfulness of God as a motivation for missions.
+## For discussion
+
+1. Jesus warned that his followers would face persecution (Luke 21:12–19). Why might God use hardship to grow his church?
+2. Barnabas gladly let Paul take the lead. What does that teach about humility in ministry?
 
 ## So what for my faith?
 
 The first missionaries were sent out by a praying church, and they faced praise one day and stones the next. Faithfulness, not popularity, is the measure. I can use the open doors God gives me, like Paul in the synagogue, to point people to Jesus.
 
+## Answer key
+
+1. Scattered believers preached to Gentiles there; it was one of the empire’s largest cities and became the base for the Gentile mission.
+2. It was Barnabas’s home, where he likely had contacts.
+3. He left at Perga; later Paul refused to take him and split from Barnabas. Luke reports conflict honestly, which supports his reliability.
+4. Go to the synagogue on the Sabbath, accept the invitation to speak, and preach Jesus as the fulfillment of the Scriptures to Jews and God-fearers.
+5. God’s dealings with Israel led to David; Jesus, David’s descendant, is the promised Savior; he was crucified and raised; through him comes forgiveness and freedom the law could not give.
+6. Hermes was the messenger of the gods, and Paul was the chief speaker.
 
 ---
 

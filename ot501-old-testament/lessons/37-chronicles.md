@@ -66,27 +66,36 @@ Matt 23:35 · Luke 11:51 · 2 Chr 24:20–22 · 1 Chr 1:1 · Gen 50:24–25 · 2
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are the four parts of Chronicles?
+2. How does Jesus’ saying about Abel and Zechariah show the shape of his Bible?
+3. List ways Chronicles mirrors Genesis.
+4. How does Chronicles connect to Matthew?
+5. Why does the date of writing (about 400 BC) matter, given that the book ends at 538 BC?
+6. What do the genealogies emphasize, and how are they arranged?
+7. Which two events in David’s life does the Chronicler highlight?
+8. How is Solomon portrayed differently than in Kings?
+9. What are the last words of the Hebrew Bible, and what question do they raise?
 
-1. When Jesus mentions the blood of the prophets in Matthew 23:35, why does he refer to Abel and Zechariah?
-2. What is similar about the beginning of both Genesis and Chronicles? What is similar about their endings?
-3. What is similar about Chronicles and Matthew?
-4. What time period in history does Chronicles cover?
-5. Why are the genealogies of Judah and Levi in the first chapters of Chronicles more detailed than the genealogies of the other tribes?
-6. What does Miles mean when he says that the genealogies are, “concentric?” Why is there an emphasis on this tribe?
-7. Why can the content beginning in 1 Chronicles 10 be described as “recursive narrative?” What is the purpose in presenting the material this way?
-8. What percentage of Chronicles focuses on the life of two kings? Which kings were they?
-9. What two events of David’s life does Chronicles highlight?
-10. What roles did David and Solomon each play in building the temple?
-11. How is the account of the lives of David and Solomon in Chronicles different from the account in Samuel and Kings? Why?
-12. In 1 Chronicles 10-29, what two major events in David’s life are highlighted? After each event what does David do? What are the two themes underlying these accounts? What is something that God has done in your life lately? How have you responded?
-13. What examples of wisdom does the author of Chronicles use to bracket their description of Solomon’s life?
-14. What word does the Chronicler use 3 times to describe God’s selection of Solomon to succeed David and build the temple? Why do you think that this word isn’t applied to kings after Solomon?
+## For discussion
+
+1. Chronicles retells Israel's history to give the returned exiles hope and identity. How does remembering God's past faithfulness help you face the future?
+2. Chronicles ends with a call to “go up” to rebuild God's house, and Matthew picks up the story with Jesus' genealogy. How does that link the Testaments for you?
 
 ## So what for my faith?
 
 Chronicles shows that God never lost track of his promise, even through long lists of names and centuries of failure. Its open ending, “let him go up,” is answered by Jesus, the King and Priest who leads his people home. When history feels like a long list of disappointments, I can trust that God is still moving it toward his Son and his eternal house.
 
+## Answer key
+
+1. Genealogies from Adam to Saul; David; Solomon; the kings of Judah from Rehoboam to Zedekiah.
+2. Abel is the first martyr (Genesis) and Zechariah the last (2 Chronicles), so Jesus’ Bible ran from Genesis to Chronicles.
+3. Both begin with Adam and genealogies; both end with hope of going up to the land, using the same verbs (“visit/appoint” and “go up”).
+4. They are the only books that begin with genealogies; Matthew completes the line in Jesus, the right King and Priest.
+5. By ending at 538 after the readers had already returned, the book suggests that the real return is still to come.
+6. Kingship (Judah) and priesthood (Levi); they are arranged in concentric circles from the nations to Israel to Jerusalem to the temple.
+7. The Davidic covenant and his preparations for building the temple.
+8. He is presented as wholly faithful, God’s chosen temple builder, with his sins omitted.
+9. “Let him go up” (2 Chr 36:23); it raises the question of who will lead the true return, answered by Jesus.
 
 ---
 

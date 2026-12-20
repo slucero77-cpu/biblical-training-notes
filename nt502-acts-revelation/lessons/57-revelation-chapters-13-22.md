@@ -68,17 +68,34 @@ Rev 13:1–18 · Rev 14:1–20 · Rev 15:1–16:21 · Rev 17:9–14 · Rev 18 ·
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does the beast from the sea represent?
+2. How does 666 point to Nero, and why use a code?
+3. Why must Babylon in chapter 17 be Rome?
+4. How does Christ defeat his enemies in 19:11–16?
+5. Describe postmillennialism, premillennialism and amillennialism.
+6. Why is Stein cautious about making the millennium a major doctrine?
+7. Why did Ethiopian Christians love Daniel and Revelation?
+8. Why is the new Jerusalem described with gold, jewels and twelves?
 
-1. Chapter 20 contains a reference to a 1000 year reign of Christ. What are the three main views of this millennium period in respect to the timing of Christ’s return? Which view do you find most convincing and why? How does one’s view on the millennium affect the underlying message of Revelation?
-2. Dr. Stein recounts a story of Ethiopian believers stating that their two favorite books of the Bible are Daniel and Revelation because God wins in the end. Why is this a healthy view of Revelation? What lesson or corrective can we apply from this realization to our understanding of Revelation?
-3. Previously Dr. Stein recounts the use of numbers, colors, etc. as symbolic in Revelation. Where do we see examples of this in Revelation 13–22?
-4. In discussing the millennial issue Dr. Stein states, “it’s found once in the New Testament. I usually don’t make a once-occurrence in the New Testament” and goes on to state that it’s not found in any of Paul’s writings. How does this affect the way we argue about the millennium?
+## For discussion
+
+1. Whatever view of the millennium you hold, what is the main message of Revelation 20–22?
+2. Some persecuted believers love Daniel and Revelation because God wins in the end. Why is that a healthy way to read them?
 
 ## So what for my faith?
 
 I may never settle every question about the millennium, and Stein says that is all right. What I must not lose is the living hope: Jesus is coming again, evil will be judged, and God will dwell with his people forever. If this world feels more comfortable than that hope, I may love it more than I realize. “Come, Lord Jesus” should be my prayer too.
 
+## Answer key
+
+1. The Roman Empire acting as Satan’s servant to persecute God’s people.
+2. “Nero Caesar” in Hebrew letters adds to 666; a code avoided provoking the persecuting authorities.
+3. The city sits on seven hills, which identifies Rome; Babylon is a code name for it.
+4. By his word: the sword comes from his mouth, and he judges and conquers by speaking.
+5. Post: Christ returns after the gospel brings a golden age. Pre: Christ returns before an earthly thousand-year reign. A: the millennium is the present reign of Christ, begun at his first coming.
+6. It appears only once in Scripture, in the most symbolic book, so it shouldn’t become a divisive core doctrine; all views agree Christ will return and triumph.
+7. Because God wins in the end, which gave them hope under persecution.
+8. To convey heaven’s preciousness with the best earthly images and to show completeness and the whole people of God.
 
 ---
 

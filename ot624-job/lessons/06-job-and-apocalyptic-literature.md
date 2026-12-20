@@ -50,15 +50,30 @@ Job 1–2 · Job 3:3–9 · Job 28:25–28 · Job 40:15–41:34 · Daniel 7:1–
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How do Job and Revelation both show reality on two levels?
+2. Give examples of the numbers three and seven in Job.
+3. What role does Elihu’s speech play that parallels “let the reader understand”?
+4. Why does Garrett say Behemoth and Leviathan are not ordinary animals?
+5. How does Job’s curse on his birth echo the undoing of creation?
+6. What four lessons does Garrett draw from these parallels?
 
-1. In what ways does Job and Revelation describe both earthly and heavenly reality? In what ways does it affect the decisions you make each day when you are conscious of the spiritual battles taking place?
-2. Apocalyptic books of the Bible as well as the book of Job, call you, as a believer, to endurance in the face of suffering. What is a situation in your past in which God has given you the strength to endure? How did he deliver you? What is a situation in your life right now in which God is calling you to faithfully endure?
+## For discussion
+
+1. What is happening in heaven that Job cannot see? How does that change how you view your own trials?
+2. How does Job share themes with Daniel and Revelation?
 
 ## So what for my faith?
 
 What I see around me is not the whole story. Behind the suffering of God’s people is a real conflict with evil, and God alone will bring the final answer. Like Job and the saints in Revelation, I am called to hold on, to keep fearing the Lord, and to wait for him to act.
 
+## Answer key
+
+1. Both show a heavenly conflict (Satan before God; the dragon’s war) behind the suffering people experience on earth.
+2. Seven sons and three daughters; three friends sitting seven days; three cycles of debate; three final speeches; fourteen sins denied.
+3. It shows how hard the problem is and calls the reader to seek deeper understanding before God speaks.
+4. They have impossible traits, like a tail like a cedar and fiery breath; they are supernatural symbols of evil, like Daniel’s and Revelation’s beasts.
+5. He calls for darkness on that day, for it to drop out of the calendar and for its stars to go dark, reversing days one and four of creation.
+6. Reality goes beyond appearances; supernatural evil is real; saints must endure; deliverance comes from God alone.
 
 ---
 

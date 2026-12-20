@@ -48,16 +48,28 @@ Acts 11:27–30 · Acts 12:20–23 · Acts 18:2 · Acts 18:12–17 · Gal 1:15�
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Name the four anchor events used to date Paul’s life.
+2. What chronological question does Galatians 2:1 raise?
+3. What probably happened in Arabia, and how do we know?
+4. What are Paul’s “silent years”?
+5. How does the order of names on the first journey change, and what does it signal?
 
-1. Paul has six to ten “silent years” that we don’t know anything about and the assumption is that nothing too great must have happened because Luke doesn’t record anything. Yet, we know that the Lord used these years to prepare Paul for future work. Have you experienced, or are you currently experiencing, silent years? How might the Lord be using or have used silent years to prepare and grow you?
-2. Why is identifying the chronology of Paul’s life and ministry a helpful exercise?
-3. How does identifying key historical events recorded in Acts help provide confidence in the truthfulness of Scripture?
+## For discussion
+
+1. Paul had several “silent years” before his public ministry. Have you had seasons like that, and how might God use them to prepare you?
+2. Why is it helpful to know the order of events in Paul's life when reading his letters?
 
 ## So what for my faith?
 
 Paul spent years in obscurity before his great ministry. If I am in a quiet season, God is not wasting it. Faithfulness in hidden years prepares me for whatever he has next.
 
+## Answer key
+
+1. The famine under Claudius; the death of Herod Agrippa I; Claudius’s expulsion of Jews from Rome; Paul’s appearance before Gallio.
+2. Whether the fourteen years are counted from his conversion or added after the first three years.
+3. He likely preached; when he returned to Damascus, officials wanted to kill him, which silent meditation would not provoke.
+4. Six to ten years in Tarsus between his flight from Jerusalem and Barnabas bringing him to Antioch, with little recorded.
+5. From “Barnabas and Saul” to “Paul and his company”; Paul becomes the leader.
 
 ---
 

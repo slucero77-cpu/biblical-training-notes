@@ -46,16 +46,30 @@ Job 4–5 · Hebrews 12:5–6 · Psalm 23:4 · Psalm 37:25 · 2 Corinthians 11:2
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does Eliphaz open his speech, and what does it show about his intentions?
+2. How does Eliphaz state the doctrine of retribution in 4:7–11?
+3. What is a veiled accusation? Give an example from 5:1–7.
+4. What alternative reading of 5:7 does Garrett suggest?
+5. What is true in 5:8–26, and what is wrong with it in Job’s case?
+6. How do Eliphaz’s predictions come true ironically?
 
-1. How does Eliphaz begin his conversation with Job? What is Eliphaz trying to accomplish?
-2. Why do you think Eliphaz begins his speech by summarizing the, “doctrine of retribution?” What word pictures does he use?
-3. Where does bad behavior originate? What is Eliphaz’s point when he makes this statement?
+## For discussion
+
+1. Eliphaz says much that is true but applies it wrongly. How can true ideas become hurtful when misapplied?
+2. How can you comfort a suffering friend without blaming them?
 
 ## So what for my faith?
 
 Eliphaz said many true things in the wrong way at the wrong time. I can do the same when I use Scripture to explain someone else’s pain. God does discipline those he loves, but he also lets the righteous walk through dark valleys. My job is not to diagnose a friend’s suffering but to walk with them in it.
 
+## Answer key
+
+1. Tactfully, reminding Job he has helped others and affirming his piety; he came as a friend.
+2. The innocent never perish; those who sow trouble reap it; even fierce lions have their teeth broken.
+3. Speaking generally about the wicked while using Job’s own losses; “his children are crushed... without a defender” points to Job’s children.
+4. Humanity is born to trouble and “the sons of Resheph,” wicked people, mount up in arrogance.
+5. God’s power, care for the needy and discipline are true; but Job is not being punished, and the righteous do suffer.
+6. Job does meet God and is restored, but by new understanding, not confession, and Eliphaz ends up rebuked.
 
 ---
 

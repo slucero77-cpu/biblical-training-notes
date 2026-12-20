@@ -44,17 +44,30 @@ Joshua 9 · Joshua 10:1–15 · Judges 20:16 · 1 Chronicles 12:1–2 · 1 Samue
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What are Benjamin’s rough boundaries, and why is its terrain easier to cross?
+2. Why is the Central Benjamin Plateau so strategic?
+3. Why were the Gibeonites so afraid of Joshua?
+4. Why did Gibeon’s treaty alarm the king of Jerusalem?
+5. How did Joshua use geography to win at Gibeon?
+6. What did Asa gain by moving the fortifications from Ramah to Geba and Mizpah?
 
-1. What are the cities that define the boundaries of the land of the tribe of Benjamin?
-2. What roads run through Benjamin? Why is the location of the roads strategic?
-3. What are the descriptions of the people of Benjamin that indicate that many of them were, “mighty men?” What are possible reasons for this? What applications might this have for you spiritually when you think about how you get proficient at sharing and living out your faith?
-4. Who were Asa and Baasha? Why were they fighting over Ramah? What was the result?
+## For discussion
+
+1. Benjamin was small but strategic. How can God use small things in important ways?
+2. What crossroads moments have you faced in your walk with God?
 
 ## So what for my faith?
 
 Small places can matter most. Benjamin was tiny, yet everything passed through it. God often works through what looks small. The Gibeonites also remind me that panic leads to deception; better to come to God honestly and ask for mercy than to try to manage my fears with tricks.
 
+## Answer key
+
+1. Jerusalem to the south, Bethel to the north, Jericho to the east and Gezer toward the west; it sits in a saddle where the hills dip.
+2. It is where the ridge road meets the only good east–west routes, giving access in every direction.
+3. Joshua had taken Jericho and Ai, held the roads up from the Rift Valley, and the plateau was the obvious next target only a day away.
+4. It cut Jerusalem off from its only access west, leaving it hemmed in on every side.
+5. He marched through the night up from Gilgal and attacked from the east at dawn, with the sun in the enemy’s eyes, driving them downhill.
+6. He pushed the border north and east, securing Judah’s routes to the west and toward Jericho and freeing Jerusalem from the bottleneck.
 
 ---
 

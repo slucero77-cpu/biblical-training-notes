@@ -47,16 +47,30 @@ Jeremiah 1:4–10 · Jeremiah 28 · Jeremiah 29:4–14 · Jeremiah 36 · Jeremia
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why was Jeremiah considered a traitor?
+2. What did Jeremiah tell the exiles in his letter (chapter 29)?
+3. Why did the seventy years matter so much to later Jews?
+4. What does Jeremiah 36 show about how prophetic books were preserved?
+5. Name the four sources of opposition Jeremiah faced.
+6. What are the four elements of the funeral lament form?
 
-1. Why was Jeremiah’s message unpopular with the people? What are some aspects of the gospel message which are unpopular with people you talk to? How can Jeremiah be an example to you of your role in unbelievers lives?
-2. Jeremiah likely dictated his prophetic speech to Baruch his scribe. How does this affect your view of scriptural composition? How should this view change the way you read scripture?
-3. Who were the false prophets of Jeremiah’s time? What was their message? Are there parallels to false prophetic messages in our day?
+## For discussion
+
+1. Jeremiah spoke unpopular truth for over forty years. Where do you need courage to say hard things in love?
+2. How does the promise of a new covenant give you hope?
 
 ## So what for my faith?
 
 Jeremiah 29:11 is often quoted, but it was given to people facing seventy hard years. God’s good plans don’t always mean quick relief. I can settle in, seek the good of where I am, and keep seeking him with my whole heart. Like Jeremiah, I need to live for God’s approval more than people’s.
 
+## Answer key
+
+1. He told Judah not to resist Babylon because God was sending it as judgment, which sounded like undermining the nation.
+2. Settle down, build, marry and seek the city’s welfare; don’t believe prophets promising a quick return; after seventy years God will restore those who seek him wholeheartedly.
+3. They took it literally, counting from 586 to 516 BC, and saw it as a deadline for getting right with God and rebuilding the temple.
+4. Jeremiah dictated his messages to Baruch, who wrote and read them; when the scroll was burned, it was rewritten with more added. Disciples likely helped preserve prophetic books.
+5. False prophets, the government, priests and the people in general.
+6. Call to mourning, direct address to the dead, eulogy, and loss to the survivors.
 
 ---
 

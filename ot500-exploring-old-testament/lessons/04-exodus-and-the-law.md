@@ -51,19 +51,30 @@ Exodus 3:4 · Exodus 4:10 · Exodus 12:38 · Exodus 18 · Exodus 19–23 · Exod
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What three main subjects does Exodus cover, and why did Israel stay at Sinai so long?
+2. What does it mean when God says a person’s name twice?
+3. How should we understand Moses’ claim to be “slow of speech”?
+4. What is the difference between apodictic and casuistic law? Give an example of each.
+5. What is paradigmatic law, and how did an Israelite judge use it?
+6. What does it mean that Exodus is “bifid”?
 
-1. How might the recounting of Israelite oppression in Exodus be made paradigmatic for God’s people today? Are there other groups of people that suffer and are in need of an exodus? How might you get involved in hearing the cry of these people?
-2. Based on the phenomena of ritual protests, what are some attitudes that seem to be essential for leading God’s people? What happens when these attitudes are missing from leaders in the church?
-3. As God is establishing the covenant with Moses, the Israelites are rebelling. Discuss.
-4. Why might God give both apodictic and casuistic laws? What does this say about God’s concern to order our lives? How should you respond to this?
-5. What might Exodus 18 say about leadership? Why is the practice outlined in Exodus 18 important for every person who is making disciples?
-6. Write a list of the necessary ethical commitments a judge in ancient Israel would need to possess to arbitrate justly.
+## For discussion
+
+1. God rescued Israel before giving the law. How does that order shape your obedience?
+2. What does the tabernacle tell you about God's desire to live among His people?
 
 ## So what for my faith?
 
 When God calls “Moses, Moses,” he speaks as a close friend. He also saw Israel’s long suffering in Egypt and acted in his time. That tells me God notices my hardships and calls me by name. And because his commands are paradigms, I cannot excuse myself on a technicality; I am meant to ask what the principle requires and live it out wisely.
 
+## Answer key
+
+1. Israel’s deliverance from Egypt, the establishment of the covenant, and the tabernacle. They stayed about a year to learn the covenant and who they were as God’s people.
+2. It is a Semitic expression of endearment and close friendship.
+3. As customary Semitic humility, not a literal speech defect; Moses went on to speak to the whole nation.
+4. Apodictic law is unconditional (“You shall have no other gods before me”); casuistic law applies when its conditions are met (“If someone digs a pit and an animal falls in, he must pay”).
+5. Law given as examples; judges reasoned from the stated case to similar situations, such as other animals or other hazards, so no one escaped on technicalities.
+6. It has two major parts: narrative of rescue (chapters 1–19) and covenant law and worship instructions (chapters 20–40).
 
 ---
 

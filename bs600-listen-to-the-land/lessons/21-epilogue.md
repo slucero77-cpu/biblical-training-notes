@@ -36,15 +36,30 @@ John 6:1–14, 30–35 · Exodus 16 · Mark 5:1–20 · Mark 7:31 · Mark 8:1–
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What does “the Passover was near” add to John 6?
+2. Why does the boy have barley loaves, and why is there much grass?
+3. What do the twelve baskets suggest?
+4. Where does the feeding of the 4,000 take place, and why does that matter?
+5. What might the seven loaves and seven baskets signify?
+6. What questions should we ask of every Bible story, according to this course?
 
-1. In the story of the feeding of the thousands in John 6, what details in the story does John give that tells you what time of year it is? How does this scenario connect in the minds of the people there to the first Passover and their journey out of Egypt? How is John using this story to show that Jesus is the Messiah?
-2. In the story of the feeding of the thousands in Mark 8, why are the details different? How is the number 7 used and why is it significant to readers of the Hebrew Bible?
+## For discussion
+
+1. How do the two feeding miracles show Jesus' care for both Jews and Gentiles?
+2. What have you learned in this course about reading the Bible with the map in mind?
 
 ## So what for my faith?
 
 Jesus fed the Jewish crowd and then the Gentile crowd with the same abundance. There is no second-class guest at his table, and that includes me. This course has taught me to read slowly, with a map and a calendar, asking where and when, so that familiar stories come alive.
 
+## Answer key
+
+1. It places the story at the barley harvest and puts God’s rescue from Egypt, and the wilderness feeding that followed, on everyone’s mind.
+2. Barley was the grain just harvested at Passover; the late spring rains had turned the hills briefly green.
+3. The twelve tribes, and God feeding Israel with manna, so Jesus is acting as God did in the wilderness.
+4. In the Gentile Decapolis, showing Jesus offering the same provision to outsiders.
+5. The “seven nations,” a Jewish way of referring to all the Gentile peoples.
+6. Not only what happened, but where and when it happened and why those details are included.
 
 ---
 

@@ -45,16 +45,30 @@ Job 1–2 · Zechariah 3:1–2 · Exodus 21:24 · Matthew 23:2–3
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. How does the opening verse make Job’s righteousness unmistakable?
+2. What does Job’s sacrifice for his children show about him?
+3. Why does Garrett reject the view that *ha-satan* is a neutral prosecutor?
+4. What does “skin for skin” mean?
+5. Why does Garrett say the test is over by the end of chapter 2?
+6. How do the three friends begin, and how are they like the Pharisees?
 
-1. What specific behaviors did Job exhibit that indicated he was, “upright and blameless?” What is the dilemma that Job faces when he begins to experience suffering? Have you or someone you know felt the same way? How did it affect your relationship to God?
-2. When Job’s friends came to comfort him, what is the first thing they did? How is it helpful for others when we do the same thing for them when they are suffering?
-3. Satan accused Job of serving God because he was benefiting from it. In what ways are you motivated to serve God because of how you benefit? In what ways are you motivated to serve God in spite of difficulties and suffering that you face?
+## For discussion
+
+1. Job worshiped after losing everything. How is that possible?
+2. Do you serve God for His gifts or for Himself?
 
 ## So what for my faith?
 
 Job’s friends were sincere, Bible-believing people who wound up wounding a suffering friend. Being right about doctrine is not enough if I apply it carelessly. When someone near me is suffering, my first calling may be to sit with them in silence, not to explain their pain.
 
+## Answer key
+
+1. It calls him blameless and upright, one who feared God and shunned evil, and God repeats the same words.
+2. He was so careful before God that he offered sacrifices in case his children had sinned even in their hearts.
+3. Satan’s aim is plainly malicious, trying to force Job to curse God, and *ha-satan* is a proper name, as in Zechariah 3:2.
+4. Nothing is of equal value to a man’s own skin; take his health and he will break.
+5. Job has suffered the worst and still refused to curse God; what follows asks how his suffering can be just.
+6. With compassion and silent grief; like the Pharisees they are orthodox and sincere, but misapplied doctrine turns them hostile.
 
 ---
 

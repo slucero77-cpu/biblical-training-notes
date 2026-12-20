@@ -56,16 +56,30 @@ Luke 10:25–37 · Luke 4:23 · 1 Thessalonians 5:23 · John 10:8 · Mark 4:1–
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Why is “an earthly story with a heavenly meaning” an inadequate definition of a parable?
+2. How did Marcion’s Gnosticism shape his reading of the Good Samaritan?
+3. How did Origen justify finding three levels of meaning?
+4. Give two reasons allegory dominated the church for so long.
+5. What were Cassian’s four senses of “Jerusalem”?
+6. What made Calvin’s interpretation of the Good Samaritan so remarkable?
 
-1. In the allegorical interpretations of the parable of the good Samaritan, what are a few comparisons that are consistent with the teaching of the Bible in general? What are a few comparisons that are adding to the original meaning of the parable?
-2. What is the difference between Luther’s interpretation of the meaning of the parable of the good Samaritan and Calvin’s interpretation? What was Calvin’s reasoning for his interpretation?
-3. What are the two reasons that Dr. Stein cites for people interpreting parables as allegories? Why is it risky to interpret a passage of the Bible in a way that is different from the literal meaning?
+## For discussion
+
+1. Why did Jesus teach so often in parables? What do parables do that straightforward teaching cannot?
+2. How should we look for the main point of a parable rather than finding meaning in every detail?
 
 ## So what for my faith?
 
 It’s easy to make the Bible say what I want, especially when the result sounds spiritual. Calvin’s warning is for me too: God’s word deserves enough respect that I listen for what he actually said. I’d rather find one true point Jesus made than ten clever ones he never intended.
 
+## Answer key
+
+1. “Parable” covers many kinds of comparisons, including short sayings that aren’t stories.
+2. Believing matter evil, he denied Christ’s birth and said Christ first appeared as the Samaritan.
+3. From a three-part view of humans (body, soul, spirit) based on 1 Thessalonians 5:23, he said Scripture has literal, moral and spiritual senses.
+4. Jesus’ explanation of the parable of the soils seemed to model it, and allegory was a common way to handle sacred texts in the ancient world.
+5. Literal: the city; moral: the soul; spiritual: the church; heavenly: the heavenly Jerusalem.
+6. He was the first known writer in 1,500 years to say it is not an allegory about Christ.
 
 ---
 

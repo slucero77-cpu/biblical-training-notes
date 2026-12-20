@@ -47,23 +47,30 @@ Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · John 15:8
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. What four objections to metrics does the lecturer acknowledge?
+2. Give three reasons churches should measure performance.
+3. How does the parable of the talents relate to metrics?
+4. Why is the number of returning visitors more telling than first-time visitors?
+5. What guidelines make metrics relevant?
+6. How can outcomes guide where a leader invests time?
 
-1. When people ask you as the pastor, “How is the church doing?” How do you answer that question? In what ways would you like to be able to answer that question more specifically and completely than you can now?
-2. How would you answer each of the 4 objections to using metrics that Dr. Johnson mentioned using logic, Scripture and personal experience?
-3. Using the metaphor of a life cycle of birth, growth, decline and death, where on that continuum would you describe the church you are in right now? Why? What do you think it would look like if your church moved to a state of growth or continued in a stage of growth?
-4. What training, skills and experience do you need to successfully manage the business aspects of a church? What do you have already and what do you lack? How do you plan to get the necessary training, skills and experience that you lack?
-5. Dr. Johnson states that, “you measure what you value.” What are areas of your life that you measure? What are areas in your life that you say you value but you don’t measure?
-6. What are areas in your pastoral ministry that you measure? What are areas that you say you value but you don’t measure? What can you do to begin measuring those areas?
-7. What is an example of a need in your church that you identified by using metrics? How are you addressing that need? How has it made a difference in the lives of people?
-8. What is the mission and vision of your church? How are you measuring to determine if you are accomplishing them? In what areas are you doing well? In what areas do you need improvement? What are your goals moving forward? What metrics will you use to determine if you reach your goals?
-9. What are the desired outcomes for people in your church? What are the goals you set to reach those outcomes? What metrics will you use to determine if you reach your goals?
-10. How do you choose who you should spend time mentoring? Who are you mentoring now? Is there someone you should begin mentoring?
+## For discussion
+
+1. God calls us to be fruitful as well as faithful. How would you measure fruitfulness in your own ministry or service?
+2. What are the dangers of measuring spiritual growth, and how can we avoid them?
 
 ## So what for my faith?
 
 Faithfulness and fruitfulness go together. I can name one or two outcomes I want in my spiritual life this year, such as meaningful spiritual conversations or growth in Scripture, and honestly check my progress instead of assuming I’m doing fine.
 
+## Answer key
+
+1. Metrics can be reductionistic, feel too corporate, struggle to measure spirituality, and reveal uncomfortable truths.
+2. The church has a business side that needs standards; some things can and must be measured; Scripture values assessment; and effectiveness requires knowing real needs.
+3. God expects a return on what he entrusts, and there will be an accounting.
+4. Returns show whether people found a welcome and a reason to stay, not just whether they visited.
+5. Measure what you want to accomplish, in an actionable time frame, focusing on outcomes, on truly measurable things, with a manageable number.
+6. Investing in those showing real growth multiplies impact, as Jesus focused on those who would follow without excuses.
 
 ---
 

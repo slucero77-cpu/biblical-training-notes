@@ -77,26 +77,37 @@ Hos 1–3 · Joel 2:28–32 · Acts 2:17–21 · Amos 1:2 · Obad 10–11 · Jon
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. Give three reasons the Twelve were treated as one book.
+2. What do the names of Hosea’s children mean?
+3. How does Hosea’s charge differ from Amos’s?
+4. How does Joel’s “day of the Lord” unfold in three stages?
+5. Why was Jonah angry that Nineveh repented, and what does the book teach?
+6. What three roles do the nations play in the prophets?
+7. What does Haggai 2:9 promise, and why was the return from exile disappointing?
+8. How do Hosea and Malachi frame the Twelve?
+9. What does Malachi’s postscript lead readers to expect?
 
-1. Why are the minor prophets known as the Book of the Twelve in the Hebrew Bible?
-2. What is Hosea’s message? What does God tell him to do as a sign to the people of Israel of God’s love and redemption?
-3. What is the predominant theme of the book of Joel? What are the three sections in Joel and the theme of each one?
-4. Where does Amos prophecy? What are the two main elements of his message? How did most people respond to his message?
-5. On whom and for what does Obadiah have an oracle of judgment?
-6. Where does God call Jonah to go and preach? What empire is this city in?
-7. What is the message that Micah was called to preach? What is the key verse in Micah? What have you done lately that people would notice that you are applying this key verse to your life?
-8. What nation does Nahum celebrate because of their downfall as a result of God’s justice? Why didn’t God judge them sooner?
-9. On what nation does Habakkuk pronounce judgment?
-10. What was Zephaniah’s message of judgment? What was his message of hope?
-11. Of what two things did Haggai call for restoration?
-12. What is Malachi’s message? How is Malachi’s message related to Hosea’s message?
-13. Why would the people of Israel consider the experience on the mount of transfiguration as a confirmation that Jesus is the Messiah based on Malachi 4:4?
+## For discussion
+
+1. Hosea was told to love an unfaithful wife. How does that picture God's love for you?
+2. Micah 6:8 calls us to do justice, love mercy and walk humbly with God. Which of the three is God pressing on you right now?
+3. Nahum shows God is patient but will judge in the end. How do both truths shape your view of evil in the world?
 
 ## So what for my faith?
 
 The Twelve keep pairing judgment with hope, so I shouldn’t stop reading at the hard parts. God is a faithful husband who has felt betrayal, and he still says, “Return to me, and I will return to you.” The answer to Micah 6:8 is not just trying harder; it is living as one who has passed through judgment safely in Christ.
 
+## Answer key
+
+1. They are on one scroll; one set of Masoretic notes covers all twelve; and only three blank lines separate them instead of four.
+2. Jezreel: judgment on Jehu’s house; Lo-ruhamah: “no mercy”; Lo-ammi: “not my people.”
+3. Hosea: failure to love God (idolatry as adultery). Amos: failure to love neighbor (social injustice).
+4. The end of the old order; the Spirit poured out at Pentecost; the final coming of the Lord.
+5. Nineveh was Israel’s enemy. The book teaches that salvation belongs to the LORD, that he rules the nations, and that Israel failed to be a light to them.
+6. Instruments of God’s wrath; objects of his judgment; recipients of his grace.
+7. A future glory greater than Solomon’s temple. The rebuilt temple and city were smaller and poorer, so the true restoration was still to come.
+8. Both use marriage, adultery and divorce to picture Israel’s covenant with the Lord.
+9. A coming Elijah before the day of the Lord and a return to Moses’ law; Moses and Elijah appear with Jesus at the Transfiguration.
 
 ---
 

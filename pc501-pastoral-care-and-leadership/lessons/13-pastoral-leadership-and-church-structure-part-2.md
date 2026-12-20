@@ -45,18 +45,30 @@ Hebrews 13:17 · Ephesians 4:11–12 · Acts 6:1–7 · Philippians 1:1 · 1 Tim
 
 ## Review questions
 
-*From the official course guide (BiblicalTraining.org).*
+1. In what sense are all believers deacons, and how were formal deacons different?
+2. What qualifications should a church look for in elders beyond character?
+3. List four duties of elders.
+4. What is “ministry creep,” and how can it be remedied?
+5. Why does the lecturer favor a single board?
+6. What are Bolman and Deal’s four frames, and why does the symbolic frame matter?
 
-1. Are there any indications in your church where the organism might be serving the organization? Is there a specific event or decision you made recently that would indicate that you are bound by the constitution and policies and procedures to the point that those are becoming more important than the ministry itself? What is your next step to address this situation?
-2. What are three questions Dr. Johnson suggests to determine if someone is qualified to be an elder? Would you include additional questions?
-3. What are the responsibilities for elders that are described in the Bible? How do you describe each responsibility in a way that you can determine if someone is demonstrating that quality?
-4. What does Dr. Johnson mean when he refers to, “ministry creep?” What are structures in your church that need to be added, eliminated or changed?
-5. What are the three characteristics that Dr. Johnson describes that should be true of a person that would indicate that they have the gift of leadership? Do the members of your board exhibit these traits? Is there a way you can mentor people on your board to improve in areas in which they are weak? Are there others in your church that exhibit these characteristics that would be good candidates for being on your board?
+## For discussion
+
+1. Why does Scripture put character first in its qualifications for church leaders?
+2. How can church structure serve the mission instead of becoming the mission?
 
 ## So what for my faith?
 
 Structures are meant to serve people, not the other way around. In my church or ministry I can ask whether our meetings and committees help people grow and serve, and support the leaders God has gifted rather than only the ones who are nice.
 
+## Answer key
+
+1. All serve in ministry (Eph 4:12), but a designated group was set apart to meet practical needs (Acts 6; 1 Tim 3).
+2. A healthy aspiration, maturity, a leadership gift, and a track record of wisdom and judgment.
+3. Teaching, oversight and guarding, shepherding (including admonishing), and governance and stewardship of resources.
+4. The gradual addition of boards, committees and layers; restructure periodically and keep the organization lean.
+5. Multiple boards confuse authority and can compete or obstruct each other.
+6. Structural, human, political, symbolic; knowing the church’s story lets a leader call people forward in continuity with their history.
 
 ---
 
