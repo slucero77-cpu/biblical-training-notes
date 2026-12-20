@@ -33,16 +33,11 @@ Luke 1:1–4 · Luke 2:1–2 · Luke 3:1–2 · Luke 23:4, 14, 22 · Acts 1:21�
 
 ## Review questions
 
-1. Name the five kinds of proof Luke gives for the truth of his account.
-2. How does Suetonius support Acts 18:2?
-3. What were the qualifications for replacing Judas?
-4. How does Gamaliel’s speech set up Luke’s theme of church growth?
-5. List three Roman officials who declared Paul or Jesus innocent.
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Luke points to the growth of the church as evidence for the truth of the gospel. What story does your own church tell today?
-2. Luke stresses that Christians were innocent of wrongdoing. Does your life give outsiders reason to trust the gospel?
+1. Which of Luke’s proofs of truthfulness do you find most compelling? Why? Which do you find most wanting? Why?
+2. Luke points to the growth of the Church as a truth of the Christian movement. Do you think this remains true today? How so or why not? If this remains true, what story does your local church tell today?
+3. In an attempt to assure his readers, Luke points to the innocence of Christians time and time again. Does your life reflect a life of innocence? Are there any specific areas of your life that could be called to question?
 
 ## So what for my faith?
 
@@ -50,11 +45,11 @@ Gamaliel was right: what is from God cannot be stopped. When the church seems we
 
 ## Answer key
 
-1. Links to known history, eyewitness testimony, fulfilled prophecy, miracles, and the growth of the church.
-2. Suetonius records that Claudius expelled the Jews from Rome around AD 49, matching why Aquila and Priscilla came to Corinth.
-3. He had to have been with Jesus from John’s baptism to the ascension and be a witness of the resurrection.
-4. Gamaliel says a movement from God cannot fail; Luke then shows the church growing again and again, implying it is from God.
-5. Any three: Pilate, the magistrates at Philippi, Gallio, the town clerk at Ephesus, the tribune Lysias, Festus, Agrippa.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Luke’s proofs: ties to world history (Augustus, Quirinius, Tiberius, Pilate, Theudas, Claudius’s expulsion of the Jews); eyewitness testimony; fulfilled Old Testament prophecy; miracles; and the church’s unstoppable growth (Gamaliel’s test, Acts 5:35–39). (Which you find most and least compelling is personal reflection.)
+2. Acts repeatedly reports the church’s growth (2:41, 47; 4:4; 6:7; 9:31; 16:5; 19:20), echoing Gamaliel’s point that what is of God cannot be overthrown. (Whether and how this is true today, and your church’s story, is personal reflection.)
+3. Luke shows Roman officials always finding Christians innocent (Pilate, the Philippian magistrates, Gallio, the Ephesian town clerk, the tribune, Festus, Agrippa); trouble came from local mobs and rivals, not from wrongdoing by Christians. (The rest is personal reflection.)
 
 ---
 

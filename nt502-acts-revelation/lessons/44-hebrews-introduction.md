@@ -51,18 +51,11 @@ Heb 1:1–2 · Heb 2:1–5 · Heb 3:1 · Heb 5:11 · Heb 6:9–12 · Heb 9:5–1
 
 ## Review questions
 
-1. Why is the authorship of Hebrews not a test of orthodoxy?
-2. List four reasons Hebrews does not seem to be by Paul.
-3. Why does Stein consider Hebrews 2:3 the strongest argument?
-4. Name three people who have been proposed as the author.
-5. What is the strongest evidence for dating Hebrews before AD 70?
-6. Who were the original readers, and where did they likely live?
-7. Why might Hebrews be considered a sermon?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Hebrews stresses purification and perseverance. What does that suggest about its first readers?
-2. How do different audiences and needs shape the way we communicate the gospel?
+1. As you look over the arguments against Pauline authorship, which ones do you find most convincing? Dr. Stein pointed out that this writer emphasized purification, perfection and sanctification; whereas Paul tended to emphasize justification. What does this tell us about the probable original recipients of this letter?
+2. Why was this letter likely to have been written prior to AD 70?
+3. How do different needs and audiences affect emphases in communication? What can you apply from the communications in Hebrews to how you address fellow believers in your life?
 
 ## So what for my faith?
 
@@ -70,13 +63,11 @@ We do not know who wrote Hebrews, yet God has spoken through it for centuries. T
 
 ## Answer key
 
-1. The book makes no claim about who wrote it, so concluding that Paul did not write it contradicts nothing in the text.
-2. Any four: no Pauline salutation; no claim to be by Paul; a different arrangement; different style and better Greek; different theological emphases; the author received the gospel secondhand (2:3).
-3. The author places himself among those who received the message from eyewitnesses, while Paul insisted he received his gospel directly from Christ and had seen the risen Lord.
-4. Any three: Luke, Clement of Rome, Apollos, Barnabas, Priscilla and Aquila, Priscilla.
-5. The temple sacrifices are described as still going on, and the destruction of the temple, which would have strengthened the argument greatly, is never mentioned.
-6. Wavering Jewish Christians, probably in Italy (likely Rome), since “those from Italy” send greetings.
-7. It calls itself a “word of exhortation” and repeatedly speaks of “speaking” and “saying,” as a preacher would.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Which you find convincing is your judgment; Dr. Stein calls 2:3, that the author received the message secondhand, the strongest.) The emphasis on purification, perfection and sanctification, with deep use of the OT sacrifices, priesthood and tabernacle, suggests Jewish Christians tempted to return to Judaism.
+2. Temple sacrifices are described in the present tense as still going on (9:6–13; 10:1–4), and the destruction of the temple in AD 70 is never mentioned, though it would have clinched the author’s argument that the old system is obsolete.
+3. (Personal reflection; no set answer.)
 
 ---
 

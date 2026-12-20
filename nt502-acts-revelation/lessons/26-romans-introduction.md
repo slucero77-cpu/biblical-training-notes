@@ -38,16 +38,10 @@ Rom 1:5–13 · Rom 2:17, 25 · Rom 3:1 · Rom 4:1 · Rom 7:1 · Rom 9:3 · Rom 
 
 ## Review questions
 
-1. Why is it unlikely that Peter founded the church in Rome?
-2. Give evidence for both Jewish and Gentile members.
-3. How does the collection help date Romans?
-4. What clues point to Corinth as the place of writing?
-5. What does 1 Corinthians 16:2 suggest about the day of Christian worship?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul's audience in Rome included Jews and Gentiles. How was he uniquely suited to write to them?
-2. What questions do you bring to Romans, and how might knowing its audience help answer them?
+1. According to Romans 15:22–24, Paul had desired to visit the church in Rome for many years and still had plans to make that a reality. In light of his typical mission strategy, what does that tell us about the church in Rome? It is apparent from his letter (epistle) that Paul’s audience was a diverse congregation that included both Jews and Gentiles. In what ways was Paul uniquely qualified to minister to this church?
+2. What questions do you have regarding the book of Romans? How might understanding the audience help you better understand this book?
 
 ## So what for my faith?
 
@@ -55,11 +49,10 @@ The gospel spread to Rome through ordinary believers, not a famous apostle. God 
 
 ## Answer key
 
-1. Paul would not have worked where another apostle had built, and he plans to visit Rome; at most, Roman pilgrims heard Peter at Pentecost.
-2. Jewish: 2:17; 3:1; 4:1; 7:1; chapters 9–11; kinsmen in chapter 16. Gentile: 1:5–6, 13; Paul’s distinction in 9:3.
-3. Paul is about to deliver the completed collection to Jerusalem, which 1 and 2 Corinthians describe as still in progress, placing Romans just after them, about AD 56.
-4. Phoebe of Cenchreae, Gaius his host, and Erastus the city treasurer, all linked with Corinth.
-5. That the Corinthian church met on Sunday.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Paul’s strategy was to pioneer where Christ had not been named and not to build on another’s foundation (15:20), so his wish to visit Rome (and only “in passing,” on the way to Spain) shows the church was already established, founded by no apostle, likely by Jewish believers (perhaps from Pentecost) and growing through Gentiles. Paul was uniquely qualified: a Jewish Pharisee trained in the law and Scripture, a Roman citizen, and the apostle to the Gentiles, the one responsible for a Gentile church no other apostle had founded.
+2. (Personal reflection; no set answer. Knowing that the church had a Gentile majority with Jewish believers returning after Claudius’s expulsion helps explain Paul’s attention to Jew and Gentile, the law, and Israel in chs. 9–11 and 14–15.)
 
 ---
 

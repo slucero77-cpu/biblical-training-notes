@@ -43,17 +43,13 @@ Col 3:1–10 · Rom 6:6 · Rom 6:11–14 · Rom 6:17–19 · Rom 8:9–13 · 1 C
 
 ## Review questions
 
-1. Define the indicative and the imperative in Paul’s letters.
-2. Give two examples of the indicative and imperative appearing together.
-3. What logical problem does this pairing raise?
-4. Which comes first, and which is based on which?
-5. Explain Stein’s “two Bob Steins” solution.
-6. Why does Stein say Christians “hope” rather than “wish” for the resurrection?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Why must the indicative (what God has done) come before the imperative (what we must do)?
-2. How does the indicative give you hope when you struggle to obey?
+1. Define indicative.
+2. Define imperative.
+3. Why does the imperative not bring about the indicative? Why must the indicative be the basis of the imperative?
+4. How does the relationship between indicative and imperative speak to the already, not dynamic?
+5. How does the indicative provide hope and encouragement in our pursuit of obedience to the imperative?
 
 ## So what for my faith?
 
@@ -61,12 +57,13 @@ I do not obey in order to become God’s child; I obey because I already am one.
 
 ## Answer key
 
-1. The indicative states what is true (what God has done and who we are in Christ); the imperative commands how to live.
-2. Any two: Col 3:1 (raised with Christ / seek things above); Rom 6:11–13 (dead to sin / do not let sin reign); 1 Cor 5:7 (you are unleavened / cleanse out the old leaven); Gal 5:25 (live by the Spirit / walk by the Spirit).
-3. If believers have truly died to sin and are not in the flesh, why do they need to be commanded not to sin or not to live by the flesh?
-4. The indicative comes first; the imperative is always based on it, never the other way around.
-5. The indicatives describe the whole believer in Christ as God sees him, including what will be fully realized at the resurrection; the imperatives are addressed to the believer living now, before the resurrection, when sin is still possible.
-6. Because the resurrection is guaranteed; hope is confident expectation, while a wish might not come true.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The indicative is a statement of fact: what God has done and who we are in Christ (e.g. “you have died,” “you have been raised with Christ”).
+2. The imperative is a command telling us how to live (e.g. “put to death what is earthly,” “let not sin reign”).
+3. Our obedience does not make us what we are in Christ; it is never “stop sinning in order to die to sin.” God’s act comes first and is received by faith. The imperative rests on the indicative: “you have died to sin, therefore stop sinning,” so obedience is living out what God has already made us.
+4. The indicatives describe the whole person in Christ from eternity’s standpoint, including what is guaranteed but not yet realized; the imperatives address us now, between conversion and the resurrection, when sin is still possible. The new self has already begun but is not yet complete, so the commands have real meaning until glory, when they will no longer be needed.
+5. Because the future is certain (Christian hope is not mere wishing), we obey from security, not to earn standing: we are already dead to sin and alive to God, and our full transformation is guaranteed, so we can pursue obedience with confidence.
 
 ---
 

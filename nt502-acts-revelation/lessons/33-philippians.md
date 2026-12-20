@@ -48,17 +48,12 @@ Phil 1:1–30 · Phil 2:1–30 · Phil 3:1–4:1 · Phil 4:2–23 · 1 Cor 15:32
 
 ## Review questions
 
-1. What three places have been suggested for Paul’s imprisonment, and which does Stein prefer?
-2. How does Stein answer the objection about distance?
-3. Why could Paul rejoice when others preached from rivalry?
-4. Why does Paul quote the Christ hymn in chapter 2?
-5. What does “emptied himself” mean, and what don’t we know about it?
-6. What does Philippians 4:13 mean in context?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Philippians is full of joy in hard circumstances. Where are you facing adversity, and are you meeting it with joy or grumbling?
-2. Paul points to Christ's humility (2:5–11). Where is God calling you to take the lower place?
+1. One of the themes of Philippians is joy in the midst of adversity. Why is joy in the midst of adversity an important theme of the Christian life? How does joy in the midst of adversity glorify God? Where are you currently experiencing adversity? Are you traversing adversity with joy or grumbling?
+2. In his teaching about humility, Paul references a hymn about Jesus to demonstrate Christ’s humility. Why is humility important in the Christian life? How did Jesus demonstrate humility? Where might you need to be humbled today?
+3. In the same hymn we see a high Christology displayed. What does “high Christology” mean? What does this hymn referenced teach us about the early church’s understanding of Jesus? Does the way that you live your life testify to a high Christology or a low Christology? Explain.
+4. In Philippians 4:4–6 Paul exhorts the church to not only rejoice, but not to be anxious about anything. What brings you anxiety in life? Look up and read this passage — what is Paul’s remedy to anxiety? What requests are you holding back from God?
 
 ## So what for my faith?
 
@@ -66,12 +61,12 @@ Jesus did not cling to his rights but gave himself away; that is the mind I am t
 
 ## Answer key
 
-1. Caesarea, Ephesus, Rome; Stein prefers Rome.
-2. Paul was in Rome at least two years, and sea travel took only about two weeks, so several trips were possible.
-3. Because they preached the true Christ; only their motives were wrong, not their message.
-4. To teach humility by Christ’s example.
-5. Christ laid aside his privileges and took the form of a servant; Paul does not say exactly what he emptied himself of.
-6. Christ gives strength to be content in any circumstance, plenty or need.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Joy in adversity shows that our hope rests in Christ, not circumstances; Paul rejoices in prison because the gospel is advancing (1:12–18) and calls the church to “rejoice in the Lord always” (4:4). Such joy displays the worth of Christ and glorifies God. (The rest is personal reflection.)
+2. Humility preserves the unity of the church, counting others more significant than ourselves (2:1–4). Jesus, being in the form of God, did not cling to equality with God but emptied himself, took the form of a servant and was obedient to death on a cross (2:5–8). (The last part is personal reflection.)
+3. High Christology means a view of Jesus as fully divine, equal with God. The hymn, probably an early confession Paul quotes, shows that the church already worshiped Jesus as preexistent, equal with God, and exalted Lord before whom every knee will bow (2:6–11), so Paul did not invent a religion about Jesus. (The last part is personal reflection.)
+4. Paul’s remedy: rejoice in the Lord; let your reasonableness be known; remember that the Lord is at hand; and in everything by prayer and supplication with thanksgiving let your requests be made known to God, and his peace will guard your hearts and minds in Christ Jesus (4:4–7). (The rest is personal reflection.)
 
 ---
 

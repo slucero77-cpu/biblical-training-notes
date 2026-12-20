@@ -61,19 +61,12 @@ Rev 1:4–8 · Rev 3:5 · Rev 4:1–11 · Rev 5:5–6 · Rev 6:1–17 · Rev 7:1
 
 ## Review questions
 
-1. What do Revelation 1:4–5 and similar threefold formulas suggest about Jesus?
-2. How should we understand the “book of life”?
-3. Why does John hear of a Lion but see a Lamb?
-4. What do the first four seals depict, and how do seals five and six differ?
-5. What comfort do the two scenes of chapter 7 offer?
-6. How do trumpets five and six differ from the first four, and how do people respond?
-7. What do the measuring of the temple and the two witnesses represent?
-8. What gospel story does chapter 12 retell, and how do believers conquer the accuser?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What strikes you most about John's vision of the risen Christ (1:12–16)?
-2. Only the Lamb is worthy to open the scroll (Revelation 5). Why is that significant for history and for your life?
+1. John describes his vision of Jesus in the midst of the seven churches in Revelation 1:12–16. In the historical context, how would this scene have impacted the original recipients of this letter? How is it relevant today? What leaves the most striking impression on you as you consider the imagery of the heavenly Christ is this passage?
+2. The Lion of the tribe of Judah is found to be the only one worthy to open the scroll containing the eternal decrees of God (chapter 5). Why is it significant that only Christ could open this scroll? Why did John weep until this was revealed to him? Rather than a vision of a lion, John sees the Lamb of God opening the scroll. What does this tell us about how God executes his eternal plan?
+3. John inserts an interlude (chapter 7) after the dramatic scenes of judgment revealed in the first six seals. What two visions are included in this interlude? Why did John include this before moving to the seventh seal?
+4. What does Dr. Stein mean by reading Revelation in a cyclical nature rather than a linear nature? What are the challenges associated with this given our linear culture?
 
 ## So what for my faith?
 
@@ -81,14 +74,12 @@ The Lion of Judah won by becoming a slain Lamb. That is how his people win too: 
 
 ## Answer key
 
-1. Jesus is placed alongside the Father and the Spirit as a source of grace, something no mere human could be.
-2. As a metaphor: there is no literal book, but God truly knows who his people are.
-3. Christ conquers not by violence like a lion but through his sacrificial death as the Lamb.
-4. War and its results (conquest, bloodshed, famine, death); seals five and six shift to heaven, with the martyrs crying for justice and then God’s judgment coming.
-5. God’s people are sealed and protected, and the redeemed multitude enjoys heaven’s bliss, free from hunger, thirst and tears.
-6. The first four are natural disasters; five and six are demonic torments on unbelievers. Even so, the survivors refuse to repent.
-7. The people of God, protected spiritually, and the church in its witness; they may be killed but will rise.
-8. Christ’s birth, Satan’s attempt to destroy him, and his ascension; believers conquer by the blood of the Lamb and the word of their testimony.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. For persecuted churches, the vision showed the glorified Christ standing among the lampstands (the churches), holding their messengers in his hand, with eyes like fire, a sword from his mouth and a face like the sun: he is present with them, knows them, and has authority to judge and protect. Today it still assures the church that Christ is present, sovereign and holy. (The last part is personal reflection.)
+2. Only Christ, the Lion of Judah who has conquered, is worthy to open the scroll and carry out God’s plan for history. John wept because no one was found worthy to open it (5:4), so God’s purposes seemed unable to be fulfilled. Instead of a lion, he sees a Lamb as though slain: God accomplishes his plan and conquers through Christ’s sacrificial death.
+3. The sealing of the 144,000 (12 × 12 × 1,000, the complete people of God) and the great multitude from every nation in white robes, washed in the Lamb’s blood, who came out of the great tribulation, where God wipes away every tear (7:1–17); likely the same people seen two ways. John includes them to comfort believers amid the judgments: God’s people are sealed and kept safe.
+4. The seals, trumpets and bowls do not follow one after another in a strict timeline; each series reaches the end (6:12–17; 11:15–18; 16:17–21), and then the story is retold, like recapitulation or a sermon’s repeated refrain, for emphasis. The challenge is that we expect events in chronological order and try to chart them.
 
 ---
 

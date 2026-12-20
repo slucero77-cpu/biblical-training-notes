@@ -48,18 +48,11 @@
 
 ## Review questions
 
-1. How does the Greek grammar of 1:1 show that Jesus is called God?
-2. Why are 1:11, 3:18 and 1:2 important for interpreting 1:1?
-3. What is unusual about the doxology in 3:18?
-4. What do 1:20–21 teach about the origin of Scripture?
-5. What kind of person is described in 2:20–22?
-6. How does Peter explain the delay of the Lord’s return?
-7. What are the two possible meanings of “hastening” in 3:12?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does 2 Peter make a strong case for the deity of Christ?
-2. How should the promise of Christ's return (3:11–13) shape the way you live now?
+1. In what ways does Peter make a strong argument for the deity of Christ?
+2. Describe the warning passages found in 2 Peter in your own words. How does Dr. Stein differentiate between denouncing Christ and falling away?
+3. What is the parousia? Does your faith tradition hold the an interpretation of 2 Peter 3:11–12 as hastening the day of the Lord? How have you been taught to hasten the day of the Lord? Do you think that’s what Peter has in mind in this passage? Why or why not?
 
 ## So what for my faith?
 
@@ -67,13 +60,11 @@ The Lord’s apparent delay is not slowness; it is patience, giving more people 
 
 ## Answer key
 
-1. One article governs both “God” and “Savior,” so both titles refer to the one person, Jesus Christ.
-2. In 1:11 and 3:18 the same construction (“Lord and Savior”) clearly refers to one person; in 1:2 two articles distinguish God from Jesus, showing that the single article in 1:1 is deliberate.
-3. It is addressed to Jesus, while almost all New Testament doxologies are addressed to God.
-4. Prophecy did not originate from the prophets’ own ideas but from God, as the Holy Spirit carried them along.
-5. Someone who came to know Christ and escaped the world’s corruption, then deliberately turned back and renounced him.
-6. A day is like a thousand years to the Lord, and he is patient, wanting all to come to repentance.
-7. Actually speeding the day’s arrival, or earnestly desiring and longing for it.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. “Our God and Savior Jesus Christ” (1:1) has one article for both titles, so it names one person, as the same construction does in 1:11 and 3:18 (“our Lord and Savior Jesus Christ”); by contrast, 1:2 uses two articles to distinguish God and Jesus, showing the writer’s care; and “God and Savior” was a familiar single title. The letter also ends with a doxology to Christ, “To him be the glory both now and to the day of eternity” (3:18), something normally given to God.
+2. (In your own words.) Those who escape the world’s defilements through knowing Christ and then are entangled in them again are worse off than before; it would have been better never to have known the way of righteousness; the dog returns to its vomit (2:20–22). Dr. Stein says, as with Hebrews 10:26, this concerns deliberate renunciation of Christ, not ordinary stumbling into sin; true repentance is always welcomed.
+3. The parousia is Christ’s coming, his return. “Waiting for and hastening the coming of the day of God” (3:12) can also be translated “earnestly desiring.” Dr. Stein is unsure how we could hasten it (suggestions include repentance, purity, or reaching every people group); “earnestly desiring” fits the early church’s prayer “Come, Lord Jesus!” (Your tradition and view are personal reflection.)
 
 ---
 

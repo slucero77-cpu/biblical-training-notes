@@ -38,16 +38,10 @@ Rom 1:7, 15 · Rom 16:1–27 · 1 Cor 16:19 · Col 1:3–9 · Col 4:15–17
 
 ## Review questions
 
-1. Why do some think Romans 16 was sent to Ephesus?
-2. What manuscript evidence complicates the ending of Romans?
-3. Why might Paul greet many people in a church he never visited?
-4. How do Priscilla and Aquila’s movements fit a Roman destination?
-5. What role did Marcion play in the textual history?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul greets many people by name in Romans 16. How intentional are you about knowing people personally?
-2. Many of these believers had been displaced and returned. How might God be moving people into your area so they can hear the gospel?
+1. What can you learn from Paul’s intentionality with names? Is learning names and making personal connection something you are intentional about? How can you improve in this area?
+2. It is thought that many of the names Paul references were individuals that were expelled from Rome and have since returned. Have you ever considered how the gospel moves as God moves people throughout the world? What displaced people groups are prominent in your area? Take time to look this up — how can you work to intentionally engage these people groups with the gospel?
 
 ## So what for my faith?
 
@@ -55,11 +49,10 @@ Paul’s long list of names reminds me the church is made of real people, each k
 
 ## Answer key
 
-1. Paul greets 28 people he had supposedly never met, and some (Priscilla and Aquila, Epaenetus) were associated with Ephesus.
-2. The doxology appears in different places, and a few manuscripts omit “in Rome.”
-3. To establish a relationship with a church he had not founded, as he also did with Colossae.
-4. They were from Rome, expelled under Claudius, and would naturally return home after his death in AD 54.
-5. He cut chapters 15–16, contributing to variant endings in the manuscripts.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer. Paul greets about 26 people by name in a church he had never visited, showing personal care and building relationships with the church he hoped would support him.)
+2. (Personal reflection; no set answer. Many named in Romans 16, such as Priscilla and Aquila, were probably expelled from Rome under Claudius and returned after his death; God used their displacement to spread the gospel.)
 
 ---
 

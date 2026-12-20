@@ -53,18 +53,13 @@
 
 ## Review questions
 
-1. In what sense are the Corinthians “sanctified”?
-2. Summarize the Baur hypothesis and three arguments against it.
-3. What is the difference between rationalism and the use of reason?
-4. What is the purpose of church discipline in chapter 5?
-5. What does Paul mean by “not I but the Lord” and “I, not the Lord”?
-6. How should a believer handle food offered to idols?
-7. What was wrong at the Lord’s Supper in Corinth?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Paul opens 1 Corinthians with thanksgiving despite the church's problems. How should that change the way you speak about your own church's shortcomings?
-2. Which of the problems in Corinth (division, immorality, lawsuits, worship, the resurrection) is most relevant in your setting?
+1. Even in the midst of a lot problems within the Corinthian church, Paul leads out with a positive word. What can you learn from this in dealing with others? How should it change the way you think about shortcomings within your own local church?
+2. Dr. Stein spoke about the Tubingen Hypothesis of F. C. Bauer which understood the history of church theology as an ongoing evolutionary process. How is this hypothesis discredited by Paul’s letter to the Corinthians? How is the notion that theology evolves contrary to the very nature of Scripture? Where do you see pressure being exerted today to make allowance for an evolving interpretation of Scripture?
+3. In 1 Corinthians 1: 18ff; Paul describes the wisdom of God as being folly to the world. What appeared to be the biggest stumbling block for the Jews? Why was it folly to the Gentiles? What is the necessary ingredient for either group to accept the wisdom of God?
+4. What is the difference between rationalism and reason? Which does Paul advocate?
+5. What is church discipline? What purpose does it serve? If you look at your church, is there correct discipline of the church, in any way?
 
 ## So what for my faith?
 
@@ -72,13 +67,13 @@ My freedom in Christ is real, but love decides how I use it. Gifts, knowledge an
 
 ## Answer key
 
-1. They are set apart as God’s people in Christ, a status, not a description of their behavior.
-2. It held that early Christianity grew from conflict between Jewish (Peter) and Gentile (Paul) Christianity. Against it: Paul criticizes his own group; he says all leaders belong to the church; the apostles preach one gospel (15:11); the pillars gave him fellowship; he collected money for Jerusalem; the earliest church fathers show no such conflict.
-3. Rationalism says reason alone can reach God; reason understands what God has revealed in Scripture, though only the Spirit convinces us it is true.
-4. To bring the sinner to repentance and to keep the church pure.
-5. Paul is passing on Jesus’ own teaching versus giving his own apostolic instruction on a matter Jesus did not address; both carry authority.
-6. Eat freely, since idols are nothing, but give up the freedom if it would harm a weaker believer or appear as idolatry.
-7. The meal before it was divisive: the rich ate and drank to excess while the poor went hungry.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Paul gives thanks for the Corinthians and calls them “sanctified” and “saints,” a status in Christ, before addressing their problems (1:1–9). Starting with genuine thanks and seeing people as God sees them shapes how we correct and how we view our own church’s shortcomings. (The rest is personal reflection.)
+2. Baur used Hegel’s thesis–antithesis–synthesis to read the early church as a conflict between a Petrine (Jewish) party and Pauline (Gentile) party. 1 Corinthians refutes it: Paul rebukes his own faction as much as any, says “all are yours” (Paul, Apollos, Cephas, 3:21–23), says all the apostles preach the same resurrection gospel (15:11), and collects an offering for the Jerusalem church (16:1); Galatians 2 shows fellowship with the pillars, and Clement and Ignatius know nothing of such a conflict. Scripture is God’s revealed word given once, not a theology that evolves by human conflict. (Pressure today is personal reflection.)
+3. For Jews, a crucified Messiah was a stumbling block, since one hanged on a tree is cursed and they sought signs. To Greeks, salvation through a crucified man (and a bodily resurrection) seemed foolish, since they sought wisdom (1:22–23). The necessary ingredient is God’s call and the Spirit’s work, convincing them that the message is true (1:24; 2:10–14).
+4. Rationalism is trying to reach God or truth by human reason alone. Reason is the use of the mind to understand what God has revealed in Scripture. Paul opposes rationalism but uses and advocates reason: unbelievers can understand what the Bible says but consider it foolish until the Spirit convinces them.
+5. Church discipline is the church’s correction of a member living in open, unrepentant sin, up to excluding them (“deliver this man to Satan,” 5:5, means excommunication). Its purposes: the sinner’s repentance and restoration (perhaps 2 Cor 2:5–11) and the purity of the church. (Your church’s practice is personal reflection.)
 
 ---
 

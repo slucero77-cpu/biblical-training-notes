@@ -43,17 +43,11 @@ Acts 18:11, 18 · 1 Cor 1:11–12 · 1 Cor 5:9 · 1 Cor 7:1, 25 · 1 Cor 8:1 · 
 
 ## Review questions
 
-1. How many letters did Paul write to Corinth, and which do we have?
-2. What is the difference between authorship and integrity?
-3. What theory divides 2 Corinthians into parts, and what is its main weakness?
-4. Where was Paul when he wrote 1 Corinthians?
-5. What two sources of information prompted 1 Corinthians?
-6. What was the problem of the “spiritual” elite?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Some in Corinth thought they were on a higher spiritual plane. Where do similar spiritual hierarchies creep into churches today?
-2. Does the possibility of other lost letters to Corinth trouble you? Why or why not?
+1. How does the question of integrity affect the question of inspiration?
+2. Paul addresses the idea of some members of the Corinthian church being on a higher spiritual plane by rebuking the assumption of a hierarchy. How do we allow this assumption creep into our thinking today?
+3. Does the idea that a “1/2 Corinthians” or “1 1/2 Corinthians” may have existed bother you? How does inspiration give us confidence in the Biblical canon?
 
 ## So what for my faith?
 
@@ -61,12 +55,11 @@ Paul kept writing, visiting and even sending painful letters because he loved th
 
 ## Answer key
 
-1. At least four: the previous letter, 1 Corinthians, the severe letter, 2 Corinthians; we have 1 and 2 Corinthians.
-2. Authorship asks who wrote it; integrity asks whether it was written as one unified letter.
-3. That 2 Corinthians combines parts of three letters (6:14–7:1 and 10:1–13:10 from others); it can’t explain why only fragments survived.
-4. In Ephesus.
-5. A letter of questions from the church and oral reports from visitors (Chloe’s people, Stephanas and others).
-6. Some believed they had higher knowledge or gifts and even that the resurrection had already happened spiritually, which caused division.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Integrity asks whether 2 Corinthians is one letter or several letters (or fragments) joined together. Whichever view is taken, the text in our canon is what God gave the church, so inspiration does not depend on it; Dr. Stein still favors one letter, explaining abrupt shifts by long dictation over time, with new news changing Paul’s tone.
+2. Paul rejects the idea of a spiritual elite: “sanctified” and “saints” describe the status of every believer, all were baptized by one Spirit into one body (12:13), and gifts must not divide. (How this creeps in today is personal reflection.)
+3. Paul wrote at least four letters to Corinth: a previous letter (1 Cor 5:9, “½ Corinthians”), 1 Corinthians, a severe, tearful letter (2 Cor 2:3–4, “1½ Corinthians”), and 2 Corinthians. Not every apostolic letter was preserved in the canon; God preserved those he intended for the whole church. (Whether this bothers you is personal reflection.)
 
 ---
 

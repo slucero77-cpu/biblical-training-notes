@@ -42,16 +42,10 @@ Deut 6:4–5 · Gen 1:1 · Rom 5:12 · Acts 9:4–5 · Phil 3:6 · 2 Cor 4:6
 
 ## Review questions
 
-1. Why did so much of Paul’s theology remain unchanged after his conversion?
-2. Name four beliefs that stayed the same.
-3. How did the voice on the Damascus road point toward Jesus’ deity?
-4. How did Paul’s experience contain the heart of justification by faith?
-5. Which words of Jesus suggest the idea of the church as Christ’s body?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does knowing what Paul believed before his conversion help you understand both the Old Testament and the gospel?
-2. Which points of continuity between Paul's Jewish faith and his Christian faith surprised you?
+1. How does understanding what Paul believed prior to his conversion help you better understand the Old Testament? How does it better help you understand the gospel?
+2. Did any areas of continuity between the Old Testament and New Testament surprise you? Why or why not?
 
 ## So what for my faith?
 
@@ -59,11 +53,10 @@ The Old Testament is my story too, now fulfilled in Christ. And when believers a
 
 ## Answer key
 
-1. Christianity is the fulfillment of Judaism, and Paul’s Bible remained the Old Testament.
-2. Any four: one God; God as Creator; humanity in God’s image and fallen; sin and death; the Old Testament as revelation; Israel’s calling; need for righteousness; sacrifice; resurrection hope; future judgment; the moral law.
-3. A voice from heaven is God’s voice; Paul addressed it as “Lord” (kyrios), and it identified itself as Jesus.
-4. A law-keeper who was God’s enemy was forgiven entirely by grace, not by his law-keeping.
-5. “I am Jesus, whom you are persecuting.”
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Before his conversion Paul already held the Old Testament’s beliefs: one holy, sovereign God; creation; humanity made in God’s image and fallen; the seriousness of sin; Scripture as God’s word; God’s plan through Abraham and Israel and a coming messianic age; the need for righteousness, sacrifice, resurrection and judgment; and the Ten Commandments. These carried into his Christian faith, showing that Christianity fulfills the OT rather than replacing it. The gospel changed his understanding of the Messiah (Jesus), salvation (by grace for Jew and Gentile, not by the law), redemptive history (the kingdom has come) and the church (Christ’s body). (How this helps you is personal reflection.)
+2. (Personal reflection; no set answer.)
 
 ---
 

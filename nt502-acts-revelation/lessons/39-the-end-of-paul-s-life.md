@@ -44,18 +44,11 @@ Acts 1:8 · Acts 28:30–31 · Rom 15:24 · Rom 15:28 · 2 Tim 4:7 · 2 Tim 4:13
 
 ## Review questions
 
-1. According to tradition, what happened to Paul after Acts 28?
-2. Give three explanations for why Acts does not tell us how Paul died.
-3. What is Stein’s explanation, and how does Acts 1:8 support it?
-4. What does 1 Clement 5:7 say, and why does it likely point to Spain?
-5. What do the Muratorian Canon and Eusebius add?
-6. How do the Pastoral Letters support Paul’s release?
-7. How did Peter and Paul die, according to tradition, and why differently?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Tradition says Paul was executed under Nero. What can you learn from his zeal to the end?
-2. If someone wrote an account of your life, what would your legacy be?
+1. According to Dr. Stein, why doesn’t Luke speak to the end of Paul’s life in the book of Acts? What was Luke’s point in writing?
+2. While we don’t know for certain the details of the end of Paul’s life, tradition has it that he was beheaded under Nero. What is your gut reaction to his fate? What can we learn from Paul’s zeal and commitment to the advancement of the gospel?
+3. If someone were to write an account of your life, what would your legacy be? Have you ever prayed for God to use you like he used Paul? Why or why not?
 
 ## So what for my faith?
 
@@ -63,13 +56,11 @@ Luke’s story is not finally about Paul; it is about the unstoppable spread of 
 
 ## Answer key
 
-1. He was released after two years, went to Spain, was arrested again, imprisoned in Rome a second time, and martyred under Nero.
-2. Any three: Acts was written before anything more happened; Luke planned a third volume; Luke avoided ending on a negative note; Luke’s purpose was finished once the gospel reached Rome.
-3. Acts is about the gospel spreading to the ends of the earth (Acts 1:8), not a biography; once Paul proclaims the gospel in Rome, the book’s goal is met, just as Peter drops out after his part is done.
-4. Paul reached “the limits of the west” before he died; since Clement wrote from Rome, the west beyond Rome is most naturally Spain.
-5. The Muratorian Canon mentions Paul leaving Rome for Spain; Eusebius records that he was released, preached again, returned to Rome and was martyred under Nero.
-6. They describe travels and events that cannot fit into Acts, so Paul must have been released and active afterward.
-7. Peter was crucified; Paul, as a Roman citizen, was beheaded, sparing him the shameful death given to non-citizens.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Acts is not a biography of Paul (Peter also drops out of the story). Luke’s theme is Acts 1:8, the gospel spreading to the ends of the earth; once Paul is preaching the gospel in Rome “with all boldness and unhindered,” Luke’s purpose is complete.
+2. (Personal reflection; no set answer.)
+3. (Personal reflection; no set answer.)
 
 ---
 

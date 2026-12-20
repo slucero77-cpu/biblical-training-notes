@@ -49,18 +49,12 @@
 
 ## Review questions
 
-1. What two tests does John give in chapter 4, and why did they work in his day?
-2. What four guides does Stein suggest for judging teaching today?
-3. What is the Johannine Comma, and how did it enter the KJV?
-4. What is the strongest historical argument that it was not original?
-5. What does “water and blood” likely mean in 5:6, and whom is John answering?
-6. How does Stein explain the “sin that leads to death”?
-7. Why does Stein think 5:20 calls Jesus “the true God”?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. John wrote so believers could know they have eternal life (5:13). How do his tests give you assurance?
-2. How can a church discern whether a teacher is faithful?
+1. The purpose of John’s letter is clearly stated in 5:13. How would you summarize the tests that John teaches in order for the true church to know that they are in the faith?
+2. John teaches that correct belief is a critical test for Christians yet the false teachers actually came from within the church. What are some reliable means by which the church can determine the orthodoxy of a teacher? What are some current examples of false teaching within church?
+3. How would you describe the textual problem in 1 John 5:7 to a local church member? How do the Greek manuscripts play into the issue? How would you explain that our English translations are reliable and that our Bibles are still trustworthy?
+4. How does Dr. Stein describe sins that are mortal and sins that are not mortal (1 John 5)? What was your understanding of “unforgivable sin” prior to this lesson? What are some examples of mortal sin that Dr. Stein gives? Does the idea of mortal sins make you uncomfortable? Why or why not?
 
 ## So what for my faith?
 
@@ -68,13 +62,12 @@ Knowing that a verse was added later does not shake the Trinity, since the churc
 
 ## Answer key
 
-1. Confessing that Jesus Christ has come in the flesh, and listening to the apostles’ teaching; both exposed the Gnostic teachers of his time.
-2. Scripture (which judges creeds), the church’s long tradition, the historic creeds, and the life and character of the teacher.
-3. The added words “the Father, the Word, and the Holy Ghost, and these three are one”; Erasmus added them to a later edition of his printed Greek text after a single late manuscript with them was produced, and the KJV followed that text.
-4. No one cited it during the centuries-long Trinitarian debates, which is unthinkable if it had been in their Bibles.
-5. Christ came through his baptism and through his death; John is answering the Gnostic idea that the divine Christ left Jesus before the cross.
-6. Not a sin beyond God’s willingness to forgive, but sin that so hardens a person that they cannot repent.
-7. “This” most naturally refers to the nearest antecedent, Jesus Christ, and 1:2 already calls him “the eternal life.”
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Right belief: confessing that Jesus Christ has come in the flesh and is the Son of God (4:2–3; 5:1, 5); listening to the apostolic teaching (4:6); obedience: keeping his commandments and practicing righteousness rather than continuing in sin (2:3–6; 3:6–10); love for one another in deed and truth (3:14–18; 4:7–12); and the witness of the Spirit he has given us (3:24; 4:13).
+2. Dr. Stein’s guides: Scripture first, which judges the creeds; the church’s long tradition (be wary of novelties); the creeds as faithful summaries; and, though not absolute, the teacher’s life and humility. (Current examples are personal reflection.)
+3. The KJV’s 1 John 5:7 adds “the Father, the Word, and the Holy Ghost: and these three are one.” It came from the printed Greek text that began with Erasmus, whose manuscripts lacked these words; he added them in a later edition after one 16th-century Greek manuscript containing them was produced. Only a handful of late manuscripts have it (several only in the margin), early Latin manuscripts lack it, and no one quoted it in the early Trinitarian debates. Today’s translations draw on over 5,000 Greek manuscripts, many far older, so we can know the original text with great confidence; the Trinity does not depend on this verse.
+4. The sin “leading to death” echoes OT “high-handed” sin and Jesus’ warning about blasphemy against the Spirit. God can forgive any sin that is truly repented of, but some sins put a person in a position where they can no longer repent; that is why they become unpardonable. His example is attributing Jesus’ works to the devil (blasphemy against the Spirit). Sins not leading to death are those a believer commits and confesses. (Your prior understanding and comfort are personal reflection.)
 
 ---
 

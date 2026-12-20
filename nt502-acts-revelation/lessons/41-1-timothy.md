@@ -56,19 +56,12 @@
 
 ## Review questions
 
-1. How does the list of sinners in 1:9–10 reflect the Ten Commandments?
-2. Why does Stein favor “all people” in 2:4?
-3. How does Stein separate the cultural from the universal in 2:8–10?
-4. What reason does Paul give in 2:13–14 for his instruction in 2:12, and how does Stein apply it?
-5. What evidence shows that “elder” and “bishop” are the same office?
-6. What are the possible meanings of “husband of one wife”?
-7. Recite the six lines of the creed in 3:16. Why do such creeds matter?
-8. What is notable about the quotation “the laborer deserves his wages” in 5:18?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What marks of false teachers does Paul describe in 1 Timothy, and how can a church recognize them today?
-2. Paul gives qualifications for church leaders. Which of them do you most need to grow in, whether or not you lead?
+1. One of Paul’s primary concerns in his letter to Timothy is the problem of false teachers. (E.g. 1:4–10; 1:19–20; 4:1–3; 6:3–10; 6: 20–21) Reviewing these verses, what are some of the identifying characteristics of these false teachers? What indicators do you see that these false teachers came from within the church? How is this substantiated by Paul’s prediction in Acts 20: 28–33? It is likely that these false teachers were assuming positions of leadership within the church. How would this explain the personal address of this letter and Paul’s emphasis on leadership qualifications?
+2. Paul addresses some practical issues in 1 Timothy 2:8–13. How do you distinguish between universal principals and cultural issues of the day? 1 Timothy 2:15 is a difficult verse. How do you interpret Paul’s meaning of the statement “yet she will be saved through childbearing — if they continue in the faith…”?
+3. Paul ends this letter abruptly, perhaps to communicate a sense of urgency to Timothy. How does Paul summarize his instructions to Timothy in 6:20–21? How would you apply that advice today?
+4. What do you find most difficult about 1 Timothy? Why?
 
 ## So what for my faith?
 
@@ -76,14 +69,12 @@ Paul says a leader must first manage his own household, and Stein’s story of t
 
 ## Answer key
 
-1. After sins against God, it follows the second table: murderers of fathers and mothers (5th), manslayers (6th), the sexually immoral (7th), kidnappers (8th), liars and perjurers (9th).
-2. The Greek word is generic, meaning human beings; many readers today may not hear “men” as including women, so “people” best conveys the meaning.
-3. The universal is prayer without anger and modest, sensible dress; the posture of lifted hands and the specific items (braids, gold, pearls) are cultural expressions.
-4. Adam was formed first, and Eve was deceived; since this rests on creation, Stein sees it as universal and applies it to the authoritative teaching-and-ruling role such as senior pastor.
-5. In Titus 1:5–7 Paul speaks of appointing elders and then says “a bishop must be blameless”; in 1 Timothy both terms are used of those who manage or rule the church (3:5; 5:17).
-6. No polygamy, no remarriage after a wife’s death, no remarriage after divorce, or that he must be married.
-7. Manifested in the flesh, vindicated by the Spirit, seen by angels, proclaimed among the nations, believed on in the world, taken up in glory. They show the church already held a high view of Christ before Paul’s letters.
-8. It matches Luke 10:7 and is placed beside an Old Testament quotation under “Scripture says,” showing that Jesus’ sayings were treated as authoritative Scripture very early.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (From the passages themselves; the lecture does not list these.) Characteristics: devotion to myths, endless genealogies and speculation; wanting to be teachers of the law without understanding it (1:4–7); making shipwreck of faith (1:19–20); forbidding marriage and requiring abstinence from foods (4:1–3); love of controversy and quarrels, conceit, and treating godliness as a means of gain (6:3–10); “what is falsely called knowledge” (6:20–21). They came from within: Hymenaeus and Alexander had held faith and made shipwreck of it (1:19–20), and Paul had warned the Ephesian elders that “from among your own selves will arise men speaking twisted things” (Acts 20:29–30). If such men were seeking leadership, that explains the personal charge to Timothy and the emphasis on the qualifications of elders and deacons (ch. 3).
+2. Ask whether the reason given is rooted in something universal (creation, the fall, God’s character) or in local custom. For example, lifting holy hands is a posture, but praying without anger is the universal point; braided hair, gold and pearls were displays of wealth then, but modesty is universal; Dr. Stein reads 2:12 as universal because it is grounded in creation and the fall (2:13–14). 2:15 is difficult; it cannot mean only mothers are saved; some see a reference to the birth of the Messiah. (Your interpretation is your judgment.)
+3. “Guard the deposit entrusted to you. Avoid the irreverent babble and contradictions of what is falsely called knowledge,” for some have swerved from the faith (6:20–21). (The application is personal reflection.)
+4. (Personal reflection; no set answer.)
 
 ---
 

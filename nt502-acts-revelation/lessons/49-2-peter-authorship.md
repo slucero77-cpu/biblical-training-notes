@@ -43,18 +43,10 @@
 
 ## Review questions
 
-1. Why does Stein call 2 Peter the hardest New Testament book to defend in terms of authorship?
-2. List three arguments against Petrine authorship.
-3. What does 2 Peter claim about its author?
-4. Why does Stein reject Bauckham’s “transparent fiction” view?
-5. What are the antilegomena, homologoumena and notha, and where did 2 Peter fit?
-6. What are four possible explanations for the similarities between 2 Peter and Jude?
-7. What is the latest possible date for 2 Peter, and why?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Does the debate over who wrote 2 Peter trouble you? Why or why not?
-2. Which arguments for Peter's authorship do you find most convincing?
+1. Petrine authorship of 2 Peter is widely disputed, even among conservative commentaries such as The Word Biblical Commentary. Does it bother you that Petrine authorship is so highly disputed? Why is pseudepigrapha doubtful in this situation? What questions does is raise for you?
+2. Which of the arguments for Petrine authorship do you find most convincing?
 
 ## So what for my faith?
 
@@ -62,13 +54,10 @@ Stein models honest faith: he admits questions he cannot fully answer, yet gives
 
 ## Answer key
 
-1. Its style and vocabulary differ sharply from 1 Peter, it seems to treat a collection of Paul’s letters as Scripture, it parallels Jude, and it was slow to be accepted; even conservative commentators deny Petrine authorship.
-2. Any three: very different style and vocabulary; Paul’s letters called Scripture; dependence on Jude; considered a transparent pseudepigraph; slow acceptance into the canon.
-3. It claims to be from Simon Peter, an apostle and eyewitness of the transfiguration, writing his second letter to these readers.
-4. No one in the early church treated it as an open fiction; the debate was whether Peter wrote it or it was a fraud, and pseudepigraphy only worked when the claimed author had been dead for centuries.
-5. Antilegomena were disputed books, homologoumena were accepted by all, and notha were rejected; 2 Peter was among the disputed books but was never rejected.
-6. Jude used 2 Peter; 2 Peter used Jude; both used a common source; the same author wrote both.
-7. About AD 135, because the Apocalypse of Peter, written then, alludes to it.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Whether it bothers you is personal reflection.) A “transparent fiction” (Bauckham) is doubtful because such pseudepigraphy worked only when the named author had long been dead (Enoch, Solomon), so no one was deceived. 2 Peter claims personal eyewitness experience and a second letter by Peter (1:16–18; 3:1), and the early church debated only whether it was Peter’s or a fraud; for some 1,500 years no one read it as open fiction.
+2. (Your judgment.) Dr. Stein’s arguments: the letter’s clear claim to be by Peter, an eyewitness of the transfiguration; the letter is too short to judge style, and a secretary could explain differences; it was disputed but never rejected, with far stronger support than books left out; the reference to Paul’s letters needs only knowledge of some of them; the relation to Jude can be explained in several ways; no sign of second-century church order; and the Apocalypse of Peter (about AD 135) alludes to it.
 
 ---
 
