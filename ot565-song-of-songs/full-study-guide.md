@@ -1,6 +1,6 @@
 # Song of Songs (Van Pelt) — Study Guide
 
-Institute Elective course · Dec 20, 2026
+Dr. Miles V. Van Pelt · BiblicalTraining.org (OT565) · Institute Elective course · Dec 20, 2026
 
 Study notes on Dr. Miles V. Van Pelt’s 22-lesson Institute elective on the Song of Songs (OT565). Van Pelt reads the Song as a single wisdom composition by Solomon: a young woman taken into Solomon’s harem must choose between her beloved shepherd (the way of wisdom, Genesis 2) and the king (the way of folly, 1 Kings 11). Its lesson, given at the end by the woman herself, is that marriage was designed to be rock solid in commitment and white hot in intimacy. Five introductory lectures set out his approach; the rest walk through the text in its four parts.
 
