@@ -49,17 +49,24 @@ Jeremiah 17:5–8 · Psalm 92:12 · 1 Samuel 23:29–24:2 · Habakkuk 3:19 · Ps
 
 ## Review questions
 
-1. What resources made the Dead Sea region valuable?
-2. How does the land around the Dead Sea illustrate Jeremiah 17:5–8?
-3. Why did David go to En-gedi, and what are “the rocks of the wild goats”?
-4. Give two strategic reasons for Israel taking Jericho first.
-5. How does Hosea 2 turn the Valley of Achor into a door of hope?
-6. Which leadership hand-offs happened at the Jordan near Jericho, and why does that matter for Jesus’s baptism?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Springs in the dry Rift Valley give Scripture its picture of living water. How has God refreshed you in a dry season?
-2. What does Ezekiel's river flowing into the Dead Sea promise about God's power to bring life?
+1. Where is the Aravah located? What conditions make it possible for caravans to travel here? What mineral was mined here? What was it used for in biblical times?
+2. Where is the Dead See located in relation to the Aravah? What imagery does Jeremiah use in Jeremiah 17:6? How is this descriptive of the land around the Dead Sea? In what ways is this the opposite of the imagery in Jeremiah 17:7? In what ways are these verses true of the way you are living your life?
+3. What trees grow near the Dead Sea? What do they produce? How are they used as a metaphor in Scripture?
+4. Where was bitumen found? What did it look like? What was it used for? Why was it a popular item in Egypt?
+5. Why was balsam considered valuable? What did the people of Israel do to attempt to prevent the Romans from getting it?
+6. Why was Masada an unlikely place to build a palace? Who built it? What features did it include that were obscenely luxurious?
+7. Where is En Gedi? What is located there? In what way is this a contrast to the surrounding area? What is a spiritual application that you can make in reference to Dr. Parker’s comment about the difference between looking at living water and being immersed in living water?
+8. What is remarkable about the ability of ibeks to thrive in the terrain they live in? How does Habakkuk use this as a metaphor to teach a spiritual truth?
+9. When you read Psalm 63, how does knowing that David is in the area of En Gedi help you better understand the meaning of the imagery he used?
+10. Why did Herod hate Cleopatra? What happened when Octavian became the emperor of Rome?
+11. Which roads connect near the city of Jericho? What are the destinations of the local roads?
+12. What is strategic about Jericho besides the roads?
+13. Where is Qumran in relation to Jericho? Why is it a significant archaeological site?
+14. What significant event happened in the Valley of Achor when the people of Israel were first entering the promised land (Joshua 7)? What is the contrast in the imagery that Hosea uses in Hosea 2?
+15. What other events in the Bible have similar imagery to the baptism of Jesus? What do they have in common?
+16. What biblical events happened earlier in the same place that Jesus was baptized? How does connecting these events bring added weight and significance to the place and the event of the baptism of Jesus?
 
 ## So what for my faith?
 
@@ -67,12 +74,24 @@ Living water does nothing for me if I only admire it from a distance; I have to 
 
 ## Answer key
 
-1. Copper in the Arabah, date palms, bitumen, balsam, and the trade routes these products traveled.
-2. Salty, barren ground with a lone shrub pictures the one who trusts in man; a tree by a stream pictures the one who trusts in the Lord.
-3. He knew the wilderness and its springs from shepherding; the phrase names the cliffs where ibex live near the oasis.
-4. Its springs and date palms gave food and water as the manna stopped, and three roads from Jericho opened access to the whole hill country.
-5. God brings his people into the barren place of past judgment and gives vineyards there, restoring the relationship so they call him husband.
-6. Moses to Joshua, Elijah to Elisha, and John the Baptist to Jesus; Jesus’s baptism stands in that line and launches a greater ministry.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. South of the Dead Sea to the Red Sea. It is very dry, but springs and oases let caravans travel it (the Queen of Sheba likely came this way). Copper was mined there, an essential ingredient for making bronze.
+2. The Dead Sea lies at the northern end of the Arabah. Jeremiah 17:6 pictures the person who trusts in man as a lone bush in a parched, salt land, like the salty, barren soil around the Dead Sea; 17:7–8 pictures the one who trusts the Lord as a tree planted by water. (Personal reflection; no set answer.)
+3. Date palms, which grow wherever water allows and produce dates. Later synagogues used the tall, straight palm as a symbol of the righteous person (compare Psalm 92:12).
+4. It floated up from the Dead Sea in black clumps. Josephus says it sealed ships and went into medicines, and Egypt wanted it for embalming.
+5. Its sap was a luxury for wealthy Romans. During the revolts Jews destroyed the balsam groves so Rome would not get them, and Rome posted soldiers to guard them.
+6. Masada is an isolated rock in a land of 4–6 inches of rain, where water had to be hauled in. Herod built it into a palace fortress with palaces, swimming pools, cisterns and hanging gardens, showing he could overcome nature itself.
+7. On the western shore of the Dead Sea. Its ever-flowing springs make a sudden green oasis in the barren wilderness. Parker says you must get into living water, not just look at it. (Personal reflection; no set answer.)
+8. Ibex cling to steep cliff faces and thrive where others cannot. Habakkuk 3:19 says God gives feet like a deer’s to walk on high places, steady footing even in hard times.
+9. David knew this wilderness and hid near En-gedi; in a dry land God satisfies him like rich food (“marrow and fatness,” Psalm 63:1–5), a luxury, and like water in a dry and weary land.
+10. Mark Antony had given Cleopatra Jericho and the Dead Sea lands, with their balsam and bitumen. When Octavian came to power, Herod got them back.
+11. The King’s Highway lies behind the ford across the Jordan, and three roads climb from Jericho into the hill country: toward Bethel, toward the western slopes, and toward Jerusalem.
+12. Three strong springs make it lush. Taking Jericho first gave Israel food and water just as the manna stopped, and opened every route into the hills.
+13. Just south of Jericho. Caves there preserved the Dead Sea Scrolls in the dry climate.
+14. Achan was judged there for taking devoted things (Joshua 7). In Hosea 2 God allures his unfaithful people into the wilderness and makes Achor, barren chalk country, a door of hope, so they call him “my husband,” not “my master.”
+15. Creation, Noah’s flood, the Red Sea crossing and Joshua’s crossing of the Jordan share the pattern: waters split, dry ground, God’s presence, and a bird.
+16. At this crossing leadership passed from Moses to Joshua and from Elijah to Elisha, and then from John the Baptist, dressed like Elijah, to Jesus. The place holds layered memories of God starting something new, which gives Jesus’ baptism added weight.
 
 ---
 

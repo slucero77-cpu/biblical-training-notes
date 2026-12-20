@@ -47,17 +47,24 @@
 
 ## Review questions
 
-1. Why was the Philistine plain good for grain but poor for shipping?
-2. Where did the Philistines come from, and what were their five cities?
-3. What went wrong when Israel took the ark into battle at Ebenezer?
-4. How does the land explain Isaac’s quarrels over wells?
-5. Why was Solomon’s control of the Negev so valuable?
-6. What does “streams in the Negev” mean in Psalm 126?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. The coastal plain was contested land. Where in your life do you feel pressure from the surrounding culture?
-2. How do the Negev's dry places help you understand times of spiritual dryness?
+1. Describe the location of the two segments of the international road in the Philistine coastal plain. Why do they rejoin into one road in the northern part of this area?
+2. What type of soil is in this area? What processes produced this soil? What were crops that were commonly raised here?
+3. What caused the coastal part of the international road to be inland from the shore? Why was their shipping activity limited?
+4. Where did the Philistines come from? How many capital cities did they have? Where were the cities strategically located?
+5. What does the word Negev mean? What is the average rainfall? What can be raised here?
+6. What is at Kadesh Barnea that would cause people to stop there? Why was this a significant place for the people of Israel before they went into the promised land?
+7. How does Dr. Parker describe the texture of the greater Negev? What causes most of the erosion? In what way is this descriptive of how Job refers to the way his “friends” are treating him?
+8. Where is the Biblical Negev located? Why is it a place that people in Biblical times wanted to control and have access to it?
+9. What kind of soil will you find there? What can be raised here?
+10. What cities are near the Wadi Besor? Where does the water it collects drain into? What does Genesis 26:16-23 tell you about the lifestyle and the water resources of the people here?
+11. Which road passes through the biblical Negev? How does that explain the nationalities of people that live here?
+12. What kind of tree does Abraham plant near Beer-sheba? Why is it significant? How is this city related to the story of Hagar?
+13. In what ways was Beer-sheba an important city in the nation of Israel? What did archaeologists find there that is related to this?
+14. How did ancient people build the city of Arad to make it habitable? How did the nation of Israel use it?
+15. Where did the Queen of Sheba live in relation to Israel? What was her likely economic reason for visiting Solomon?
+16. Why did Edom want access and control over the biblical Negev? How did they accomplish it?
 
 ## So what for my faith?
 
@@ -65,12 +72,24 @@ Israel tried to use the ark to force God’s hand and lost it. I can treat churc
 
 ## Answer key
 
-1. Its alluvial soil and rain favored grain, but sand dunes and a straight shore gave no natural harbor.
-2. They were Sea Peoples from the Aegean; their cities were Gaza, Ashkelon, Ashdod, Ekron and Gath.
-3. They treated the ark as a lucky charm, lost the battle and the ark, and it was only returned after plagues in the Philistine cities.
-4. Wells along one wadi system were contested; once Isaac moved to a different branch at Rehoboth, the disputes stopped.
-5. The trade routes from Arabia and Egypt ran through it, bringing wealth and foreign visitors such as the Queen of Sheba.
-6. Dry wadis that suddenly flood with water picture God’s quick, full restoration of his people.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Sand dunes along the shore push the coastal highway inland, splitting it into a coastal branch and an inland branch (where Ekron and Gath sat). North of the Philistine plain the coastal plain narrows, so the branches come back into one road.
+2. Rich alluvial soil, washed off the mountains by the rain and deposited on the plain. It made the plain grain country.
+3. Sand dunes along the shore pushed the road inland, and the flat coast had no good natural harbor, so shipping was limited to small vessels.
+4. They were Sea Peoples from the Aegean (Parker says roughly the area of modern Greece) who fought Egypt at the Nile Delta, then settled this coast. They had five chief cities rather than one capital: Ekron and Gath on the inland branch of the coastal highway, and Ashdod, Ashkelon and Gaza on the coast, so they controlled the trade road.
+5. (The lecture does not define the word; in Hebrew it means “dry” and came to mean “south.”) The greater Negev gets only 1–2 inches of rain a year, too little to farm, while the biblical Negev around Beersheba and Arad gets 10–12 inches, enough for grain and shepherding.
+6. An oasis with water in the Wilderness of Zin. It was Israel’s base in the wilderness, from which the spies were sent into the land.
+7. Rugged ridges and erosion craters, cut mostly by sudden flash floods that fill dry wadis and vanish. Job compares his unreliable friends to such a stream that disappoints when you need it (Job 6:15–17).
+8. In the south, around Beersheba and Arad, in a figure-eight basin. The international road ran through it, and wealth flowed wherever that road went, so Egyptians, Philistines, Edomites and Israelites all wanted it.
+9. Loess soil, which forms a crust; with 10–12 inches of rain it supports grain and shepherding.
+10. Gerar and Beersheba lie on the Wadi Besor system, which drains west to the Mediterranean through many branches that are not connected to each other. In Genesis 26 Isaac farmed (reaping a hundredfold) and kept flocks, quarreled over wells at Esek and Sitnah, and found peace at Rehoboth on a different branch of the wadi.
+11. The international road. Because wealth flowed along it, Egyptians, Philistines, Edomites and Israelites all lived there.
+12. A tamarisk, which gives cool shade (Genesis 21:33). Hagar fled from this area along the road to Shur (Genesis 16:7).
+13. It was an administrative city. Archaeologists found a four-horned altar taken apart, which may reflect the reforms of Hezekiah or Josiah.
+14. The Early Bronze city funneled runoff into a central reservoir. Later Israel used Arad as a fort, whose ostraca record supplies, with a small shrine laid out like the temple and later shut down.
+15. Far to the south, in Arabia. She likely came as a trade mission, since Solomon controlled the southern trade routes (1 Kings 10:1–10).
+16. Edom always wanted this wealthy land. When Babylon came against Judah in 586 BC, Edom sided with Babylon, blockaded the south so fugitives could not escape, and moved into the Negev, which was later called Idumea.
 
 ---
 

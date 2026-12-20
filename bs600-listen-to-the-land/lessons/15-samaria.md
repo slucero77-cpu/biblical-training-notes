@@ -51,17 +51,15 @@
 
 ## Review questions
 
-1. Why did Omri move the capital to Samaria?
-2. Why did Assyria deport conquered peoples, and what did it do with the land?
-3. How did the Babylonian exile shape Jewish identity?
-4. How did the split between Jews and Samaritans develop?
-5. Why does the Samaritan argument for Gerizim make sense from the Pentateuch alone?
-6. What does John 4 reveal when read with this background?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does the history of Samaria explain the tension between Jews and Samaritans?
-2. How does Jesus' welcome of Samaritans challenge your prejudices?
+1. What were some advantages of Omri changing the capital city to Samaria? What did Herod the Great build there? Why?
+2. When Assyria conquered an area, what was their strategy for subjugating it? How does this affect the way people worshipped God in this area?
+3. Why was it difficult for the people of Israel to preserve their worship of God and religious practices during their captivity in Babylon? What did they do about it? What do you do to worship God authentically while living in a secular culture?
+4. Why was there a conflict between the tribe of Judah and the northern tribes of Israel when Persia allows the Judeans to return and rebuild the temple in Jerusalem?
+5. Who was the leader that began to rebuild the temple in Samaria? How did he persuade a priest from Judah to help him? What were the similarities and differences of the religious heritage of the Samaritans and the people of Judah?
+6. What do the Jews cite as two references to Jerusalem in the Torah? Why do the Samaritans disagree? How does this affect the belief of each group about where the temple to God should be built?
+7. Why was it unusual that Jesus would walk through Samaria? Why was the woman at the well in the middle of the day? What can we learn from the conversation that she has with Jesus?
 
 ## So what for my faith?
 
@@ -69,12 +67,15 @@ Centuries of hurt divided Jews and Samaritans, each sure they were God’s true 
 
 ## Answer key
 
-1. It looked toward the coast and the international road, letting a strong king reach beyond the hills.
-2. Land holds memory that fuels revolt; Assyria scattered the people and brought in other peoples, who blended God’s worship with their own gods.
-3. Without land or temple they collected and edited Scripture, formed synagogues, and defined Jewish practice; Judeans became “Jews.”
-4. Returnees rejected northern help in rebuilding the temple, a priestly marriage led to an expulsion, and the Samaritans built their own temple on Gerizim; hostility grew for about 400 years.
-5. In the Pentateuch Shechem and Gerizim are central and Jerusalem barely appears, and they read Moriah as Gerizim.
-6. Jesus deliberately crossed a deep ethnic and religious divide, treated a hurting woman with respect, and spoke to her questions about worship and the Messiah, and a Samaritan town came to believe.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Samaria looked toward the Mediterranean and the international road, giving access to trade and wealth (Omri and Ahab’s palace held Phoenician-style ivory inlays). Herod later built a temple to Caesar there, outside Judah’s heartland, where it would not offend Jews.
+2. Assyria deported the people, because land holds memory and memory breeds revolt, and resettled people from Babylon, Cuthah, Avva, Hamath and Sepharvaim. When lions attacked, an exiled priest taught them to fear the Lord, but they kept their own gods too, mixing worship.
+3. They had no land, temple or king. So they gathered and edited their Scriptures, met in assemblies (synagogues), and defined what makes a Jew (one temple, circumcision, kosher food, Sabbath and feasts). (Personal reflection; no set answer.)
+4. The northerners, led by Sanballat, offered to help rebuild the temple and were rejected as “enemies of Judah and Benjamin” (Ezra 4:1–3). The returnees saw them as a mixed people whose worship was compromised.
+5. Sanballat. A high priest’s grandson married Sanballat’s daughter and was expelled from Jerusalem (Nehemiah 13:28), and a rival temple rose on Mount Gerizim. The Samaritans kept only the Pentateuch, in their own version, while the Jews accepted the Prophets and Writings as well.
+6. Salem (Genesis 14:18) and Moriah (Genesis 22), which Chronicles places at the temple mount (2 Chronicles 3:1). The Samaritans place Moriah on Gerizim, and their Torah names Shechem far more than Jerusalem, so they hold that Gerizim, not Jerusalem, is the place to worship.
+7. Jews and Samaritans hated each other, and Jews could take a longer route by Jericho and the Jordan; Jesus “had to” go through Samaria because of an appointment (John 4:4). The woman likely drew water alone at midday because of her pain and isolation (probably repeated widowhood or childlessness, not prostitution). Jesus spoke with her about living water, the Messiah and true worship, and the town came out to him. (Personal reflection; no set answer.)
 
 ---
 

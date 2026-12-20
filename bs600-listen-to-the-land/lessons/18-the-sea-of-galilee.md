@@ -57,17 +57,24 @@
 
 ## Review questions
 
-1. Why is a freshwater lake called a “sea”?
-2. How might Galilee’s wide horizons have shaped the people’s response to Jesus?
-3. What evidence suggests Capernaum’s basalt synagogue foundations date to Jesus’s time?
-4. Why was Capernaum a strategic base for Jesus’s ministry?
-5. Why did Jesus say “tell no one” in Galilee but “go tell everyone” in the Decapolis?
-6. How did Jesus use the local horizon in Matthew 5 and Luke 14?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Capernaum stood where different worldviews met. Where in your life do worldviews meet, and how can you shine there?
-2. How does knowing the lake's geography deepen the storm stories?
+1. Why is the Sea of Galilee named a “sea” since it is fresh water?
+2. In what ways did Josephus describe the area around Gennesaret and the Sea of Galilee as an ideal place?
+3. In what ways is the geography around the Sea of Galilee different from Jerusalem? How might this make a difference in the mindset of the people living in these places? What are some examples in the Gospels showing how this plays out?
+4. What is the Rosh Pina Sil? Where is it located? How was it formed? How does it affect the Jordan River and the Sea of Galilee?
+5. Why does David marry a woman from Gesher? Who is her son? Why does it make sense that her son runs “north” when he is in conflict with David?
+6. Why does the location of the roads change from the time of the Hebrew Bible to New Testament times? What are some noticeable changes around the Sea of Galilee?
+7. Who built Tiberias? Where does this city get its name?
+8. What are the clues from archaeology that Capernaum was a diverse community?
+9. When you compare the geography of Nazareth and Capernaum, what are the differences that would cause people in these cities to have different attitudes, mindsets and theologies? What are some examples from the ministry of Jesus that indicate that he was spending more time in the area of Capernaum than Nazareth?
+10. In John 7:1, should it be translated that the, “Jews” were seeking to kill Jesus or that the, “Judeans” were trying to kill Jesus? Why? Why does it make a difference?
+11. What were the three different worldview populations that Jesus had easy access to from Capernaum? As Jesus takes his disciples to these places, how does it prepare them for taking the gospel throughout the world after he is gone? What different people groups are you purposefully engaging with in your sphere of influence? Who are you choosing to partner with to disciple in this process?
+12. In Matthew 4:16 when Jesus goes from Nazareth to Capernaum, why does Matthew see a connection to Isaiah 9:1,2? What are you doing to help people in your sphere of influence to make this connection today?
+13. What was there about the different backgrounds of the disciples that would have made it challenging to get along and develop relationships? Why do you think Jesus chose people from such diverse backgrounds? How is that a model for you today in how you interact with and value others in your church, your community and the world?
+14. In what geographical areas does Jesus tell people to not spread the word that he is the Messiah? In what areas does Jesus tell people to tell everyone? Why the difference?
+15. How does Jesus use local geography to illustrate and emphasize different points that he is making in the Sermon on the Mount? How does seeing these connections make the Sermon on the Mount more meaningful to you?
+16. What two parables did Jesus tell that were likely referring to bad decisions that Herod Antipas had made? What scriptural principal could you teach in a similar way by referring to an example in current events?
 
 ## So what for my faith?
 
@@ -75,12 +82,24 @@ Jesus gathered fishermen, a tax collector and a Zealot and taught them to live t
 
 ## Answer key
 
-1. To ancient Israelites “yam” meant any large body of water beyond human control, not only salt water.
-2. Living on busy roads with wide views made Galileans used to newcomers and change, so they were more curious and open than Jerusalem’s closed-in, conservative population.
-3. Under the floor of the later limestone synagogue, archaeologists found first-century coins above an older basalt foundation.
-4. It sat by the international road and the lake at the meeting of three political and cultural zones, letting Jesus reach Jews, Hellenists and mixed populations and train his disciples to do the same.
-5. Jewish hopes for a Messiah were political, so he needed time to reshape them; in the Gentile Decapolis no such expectation existed, so testimony could spread freely.
-6. Salt from Magdala’s fish industry and Hippos’s lights on its hill illustrated discipleship; Antipas’s unfinished projects and failed war illustrated counting the cost.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Any uncontrolled body of water was a “sea” (yam), whether salt or fresh.
+2. He praised its sweet water and unique fish, and the plain of Gennesaret, where walnuts, palms, figs and olives all grow together.
+3. Jerusalem sits in a closed-in bowl with short horizons; the lake has wide views and busy roads. Wide horizons made Galileans more curious and open to new ideas, which may help explain the eager crowds who followed Jesus there, while Jerusalem was more conservative and suspicious.
+4. A basalt plug in the Rift Valley north of the lake. It blocks the view and dams the Huleh basin, which was once swampy; the Jordan cut a channel past it into the lake and exits at the south end, “dividing” the lake, as Josephus said.
+5. Geshur sat near where the Jordan enters the Sea of Galilee. The lecture suggests the marriage was a political alliance to secure the north against threats from Bashan. Her son was Absalom, who fled north to his mother’s home, Geshur, after killing Amnon (2 Samuel 13:37–38).
+6. In Old Testament times the international road met the lake at Kinnereth on the northwest shore before heading to Damascus; by the first century it ran around the north shore. The shore had become crowded with cities: Tiberias, Capernaum, Bethsaida, Hippos, Magdala, Chorazin and others.
+7. Herod Antipas, who named it for the emperor Tiberius.
+8. It had fishermen, basalt houses and large basalt olive crushers and grain mills probably made for export; a synagogue that a Roman centurion helped fund (Luke 7:5); and tax collectors such as Matthew, because it sat at a border.
+9. Nazareth was a tiny, sheltered village; Capernaum sat on the water by the international road with wide horizons, open to many peoples. Jesus moved his base to Capernaum (Matthew 4:13), called fishermen and Matthew there, and taught in its synagogue.
+10. Most likely “Judeans”: Jesus walked freely in Jewish Galilee because the Judeans were seeking to kill him. It matters because “the Jews” wrongly suggests all Jews opposed him, when he himself and his Galilean followers were Jews.
+11. Jewish (Galilee and Perea), mixed (Philip’s Golan) and fully Hellenistic (the Decapolis). Moving among all three, Jesus modeled for the disciples how to bring the gospel to Jews, Greeks and everyone else. (Personal reflection; no set answer.)
+12. Moving from Nazareth (Zebulun) to Capernaum (Naphtali) brought him to the very lands Isaiah said would first see a great light. (Personal reflection; no set answer.)
+13. Fishermen burdened by taxes, Matthew the tax collector, Simon the Zealot, and perhaps a Judean in Judas: people who should not have gotten along. Jesus formed them into one community. (Personal reflection; no set answer.)
+14. On the Jewish side he often said “tell no one,” because messianic hopes were political and he needed time to redefine them. In the Gentile Decapolis he told the healed demoniac to go home and tell everyone (Mark 5:19).
+15. Magdala’s fish-salting industry and Hippos shining on its hill fit “you are the salt of the earth” and “a city set on a hill cannot be hidden” (Matthew 5:13–16). (Personal reflection; no set answer.)
+16. Counting the cost before building a tower and before going to war (Luke 14:28–32), which fit Antipas’s grand building projects and his war with the Nabatean king. (Personal reflection; no set answer.)
 
 ---
 
