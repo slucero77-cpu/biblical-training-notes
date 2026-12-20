@@ -46,6 +46,11 @@ Acts 18:22–19:10 · Acts 20:31 · Col 4:12–16
 5. Name three churches planted from Ephesus.
 6. Which letters did Paul write during the third journey?
 
+## For discussion
+
+1. The disciples of John at Ephesus received the Spirit when they believed in Jesus. Is this account descriptive or prescriptive, and how can we know we have the Spirit today?
+2. Paul's ministry in Ephesus confronted magic and idolatry. What would that kind of gospel impact look like in your community?
+
 ## So what for my faith?
 
 Paul’s long, patient investment in one city multiplied into a whole region of churches. Deep, steady work in one place can reach far beyond it. The Spirit, not just correct information, is the mark of new life in Christ.

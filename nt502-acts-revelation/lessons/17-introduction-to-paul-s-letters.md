@@ -41,6 +41,11 @@ Acts 15:23 · James 1:1 · 1 Cor 15:29 · Gal 1:6 · 2 Thess 3:17 · 1 Cor 16:20
 4. How did Paul adapt the standard greeting?
 5. What is significant about the missing thanksgiving in Galatians?
 
+## For discussion
+
+1. Paul added “grace” to the usual greeting of his day. What does that small change say about his whole message?
+2. How does knowing the form of an ancient letter help you read Paul's letters?
+
 ## So what for my faith?
 
 Paul’s letters were real messages to real churches he loved. When I read them, I am reading someone else’s mail, so I should first ask what it meant to them. And Paul’s greeting reminds me that grace comes before peace.

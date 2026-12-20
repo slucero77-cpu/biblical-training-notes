@@ -53,6 +53,11 @@
 5. What was God’s answer to Paul’s prayers about his thorn?
 6. What is significant about 2 Corinthians 13:14?
 
+## For discussion
+
+1. Paul gave up his right to be paid in order to serve better. What rights do you hold onto that may limit your service?
+2. God did not remove Paul's thorn in the flesh but gave sufficient grace (12:7–10). What does that teach you about prayer and weakness?
+
 ## So what for my faith?
 
 God’s power shows up best in my weakness, not my strength. My limitations are not obstacles to God’s work but places where his grace is sufficient. And the Spirit in me is God’s down payment and promise that everything else he has promised will come.

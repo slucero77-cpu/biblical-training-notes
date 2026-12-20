@@ -59,6 +59,11 @@ Acts 15:36–18:22 · Col 4:10 · 2 Tim 4:11 · Gal 5:6 · 1 Thess 1:9 · 1 Thes
 5. How did Paul adapt his message at Athens, and why did the audience reject the resurrection?
 6. Why is Gallio’s ruling important?
 
+## For discussion
+
+1. Paul had Timothy circumcised to remove a barrier to the gospel. Is there anything in your life that distracts others from hearing the gospel?
+2. How does the Philippian jailer's conversion follow the pattern of conversion seen elsewhere in Acts?
+
 ## So what for my faith?
 
 Paul sang in prison and used every open door, a riverside prayer meeting, a jail, a philosophers’ forum. I can look for the bridge in each person’s world and lead them to Christ. When plans are blocked, the Spirit may be redirecting me.

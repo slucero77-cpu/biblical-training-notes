@@ -124,6 +124,11 @@ Luke 1:1–4 · Acts 1:1–5 · Acts 4:27 · Acts 16:9–17 · Acts 20:1–5 · 
 5. Why is the tradition that a non-apostle wrote Luke-Acts considered reliable?
 6. What is the main reason some scholars deny Lukan authorship?
 
+### For discussion
+
+1. We have four Gospels but only one account of the early church. Why was it important for Luke to write this second volume?
+2. What are you most eager to learn about the early church, and why?
+
 ### So what for my faith?
 
 Luke was there for much of what he wrote, and he wrote carefully. That means I can read Acts as a trustworthy account of how God actually worked, not as legend. The same God who moved through ordinary people like Luke and Paul is at work in my church today.
@@ -182,6 +187,11 @@ Luke 1:1–4 · Acts 1:1 · Acts 12:12 · Acts 17:6 · Acts 21:8 · Acts 21:17 �
 4. What does Acts 27 show about the author?
 5. What happened to William Ramsay’s original thesis?
 
+### For discussion
+
+1. Have you ever found something in the Bible hard to believe? How does Luke's careful use of sources affect your confidence?
+2. What hard questions about Scripture have you been reluctant to ask? How might honest study strengthen rather than weaken faith?
+
 ### So what for my faith?
 
 The details of Acts have been tested by skeptics and held up. My faith rests on events that happened in real places to real people. I can share the story of the early church with confidence, not embarrassment.
@@ -232,6 +242,11 @@ Luke 1:1–4 · Luke 2:1–2 · Luke 3:1–2 · Luke 23:4, 14, 22 · Acts 1:21�
 3. What were the qualifications for replacing Judas?
 4. How does Gamaliel’s speech set up Luke’s theme of church growth?
 5. List three Roman officials who declared Paul or Jesus innocent.
+
+### For discussion
+
+1. Luke points to the growth of the church as evidence for the truth of the gospel. What story does your own church tell today?
+2. Luke stresses that Christians were innocent of wrongdoing. Does your life give outsiders reason to trust the gospel?
 
 ### So what for my faith?
 
@@ -290,6 +305,11 @@ Acts 1:8 · Acts 6:7 · Acts 9:31 · Acts 12:24 · Acts 16:5 · Acts 19:20 · Ac
 4. Give two arguments that Luke did not invent the speeches.
 5. What did Thucydides say about recording speeches?
 
+### For discussion
+
+1. How does Acts 1:8 provide a map for the whole book, and where do you fit in that map today?
+2. Why does it matter that the speeches in Acts faithfully represent what was said?
+
 ### So what for my faith?
 
 The gospel has been moving outward ever since Acts 1:8, and the book ends with the story still open. I am part of that unfinished chapter. The same Spirit who empowered Peter and Paul empowers me to be a witness where I live.
@@ -344,6 +364,11 @@ Acts 2:46–47 · Acts 3:1 · Acts 5:12–13, 42 · Acts 6:7 · Acts 15:5 · Act
 3. Why did Paul take part in a vow in Acts 21?
 4. Did the early preachers stress continuity or discontinuity with Judaism? Why?
 5. What problem was waiting ahead for the church?
+
+### For discussion
+
+1. What practice of the early church do you find most surprising, and how does its Jewish setting help explain it?
+2. How does the early church's continuity with the Old Testament shape the way you read Acts?
 
 ### So what for my faith?
 
@@ -404,6 +429,11 @@ Acts 1:4–5 · Acts 1:15–26 · Ps 69:25 · Ps 109:8 · Acts 2:1–41 · Joel 
 4. In what two senses is “apostle” used?
 5. How did Peter explain the events of Pentecost?
 6. What did Peter tell the crowd to do?
+
+### For discussion
+
+1. In Acts, prayer comes before every important event. What can you learn from the apostles about prayer?
+2. Peter's call at Pentecost was to repent and be baptized (Acts 2:38). How would you explain that call to someone today?
 
 ### So what for my faith?
 
@@ -467,6 +497,11 @@ Gal 3:2, 26–27 · Col 2:11–12 · Mark 1:4, 14–15 · Acts 2:37–38 · Eph 
 4. What problem arises when baptism is separated in time from conversion?
 5. What practical counsel does Stein give about the timing of baptism?
 
+### For discussion
+
+1. Describe repentance, faith, confession, regeneration and baptism in your own words. Which part is God's work alone?
+2. Why is it helpful to see conversion as a package of responses rather than a single act?
+
 ### So what for my faith?
 
 My conversion was not just a prayer or a moment of feeling. It was turning from sin, trusting Christ, confessing him, receiving his Spirit and being joined to his people in baptism. Each of these is a gift and a reminder that I belong to him.
@@ -522,6 +557,11 @@ Acts 6:1–7 · Acts 7:44–53 · Isa 66:1–2 · Acts 8:1–4
 3. Why does the existence of the Hellenists matter for the reliability of the Gospel tradition?
 4. What did Stephen say that so angered his hearers?
 5. Why did the persecution after Stephen’s death leave the apostles in Jerusalem?
+
+### For discussion
+
+1. What does the appointment of the Seven teach about handling conflict in the church?
+2. Persecution scattered the believers and spread the gospel (Acts 8:1–4). Where have you seen hardship advance God's work?
 
 ### So what for my faith?
 
@@ -589,6 +629,11 @@ Acts 7:58–8:1 · Phil 3:4–6 · Acts 22:3 · Acts 23:6 · Gal 1:13–14 · Ac
 5. How does the phrase “born, brought up, educated” show Paul was raised in Jerusalem?
 6. Why does this matter for interpreting Paul?
 
+### For discussion
+
+1. God shaped Paul's background for his calling. What experiences, gifts and passions has God given you, and how could he use them?
+2. How does knowing Paul's Jewish, Greek and Roman background help you read his letters?
+
 ### So what for my faith?
 
 God took a zealous persecutor and made him the apostle to the nations. My past does not disqualify me from God’s grace or his use. And God can use everything in my background, my upbringing, training and even citizenship, for his purposes.
@@ -641,6 +686,11 @@ Acts 9:1–19 · Rom 7:15–19 · Phil 3:5–6 · Gal 1:13–14 · 1 Tim 1:13 ·
 3. How does Paul describe his attitude while persecuting the church?
 4. What does Paul’s question “Who are you, Lord?” reveal?
 5. What is the best explanation of his conversion?
+
+### For discussion
+
+1. Read Acts 9. Which elements of conversion are stated, and which are assumed?
+2. Paul once thought himself blameless under the law (Philippians 3:4–6). What was the first sign of real change in him?
 
 ### So what for my faith?
 
@@ -701,6 +751,11 @@ Deut 6:4–5 · Gen 1:1 · Rom 5:12 · Acts 9:4–5 · Phil 3:6 · 2 Cor 4:6
 3. How did the voice on the Damascus road point toward Jesus’ deity?
 4. How did Paul’s experience contain the heart of justification by faith?
 5. Which words of Jesus suggest the idea of the church as Christ’s body?
+
+### For discussion
+
+1. How does knowing what Paul believed before his conversion help you understand both the Old Testament and the gospel?
+2. Which points of continuity between Paul's Jewish faith and his Christian faith surprised you?
 
 ### So what for my faith?
 
@@ -768,6 +823,11 @@ Acts 11:27–30 · Acts 12:20–23 · Acts 18:2 · Acts 18:12–17 · Gal 1:15�
 4. What are Paul’s “silent years”?
 5. How does the order of names on the first journey change, and what does it signal?
 
+### For discussion
+
+1. Paul had several “silent years” before his public ministry. Have you had seasons like that, and how might God use them to prepare you?
+2. Why is it helpful to know the order of events in Paul's life when reading his letters?
+
 ### So what for my faith?
 
 Paul spent years in obscurity before his great ministry. If I am in a quiet season, God is not wasting it. Faithfulness in hidden years prepares me for whatever he has next.
@@ -833,6 +893,11 @@ Acts 8:14–17 · Acts 9:31 · Acts 10:1–48 · Acts 11:1–18 · Acts 13:16, 2
 4. What did Peter’s vision mean, and how did he learn its meaning?
 5. What shows that Cornelius’s experience of the Spirit was his conversion?
 6. How did the Jerusalem church respond to Peter’s report?
+
+### For discussion
+
+1. Luke tells Cornelius's story three times. What does that emphasis teach about God's heart for the nations?
+2. What role does prayer play in Cornelius's story, and what might Luke want you to apply to your own prayer life?
 
 ### So what for my faith?
 
@@ -901,6 +966,11 @@ Acts 11:19–30 · Acts 12:25 · Acts 13:1–52 · Acts 14:1–28 · Acts 4:36�
 5. Summarize Paul’s sermon at Pisidian Antioch.
 6. Why did the Lystrans call Paul “Hermes”?
 
+### For discussion
+
+1. Jesus warned that his followers would face persecution (Luke 21:12–19). Why might God use hardship to grow his church?
+2. Barnabas gladly let Paul take the lead. What does that teach about humility in ministry?
+
 ### So what for my faith?
 
 The first missionaries were sent out by a praying church, and they faced praise one day and stones the next. Faithfulness, not popularity, is the measure. I can use the open doors God gives me, like Paul in the synagogue, to point people to Jesus.
@@ -965,6 +1035,11 @@ Acts 15:1–35 · Gen 17:9–14 · Gen 21:4 · Exod 4:25 · Acts 10:42–48 · A
 4. What was the purpose of the four requests in the decree?
 5. Why was Titus important?
 6. What happened between Paul and Peter at Antioch, and what issue did it raise?
+
+### For discussion
+
+1. What was at stake at the Jerusalem Council, and why did the church need a clear decision?
+2. How did the council hold together truth and unity? What can churches learn from that today?
 
 ### So what for my faith?
 
@@ -1038,6 +1113,11 @@ Acts 15:36–18:22 · Col 4:10 · 2 Tim 4:11 · Gal 5:6 · 1 Thess 1:9 · 1 Thes
 5. How did Paul adapt his message at Athens, and why did the audience reject the resurrection?
 6. Why is Gallio’s ruling important?
 
+### For discussion
+
+1. Paul had Timothy circumcised to remove a barrier to the gospel. Is there anything in your life that distracts others from hearing the gospel?
+2. How does the Philippian jailer's conversion follow the pattern of conversion seen elsewhere in Acts?
+
 ### So what for my faith?
 
 Paul sang in prison and used every open door, a riverside prayer meeting, a jail, a philosophers’ forum. I can look for the bridge in each person’s world and lead them to Christ. When plans are blocked, the Spirit may be redirecting me.
@@ -1091,6 +1171,11 @@ Acts 15:23 · James 1:1 · 1 Cor 15:29 · Gal 1:6 · 2 Thess 3:17 · 1 Cor 16:20
 3. List the five parts of the normal ancient letter.
 4. How did Paul adapt the standard greeting?
 5. What is significant about the missing thanksgiving in Galatians?
+
+### For discussion
+
+1. Paul added “grace” to the usual greeting of his day. What does that small change say about his whole message?
+2. How does knowing the form of an ancient letter help you read Paul's letters?
 
 ### So what for my faith?
 
@@ -1153,6 +1238,11 @@ Paul’s letters were real messages to real churches he loved. When I read them,
 4. Describe the order of events in 4:16–17.
 5. Why does “we who are alive” not prove Paul expected to be alive at Christ’s return?
 6. What does 5:27 suggest about the authority of Paul’s letters?
+
+### For discussion
+
+1. Even when a church needed correction, Paul looked for things to praise. Who in your life needs that kind of encouragement from you?
+2. The Thessalonians imitated Paul and the Lord in the face of persecution. Whose faith are you imitating, and who might be imitating yours?
 
 ### So what for my faith?
 
@@ -1220,6 +1310,11 @@ I do grieve when believers die, but not like those without hope. Because Jesus d
 5. Why is 2:16 important for Christology?
 6. How should “if anyone is not willing to work, let him not eat” be applied?
 
+### For discussion
+
+1. The Thessalonians had “second coming fever” that led some to stop working. Where do you see unhealthy obsession with the end times today?
+2. How should the hope of Christ's return shape ordinary work and responsibility?
+
 ### So what for my faith?
 
 Expecting Christ’s return should make me faithful and steady, not frantic or idle. I can ignore date-setters and sensational claims, stand on the apostles’ teaching, and keep doing honest work while I wait.
@@ -1279,6 +1374,11 @@ Acts 18:22–19:10 · Acts 20:31 · Col 4:12–16
 5. Name three churches planted from Ephesus.
 6. Which letters did Paul write during the third journey?
 
+### For discussion
+
+1. The disciples of John at Ephesus received the Spirit when they believed in Jesus. Is this account descriptive or prescriptive, and how can we know we have the Spirit today?
+2. Paul's ministry in Ephesus confronted magic and idolatry. What would that kind of gospel impact look like in your community?
+
 ### So what for my faith?
 
 Paul’s long, patient investment in one city multiplied into a whole region of churches. Deep, steady work in one place can reach far beyond it. The Spirit, not just correct information, is the mark of new life in Christ.
@@ -1337,6 +1437,11 @@ Gal 1:1–9 · Gal 2:13 · Gal 3:2, 10, 24–25 · Gal 4:10–20 · Gal 5:2–12
 3. What three things were the false teachers adding to faith?
 4. How did they attack Paul personally?
 5. What is unusual about the opening of Galatians, and what does it signal?
+
+### For discussion
+
+1. Paul was astonished that the Galatians were turning to “a different gospel” (1:6). How can we guard against distorting the gospel ourselves?
+2. Why did Paul need to defend his apostleship, and why does that matter for the gospel he preached?
 
 ### So what for my faith?
 
@@ -1406,6 +1511,11 @@ Gal 1:1–2:21 · Gal 3:1–4:31 · Gal 5:1–6:18 · Gen 15:6 · Gen 17:9–14 
 5. What does Paul say is the purpose of the law?
 6. Why does Paul emphasize receiving the Spirit?
 
+### For discussion
+
+1. Paul shows that Abraham was justified by faith. Are you ever tempted to find comfort in your own law-keeping?
+2. If the law does not justify, what is its role in the Christian life?
+
 ### So what for my faith?
 
 “I have been crucified with Christ; it is no longer I who live, but Christ who lives in me.” The law shows me my need; it cannot meet it. I live now by faith in the Son of God who loved me and gave himself for me, and that frees me to serve others in love.
@@ -1468,6 +1578,11 @@ Acts 18:11, 18 · 1 Cor 1:11–12 · 1 Cor 5:9 · 1 Cor 7:1, 25 · 1 Cor 8:1 · 
 4. Where was Paul when he wrote 1 Corinthians?
 5. What two sources of information prompted 1 Corinthians?
 6. What was the problem of the “spiritual” elite?
+
+### For discussion
+
+1. Some in Corinth thought they were on a higher spiritual plane. Where do similar spiritual hierarchies creep into churches today?
+2. Does the possibility of other lost letters to Corinth trouble you? Why or why not?
 
 ### So what for my faith?
 
@@ -1543,6 +1658,11 @@ Paul kept writing, visiting and even sending painful letters because he loved th
 6. How should a believer handle food offered to idols?
 7. What was wrong at the Lord’s Supper in Corinth?
 
+### For discussion
+
+1. Paul opens 1 Corinthians with thanksgiving despite the church's problems. How should that change the way you speak about your own church's shortcomings?
+2. Which of the problems in Corinth (division, immorality, lawsuits, worship, the resurrection) is most relevant in your setting?
+
 ### So what for my faith?
 
 My freedom in Christ is real, but love decides how I use it. Gifts, knowledge and preferences should never divide the body. And even in a messy church, I can thank God for his grace at work and pursue unity and holiness together.
@@ -1610,6 +1730,11 @@ My freedom in Christ is real, but love decides how I use it. Gifts, knowledge an
 5. What was God’s answer to Paul’s prayers about his thorn?
 6. What is significant about 2 Corinthians 13:14?
 
+### For discussion
+
+1. Paul gave up his right to be paid in order to serve better. What rights do you hold onto that may limit your service?
+2. God did not remove Paul's thorn in the flesh but gave sufficient grace (12:7–10). What does that teach you about prayer and weakness?
+
 ### So what for my faith?
 
 God’s power shows up best in my weakness, not my strength. My limitations are not obstacles to God’s work but places where his grace is sufficient. And the Spirit in me is God’s down payment and promise that everything else he has promised will come.
@@ -1667,6 +1792,11 @@ Rom 1:5–13 · Rom 2:17, 25 · Rom 3:1 · Rom 4:1 · Rom 7:1 · Rom 9:3 · Rom 
 4. What clues point to Corinth as the place of writing?
 5. What does 1 Corinthians 16:2 suggest about the day of Christian worship?
 
+### For discussion
+
+1. Paul's audience in Rome included Jews and Gentiles. How was he uniquely suited to write to them?
+2. What questions do you bring to Romans, and how might knowing its audience help answer them?
+
 ### So what for my faith?
 
 The gospel spread to Rome through ordinary believers, not a famous apostle. God uses everyday Christians who carry the message home. Romans also shows Jews and Gentiles in one church, a picture of the unity the gospel creates across very different backgrounds.
@@ -1722,6 +1852,11 @@ Rom 1:7, 15 · Rom 16:1–27 · 1 Cor 16:19 · Col 1:3–9 · Col 4:15–17
 3. Why might Paul greet many people in a church he never visited?
 4. How do Priscilla and Aquila’s movements fit a Roman destination?
 5. What role did Marcion play in the textual history?
+
+### For discussion
+
+1. Paul greets many people by name in Romans 16. How intentional are you about knowing people personally?
+2. Many of these believers had been displaced and returned. How might God be moving people into your area so they can hear the gospel?
 
 ### So what for my faith?
 
@@ -1781,6 +1916,11 @@ Rom 1:1–15 · Rom 15:14–29 · Gal 2:6–10 · Isa 52:15
 3. Why does Paul mention the resurrection in his opening?
 4. What practical reason for the letter appears in chapter 15?
 5. Why is Romans more like an “epistle” than Paul’s other letters?
+
+### For discussion
+
+1. How does Paul's unique calling as apostle to the Gentiles help explain why he wrote Romans?
+2. How does writing to a church he had not founded shape what Paul says?
 
 ### So what for my faith?
 
@@ -1844,6 +1984,11 @@ Rom 1:16–32 · Rom 2:1–29 · Rom 3:1–20 · Hab 2:4 · Ps 14:1–3 · Ps 5:
 4. How does Paul show that Jews too are guilty?
 5. How should Romans 2:7 and 10 be understood in light of justification by faith?
 6. What is Paul’s conclusion in 3:9–20?
+
+### For discussion
+
+1. Paul begins with humanity's problem: all have sinned. Why must the bad news come before the good news?
+2. In a culture that says each person defines their own truth, how does Romans 1–3 speak?
 
 ### So what for my faith?
 
@@ -1909,6 +2054,11 @@ Rom 3:21–4:25 · Gen 15:6 · Gen 17:9–14 · Ps 32:1–2
 4. How does the cross show that God is both just and the justifier?
 5. Why is boasting excluded?
 6. How does Abraham demonstrate justification by faith?
+
+### For discussion
+
+1. What does it mean that righteousness is “reckoned” or credited to the believer?
+2. What is the difference between justification and sanctification, and why does it matter in daily life?
 
 ### So what for my faith?
 
@@ -1980,6 +2130,11 @@ Rom 5:1–21 · Rom 6:1–23 · Rom 7:1–25 · Rom 8:1–39 · Rom 12:1–2 · 
 5. Who is the “I” in Romans 7:14–25, according to Stein, and why?
 6. How does Romans 8:4 describe the law being fulfilled?
 7. What kind of government does Romans 13 describe?
+
+### For discussion
+
+1. In Romans 6 the indicative (you died with Christ) grounds the imperative (do not let sin reign). Where is God calling you to live out who you already are?
+2. How can the law act like an X-ray in the Christian life?
 
 ### So what for my faith?
 
@@ -2056,6 +2211,11 @@ Acts 9:15 · Acts 20:4, 17–38 · Acts 21:10–40 · Acts 22:22–30 · Acts 23
 6. What does Agrippa’s verdict contribute to Luke’s purpose?
 7. How does Acts end, and why is that fitting?
 
+### For discussion
+
+1. Paul obeyed God's call to Jerusalem knowing suffering awaited. Where might obedience lead you into hardship, and do you tend to avoid it?
+2. Paul respected the authorities even when mistreated. What can you learn from his example?
+
 ### So what for my faith?
 
 Paul walked toward trouble because he trusted God’s call. God used chains, courts and shipwreck to bring the gospel to Rome. My setbacks may be the very road God uses to put me where he wants me to speak for Christ.
@@ -2124,6 +2284,11 @@ Phil 1:1–30 · Phil 2:1–30 · Phil 3:1–4:1 · Phil 4:2–23 · 1 Cor 15:32
 4. Why does Paul quote the Christ hymn in chapter 2?
 5. What does “emptied himself” mean, and what don’t we know about it?
 6. What does Philippians 4:13 mean in context?
+
+### For discussion
+
+1. Philippians is full of joy in hard circumstances. Where are you facing adversity, and are you meeting it with joy or grumbling?
+2. Paul points to Christ's humility (2:5–11). Where is God calling you to take the lower place?
 
 ### So what for my faith?
 
@@ -2204,6 +2369,11 @@ Col 1:1–2 · Col 1:7 · Col 1:15–20 · Col 1:23 · Col 2:1 · Col 2:3 · Col
 6. How is the hymn in 1:15–20 arranged, and what does it say about Christ?
 7. What does “firstborn” mean when applied to Christ?
 
+### For discussion
+
+1. If you wrote a letter to the church today, what dangers would you warn about?
+2. How does Christ's sufficiency answer each of the dangers Paul names in Colossians?
+
 ### So what for my faith?
 
 The Colossians were tempted to add things to Jesus: special knowledge, rituals, food rules, spiritual experiences. Paul’s answer is that Christ is enough, and in him I am already full. When I feel I need some extra rule or secret insight to be truly spiritual, I can come back to Christ himself and grow deeper in what I already have in him.
@@ -2267,6 +2437,11 @@ Col 3:1–10 · Rom 6:6 · Rom 6:11–14 · Rom 6:17–19 · Rom 8:9–13 · 1 C
 4. Which comes first, and which is based on which?
 5. Explain Stein’s “two Bob Steins” solution.
 6. Why does Stein say Christians “hope” rather than “wish” for the resurrection?
+
+### For discussion
+
+1. Why must the indicative (what God has done) come before the imperative (what we must do)?
+2. How does the indicative give you hope when you struggle to obey?
 
 ### So what for my faith?
 
@@ -2341,6 +2516,11 @@ Eph 1:1 · Eph 1:3–23 · Eph 2:1–3 · Eph 2:6 · Eph 2:11–20 · Eph 3:1–
 5. Why does Stein think pseudonymity would be deception in the case of Ephesians?
 6. What manuscript evidence suggests the letter was not written only to Ephesus?
 7. What is the main occasion and theme of the letter?
+
+### For discussion
+
+1. Why is the unity of the church so important to its mission? What could help churches in your community grow in unity?
+2. Which arguments about the authorship of Ephesians do you find most persuasive?
 
 ### So what for my faith?
 
@@ -2426,6 +2606,11 @@ Eph 1:1 · Eph 1:9 · Eph 1:13–23 · Eph 2:1–10 · Eph 3:1–19 · Eph 4:1�
 7. What three things does Stein note about the command “be filled with the Spirit”?
 8. Why does Stein place 5:21 with the preceding verses?
 
+### For discussion
+
+1. Read Ephesians 2:1–10. What do we deserve apart from grace, and what does God give instead?
+2. Spiritual gifts are given for the good of the church. What gifts do you have, and how are you using them for others?
+
 ### So what for my faith?
 
 Being filled with the Spirit is not about twisting God’s arm; he is eager to fill me, and my part is to stop getting in his way. And it happens together: as my church sings, gives thanks and submits to one another, we are filled as a body. That changes how I approach worship and how I treat my brothers and sisters.
@@ -2496,6 +2681,11 @@ Philem 1–25 · Col 4:7–17 · 1 Cor 7:17–24
 6. How did Roman household slavery differ from American slavery, according to Stein?
 7. What principle in Philemon undermines slavery?
 
+### For discussion
+
+1. Paul asked Philemon to receive Onesimus as a brother. How does the gospel reshape relationships that the world divides?
+2. Is there someone you need to welcome back or reconcile with as a brother or sister in Christ?
+
 ### So what for my faith?
 
 Paul did not just lecture Philemon; he reminded him who Onesimus now was: a brother. The gospel changes how I see people, especially those society ranks below me. When I see someone as a brother or sister in Christ, old categories of status, debt and grievance have to give way to welcome.
@@ -2561,6 +2751,11 @@ Acts 1:8 · Acts 28:30–31 · Rom 15:24 · Rom 15:28 · 2 Tim 4:7 · 2 Tim 4:13
 5. What do the Muratorian Canon and Eusebius add?
 6. How do the Pastoral Letters support Paul’s release?
 7. How did Peter and Paul die, according to tradition, and why differently?
+
+### For discussion
+
+1. Tradition says Paul was executed under Nero. What can you learn from his zeal to the end?
+2. If someone wrote an account of your life, what would your legacy be?
 
 ### So what for my faith?
 
@@ -2633,6 +2828,11 @@ Luke’s story is not finally about Paul; it is about the unstoppable spread of 
 5. Why does Stein find the personal reminiscences so persuasive?
 6. What are the four main views of authorship?
 7. What problem does the “genuine fragments” theory face?
+
+### For discussion
+
+1. Which personal details in the Pastoral Letters most convince you that Paul wrote them?
+2. Why might it matter that these letters come from Paul himself?
 
 ### So what for my faith?
 
@@ -2713,6 +2913,11 @@ In these letters I hear an old apostle, abandoned by some, cold, wanting his clo
 7. Recite the six lines of the creed in 3:16. Why do such creeds matter?
 8. What is notable about the quotation “the laborer deserves his wages” in 5:18?
 
+### For discussion
+
+1. What marks of false teachers does Paul describe in 1 Timothy, and how can a church recognize them today?
+2. Paul gives qualifications for church leaders. Which of them do you most need to grow in, whether or not you lead?
+
 ### So what for my faith?
 
 Paul says a leader must first manage his own household, and Stein’s story of the pastor whose son came to resent the church is a warning. Ministry, work and good causes can crowd out the people closest to me. My family is my first mission field, and loving them well is part of serving God, not a distraction from it.
@@ -2789,6 +2994,11 @@ Titus 1:1–10 · Titus 2:11–14 · Titus 3:4–7 · Titus 3:12 · 1 Tim 3:1–
 6. Why is the Trinity a natural result of the biblical evidence?
 7. How does Stein interpret “the washing of regeneration and renewal of the Holy Spirit”?
 
+### For discussion
+
+1. Titus 3:5–7 links salvation with renewal by the Spirit. Where have you seen baptism over-emphasized or under-emphasized?
+2. What is the “blessed hope” of Titus 2:13, and how does it shape godly living now?
+
 ### So what for my faith?
 
 The next thing I am waiting for is not a new revelation or a secret event but the appearing of Jesus, my great God and Savior. That hope is meant to train me now to say no to ungodliness and yes to self-controlled, upright living. Looking forward to his coming shapes how I live today.
@@ -2864,6 +3074,11 @@ The next thing I am waiting for is not a new revelation or a secret event but th
 7. How does Paul’s outlook in 4:6–8 differ from his outlook in Philippians?
 8. What did Paul ask Timothy to bring, and what might the parchments have been?
 
+### For discussion
+
+1. Paul faced death and desertion in 2 Timothy, yet he was not in despair. What sustained him?
+2. Paul urged Timothy to pass the faith on to faithful people (2:2). Who are you investing in?
+
 ### So what for my faith?
 
 Paul’s last words are not regrets but “I have kept the faith.” I want to live so that I can say something like that at the end. That means steady endurance like a soldier, athlete and farmer, rooted in the God-breathed Scriptures, and continuing to grow even late in life, as Paul still wanted his books in prison.
@@ -2937,6 +3152,11 @@ Heb 1:1–2 · Heb 2:1–5 · Heb 3:1 · Heb 5:11 · Heb 6:9–12 · Heb 9:5–1
 5. What is the strongest evidence for dating Hebrews before AD 70?
 6. Who were the original readers, and where did they likely live?
 7. Why might Hebrews be considered a sermon?
+
+### For discussion
+
+1. Hebrews stresses purification and perseverance. What does that suggest about its first readers?
+2. How do different audiences and needs shape the way we communicate the gospel?
 
 ### So what for my faith?
 
@@ -3017,6 +3237,11 @@ Heb 1:1–4 · Heb 1:8 · Heb 2:1–3 · Heb 3:1–19 · Heb 4:1–13 · Heb 5:1
 6. List the experiences described in Hebrews 6:4–5.
 7. How might a Calvinist and an Arminian each understand the warnings, and where do they agree?
 
+### For discussion
+
+1. How does the supremacy of Christ give you strength to persevere?
+2. How should you respond to the warning passages in Hebrews?
+
 ### So what for my faith?
 
 Jesus’ sacrifice is complete; there is nothing I can add to it. That is my assurance. But Hebrews also warns me not to drift. I need both: rest in Christ’s finished work, and serious attention to my own heart, so that I never outlive my love for him.
@@ -3094,6 +3319,11 @@ Jas 1:1–27 · Jas 2:14–26 · Jas 3:1–12 · Jas 4:13 · Jas 5:1–12 · Gal
 6. How do James and Paul use “faith” and “works” differently?
 7. Who are the “rich” condemned in 5:1–6?
 
+### For discussion
+
+1. James and Paul use “faith” and “works” in different ways. How does context resolve the apparent conflict?
+2. James says true religion cares for orphans and widows and stays unstained by the world (1:27). How are you practicing it?
+
 ### So what for my faith?
 
 James will not let me settle for a faith that only talks. If I see a brother or sister in need and offer nothing but kind words, something is wrong. Real trust in Christ moves my hands and guards my tongue. I want my faith to show up in how I treat the poor, how I speak, and how I endure hard times.
@@ -3156,6 +3386,11 @@ James will not let me settle for a faith that only talks. If I see a brother or 
 4. How does the meaning of “dispersion” differ between James and 1 Peter?
 5. Where was “Babylon,” and why?
 6. Give the main outline of the letter.
+
+### For discussion
+
+1. Peter wrote to mostly Gentile believers yet used many Old Testament texts. What does that say about how today's church should study the Bible?
+2. How does knowing Peter used a secretary help explain the style of 1 Peter?
 
 ### So what for my faith?
 
@@ -3230,6 +3465,11 @@ Peter tells former pagans that they are now God’s own people, exiles who belon
 6. What are the two main interpretations of Christ preaching to the spirits in prison?
 7. How does Stein understand “baptism now saves you”?
 
+### For discussion
+
+1. Which view of the atonement does 1 Peter teach most clearly, and which verses show it?
+2. Peter calls believers to suffer for doing good as Christ did (2:21–24). How does that shape your response to mistreatment?
+
 ### So what for my faith?
 
 I was bought not with money but with Christ’s precious blood, the righteous for the unrighteous, to bring me to God. That gives me a living hope that cannot fade. And it gives me a pattern: when I suffer unjustly, I can follow in his steps, trusting God as he did.
@@ -3294,6 +3534,11 @@ I was bought not with money but with Christ’s precious blood, the righteous fo
 5. What are the antilegomena, homologoumena and notha, and where did 2 Peter fit?
 6. What are four possible explanations for the similarities between 2 Peter and Jude?
 7. What is the latest possible date for 2 Peter, and why?
+
+### For discussion
+
+1. Does the debate over who wrote 2 Peter trouble you? Why or why not?
+2. Which arguments for Peter's authorship do you find most convincing?
 
 ### So what for my faith?
 
@@ -3365,6 +3610,11 @@ Stein models honest faith: he admits questions he cannot fully answer, yet gives
 6. How does Peter explain the delay of the Lord’s return?
 7. What are the two possible meanings of “hastening” in 3:12?
 
+### For discussion
+
+1. How does 2 Peter make a strong case for the deity of Christ?
+2. How should the promise of Christ's return (3:11–13) shape the way you live now?
+
 ### So what for my faith?
 
 The Lord’s apparent delay is not slowness; it is patience, giving more people time to repent. That changes how I view waiting. Instead of growing cynical, I can use the time well: living a holy life, longing for his coming, and praying for those who still need to turn to him.
@@ -3433,6 +3683,11 @@ The Lord’s apparent delay is not slowness; it is patience, giving more people 
 5. Who were the “antichrists,” and what did they teach about Christ?
 6. What is Docetism, and how can it appear today?
 7. What ethical error did John confront, and how was it linked to dualism?
+
+### For discussion
+
+1. Which error about Jesus' humanity or deity does John confront, and which form of it is most common today?
+2. What similarities do you see between John's Gospel and 1 John?
 
 ### So what for my faith?
 
@@ -3506,6 +3761,11 @@ John insists that Jesus truly came in the flesh, seen, heard and touched. My fai
 6. Where could John’s readers find the commandments they were to keep?
 7. How can 3:6 (“no one who abides in him keeps on sinning”) be reconciled with 1:8 and 2:1?
 
+### For discussion
+
+1. John distinguishes occasional sins from a life of practicing sin. Where do you see God freeing you from old patterns?
+2. John stresses what he saw, heard and touched. Why does eyewitness testimony matter for faith?
+
 ### So what for my faith?
 
 John gives me both comfort and a mirror. When I sin, I have an advocate, and confession brings real cleansing. But the direction of my life matters: am I keeping his commands, loving my brothers and sisters, and sensing his Spirit? I should also measure others’ growth with grace, from where they started.
@@ -3576,6 +3836,11 @@ John gives me both comfort and a mirror. When I sin, I have an advocate, and con
 5. What does “water and blood” likely mean in 5:6, and whom is John answering?
 6. How does Stein explain the “sin that leads to death”?
 7. Why does Stein think 5:20 calls Jesus “the true God”?
+
+### For discussion
+
+1. John wrote so believers could know they have eternal life (5:13). How do his tests give you assurance?
+2. How can a church discern whether a teacher is faithful?
 
 ### So what for my faith?
 
@@ -3651,6 +3916,11 @@ Rev 1:1–9 · Rev 2:10 · Rev 2:13 · Rev 5:12 · Rev 22:7–10 · Dan 7–12 �
 6. Give examples of symbolic numbers, colors and figures in Revelation.
 7. Where does most of Revelation’s imagery come from?
 
+### For discussion
+
+1. How does knowing that Revelation was written to persecuted churches help you read it?
+2. Who is the central figure of Revelation, and how does that shape the way you read the book?
+
 ### So what for my faith?
 
 Revelation was first read by Christians facing prison and death, and its message is “be faithful unto death, and I will give you the crown of life.” The bizarre images are not puzzles for speculation but pictures to strengthen faith. When life is hard, this book tells me who really rules history and how the story ends.
@@ -3717,6 +3987,11 @@ Rev 1:4–5 · Rev 1:14–20 · Rev 2:1–29 · Rev 3:1–22 · Rev 6:12–17 ·
 5. Why are the seven churches listed in that order, and why seven?
 6. How does each letter connect to the vision of chapter 1?
 7. What does it mean to “conquer” in Revelation?
+
+### For discussion
+
+1. Which problems in the letters to the seven churches are most relevant to the church today?
+2. How can dying be “conquering” in Revelation, and what does the Lord promise those who overcome?
 
 ### So what for my faith?
 
@@ -3801,6 +4076,11 @@ Rev 1:4–8 · Rev 3:5 · Rev 4:1–11 · Rev 5:5–6 · Rev 6:1–17 · Rev 7:1
 6. How do trumpets five and six differ from the first four, and how do people respond?
 7. What do the measuring of the temple and the two witnesses represent?
 8. What gospel story does chapter 12 retell, and how do believers conquer the accuser?
+
+### For discussion
+
+1. What strikes you most about John's vision of the risen Christ (1:12–16)?
+2. Only the Lamb is worthy to open the scroll (Revelation 5). Why is that significant for history and for your life?
 
 ### So what for my faith?
 
@@ -3894,6 +4174,11 @@ Rev 13:1–18 · Rev 14:1–20 · Rev 15:1–16:21 · Rev 17:9–14 · Rev 18 ·
 7. Why did Ethiopian Christians love Daniel and Revelation?
 8. Why is the new Jerusalem described with gold, jewels and twelves?
 
+### For discussion
+
+1. Whatever view of the millennium you hold, what is the main message of Revelation 20–22?
+2. Some persecuted believers love Daniel and Revelation because God wins in the end. Why is that a healthy way to read them?
+
 ### So what for my faith?
 
 I may never settle every question about the millennium, and Stein says that is all right. What I must not lose is the living hope: Jesus is coming again, evil will be judged, and God will dwell with his people forever. If this world feels more comfortable than that hope, I may love it more than I realize. “Come, Lord Jesus” should be my prayer too.
@@ -3966,6 +4251,11 @@ Col 4:16 · 1 Thess 5:27 · 2 Pet 3:15–16 · 1 Tim 5:17–18 · Deut 25:4 · M
 5. What is the Muratorian Canon, and what does it contain?
 6. Define homologoumena, antilegomena and notha, with examples.
 7. When and by whom were all 27 books recognized?
+
+### For discussion
+
+1. Why did heresy and persecution push the early church to define the canon?
+2. How does knowing the history of the canon strengthen your confidence in the New Testament?
 
 ### So what for my faith?
 
@@ -4041,6 +4331,11 @@ The New Testament was not imposed by a single council; the church recognized ove
 6. How do Paul’s own statements support treating his letters as Scripture?
 7. If a lost letter of Paul were discovered, should it be added to the canon? Why or why not?
 8. When was the canon completed, and when was it recognized?
+
+### For discussion
+
+1. What criteria did the church use to recognize which books were Scripture?
+2. Does the church give the books their authority, or recognize the authority they already have? Why does it matter?
 
 ### So what for my faith?
 

@@ -53,6 +53,11 @@
 5. Why is 2:16 important for Christology?
 6. How should “if anyone is not willing to work, let him not eat” be applied?
 
+## For discussion
+
+1. The Thessalonians had “second coming fever” that led some to stop working. Where do you see unhealthy obsession with the end times today?
+2. How should the hope of Christ's return shape ordinary work and responsibility?
+
 ## So what for my faith?
 
 Expecting Christ’s return should make me faithful and steady, not frantic or idle. I can ignore date-setters and sensational claims, stand on the apostles’ teaching, and keep doing honest work while I wait.

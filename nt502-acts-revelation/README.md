@@ -4,7 +4,7 @@ Dr. Robert Stein · BiblicalTraining.org (NT502) · Institute Core course · Dec
 
 This guide follows Dr. Stein’s 59 lectures on Acts, Paul’s letters, the General Letters and Revelation, ending with how the New Testament canon came together. Each lesson has a big idea, an outline, key terms, Scripture references, review questions, a personal application and an answer key.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short "So what for my faith?" application and an answer key.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short "So what for my faith?" application and an answer key.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

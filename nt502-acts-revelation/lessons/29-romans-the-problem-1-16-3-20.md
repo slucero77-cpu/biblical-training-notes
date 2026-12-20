@@ -51,6 +51,11 @@ Rom 1:16–32 · Rom 2:1–29 · Rom 3:1–20 · Hab 2:4 · Ps 14:1–3 · Ps 5:
 5. How should Romans 2:7 and 10 be understood in light of justification by faith?
 6. What is Paul’s conclusion in 3:9–20?
 
+## For discussion
+
+1. Paul begins with humanity's problem: all have sinned. Why must the bad news come before the good news?
+2. In a culture that says each person defines their own truth, how does Romans 1–3 speak?
+
 ## So what for my faith?
 
 I cannot appreciate grace until I see how deep my need is. It is easy to cheer when sin is exposed in others; Romans 2 turns the mirror on me. Every mouth is stopped, mine included, and that is exactly where the good news begins.

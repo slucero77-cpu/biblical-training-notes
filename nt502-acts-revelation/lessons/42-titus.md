@@ -61,6 +61,11 @@ Titus 1:1–10 · Titus 2:11–14 · Titus 3:4–7 · Titus 3:12 · 1 Tim 3:1–
 6. Why is the Trinity a natural result of the biblical evidence?
 7. How does Stein interpret “the washing of regeneration and renewal of the Holy Spirit”?
 
+## For discussion
+
+1. Titus 3:5–7 links salvation with renewal by the Spirit. Where have you seen baptism over-emphasized or under-emphasized?
+2. What is the “blessed hope” of Titus 2:13, and how does it shape godly living now?
+
 ## So what for my faith?
 
 The next thing I am waiting for is not a new revelation or a secret event but the appearing of Jesus, my great God and Savior. That hope is meant to train me now to say no to ungodliness and yes to self-controlled, upright living. Looking forward to his coming shapes how I live today.

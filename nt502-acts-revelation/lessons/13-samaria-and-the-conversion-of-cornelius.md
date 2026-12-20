@@ -54,6 +54,11 @@ Acts 8:14–17 · Acts 9:31 · Acts 10:1–48 · Acts 11:1–18 · Acts 13:16, 2
 5. What shows that Cornelius’s experience of the Spirit was his conversion?
 6. How did the Jerusalem church respond to Peter’s report?
 
+## For discussion
+
+1. Luke tells Cornelius's story three times. What does that emphasis teach about God's heart for the nations?
+2. What role does prayer play in Cornelius's story, and what might Luke want you to apply to your own prayer life?
+
 ## So what for my faith?
 
 God shows no partiality. There is no group too far outside for the gospel, and no human barrier I should put in front of people that God has removed. Like Peter, I may need God to correct my assumptions about who belongs.

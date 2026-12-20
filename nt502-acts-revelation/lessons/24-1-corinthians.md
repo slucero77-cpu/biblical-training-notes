@@ -61,6 +61,11 @@
 6. How should a believer handle food offered to idols?
 7. What was wrong at the Lord’s Supper in Corinth?
 
+## For discussion
+
+1. Paul opens 1 Corinthians with thanksgiving despite the church's problems. How should that change the way you speak about your own church's shortcomings?
+2. Which of the problems in Corinth (division, immorality, lawsuits, worship, the resurrection) is most relevant in your setting?
+
 ## So what for my faith?
 
 My freedom in Christ is real, but love decides how I use it. Gifts, knowledge and preferences should never divide the body. And even in a messy church, I can thank God for his grace at work and pursue unity and holiness together.

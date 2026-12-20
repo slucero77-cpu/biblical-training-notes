@@ -49,6 +49,11 @@ Gal 3:2, 26–27 · Col 2:11–12 · Mark 1:4, 14–15 · Acts 2:37–38 · Eph 
 4. What problem arises when baptism is separated in time from conversion?
 5. What practical counsel does Stein give about the timing of baptism?
 
+## For discussion
+
+1. Describe repentance, faith, confession, regeneration and baptism in your own words. Which part is God's work alone?
+2. Why is it helpful to see conversion as a package of responses rather than a single act?
+
 ## So what for my faith?
 
 My conversion was not just a prayer or a moment of feeling. It was turning from sin, trusting Christ, confessing him, receiving his Spirit and being joined to his people in baptism. Each of these is a gift and a reminder that I belong to him.

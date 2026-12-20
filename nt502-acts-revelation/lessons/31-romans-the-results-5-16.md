@@ -58,6 +58,11 @@ Rom 5:1–21 · Rom 6:1–23 · Rom 7:1–25 · Rom 8:1–39 · Rom 12:1–2 · 
 6. How does Romans 8:4 describe the law being fulfilled?
 7. What kind of government does Romans 13 describe?
 
+## For discussion
+
+1. In Romans 6 the indicative (you died with Christ) grounds the imperative (do not let sin reign). Where is God calling you to live out who you already are?
+2. How can the law act like an X-ray in the Christian life?
+
 ## So what for my faith?
 
 I am not just forgiven; I am made new. Because I died with Christ, I can say no to sin, not to earn God’s love but because of who I already am in him. When I fail, the law shows me the X-ray, but the Spirit gives me power, and nothing can separate me from God’s love.

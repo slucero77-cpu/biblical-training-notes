@@ -70,6 +70,11 @@ Rev 1:4–8 · Rev 3:5 · Rev 4:1–11 · Rev 5:5–6 · Rev 6:1–17 · Rev 7:1
 7. What do the measuring of the temple and the two witnesses represent?
 8. What gospel story does chapter 12 retell, and how do believers conquer the accuser?
 
+## For discussion
+
+1. What strikes you most about John's vision of the risen Christ (1:12–16)?
+2. Only the Lamb is worthy to open the scroll (Revelation 5). Why is that significant for history and for your life?
+
 ## So what for my faith?
 
 The Lion of Judah won by becoming a slain Lamb. That is how his people win too: not by force, but by the blood of the Lamb and faithful testimony, even when it costs everything. God does not promise to keep me from all suffering, but he does promise that no accusation and no persecution can separate me from him.

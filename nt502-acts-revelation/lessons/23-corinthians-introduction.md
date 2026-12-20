@@ -50,6 +50,11 @@ Acts 18:11, 18 · 1 Cor 1:11–12 · 1 Cor 5:9 · 1 Cor 7:1, 25 · 1 Cor 8:1 · 
 5. What two sources of information prompted 1 Corinthians?
 6. What was the problem of the “spiritual” elite?
 
+## For discussion
+
+1. Some in Corinth thought they were on a higher spiritual plane. Where do similar spiritual hierarchies creep into churches today?
+2. Does the possibility of other lost letters to Corinth trouble you? Why or why not?
+
 ## So what for my faith?
 
 Paul kept writing, visiting and even sending painful letters because he loved this messy church. Problems in a church are not a reason to give up on it. I want to love God’s people enough to speak truth to them patiently.

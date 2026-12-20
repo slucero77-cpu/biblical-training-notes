@@ -40,6 +40,11 @@ Acts 9:1–19 · Rom 7:15–19 · Phil 3:5–6 · Gal 1:13–14 · 1 Tim 1:13 ·
 4. What does Paul’s question “Who are you, Lord?” reveal?
 5. What is the best explanation of his conversion?
 
+## For discussion
+
+1. Read Acts 9. Which elements of conversion are stated, and which are assumed?
+2. Paul once thought himself blameless under the law (Philippians 3:4–6). What was the first sign of real change in him?
+
 ## So what for my faith?
 
 Paul was not searching for Jesus; Jesus came looking for him. Salvation is God’s initiative. That gives me hope for people who seem far from God and content without him, because the risen Lord can still meet anyone.

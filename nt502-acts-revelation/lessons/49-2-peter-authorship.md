@@ -51,6 +51,11 @@
 6. What are four possible explanations for the similarities between 2 Peter and Jude?
 7. What is the latest possible date for 2 Peter, and why?
 
+## For discussion
+
+1. Does the debate over who wrote 2 Peter trouble you? Why or why not?
+2. Which arguments for Peter's authorship do you find most convincing?
+
 ## So what for my faith?
 
 Stein models honest faith: he admits questions he cannot fully answer, yet gives weight to what the text itself claims. I do not need every difficulty solved to trust God’s Word. I can hold my questions honestly while standing on what Peter says he saw: Christ’s majesty on the holy mountain.

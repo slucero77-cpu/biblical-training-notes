@@ -61,6 +61,11 @@
 7. If a lost letter of Paul were discovered, should it be added to the canon? Why or why not?
 8. When was the canon completed, and when was it recognized?
 
+## For discussion
+
+1. What criteria did the church use to recognize which books were Scripture?
+2. Does the church give the books their authority, or recognize the authority they already have? Why does it matter?
+
 ## So what for my faith?
 
 The Bible’s authority does not rest on a church vote but on God, who breathed out these words and then guided his people to recognize them. That gives me confidence to read Scripture not as advice to consider but as God’s Word to trust and obey, just as Paul expected his first readers to do.

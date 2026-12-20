@@ -61,6 +61,11 @@ Acts 9:15 · Acts 20:4, 17–38 · Acts 21:10–40 · Acts 22:22–30 · Acts 23
 6. What does Agrippa’s verdict contribute to Luke’s purpose?
 7. How does Acts end, and why is that fitting?
 
+## For discussion
+
+1. Paul obeyed God's call to Jerusalem knowing suffering awaited. Where might obedience lead you into hardship, and do you tend to avoid it?
+2. Paul respected the authorities even when mistreated. What can you learn from his example?
+
 ## So what for my faith?
 
 Paul walked toward trouble because he trusted God’s call. God used chains, courts and shipwreck to bring the gospel to Rome. My setbacks may be the very road God uses to put me where he wants me to speak for Christ.

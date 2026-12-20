@@ -39,6 +39,11 @@ Luke 1:1–4 · Luke 2:1–2 · Luke 3:1–2 · Luke 23:4, 14, 22 · Acts 1:21�
 4. How does Gamaliel’s speech set up Luke’s theme of church growth?
 5. List three Roman officials who declared Paul or Jesus innocent.
 
+## For discussion
+
+1. Luke points to the growth of the church as evidence for the truth of the gospel. What story does your own church tell today?
+2. Luke stresses that Christians were innocent of wrongdoing. Does your life give outsiders reason to trust the gospel?
+
 ## So what for my faith?
 
 Gamaliel was right: what is from God cannot be stopped. When the church seems weak or opposed, I can remember that the gospel has kept spreading for two thousand years. Like the early Christians, I want to be a good citizen whose only “offense” is following Jesus.

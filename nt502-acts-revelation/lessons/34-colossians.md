@@ -66,6 +66,11 @@ Col 1:1–2 · Col 1:7 · Col 1:15–20 · Col 1:23 · Col 2:1 · Col 2:3 · Col
 6. How is the hymn in 1:15–20 arranged, and what does it say about Christ?
 7. What does “firstborn” mean when applied to Christ?
 
+## For discussion
+
+1. If you wrote a letter to the church today, what dangers would you warn about?
+2. How does Christ's sufficiency answer each of the dangers Paul names in Colossians?
+
 ## So what for my faith?
 
 The Colossians were tempted to add things to Jesus: special knowledge, rituals, food rules, spiritual experiences. Paul’s answer is that Christ is enough, and in him I am already full. When I feel I need some extra rule or secret insight to be truly spiritual, I can come back to Christ himself and grow deeper in what I already have in him.

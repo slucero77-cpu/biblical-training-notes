@@ -58,6 +58,11 @@ Col 4:16 · 1 Thess 5:27 · 2 Pet 3:15–16 · 1 Tim 5:17–18 · Deut 25:4 · M
 6. Define homologoumena, antilegomena and notha, with examples.
 7. When and by whom were all 27 books recognized?
 
+## For discussion
+
+1. Why did heresy and persecution push the early church to define the canon?
+2. How does knowing the history of the canon strengthen your confidence in the New Testament?
+
 ## So what for my faith?
 
 The New Testament was not imposed by a single council; the church recognized over time the books that were already shaping its life, and believers were willing to die rather than hand them over. When I open my Bible, I hold writings that Christians treasured, tested and guarded at great cost.

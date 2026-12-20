@@ -55,6 +55,11 @@ Phil 1:1–30 · Phil 2:1–30 · Phil 3:1–4:1 · Phil 4:2–23 · 1 Cor 15:32
 5. What does “emptied himself” mean, and what don’t we know about it?
 6. What does Philippians 4:13 mean in context?
 
+## For discussion
+
+1. Philippians is full of joy in hard circumstances. Where are you facing adversity, and are you meeting it with joy or grumbling?
+2. Paul points to Christ's humility (2:5–11). Where is God calling you to take the lower place?
+
 ## So what for my faith?
 
 Jesus did not cling to his rights but gave himself away; that is the mind I am to have toward others. And joy does not depend on my circumstances: Paul rejoiced in chains. Through Christ I can be content whether I have much or little.

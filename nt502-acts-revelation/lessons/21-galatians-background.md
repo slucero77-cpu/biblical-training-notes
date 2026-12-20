@@ -46,6 +46,11 @@ Gal 1:1–9 · Gal 2:13 · Gal 3:2, 10, 24–25 · Gal 4:10–20 · Gal 5:2–12
 4. How did they attack Paul personally?
 5. What is unusual about the opening of Galatians, and what does it signal?
 
+## For discussion
+
+1. Paul was astonished that the Galatians were turning to “a different gospel” (1:6). How can we guard against distorting the gospel ourselves?
+2. Why did Paul need to defend his apostleship, and why does that matter for the gospel he preached?
+
 ## So what for my faith?
 
 It is easy to slide from “Christ alone” to “Christ plus” something I do. Paul’s alarm shows how serious that is: adding to the gospel destroys it. I want to rest in grace and lovingly resist anything that makes faith in Christ insufficient.

@@ -65,6 +65,11 @@
 7. Recite the six lines of the creed in 3:16. Why do such creeds matter?
 8. What is notable about the quotation “the laborer deserves his wages” in 5:18?
 
+## For discussion
+
+1. What marks of false teachers does Paul describe in 1 Timothy, and how can a church recognize them today?
+2. Paul gives qualifications for church leaders. Which of them do you most need to grow in, whether or not you lead?
+
 ## So what for my faith?
 
 Paul says a leader must first manage his own household, and Stein’s story of the pastor whose son came to resent the church is a warning. Ministry, work and good causes can crowd out the people closest to me. My family is my first mission field, and loving them well is part of serving God, not a distraction from it.

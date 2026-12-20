@@ -58,6 +58,11 @@
 6. Where could John’s readers find the commandments they were to keep?
 7. How can 3:6 (“no one who abides in him keeps on sinning”) be reconciled with 1:8 and 2:1?
 
+## For discussion
+
+1. John distinguishes occasional sins from a life of practicing sin. Where do you see God freeing you from old patterns?
+2. John stresses what he saw, heard and touched. Why does eyewitness testimony matter for faith?
+
 ## So what for my faith?
 
 John gives me both comfort and a mirror. When I sin, I have an advocate, and confession brings real cleansing. But the direction of my life matters: am I keeping his commands, loving my brothers and sisters, and sensing his Spirit? I should also measure others’ growth with grace, from where they started.

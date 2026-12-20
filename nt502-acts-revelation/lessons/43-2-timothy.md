@@ -61,6 +61,11 @@
 7. How does Paul’s outlook in 4:6–8 differ from his outlook in Philippians?
 8. What did Paul ask Timothy to bring, and what might the parchments have been?
 
+## For discussion
+
+1. Paul faced death and desertion in 2 Timothy, yet he was not in despair. What sustained him?
+2. Paul urged Timothy to pass the faith on to faithful people (2:2). Who are you investing in?
+
 ## So what for my faith?
 
 Paul’s last words are not regrets but “I have kept the faith.” I want to live so that I can say something like that at the end. That means steady endurance like a soldier, athlete and farmer, rooted in the God-breathed Scriptures, and continuing to grow even late in life, as Paul still wanted his books in prison.

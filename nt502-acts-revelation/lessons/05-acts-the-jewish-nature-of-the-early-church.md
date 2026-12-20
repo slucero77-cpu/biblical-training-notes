@@ -43,6 +43,11 @@ Acts 2:46–47 · Acts 3:1 · Acts 5:12–13, 42 · Acts 6:7 · Acts 15:5 · Act
 4. Did the early preachers stress continuity or discontinuity with Judaism? Why?
 5. What problem was waiting ahead for the church?
 
+## For discussion
+
+1. What practice of the early church do you find most surprising, and how does its Jewish setting help explain it?
+2. How does the early church's continuity with the Old Testament shape the way you read Acts?
+
 ## So what for my faith?
 
 My faith is rooted in Israel’s story; Jesus is the fulfillment of promises God made long ago. Like Paul, I can be flexible about customs that do not matter, so long as nothing is added to Christ as a requirement for salvation.

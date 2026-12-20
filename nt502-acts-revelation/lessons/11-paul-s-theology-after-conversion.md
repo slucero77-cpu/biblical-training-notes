@@ -48,6 +48,11 @@ Deut 6:4–5 · Gen 1:1 · Rom 5:12 · Acts 9:4–5 · Phil 3:6 · 2 Cor 4:6
 4. How did Paul’s experience contain the heart of justification by faith?
 5. Which words of Jesus suggest the idea of the church as Christ’s body?
 
+## For discussion
+
+1. How does knowing what Paul believed before his conversion help you understand both the Old Testament and the gospel?
+2. Which points of continuity between Paul's Jewish faith and his Christian faith surprised you?
+
 ## So what for my faith?
 
 The Old Testament is my story too, now fulfilled in Christ. And when believers are mistreated, Jesus takes it personally: “Why are you persecuting me?” I am united to him, and so are my brothers and sisters.

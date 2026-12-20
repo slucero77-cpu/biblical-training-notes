@@ -54,6 +54,11 @@ Acts 7:58–8:1 · Phil 3:4–6 · Acts 22:3 · Acts 23:6 · Gal 1:13–14 · Ac
 5. How does the phrase “born, brought up, educated” show Paul was raised in Jerusalem?
 6. Why does this matter for interpreting Paul?
 
+## For discussion
+
+1. God shaped Paul's background for his calling. What experiences, gifts and passions has God given you, and how could he use them?
+2. How does knowing Paul's Jewish, Greek and Roman background help you read his letters?
+
 ## So what for my faith?
 
 God took a zealous persecutor and made him the apostle to the nations. My past does not disqualify me from God’s grace or his use. And God can use everything in my background, my upbringing, training and even citizenship, for his purposes.

@@ -70,6 +70,11 @@ Eph 1:1 · Eph 1:9 · Eph 1:13–23 · Eph 2:1–10 · Eph 3:1–19 · Eph 4:1�
 7. What three things does Stein note about the command “be filled with the Spirit”?
 8. Why does Stein place 5:21 with the preceding verses?
 
+## For discussion
+
+1. Read Ephesians 2:1–10. What do we deserve apart from grace, and what does God give instead?
+2. Spiritual gifts are given for the good of the church. What gifts do you have, and how are you using them for others?
+
 ## So what for my faith?
 
 Being filled with the Spirit is not about twisting God’s arm; he is eager to fill me, and my part is to stop getting in his way. And it happens together: as my church sings, gives thanks and submits to one another, we are filled as a body. That changes how I approach worship and how I treat my brothers and sisters.

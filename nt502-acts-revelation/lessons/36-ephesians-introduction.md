@@ -61,6 +61,11 @@ Eph 1:1 · Eph 1:3–23 · Eph 2:1–3 · Eph 2:6 · Eph 2:11–20 · Eph 3:1–
 6. What manuscript evidence suggests the letter was not written only to Ephesus?
 7. What is the main occasion and theme of the letter?
 
+## For discussion
+
+1. Why is the unity of the church so important to its mission? What could help churches in your community grow in unity?
+2. Which arguments about the authorship of Ephesians do you find most persuasive?
+
 ## So what for my faith?
 
 Ephesians lifts my eyes from my own congregation to the whole church across the world and across history. I belong to one body in which Jew and Gentile, and every other division, are made one in Christ. That should shape how I treat believers who are different from me.

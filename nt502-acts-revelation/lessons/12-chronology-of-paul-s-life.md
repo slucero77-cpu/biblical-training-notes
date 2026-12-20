@@ -54,6 +54,11 @@ Acts 11:27–30 · Acts 12:20–23 · Acts 18:2 · Acts 18:12–17 · Gal 1:15�
 4. What are Paul’s “silent years”?
 5. How does the order of names on the first journey change, and what does it signal?
 
+## For discussion
+
+1. Paul had several “silent years” before his public ministry. Have you had seasons like that, and how might God use them to prepare you?
+2. Why is it helpful to know the order of events in Paul's life when reading his letters?
+
 ## So what for my faith?
 
 Paul spent years in obscurity before his great ministry. If I am in a quiet season, God is not wasting it. Faithfulness in hidden years prepares me for whatever he has next.

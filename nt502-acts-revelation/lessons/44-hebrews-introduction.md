@@ -59,6 +59,11 @@ Heb 1:1–2 · Heb 2:1–5 · Heb 3:1 · Heb 5:11 · Heb 6:9–12 · Heb 9:5–1
 6. Who were the original readers, and where did they likely live?
 7. Why might Hebrews be considered a sermon?
 
+## For discussion
+
+1. Hebrews stresses purification and perseverance. What does that suggest about its first readers?
+2. How do different audiences and needs shape the way we communicate the gospel?
+
 ## So what for my faith?
 
 We do not know who wrote Hebrews, yet God has spoken through it for centuries. The message matters more than the messenger. The author’s urgent concern, that believers not drift back from Christ to something lesser, is a warning I need too when the old ways of life look easier.

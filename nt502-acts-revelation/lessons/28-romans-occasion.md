@@ -47,6 +47,11 @@ Rom 1:1–15 · Rom 15:14–29 · Gal 2:6–10 · Isa 52:15
 4. What practical reason for the letter appears in chapter 15?
 5. Why is Romans more like an “epistle” than Paul’s other letters?
 
+## For discussion
+
+1. How does Paul's unique calling as apostle to the Gentiles help explain why he wrote Romans?
+2. How does writing to a church he had not founded shape what Paul says?
+
 ## So what for my faith?
 
 Paul felt responsible before God for people he had never met. Spiritual leadership is a stewardship. And Romans, written to establish believers in the gospel, is meant to establish me too: the gospel is not only for beginners but the foundation for all of life.

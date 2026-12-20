@@ -44,6 +44,11 @@ Rom 1:5–13 · Rom 2:17, 25 · Rom 3:1 · Rom 4:1 · Rom 7:1 · Rom 9:3 · Rom 
 4. What clues point to Corinth as the place of writing?
 5. What does 1 Corinthians 16:2 suggest about the day of Christian worship?
 
+## For discussion
+
+1. Paul's audience in Rome included Jews and Gentiles. How was he uniquely suited to write to them?
+2. What questions do you bring to Romans, and how might knowing its audience help answer them?
+
 ## So what for my faith?
 
 The gospel spread to Rome through ordinary believers, not a famous apostle. God uses everyday Christians who carry the message home. Romans also shows Jews and Gentiles in one church, a picture of the unity the gospel creates across very different backgrounds.

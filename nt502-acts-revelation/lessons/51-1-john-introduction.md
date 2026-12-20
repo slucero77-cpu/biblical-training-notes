@@ -55,6 +55,11 @@
 6. What is Docetism, and how can it appear today?
 7. What ethical error did John confront, and how was it linked to dualism?
 
+## For discussion
+
+1. Which error about Jesus' humanity or deity does John confront, and which form of it is most common today?
+2. What similarities do you see between John's Gospel and 1 John?
+
 ## So what for my faith?
 
 John insists that Jesus truly came in the flesh, seen, heard and touched. My faith is not in an idea but in a real person who entered our world and died a real death for real sins. And because he was truly human, he understands my weakness, and I cannot pretend that what I do with my body does not matter.

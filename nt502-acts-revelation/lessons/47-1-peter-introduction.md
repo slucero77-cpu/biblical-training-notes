@@ -49,6 +49,11 @@
 5. Where was “Babylon,” and why?
 6. Give the main outline of the letter.
 
+## For discussion
+
+1. Peter wrote to mostly Gentile believers yet used many Old Testament texts. What does that say about how today's church should study the Bible?
+2. How does knowing Peter used a secretary help explain the style of 1 Peter?
+
 ## So what for my faith?
 
 Peter tells former pagans that they are now God’s own people, exiles who belong to him even while scattered in a world that does not understand them. When I feel out of place because of my faith, that is not a sign something is wrong; it is part of being God’s people in a foreign land.

@@ -58,6 +58,11 @@
 6. What are the four main views of authorship?
 7. What problem does the “genuine fragments” theory face?
 
+## For discussion
+
+1. Which personal details in the Pastoral Letters most convince you that Paul wrote them?
+2. Why might it matter that these letters come from Paul himself?
+
 ## So what for my faith?
 
 In these letters I hear an old apostle, abandoned by some, cold, wanting his cloak and his books, yet certain that “the Lord stood by me.” Real faith is lived in ordinary, sometimes lonely circumstances. When I feel deserted, I can remember that Paul did too, and that he finished the race trusting Christ.

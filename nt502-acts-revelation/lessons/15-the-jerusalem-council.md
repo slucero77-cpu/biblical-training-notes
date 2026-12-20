@@ -52,6 +52,11 @@ Acts 15:1–35 · Gen 17:9–14 · Gen 21:4 · Exod 4:25 · Acts 10:42–48 · A
 5. Why was Titus important?
 6. What happened between Paul and Peter at Antioch, and what issue did it raise?
 
+## For discussion
+
+1. What was at stake at the Jerusalem Council, and why did the church need a clear decision?
+2. How did the council hold together truth and unity? What can churches learn from that today?
+
 ## So what for my faith?
 
 Nothing can be added to faith in Christ as a condition of belonging to God. Yet out of love I can give up freedoms that would needlessly offend others. I need to know the difference between essentials worth defending and preferences I can hold loosely.

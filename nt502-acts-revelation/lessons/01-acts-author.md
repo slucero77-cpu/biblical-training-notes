@@ -54,6 +54,11 @@ Luke 1:1–4 · Acts 1:1–5 · Acts 4:27 · Acts 16:9–17 · Acts 20:1–5 · 
 5. Why is the tradition that a non-apostle wrote Luke-Acts considered reliable?
 6. What is the main reason some scholars deny Lukan authorship?
 
+## For discussion
+
+1. We have four Gospels but only one account of the early church. Why was it important for Luke to write this second volume?
+2. What are you most eager to learn about the early church, and why?
+
 ## So what for my faith?
 
 Luke was there for much of what he wrote, and he wrote carefully. That means I can read Acts as a trustworthy account of how God actually worked, not as legend. The same God who moved through ordinary people like Luke and Paul is at work in my church today.

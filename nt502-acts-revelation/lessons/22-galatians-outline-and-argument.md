@@ -56,6 +56,11 @@ Gal 1:1–2:21 · Gal 3:1–4:31 · Gal 5:1–6:18 · Gen 15:6 · Gen 17:9–14 
 5. What does Paul say is the purpose of the law?
 6. Why does Paul emphasize receiving the Spirit?
 
+## For discussion
+
+1. Paul shows that Abraham was justified by faith. Are you ever tempted to find comfort in your own law-keeping?
+2. If the law does not justify, what is its role in the Christian life?
+
 ## So what for my faith?
 
 “I have been crucified with Christ; it is no longer I who live, but Christ who lives in me.” The law shows me my need; it cannot meet it. I live now by faith in the Son of God who loved me and gave himself for me, and that frees me to serve others in love.

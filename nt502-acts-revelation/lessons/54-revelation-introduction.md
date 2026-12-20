@@ -60,6 +60,11 @@ Rev 1:1–9 · Rev 2:10 · Rev 2:13 · Rev 5:12 · Rev 22:7–10 · Dan 7–12 �
 6. Give examples of symbolic numbers, colors and figures in Revelation.
 7. Where does most of Revelation’s imagery come from?
 
+## For discussion
+
+1. How does knowing that Revelation was written to persecuted churches help you read it?
+2. Who is the central figure of Revelation, and how does that shape the way you read the book?
+
 ## So what for my faith?
 
 Revelation was first read by Christians facing prison and death, and its message is “be faithful unto death, and I will give you the crown of life.” The bizarre images are not puzzles for speculation but pictures to strengthen faith. When life is hard, this book tells me who really rules history and how the story ends.

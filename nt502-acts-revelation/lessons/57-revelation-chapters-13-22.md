@@ -77,6 +77,11 @@ Rev 13:1–18 · Rev 14:1–20 · Rev 15:1–16:21 · Rev 17:9–14 · Rev 18 ·
 7. Why did Ethiopian Christians love Daniel and Revelation?
 8. Why is the new Jerusalem described with gold, jewels and twelves?
 
+## For discussion
+
+1. Whatever view of the millennium you hold, what is the main message of Revelation 20–22?
+2. Some persecuted believers love Daniel and Revelation because God wins in the end. Why is that a healthy way to read them?
+
 ## So what for my faith?
 
 I may never settle every question about the millennium, and Stein says that is all right. What I must not lose is the living hope: Jesus is coming again, evil will be judged, and God will dwell with his people forever. If this world feels more comfortable than that hope, I may love it more than I realize. “Come, Lord Jesus” should be my prayer too.

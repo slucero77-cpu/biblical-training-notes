@@ -55,6 +55,11 @@ Philem 1–25 · Col 4:7–17 · 1 Cor 7:17–24
 6. How did Roman household slavery differ from American slavery, according to Stein?
 7. What principle in Philemon undermines slavery?
 
+## For discussion
+
+1. Paul asked Philemon to receive Onesimus as a brother. How does the gospel reshape relationships that the world divides?
+2. Is there someone you need to welcome back or reconcile with as a brother or sister in Christ?
+
 ## So what for my faith?
 
 Paul did not just lecture Philemon; he reminded him who Onesimus now was: a brother. The gospel changes how I see people, especially those society ranks below me. When I see someone as a brother or sister in Christ, old categories of status, debt and grievance have to give way to welcome.

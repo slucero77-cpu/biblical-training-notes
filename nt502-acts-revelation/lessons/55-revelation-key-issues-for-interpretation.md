@@ -53,6 +53,11 @@ Rev 1:4–5 · Rev 1:14–20 · Rev 2:1–29 · Rev 3:1–22 · Rev 6:12–17 ·
 6. How does each letter connect to the vision of chapter 1?
 7. What does it mean to “conquer” in Revelation?
 
+## For discussion
+
+1. Which problems in the letters to the seven churches are most relevant to the church today?
+2. How can dying be “conquering” in Revelation, and what does the Lord promise those who overcome?
+
 ## So what for my faith?
 
 Revelation is not mainly a code to crack or a chart to draw; it is a call to hold on. Christ promises the one who conquers life, a new name and a place with him. For the first readers, conquering meant staying faithful to the point of death. I need that same steady loyalty in whatever pressure I face.

@@ -52,6 +52,11 @@ Acts 1:8 · Acts 28:30–31 · Rom 15:24 · Rom 15:28 · 2 Tim 4:7 · 2 Tim 4:13
 6. How do the Pastoral Letters support Paul’s release?
 7. How did Peter and Paul die, according to tradition, and why differently?
 
+## For discussion
+
+1. Tradition says Paul was executed under Nero. What can you learn from his zeal to the end?
+2. If someone wrote an account of your life, what would your legacy be?
+
 ## So what for my faith?
 
 Luke’s story is not finally about Paul; it is about the unstoppable spread of the gospel. Paul’s life ends offstage, but the word keeps going. My life too is a small part of a larger story. What matters most is not how my own chapter ends but that Christ is made known through it.

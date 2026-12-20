@@ -54,6 +54,11 @@ Acts 11:19–30 · Acts 12:25 · Acts 13:1–52 · Acts 14:1–28 · Acts 4:36�
 5. Summarize Paul’s sermon at Pisidian Antioch.
 6. Why did the Lystrans call Paul “Hermes”?
 
+## For discussion
+
+1. Jesus warned that his followers would face persecution (Luke 21:12–19). Why might God use hardship to grow his church?
+2. Barnabas gladly let Paul take the lead. What does that teach about humility in ministry?
+
 ## So what for my faith?
 
 The first missionaries were sent out by a praying church, and they faced praise one day and stones the next. Faithfulness, not popularity, is the measure. I can use the open doors God gives me, like Paul in the synagogue, to point people to Jesus.

@@ -63,6 +63,11 @@ Jas 1:1–27 · Jas 2:14–26 · Jas 3:1–12 · Jas 4:13 · Jas 5:1–12 · Gal
 6. How do James and Paul use “faith” and “works” differently?
 7. Who are the “rich” condemned in 5:1–6?
 
+## For discussion
+
+1. James and Paul use “faith” and “works” in different ways. How does context resolve the apparent conflict?
+2. James says true religion cares for orphans and widows and stays unstained by the world (1:27). How are you practicing it?
+
 ## So what for my faith?
 
 James will not let me settle for a faith that only talks. If I see a brother or sister in need and offer nothing but kind words, something is wrong. Real trust in Christ moves my hands and guards my tongue. I want my faith to show up in how I treat the poor, how I speak, and how I endure hard times.

@@ -45,6 +45,11 @@ Luke 1:1–4 · Acts 1:1 · Acts 12:12 · Acts 17:6 · Acts 21:8 · Acts 21:17 �
 4. What does Acts 27 show about the author?
 5. What happened to William Ramsay’s original thesis?
 
+## For discussion
+
+1. Have you ever found something in the Bible hard to believe? How does Luke's careful use of sources affect your confidence?
+2. What hard questions about Scripture have you been reluctant to ask? How might honest study strengthen rather than weaken faith?
+
 ## So what for my faith?
 
 The details of Acts have been tested by skeptics and held up. My faith rests on events that happened in real places to real people. I can share the story of the early church with confidence, not embarrassment.

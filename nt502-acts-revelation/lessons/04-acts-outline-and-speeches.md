@@ -45,6 +45,11 @@ Acts 1:8 · Acts 6:7 · Acts 9:31 · Acts 12:24 · Acts 16:5 · Acts 19:20 · Ac
 4. Give two arguments that Luke did not invent the speeches.
 5. What did Thucydides say about recording speeches?
 
+## For discussion
+
+1. How does Acts 1:8 provide a map for the whole book, and where do you fit in that map today?
+2. Why does it matter that the speeches in Acts faithfully represent what was said?
+
 ## So what for my faith?
 
 The gospel has been moving outward ever since Acts 1:8, and the book ends with the story still open. I am part of that unfinished chapter. The same Spirit who empowered Peter and Paul empowers me to be a witness where I live.

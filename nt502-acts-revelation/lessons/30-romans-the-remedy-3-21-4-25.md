@@ -52,6 +52,11 @@ Rom 3:21–4:25 · Gen 15:6 · Gen 17:9–14 · Ps 32:1–2
 5. Why is boasting excluded?
 6. How does Abraham demonstrate justification by faith?
 
+## For discussion
+
+1. What does it mean that righteousness is “reckoned” or credited to the believer?
+2. What is the difference between justification and sanctification, and why does it matter in daily life?
+
 ## So what for my faith?
 
 I stand before God with a verdict of “not guilty,” not because of my record but because Christ’s death covered my sin. I have nothing to boast about except him. And my standing with God is settled even while my growth in holiness is still in progress.

@@ -56,6 +56,11 @@
 6. How does Peter explain the delay of the Lord’s return?
 7. What are the two possible meanings of “hastening” in 3:12?
 
+## For discussion
+
+1. How does 2 Peter make a strong case for the deity of Christ?
+2. How should the promise of Christ's return (3:11–13) shape the way you live now?
+
 ## So what for my faith?
 
 The Lord’s apparent delay is not slowness; it is patience, giving more people time to repent. That changes how I view waiting. Instead of growing cynical, I can use the time well: living a holy life, longing for his coming, and praying for those who still need to turn to him.

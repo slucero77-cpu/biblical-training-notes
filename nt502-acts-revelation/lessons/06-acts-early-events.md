@@ -48,6 +48,11 @@ Acts 1:4–5 · Acts 1:15–26 · Ps 69:25 · Ps 109:8 · Acts 2:1–41 · Joel 
 5. How did Peter explain the events of Pentecost?
 6. What did Peter tell the crowd to do?
 
+## For discussion
+
+1. In Acts, prayer comes before every important event. What can you learn from the apostles about prayer?
+2. Peter's call at Pentecost was to repent and be baptized (Acts 2:38). How would you explain that call to someone today?
+
 ## So what for my faith?
 
 The Spirit Joel promised has been poured out on all of God’s people, young and old, men and women, including me. Peter’s call still stands: repent, trust Jesus, and receive the gift of the Spirit.

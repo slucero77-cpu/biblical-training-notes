@@ -50,6 +50,11 @@
 5. Why does “we who are alive” not prove Paul expected to be alive at Christ’s return?
 6. What does 5:27 suggest about the authority of Paul’s letters?
 
+## For discussion
+
+1. Even when a church needed correction, Paul looked for things to praise. Who in your life needs that kind of encouragement from you?
+2. The Thessalonians imitated Paul and the Lord in the face of persecution. Whose faith are you imitating, and who might be imitating yours?
+
 ## So what for my faith?
 
 I do grieve when believers die, but not like those without hope. Because Jesus died and rose, those who sleep in him will rise, and we will be together with the Lord forever. These are words to comfort one another with.

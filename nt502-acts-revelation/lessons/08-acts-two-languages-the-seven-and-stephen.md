@@ -44,6 +44,11 @@ Acts 6:1–7 · Acts 7:44–53 · Isa 66:1–2 · Acts 8:1–4
 4. What did Stephen say that so angered his hearers?
 5. Why did the persecution after Stephen’s death leave the apostles in Jerusalem?
 
+## For discussion
+
+1. What does the appointment of the Seven teach about handling conflict in the church?
+2. Persecution scattered the believers and spread the gospel (Acts 8:1–4). Where have you seen hardship advance God's work?
+
 ## So what for my faith?
 
 The early church handled conflict by listening and giving responsibility to those who felt overlooked. And God used even Stephen’s death to spread the gospel. Opposition and conflict are not the end of the story when God is at work.

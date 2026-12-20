@@ -44,6 +44,11 @@ Rom 1:7, 15 · Rom 16:1–27 · 1 Cor 16:19 · Col 1:3–9 · Col 4:15–17
 4. How do Priscilla and Aquila’s movements fit a Roman destination?
 5. What role did Marcion play in the textual history?
 
+## For discussion
+
+1. Paul greets many people by name in Romans 16. How intentional are you about knowing people personally?
+2. Many of these believers had been displaced and returned. How might God be moving people into your area so they can hear the gospel?
+
 ## So what for my faith?
 
 Paul’s long list of names reminds me the church is made of real people, each known and valued. Relationships carry the gospel. I can use my connections to build bridges for the work of Christ in places I have never been.

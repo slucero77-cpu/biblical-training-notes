@@ -50,6 +50,11 @@ Col 3:1–10 · Rom 6:6 · Rom 6:11–14 · Rom 6:17–19 · Rom 8:9–13 · 1 C
 5. Explain Stein’s “two Bob Steins” solution.
 6. Why does Stein say Christians “hope” rather than “wish” for the resurrection?
 
+## For discussion
+
+1. Why must the indicative (what God has done) come before the imperative (what we must do)?
+2. How does the indicative give you hope when you struggle to obey?
+
 ## So what for my faith?
 
 I do not obey in order to become God’s child; I obey because I already am one. When I am told to put sin to death, it is because in Christ sin has already lost its claim on me. That frees me to fight sin from a place of security rather than fear, and to treat each command as an invitation to live out who God says I am.

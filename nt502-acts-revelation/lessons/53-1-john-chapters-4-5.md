@@ -57,6 +57,11 @@
 6. How does Stein explain the “sin that leads to death”?
 7. Why does Stein think 5:20 calls Jesus “the true God”?
 
+## For discussion
+
+1. John wrote so believers could know they have eternal life (5:13). How do his tests give you assurance?
+2. How can a church discern whether a teacher is faithful?
+
 ## So what for my faith?
 
 Knowing that a verse was added later does not shake the Trinity, since the church formed that doctrine without it. Honest study of Scripture’s history strengthens trust rather than threatening it. And John reminds me to test what I hear by Scripture and the church’s long witness, not just by what is new or exciting.

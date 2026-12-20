@@ -65,6 +65,11 @@ Heb 1:1–4 · Heb 1:8 · Heb 2:1–3 · Heb 3:1–19 · Heb 4:1–13 · Heb 5:1
 6. List the experiences described in Hebrews 6:4–5.
 7. How might a Calvinist and an Arminian each understand the warnings, and where do they agree?
 
+## For discussion
+
+1. How does the supremacy of Christ give you strength to persevere?
+2. How should you respond to the warning passages in Hebrews?
+
 ## So what for my faith?
 
 Jesus’ sacrifice is complete; there is nothing I can add to it. That is my assurance. But Hebrews also warns me not to drift. I need both: rest in Christ’s finished work, and serious attention to my own heart, so that I never outlive my love for him.

@@ -60,6 +60,11 @@
 6. What are the two main interpretations of Christ preaching to the spirits in prison?
 7. How does Stein understand “baptism now saves you”?
 
+## For discussion
+
+1. Which view of the atonement does 1 Peter teach most clearly, and which verses show it?
+2. Peter calls believers to suffer for doing good as Christ did (2:21–24). How does that shape your response to mistreatment?
+
 ## So what for my faith?
 
 I was bought not with money but with Christ’s precious blood, the righteous for the unrighteous, to bring me to God. That gives me a living hope that cannot fade. And it gives me a pattern: when I suffer unjustly, I can follow in his steps, trusting God as he did.
