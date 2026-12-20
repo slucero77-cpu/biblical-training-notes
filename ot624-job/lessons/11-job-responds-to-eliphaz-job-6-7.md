@@ -51,17 +51,13 @@ Job 6–7 · Psalm 8 · Psalm 13:1 · Psalm 104:9
 
 ## Review questions
 
-1. What does Job mean by comparing his friends’ answers to tasteless food?
-2. Why does Job wish God would kill him, and what consolation would he have?
-3. How does the image of the wadi describe the friends?
-4. What hard facts does Job ask his friends to face in 7:1–6?
-5. What does Job mean by “Am I the sea, or the monster of the deep?”
-6. How does Job turn Psalm 8 upside down?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job says his friends' words are tasteless. What do suffering people actually need from friends?
-2. When has a friend's presence helped you more than their words?
+1. In verse 6, what does Job compare Eliphaz’s speech to? Why is Eliphaz’s speech unsatisfying to Job?
+2. Does Job reject the doctrine of retribution because of what he is experiencing? Why or why not?
+3. Why does Job think that his friends have failed him? Have you previously misunderstood someone’s situation? What do you do to determine what counsel you should give to someone?
+4. Job addresses God directly. What is a Psalm that you know of in which the Psalmist addresses the Lord directly? What is a current situation in your life where you need to address God directly?
+5. What is the difference between what the Psalmist is saying in Psalm 8:4-8 and what Job is saying in Job 7:17-21?
 
 ## So what for my faith?
 
@@ -69,12 +65,13 @@ Job shows me that honest, raw prayer is still prayer. The friends talked about G
 
 ## Answer key
 
-1. Their explanations give no satisfaction because they do not fit his case; they are like unsalted food or egg white.
-2. To end his suffering while still having kept faith; he could die knowing he had not denied God’s words.
-3. Like streams that flow in good times and dry up when needed, the friends were present in prosperity but offer nothing now.
-4. That many people live lives of hard labor, misery and suffering that retribution cannot explain.
-5. Is he some chaotic, deadly power that God must guard and beat down?
-6. Psalm 8 rejoices that God notices and honors humans; Job complains that God’s constant attention is scrutiny looking for reasons to strike.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. To tasteless food: food without salt or the tasteless white of an egg, which makes him sick (6:6–7). It is unsatisfying because it applies retribution to a case it does not fit; Job is innocent.
+2. No. He still holds the framework, which is not wholly false but inadequate; it simply does not fit his case, so he cannot reconcile who he is with what is happening.
+3. They withheld kindness and were like desert wadis, raging in the rainy season but dry when caravans needed water. He asked only for comfort and understanding, but they reproved an innocent man and treated him as a non-person. (Personal reflection; no set answer.)
+4. (Personal reflection.) Psalm 8 is one Job echoes; the psalmists, like Job, pray very directly to God, while the friends never pray.
+5. Psalm 8 marvels that the Creator notices frail humans and crowns them with glory. Job asks, “What is man, that you make so much of him... test him every moment?” For him God’s attention feels like a hunter’s scrutiny, a cause of terror rather than wonder.
 
 ---
 

@@ -38,17 +38,11 @@ Job 20 · Job 16:13 · Job 19:25 · Psalm 37:10, 35–36 · Habakkuk 2:5–17 ·
 
 ## Review questions
 
-1. What appeal does Zophar open with?
-2. What three main metaphors does Zophar use for the fate of the wicked?
-3. How are these metaphors biblical?
-4. How does Zophar use Job’s own words against him?
-5. How does 20:11 respond to Job’s confession in 19:25?
-6. What warning does Garrett draw from Zophar’s speech?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Zophar's teaching sounds orthodox but is aimed wrongly. How can sound doctrine be misused?
-2. How do we keep our theology from becoming a weapon?
+1. What characteristics of a dream does Zophar use when describing a godless person? How is that consistent with the doctrine of retribution?
+2. What metaphors does Zophar use to describe the wicked? What previous statements of Job is he referring to in order to accuse Job of being wicked?
+3. What is the warning that Dr. Garrett gives by using Zophar as an example? How does the leading of the Spirit help us to avoid this? What are you doing daily to know what the Bible says and to listen to the voice of the Spirit in your life?
 
 ## So what for my faith?
 
@@ -56,12 +50,11 @@ It is possible to quote nothing but Bible verses and still do wrong. Zophar neve
 
 ## Answer key
 
-1. An appeal to ancient tradition: this is how it has always been since humans were placed on earth.
-2. A fleeting dream, eating that turns to poison, and God as a warrior.
-3. Similar images appear in the Psalms (the wicked vanish) and Habakkuk (the greedy consumer judged).
-4. He takes Job’s complaint that God’s archers surround him and says that is what happens to the wicked.
-5. Job hopes his Redeemer will rise against the dust; Zophar says the wicked man’s vigor will just lie in the dust.
-6. True Scripture can be misused as a weapon when we are angry or want to win, applying it where it does not fit.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The joy of the godless is brief: though his head reaches the clouds, he perishes and flies away like a dream, no longer found. That fits retribution: the wicked may seem to prosper, but only briefly, and are soon punished.
+2. Evil is sweet in his mouth but turns to serpent’s venom, and he must vomit up the riches he swallowed; God the warrior pierces him with a bronze arrow; fire and flood destroy his house. The arrows echo Job’s complaint that God’s archers surround him (16:13), and “his youthful vigor will lie with him in the dust” contradicts Job’s hope that his Redeemer will rise against the dust (19:25).
+3. True Bible teaching used as a club where it does not apply becomes a weapon of injustice; even the devil quoted Scripture (Matthew 4:6), and angry people can club each other with true verses. (Personal reflection; no set answer.)
 
 ---
 

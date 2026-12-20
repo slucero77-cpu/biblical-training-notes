@@ -50,17 +50,13 @@ Job 28:28 · Dan 7–8 · Prov 24:19–20 · Rev 6:9–11 · 1 Cor 1:18–25 · 
 
 ## Review questions
 
-1. What is the central theme of biblical apocalyptic literature, according to Garrett?
-2. How do Daniel and Revelation each apply that theme?
-3. How does Job fit the same pattern?
-4. How does Job expand on Proverbs 24:19–20?
-5. What does Revelation 6:9–11 teach about waiting and perseverance?
-6. How does Ephesians 3 connect to the hidden wisdom of Job 28 and Behemoth?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does a hidden heavenly struggle help explain suffering on earth?
-2. How does this book point to Christ's victory?
+1. What does Dr. Garrett say is the major theme of apocalyptic literature in the Bible? What are examples of this theme in Job? How does this affect your perspective on the opportunities and hardships that you face each day?
+2. What is the problem of evil? Why does it make it a challenge to understand God as being all good and all powerful, and also to live your life by faith?
+3. In what ways does Job show that evil is pervasive? In what ways is this still true in your community and the world today? How does the teaching of Job help you to understand this in your own life, explain it to others and also live by faith?
+4. How is the vision in Revelation 6:9-11 parallel to the message of Job?
+5. How did Christ being crucified and resurrected become the fulfillment of the apocalyptic hope of Job? Why does is it a mystery that seems like foolishness to people? As you consider how God accomplished his plan in an unexpected way through Jesus, how does it give you confidence to live in faith that he will redeem the situations that are going on in your life?
 
 ## So what for my faith?
 
@@ -68,12 +64,13 @@ When evil seems to be winning, I am only seeing the earthly side of the story. L
 
 ## Answer key
 
-1. God’s people suffer on earth, but a hidden heavenly reality governs events, and God’s plan will prevail, so they must persevere.
-2. Daniel encourages Israel during the times of the Gentiles with visions of God’s plan; Revelation encourages the persecuted church with an unveiling of God’s victory.
-3. Job suffers in a world where evil seems triumphant, receives a glimpse of God’s plan to defeat evil, and must persevere without knowing how or when.
-4. Proverbs says briefly not to fret over evildoers; Job explores at length and honestly the full extent of evil, suffering, and the prosperity of the wicked.
-5. The martyrs’ faithful testimony is their righteousness; they must wait until God’s time, even if more suffering comes first.
-6. Paul says God’s mystery, hidden for ages, is revealed in Christ and made known to the heavenly rulers and authorities, just as Job’s hidden wisdom concerns God’s victory over powers like Behemoth.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. God’s people suffer on earth, but a hidden heavenly reality stands over their struggles and God’s plan will prevail. In Job: the heavenly scene of chapters 1–2, symbolic numbers, the call to understand, and Behemoth and Leviathan revealing that God will defeat evil. (Personal reflection; no set answer.)
+2. The problem of evil: if God is all good and all powerful, why is the world full of undeserved suffering and injustice, with the righteous suffering and the wicked prospering? It makes faith hard because evidence seems to contradict God’s goodness or power.
+3. Job never hides the suffering of the righteous, the wretchedness of the poor, unchecked violence and the prosperity of the godless; it explores in a whole book what Proverbs 24:19–20 covers in two verses. (Personal reflection; no set answer.)
+4. The souls under the altar cry, “How long, Sovereign Lord, until you judge and avenge our blood?”, Job’s own cry; they receive white robes and are told to wait a little longer. Both call the faithful to persevere until God acts.
+5. In the cross and resurrection God struck at Satan and death in a way no one could work out, the hidden type 3 wisdom now revealed (1 Corinthians 1; Ephesians 3:7–13). It looked like folly to Jews and Greeks, but it is God’s wisdom and power. (Personal reflection; no set answer.)
 
 ---
 

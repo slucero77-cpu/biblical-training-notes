@@ -99,17 +99,13 @@ Job 1–2 · Job 38–42 · Psalm 4 · Exodus 35:30–35 · 1 Corinthians 1:21�
 
 ### Review questions
 
-1. What is Satan’s challenge in the prologue, and how does Job respond to each round of loss?
-2. Why does Garrett say Job does not answer “Why do the righteous suffer?”
-3. What is the doctrine of retribution, and why does it fail in Job’s case?
-4. Why are the Psalms, rather than Job, the place to turn for comfort in suffering?
-5. What are the five essentials for reading Job rightly?
-6. What are the three levels of wisdom, and which does Job lead us toward?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why do you think God included a whole book about the suffering of a righteous man?
-2. What questions about suffering have you wrestled with?
+1. When you see what you would describe as suffering, evil and injustice in the world, how does that affect your view of God?
+2. When you are talking to a person who is not a Christian, how do you explain evil in the world if God is good and loving? [Compare your answer after you have listened to the class.] (For someone who believes there is no objective standard for right and wrong, on what basis can anything be considered evil? )
+3. What is the principle of, “retribution?” According to this principle, why is Job’s situation unique?
+4. What is Satan’s challenge? If Satan said the same thing about you, in what ways would he be wrong? In what ways might he be right?
+5. Describe the three levels of wisdom. Give an example of each one from your life.
 
 ### So what for my faith?
 
@@ -117,12 +113,13 @@ It is tempting to explain every hardship as punishment, in my own life or someon
 
 ### Answer key
 
-1. That Job serves God only because God protects him; after losing wealth and children he blesses God, and after losing his health he still refuses to curse God.
-2. Because Job’s case is unique, the prologue’s reason is never offered as a general answer, and the book’s concern is God’s justice, not the causes of suffering.
-3. That God always punishes the wicked and rewards the righteous; Job is righteous yet suffers terribly.
-4. The Psalms are general, so we can bring our own pain into them; Job is a specific case addressing a philosophical problem.
-5. Job is righteous; Satan’s challenge is not the solution; the friends speak orthodoxy but are wrong here; look for veiled connections; face hard facts.
-6. Skill, practical wisdom for life, and God’s secret wisdom; Job leads toward the third.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.) Garrett frames the book’s real issue this way: how God can be just and righteous in a world full of evil.
+2. (Personal reflection.) Garrett notes Job does not answer “Why do the righteous suffer?” and points to C. S. Lewis, The Problem of Pain, for that question: human evil, Satan, natural law, and pain as a warning. He also says Job’s answer is God’s hidden wisdom, fully revealed in Christ crucified.
+3. Retribution is the doctrine that God always punishes the wicked and rewards the righteous, so suffering proves sin. Job’s case is unique because he is truly righteous, so his suffering cannot be explained that way.
+4. Satan claims Job serves God only because God protects and blesses him: “Does Job fear God for nothing?” (Personal reflection; no set answer.)
+5. Level one is skill, such as Bezalel and Oholiab’s craftsmanship (Exodus 35:30–35). Level two is wisdom for daily life, the common sense of Proverbs (laziness leads to poverty). Level three is God’s secret, counterintuitive way of overcoming evil, which no one could guess, as in Christ crucified (1 Corinthians 1:21–24). (Personal reflection; no set answer.)
 
 ## Lesson 2: Basic Introductory Matters for Job
 
@@ -171,17 +168,11 @@ Job 1–3 · Job 7:17–21 · Job 28 · Job 42:7–17 · Genesis 1–3 · Psalm 
 
 ### Review questions
 
-1. Why does Garrett reject both the “oldest book” view and the exile view of Job’s date?
-2. What clues suggest Job was written during the monarchy?
-3. List the main sections of Job in order.
-4. What is a chiasm, and how is Job arranged chiastically?
-5. Why is chapter 28 the pivot of the book?
-6. How does Garrett answer those who think the prologue, epilogue and Elihu speeches were added later?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does the careful structure of Job help us follow its argument?
-2. Why might it be fitting that Job's author is unknown?
+1. Why is it likely that Job was written after David lived and before the Babylonian exile?
+2. What is significant about the position of the poem about wisdom in the structure of the book of Job?
+3. Does Dr. Garrett think that the book of Job was written by one author? Why or why not?
 
 ### So what for my faith?
 
@@ -189,12 +180,11 @@ At the very center of Job stands a poem saying true wisdom is beyond human reach
 
 ### Answer key
 
-1. The “oldest book” claim is only tradition; the book never alludes to the exile, and the exile was punishment for sin while Job is innocent.
-2. It alludes to Genesis 1–3 and Psalm 8, and fits Israel’s flowerings of wisdom under Solomon or Hezekiah.
-3. Prologue (1–2); Job’s curse (3); three debate cycles (4–27); wisdom poem (28); speeches of Job, Elihu and God (29:1–42:6); intercession (42:7–9); restoration (42:10–17).
-4. A structure whose second half mirrors the first in reverse; affliction, curse and debates are mirrored by speeches, intercession and restoration around the wisdom poem.
-5. It has no parallel and declares God’s wisdom beyond human reach, turning the book toward its answer.
-6. Without the prologue and epilogue the book makes no sense and the Job of the speeches is the same righteous man; Elihu voices the reader’s unease and prepares for God’s speeches.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. It draws on Genesis 1–3 and seems to turn Psalm 8 on its head (Job 7:17–21), so it was likely written after them; and it is not a response to the exile, which it never mentions (the exile came for Judah’s sin, while Job is innocent). The best guess is the monarchy, perhaps under Solomon or Hezekiah, Israel’s great periods of wisdom; its spelling suggests about 1000–700 BC.
+2. In the chiastic structure (A B C D C’ B’ A’) the wisdom poem (ch. 28) is D, the center, with no parallel. It is the pivot of the book, where we learn that God’s wisdom is beyond human reach, which opens the way to the answer.
+3. Yes. He holds that the prologue, epilogue and Elihu all belong: without the prologue and epilogue we would not know who Job is or why he suffers, and it is the same Job who insists on his innocence; the friends’ coming and condemnation make sense only with the debate between. Elihu’s speech voices the reader’s dissatisfaction and opens the door to God’s speeches.
 
 ## Lesson 3: Ancient Near Eastern Literary Parallels
 
@@ -235,17 +225,9 @@ Job 1–2 · Job 3 · Job 29–31 · Job 38–42
 
 ### Review questions
 
-1. How does the *Prayer to Marduk* resemble Job, and how does it differ?
-2. What parallels does *Ludlul bel nemeqi* share with Job?
-3. What do *King Keret* and *The Eloquent Peasant* contribute to the background of Job?
-4. What are the three main differences between Job and these texts?
-5. Why should parallels with pagan literature not trouble believers?
-6. What does Job do that the other texts do not?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How is Job both like and unlike other ancient laments about suffering?
-2. What makes the Bible's answer to suffering unique?
+1. Why is it not surprising that other cultures in the ancient near east had stories dealing with the question of human suffering? What is unique about the story of Job that makes it profound compared to similar stories in other cultures at the time?
 
 ### So what for my faith?
 
@@ -253,12 +235,9 @@ People in every culture have cried, “Why is this happening to me?” Their god
 
 ### Answer key
 
-1. A sufferer prays to his god in pain and asks why; but he assumes some unknown sin, while Job knows he is righteous.
-2. A once-honored man loses everything, wrestles with why, and is restored after his god appears.
-3. Keret loses seven sons and is restored; the Peasant protests that the poor suffer while the wicked powerful prosper.
-4. No other sufferer is declared righteous; no god appears to answer; and Job is far more structured and profound.
-5. The Bible was not written in a vacuum; Job uses its world’s forms but answers the question they only raise.
-6. It gives a real answer from God about justice and evil.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Suffering is universal, so many ancient cultures wrote righteous-sufferer laments (Atrahasis, the Prayer to Marduk, Ludlul bel nemeqi, A Man and His God, King Keret, The Eloquent Peasant), and these likely influenced Job’s genre and language. But in none is the sufferer declared fully righteous, and the god never appears with an answer. Job is more structured and profound, moving from the search for wisdom to a real answer.
 
 ## Lesson 4: Biblical Genres in Job
 
@@ -302,17 +281,14 @@ Job 3 · Job 4:12–16 · Job 5:2, 9–16, 19 · Job 21:17–21 · Job 28 · Psa
 
 ### Review questions
 
-1. How does Proverbs differ in purpose from Ecclesiastes and Job?
-2. What is the main question of Ecclesiastes, and of Job?
-3. Give an example of lament and of hymn in Job, with a biblical parallel for each.
-4. What makes Job 28 and Proverbs 30 different from a conventional wisdom poem like Proverbs 31?
-5. What is a numerical saying? Give an example.
-6. What is reflective questioning, and how does Job’s use differ from Ecclesiastes’?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job is wisdom for people facing harder questions than Proverbs answers. When have simple rules not seemed to fit your experience?
-2. How do Proverbs and Job work together?
+1. What is the focus of the teaching of the book of Proverbs? What is the focus of the teaching of Ecclesiastes? Why is Job more similar to Ecclesiastes than Proverbs?
+2. What are a couple phrases that Job uses in Job 3:1-26 to powerfully express his emotions? What are a couple phrases in Psalm 22 where the Psalmist powerfully expresses his emotions? How would you describe your emotions at a time in your life where you were experiencing distress? What Bible verses or songs has God used to encourage you in those times? How is God calling you to encourage others?
+3. How are the hymns to God in Job 5:9-16 and Psalm 94 similar? What is your favorite Psalm when you are feeling thankful? What is your favorite Psalm when you are feeling discouraged? When is the last time you shared a Psalm with someone to encourage or comfort them?
+4. What do you think the proverb in Job 5:2 means? What is an example from your life where that was true or could have been true? What is happening in your life right now that this proverb would apply to?
+5. What is the central thought of the wisdom poems in Job 28 and Proverbs 30? How do you search for God’s wisdom on a regular basis? What is a situation that you have experienced recently in which God has given you wisdom? What do you see in your life and in the world that reminds you that God’s wisdom is higher than ours and we can never know it completely?
+6. What is the purpose of Job’s questions in Job 21:17-19? How is it similar to Ecclesiastes 9:2-3? How is it different? What is a question that Job has about God that you have also had? What has your answer to that question been so far?
 
 ### So what for my faith?
 
@@ -320,12 +296,14 @@ The Bible gives me more than simple rules. It also gives me laments, hard questi
 
 ### Answer key
 
-1. Proverbs gives basic rules for a young person starting out; Ecclesiastes and Job are advanced wisdom for those who accept the rules but face harder questions.
-2. Ecclesiastes asks how to live when death makes everything fleeting; Job asks where God’s righteousness is when the wicked prosper and the good suffer.
-3. Lament: Job 3, like Psalm 22. Hymn: Job 5:9–16, like Psalm 94.
-4. They confess that wisdom is beyond human reach instead of simply teaching a lesson.
-5. A saying that gives a number and then one more; “from six calamities... in seven” (Job 5:19).
-6. Asking hard questions aloud to draw the reader in; Job questions God’s justice, Ecclesiastes questions the meaning of life under death.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Proverbs is “Wisdom 101”: basic rules for a young man setting out in life, without exceptions. Ecclesiastes is advanced wisdom that wrestles with death and the fleeting nature of all we do. Job is like Ecclesiastes because it is also advanced wisdom for people who already accept the basic rules but face harder questions, here God’s righteousness when the good suffer.
+2. (Personal reflection.) Job curses the day of his birth (ch. 3), as powerful as Psalm 22’s “My God, my God, why have you forsaken me?”
+3. Both praise God’s power and justice. (Personal reflection; no set answer.)
+4. “Resentment kills a fool” (Job 5:2; compare Proverbs 14:30): bitter resentment destroys the one who holds it. (Personal reflection; no set answer.)
+5. Wisdom cannot be found anywhere by human search; Job 28’s closest parallel is Agur’s confession of his ignorance (Proverbs 30:2–6). Yet “the fear of the Lord, that is wisdom.” (Personal reflection; no set answer.)
+6. Job asks how often the lamp of the wicked is really snuffed out, questioning God’s justice when the wicked prosper. Ecclesiastes 9:2–3 also questions, but its concern is mortality (the same fate for all), not God’s justice. (Personal reflection; no set answer.)
 
 ## Lesson 5: The Historical Setting of Job
 
@@ -368,17 +346,11 @@ Job 1:1–3, 13–17 · Job 2:11 · Job 32:2 · Genesis 11:28 · Jeremiah 25:20�
 
 ### Review questions
 
-1. Who were the Sabeans and Chaldeans, and why is it hard to place them?
-2. What tension exists in the description of Job’s homeland?
-3. Where were Job’s friends and Elihu from, as best we can tell?
-4. Why does the lack of historical setting not hinder interpreting Job?
-5. What are the four theories for Job’s difficult Hebrew, and what is Garrett’s view?
-6. What does Job’s spelling suggest about its date, and why is the Septuagint shorter?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why might the book leave Job's time and place vague?
-2. How does that vagueness make Job's story speak to every reader?
+1. What are some of the clues from the book of Job about its geographical and historical background?
+2. What are four possible explanations for the type of Hebrew that the author of Job used to write the book? What is Dr. Garrett’s conclusion about the language it was written in?
+3. How does being uncertain about the specific geographical and historical background of the book of Job become an advantage, rather than a limitation, when interpreting and implying the message of the book?
 
 ### So what for my faith?
 
@@ -386,12 +358,11 @@ Job’s story is not tied to a particular nation or century, so it belongs to ev
 
 ### Answer key
 
-1. Sabeans came from Sheba in Arabia or from Cush; Chaldeans are known as Babylon’s later rulers and appear only around 900 BC; both came from far away and fit no known event.
-2. Uz seems linked to Edom, in the south, yet Job is called the greatest of the people of the East.
-3. Eliphaz from Teman (Edom or Arabia), Bildad from Shuah (perhaps the Euphrates region), Zophar from an unknown Naamah, Elihu from Buz in Arabia.
-4. Its message about God’s justice does not depend on a historical setting, unlike books such as Isaiah.
-5. A dialect, an artificial literary language, a mix with other languages, or a translation; Garrett says it is biblical Hebrew by a poet with a huge vocabulary.
-6. Its few vowel letters suggest about 1000–700 BC; the Greek translator abbreviated difficult passages, especially Elihu’s speech.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The raiders are distant Sabeans and Chaldeans (the latter not attested before about 900 BC); Job lives in Uz, linked to Edom, yet is “the greatest of the people of the East”; Eliphaz is a Temanite (Edom or Arabia), Bildad a Shuhite (perhaps the middle Euphrates), Zophar a Naamathite (unknown), and Elihu a Buzite (Arabia). None can be pinned to a known event.
+2. A regional dialect; an artificial literary language; a mix with Aramaic, Ugaritic or Arabic; or a translation from another language. Garrett concludes it is ordinary biblical Hebrew written by a master poet with a vast vocabulary, many words found nowhere else.
+3. Unlike Isaiah or David’s story, Job needs no historical setting to be understood; its vagueness keeps us from reading it through a historical lens it does not need and lets its message about God’s justice apply universally.
 
 ## Lesson 6: Job and Apocalyptic Literature
 
@@ -443,17 +414,10 @@ Job 1–2 · Job 3:3–9 · Job 28:25–28 · Job 40:15–41:34 · Daniel 7:1–
 
 ### Review questions
 
-1. How do Job and Revelation both show reality on two levels?
-2. Give examples of the numbers three and seven in Job.
-3. What role does Elihu’s speech play that parallels “let the reader understand”?
-4. Why does Garrett say Behemoth and Leviathan are not ordinary animals?
-5. How does Job’s curse on his birth echo the undoing of creation?
-6. What four lessons does Garrett draw from these parallels?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What is happening in heaven that Job cannot see? How does that change how you view your own trials?
-2. How does Job share themes with Daniel and Revelation?
+1. In what ways does Job and Revelation describe both earthly and heavenly reality? In what ways does it affect the decisions you make each day when you are conscious of the spiritual battles taking place?
+2. Apocalyptic books of the Bible as well as the book of Job, call you, as a believer, to endurance in the face of suffering. What is a situation in your past in which God has given you the strength to endure? How did he deliver you? What is a situation in your life right now in which God is calling you to faithfully endure?
 
 ### So what for my faith?
 
@@ -461,12 +425,10 @@ What I see around me is not the whole story. Behind the suffering of God’s peo
 
 ### Answer key
 
-1. Both show a heavenly conflict (Satan before God; the dragon’s war) behind the suffering people experience on earth.
-2. Seven sons and three daughters; three friends sitting seven days; three cycles of debate; three final speeches; fourteen sins denied.
-3. It shows how hard the problem is and calls the reader to seek deeper understanding before God speaks.
-4. They have impossible traits, like a tail like a cedar and fiery breath; they are supernatural symbols of evil, like Daniel’s and Revelation’s beasts.
-5. He calls for darkness on that day, for it to drop out of the calendar and for its stars to go dark, reversing days one and four of creation.
-6. Reality goes beyond appearances; supernatural evil is real; saints must endure; deliverance comes from God alone.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Job opens in heaven with Satan’s challenge while people on earth argue without seeing it, and God finally speaks from heaven; Revelation opens a door into heaven (Revelation 4:1) and shows the dragon’s war behind the church’s persecution (Revelation 12). (Personal reflection; no set answer.)
+2. (Personal reflection.) Both books call believers to endure inscrutable suffering until God alone intervenes (the souls under the altar told to wait, Revelation 6:9–11; Job holding on against his friends), and both end with the faithful sufferer vindicated.
 
 ## Lesson 7: The Prologue of Job (Job 1–2)
 
@@ -513,17 +475,11 @@ Job 1–2 · Zechariah 3:1–2 · Exodus 21:24 · Matthew 23:2–3
 
 ### Review questions
 
-1. How does the opening verse make Job’s righteousness unmistakable?
-2. What does Job’s sacrifice for his children show about him?
-3. Why does Garrett reject the view that *ha-satan* is a neutral prosecutor?
-4. What does “skin for skin” mean?
-5. Why does Garrett say the test is over by the end of chapter 2?
-6. How do the three friends begin, and how are they like the Pharisees?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job worshiped after losing everything. How is that possible?
-2. Do you serve God for His gifts or for Himself?
+1. What specific behaviors did Job exhibit that indicated he was, “upright and blameless?” What is the dilemma that Job faces when he begins to experience suffering? Have you or someone you know felt the same way? How did it affect your relationship to God?
+2. When Job’s friends came to comfort him, what is the first thing they did? How is it helpful for others when we do the same thing for them when they are suffering?
+3. Satan accused Job of serving God because he was benefiting from it. In what ways are you motivated to serve God because of how you benefit? In what ways are you motivated to serve God in spite of difficulties and suffering that you face?
 
 ### So what for my faith?
 
@@ -531,12 +487,11 @@ Job’s friends were sincere, Bible-believing people who wound up wounding a suf
 
 ### Answer key
 
-1. It calls him blameless and upright, one who feared God and shunned evil, and God repeats the same words.
-2. He was so careful before God that he offered sacrifices in case his children had sinned even in their hearts.
-3. Satan’s aim is plainly malicious, trying to force Job to curse God, and *ha-satan* is a proper name, as in Zechariah 3:2.
-4. Nothing is of equal value to a man’s own skin; take his health and he will break.
-5. Job has suffered the worst and still refused to curse God; what follows asks how his suffering can be just.
-6. With compassion and silent grief; like the Pharisees they are orthodox and sincere, but misapplied doctrine turns them hostile.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He was “blameless and upright; he feared God and shunned evil,” and so scrupulous that he offered sacrifices in case his children had sinned in their hearts. His dilemma is that he suffers terribly though he is righteous, so the retribution theology he lived by no longer explains his life. (Personal reflection; no set answer.)
+2. They traveled far, wept, tore their robes and sat with him in silence for seven days and nights. (Personal reflection.) Simply being present in silence comforts the suffering.
+3. (Personal reflection; no set answer.) Satan asked, “Does Job fear God for nothing?”; Job passed the test by refusing to curse God even after losing everything.
 
 ## Lesson 8: Job’s Opening Speech (Job 3)
 
@@ -582,17 +537,10 @@ Job 3 · Genesis 1:1–19 · Ecclesiastes 6:3–5
 
 ### Review questions
 
-1. What are the three parts of Job 3?
-2. How does Job’s curse echo the days of creation in reverse?
-3. What does Leviathan represent in Job 3:8?
-4. Why does the collapse of retribution theology explain Job’s radical words?
-5. What does Job say about the grave in 3:11–19, and how does it compare with Ecclesiastes 6:3?
-6. Why is Job’s misery more than physical?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job curses the day of his birth. Is it all right to bring our deepest pain to God in strong words?
-2. What does Job 3 teach about honest lament?
+1. When Job curses the day of his birth, what does he mean that is deeper and more comprehensive than wishing he had never been born? Describe a time when you have experienced suffering and/or depression, and you have been overwhelmed and experienced despair. What verses, songs, quotes, people, etc., help you put your situation in perspective to help you overcome? How will that help you in the future? How does it give you insight to help others when they experience similar feelings?
+2. Why does Job’s experience cause him to be disillusioned with the doctrine of retribution? What does he do in response? What is a time in your life where you or someone you know has experienced something similar to Job? What was your response? How has it affected your relationship to God today?
 
 ### So what for my faith?
 
@@ -600,12 +548,10 @@ Job’s lament shows that faith can be shaken to the foundation when life stops 
 
 ### Answer key
 
-1. His birth and the reversal of creation (1–10); stillbirth preferred to birth (11–19); death better for the miserable (20–26).
-2. He calls for darkness on that day (day one), for it to drop out of days and months, and for its stars to go dark (day four).
-3. The monster of chaos and darkness, opposed to ordered creation; Job wants it roused to swallow the day.
-4. Job’s whole worldview rested on God rewarding the righteous; now, righteous and suffering, the world seems absurd, so he wishes it gone.
-5. In the grave kings and stillborn infants are equal and the weary rest; Ecclesiastes says a stillborn child is better off than one who never enjoys good.
-6. His way of making sense of the world has collapsed.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He is calling for creation itself to fall back into chaos: let that day be darkness (undoing day one), not counted among days and months (undoing day four), and let sorcerers rouse Leviathan, the monster of chaos. For each of us, our lifetime is when the world exists, so cursing one’s birth curses creation. (Personal reflection; no set answer.)
+2. Job knew he was righteous, so the doctrine that God always rewards the good and punishes the evil could not explain his suffering; his whole way of making sense of the world collapsed, and the world seemed absurd and hostile. He responded by cursing his birth and longing for death, which alarmed his friends and launched the debate. (Personal reflection; no set answer.)
 
 ## Lesson 9: Eliphaz’s First Response (Job 4–5)
 
@@ -653,17 +599,11 @@ Job 4–5 · Hebrews 12:5–6 · Psalm 23:4 · Psalm 37:25 · 2 Corinthians 11:2
 
 ### Review questions
 
-1. How does Eliphaz open his speech, and what does it show about his intentions?
-2. How does Eliphaz state the doctrine of retribution in 4:7–11?
-3. What is a veiled accusation? Give an example from 5:1–7.
-4. What alternative reading of 5:7 does Garrett suggest?
-5. What is true in 5:8–26, and what is wrong with it in Job’s case?
-6. How do Eliphaz’s predictions come true ironically?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Eliphaz says much that is true but applies it wrongly. How can true ideas become hurtful when misapplied?
-2. How can you comfort a suffering friend without blaming them?
+1. How does Eliphaz begin his conversation with Job? What is Eliphaz trying to accomplish?
+2. Why do you think Eliphaz begins his speech by summarizing the, “doctrine of retribution?” What word pictures does he use?
+3. Where does bad behavior originate? What is Eliphaz’s point when he makes this statement?
 
 ### So what for my faith?
 
@@ -671,12 +611,11 @@ Eliphaz said many true things in the wrong way at the wrong time. I can do the s
 
 ### Answer key
 
-1. Tactfully, reminding Job he has helped others and affirming his piety; he came as a friend.
-2. The innocent never perish; those who sow trouble reap it; even fierce lions have their teeth broken.
-3. Speaking generally about the wicked while using Job’s own losses; “his children are crushed... without a defender” points to Job’s children.
-4. Humanity is born to trouble and “the sons of Resheph,” wicked people, mount up in arrogance.
-5. God’s power, care for the needy and discipline are true; but Job is not being punished, and the righteous do suffer.
-6. Job does meet God and is restored, but by new understanding, not confession, and Eliphaz ends up rebuked.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Tactfully: Job has strengthened others, so now let someone speak to him, and Eliphaz affirms Job’s piety and blameless ways. He comes as a friend, trying to comfort Job and lead him to repent so God will restore him.
+2. Retribution was the shared framework he believed explained everything, and he insists it still holds: “Who, being innocent, has ever perished?” Those who plow trouble and sow it reap it, and even the fierce lion’s teeth are broken.
+3. Eliphaz says trouble does not sprout from the ground; it comes from human wickedness (“the sons of Resheph” mount up in arrogance), not chance. His veiled point is that Job’s troubles must come from Job’s own sin.
 
 ## Lesson 10: Eliphaz and the Night Spirit (Job 4:12–21)
 
@@ -731,17 +670,11 @@ Job 4:12–21 · Job 15:14–16 · Job 20:2–3 · Job 22:3 · Job 25:2–6 · 1
 
 ### Review questions
 
-1. What does the night spirit tell Eliphaz?
-2. Why is the masculine form of *ruach* significant here?
-3. List the signs that the spirit is not from God.
-4. How does the spirit’s message distort the doctrine of total depravity?
-5. How is the spirit’s message like Satan’s in the prologue?
-6. Where do the friends echo the night spirit later in the book?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why should we be cautious about treating private experiences as revelation?
-2. How do you test spiritual experiences against Scripture?
+1. Summarize in your own words the doctrine of total depravity. How does the teaching of the “night spirit” go beyond that?
+2. What is the “spirit’s” attitude toward humans and creation in general? How is that different from God’s attitude? When you have God’s attitude toward people, how does it make a difference in the way you act toward people in your family, your community and the world?
+3. What does “nihilism” teach about reality and the meaning of life? What evidence do you see of the effects of nihilism in culture today? How is a Biblical worldview different? How do you communicate the gospel to people you talk to that have a nihilist perspective on life? What questions can you ask them that can begin to make them curious about who God is?
 
 ### So what for my faith?
 
@@ -749,12 +682,11 @@ Not every “spiritual” voice speaks for God. A message that leaves me feeling
 
 ### Answer key
 
-1. No human can be just before God; God trusts not even his angels; humans of clay perish like moths, and their death is of no importance.
-2. Only in 1 Kings 22, the lying spirit, is *ruach* masculine; it marks an independent spirit being, not God’s Spirit.
-3. No “fear not”; it is like a nightmare; it brings a “stolen” word; it brings no peace (unlike Ps 17:15); it remains shapeless.
-4. It turns universal sinfulness into the claim that humans and even angels are worthless, that God despises creation, and that goodness does not exist.
-5. Both assume no one can truly love God or be good; both are cynical and nihilistic about humans.
-6. Eliphaz in 15:14–16 and 22:3; Zophar’s “spirit” in 20:3; Bildad’s “maggot” and “worm” in 25:4–6.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection.) Total depravity means sin affects every part of human nature. The night spirit twists this into nihilism: God despises all creation, even angels, trusts no one, humans are loathsome because they are physical, their death is of no importance, and goodness does not exist.
+2. The spirit says humans are worthless dust, crushed like a moth, and God despises his creation. God, by contrast, trusts that Job’s godliness is real and delights in his works. (Personal reflection; no set answer.)
+3. Nihilism denies any goodness, virtue, beauty or meaning; the spirit’s message says pursuing a devout life is pointless. A biblical worldview holds that God made creation good, values the work of his hands and will not lose it. (Personal reflection; no set answer.)
 
 ## Lesson 11: Job Responds to Eliphaz (Job 6–7)
 
@@ -807,17 +739,13 @@ Job 6–7 · Psalm 8 · Psalm 13:1 · Psalm 104:9
 
 ### Review questions
 
-1. What does Job mean by comparing his friends’ answers to tasteless food?
-2. Why does Job wish God would kill him, and what consolation would he have?
-3. How does the image of the wadi describe the friends?
-4. What hard facts does Job ask his friends to face in 7:1–6?
-5. What does Job mean by “Am I the sea, or the monster of the deep?”
-6. How does Job turn Psalm 8 upside down?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job says his friends' words are tasteless. What do suffering people actually need from friends?
-2. When has a friend's presence helped you more than their words?
+1. In verse 6, what does Job compare Eliphaz’s speech to? Why is Eliphaz’s speech unsatisfying to Job?
+2. Does Job reject the doctrine of retribution because of what he is experiencing? Why or why not?
+3. Why does Job think that his friends have failed him? Have you previously misunderstood someone’s situation? What do you do to determine what counsel you should give to someone?
+4. Job addresses God directly. What is a Psalm that you know of in which the Psalmist addresses the Lord directly? What is a current situation in your life where you need to address God directly?
+5. What is the difference between what the Psalmist is saying in Psalm 8:4-8 and what Job is saying in Job 7:17-21?
 
 ### So what for my faith?
 
@@ -825,12 +753,13 @@ Job shows me that honest, raw prayer is still prayer. The friends talked about G
 
 ### Answer key
 
-1. Their explanations give no satisfaction because they do not fit his case; they are like unsalted food or egg white.
-2. To end his suffering while still having kept faith; he could die knowing he had not denied God’s words.
-3. Like streams that flow in good times and dry up when needed, the friends were present in prosperity but offer nothing now.
-4. That many people live lives of hard labor, misery and suffering that retribution cannot explain.
-5. Is he some chaotic, deadly power that God must guard and beat down?
-6. Psalm 8 rejoices that God notices and honors humans; Job complains that God’s constant attention is scrutiny looking for reasons to strike.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. To tasteless food: food without salt or the tasteless white of an egg, which makes him sick (6:6–7). It is unsatisfying because it applies retribution to a case it does not fit; Job is innocent.
+2. No. He still holds the framework, which is not wholly false but inadequate; it simply does not fit his case, so he cannot reconcile who he is with what is happening.
+3. They withheld kindness and were like desert wadis, raging in the rainy season but dry when caravans needed water. He asked only for comfort and understanding, but they reproved an innocent man and treated him as a non-person. (Personal reflection; no set answer.)
+4. (Personal reflection.) Psalm 8 is one Job echoes; the psalmists, like Job, pray very directly to God, while the friends never pray.
+5. Psalm 8 marvels that the Creator notices frail humans and crowns them with glory. Job asks, “What is man, that you make so much of him... test him every moment?” For him God’s attention feels like a hunter’s scrutiny, a cause of terror rather than wonder.
 
 ## Lesson 12: Bildad Speaks (Job 8)
 
@@ -871,17 +800,10 @@ Job 8 · Psalm 1:1–3 · Jeremiah 17:5–8
 
 ### Review questions
 
-1. How does Bildad’s opening differ from Eliphaz’s?
-2. What does Bildad say about Job’s children, and why is it so cruel?
-3. What is Bildad’s conservative appeal, and what is right and wrong about it?
-4. What do the images of papyrus and the spider’s web teach?
-5. How does Bildad use the image of the well-watered plant, and where else does it appear?
-6. What is the main flaw in Bildad’s conclusion?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Bildad says Job's children died for their sins. Why is that so cruel?
-2. What is wrong with assuming that suffering always means punishment?
+1. To what truth was Bildad referring when he referred to what the former generations learned? Why was he misapplying it in Job’s case? Have you misapplied a spiritual truth to your life or someone else’s? What can you do to prevent this happening in the future? (e.g., asking more questions, listening better, taking time to reflect and pray, asking for the guidance of the Spirit, etc.)
+2. Why does the Bible use the imagery of a tree to describe the life of the righteous? In what ways does this metaphor describe your life? What parts of your life does God want you to change so that your life can be describe as a flourishing tree?
 
 ### So what for my faith?
 
@@ -889,12 +811,10 @@ I value what earlier generations of believers learned, and I should. But traditi
 
 ### Answer key
 
-1. Eliphaz was tactful; Bildad attacks directly, calling Job’s words wind and implying blasphemy.
-2. That they died for their own sins; he says it to a father who just lost all ten children violently.
-3. Learn from earlier generations; wise in itself, but he misapplies it and ignores questions the ancestors never resolved.
-4. Those who forget God wither and their trust fails, like plants without water or a web that gives way.
-5. A plant torn from its spot is disowned by it; the righteous tree by streams appears in Psalm 1 and Jeremiah 17.
-6. He makes God’s justice automatic and immediate, ignoring that the righteous often suffer and the wicked thrive.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The tested wisdom of past generations: those who forget God perish like papyrus without water, and God does not reject the blameless. Holding to such truths is wise, but Bildad misapplied them to an innocent man and made God’s justice automatic, refusing to face a question the ancestors never resolved. (Personal reflection; no set answer.)
+2. A tree planted by streams of water (Psalm 1:3; Jeremiah 17:5–8) pictures one whose life is rooted in God and flourishes, while the godless wither like reeds without water. (Personal reflection; no set answer.)
 
 ## Lesson 13: Job Responds to Bildad (Job 9–10)
 
@@ -941,17 +861,11 @@ Job 9–10 · Psalm 8 · Psalm 139:1–16 · Exodus 32:12 · Genesis 1:31 · Gen
 
 ### Review questions
 
-1. How does Job describe God’s power in 9:2–10, and is he being sarcastic?
-2. Why does God’s power terrify Job instead of comforting him?
-3. What does Job mean by “He destroys both the blameless and the wicked”?
-4. What does Job wish for in 9:33, and why is it important?
-5. Why does Job ask, “Do you have eyes of flesh?” How does this point to Christ?
-6. How does Job use Psalm 139 and the creation story in chapter 10?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job never doubts God's power; it is what frightens him. How can God's power be both comforting and frightening?
-2. What does Job's longing for a mediator point toward?
+1. Why does Job’s view of God become terrifying to him? When his friends try to comfort him, why are their comments about God a source of terror to Job?
+2. When Job prays in chapter 10, Job asks for someone who can identify with him. What would be necessary for someone to be a mediator for Job? How does this point to the coming of Christ?
+3. In Job’s prayer, how does he take the teachings of one of the psalms and interpret it as something negative and terrifying? Have there been situations where you have felt like Job did?
 
 ### So what for my faith?
 
@@ -959,12 +873,11 @@ Job longed for someone who could stand with God and also know human weakness. I 
 
 ### Answer key
 
-1. He moves mountains, shakes the earth, commands the sun, made the heavens, sea and constellations; Job means it sincerely.
-2. If God treats the innocent as guilty, nothing can check him and there is no escape.
-3. Suffering falls on good and bad alike; he sees no evident justice in how calamity falls.
-4. A mediator to stand between him and God; it is the first step toward hope in a heavenly redeemer.
-5. He wonders if God understands human frailty; a true mediator must be both divine and human, as Jesus is.
-6. He echoes Psalm 139’s knitting in the womb and creation’s “good,” but turns them into complaints that God made him only to destroy him.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Job never doubts God’s unlimited power; that is what terrifies him. If the Almighty treats an innocent man as guilty, no one can stop him or call him to account. The friends’ comforting words about God’s power only mean there is no escape if he strikes the innocent.
+2. Someone who could stand between God and humans, laying a hand on both, and who knows human frailty (“Do you have eyes of flesh?”). That points to Jesus, both God and man.
+3. He echoes Psalm 139’s wonder at being shaped in the womb (“Your hands shaped me... will you now turn me to dust?”), but where the psalmist finds comfort in God’s constant presence, Job finds no escape from it. (Personal reflection; no set answer.)
 
 ## Lesson 14: Zophar’s Speech and a Summary of Cycle 1 (Job 11)
 
@@ -1008,17 +921,12 @@ Job 11 · Job 6:5 · Job 39:5–8 · Jeremiah 13:23
 
 ### Review questions
 
-1. What does Zophar accuse Job of, and how does he exaggerate?
-2. In what ways are Zophar’s words ironically true?
-3. What does Zophar mean by the wild donkey proverb?
-4. How does God’s description of the wild donkey contrast with Zophar’s view?
-5. How does the friends’ tone change across the first cycle?
-6. What are the four main lessons of the first cycle?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why is Zophar's anger so unhelpful?
-2. How do you respond when someone's pain makes you uncomfortable?
+1. What does Dr. Garrett mean when he says that what Zophar says is correct, but not in the way he expects?
+2. What metaphor does Zophar use to describe a stubborn fool? How does he apply this to Job?
+3. When God describes a wild donkey, what characteristics does he focus on? How is this different from Zophar?
+4. Why is Job in an intellectual crisis? What have his friends done to help him or make his situation more difficult?
 
 ### So what for my faith?
 
@@ -1026,12 +934,12 @@ Zophar wanted to tame Job, to get him back in line and make the world tidy again
 
 ### Answer key
 
-1. Of mocking God and claiming purity; Job is anguished and confused, not mocking.
-2. Job is pure in God’s sight; God will speak; God’s ways are beyond Job; but not in the way Zophar expects.
-3. A stubborn fool can never become wise, any more than a wild donkey can be born human.
-4. God praises the wild donkey’s freedom and strength as good; Zophar treats wildness as something to tame.
-5. From tactful suggestion (Eliphaz) to open doubt (Bildad) to direct hostility (Zophar).
-6. Rising hostility; the night spirit as foundation; a perversion of true doctrine mixed with truth; Job in intellectual crisis but not rejecting God.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Zophar wishes God would speak and says God’s mysteries are higher than heaven and deeper than Sheol. God will speak, with questions about creation, but not to list Job’s sins, and he will rebuke the friends. Even Zophar’s mocking “You say, ‘I am pure in your sight’” is true, as God said in the prologue.
+2. A wild donkey’s colt: a witless man can no more become wise than a wild donkey’s colt can be born human. He turns Job’s own image of the braying donkey into an insult, calling Job a stubborn fool who must be tamed and repent.
+3. God set the wild donkey free, gave it the wasteland, and it laughs at the tamed donkeys in town (39:5–8). God delights in the wildness he made, while Zophar wants everything tamed and in its place.
+4. Job shares the friends’ retribution premise but knows he is innocent, so his framework has collapsed. The friends made it worse, moving from tactful suggestion to open doubt to direct hostility, building on the night spirit’s claim that humans are foul and righteousness impossible.
 
 ## Lesson 15: Job Begins the Second Cycle (Job 12–14)
 
@@ -1086,17 +994,12 @@ Job 12–14 · Luke 1:46–55 · Mark 12:18–27 · Daniel 12:2 · 1 Corinthians
 
 ### Review questions
 
-1. What does Job mean by “ask the animals”?
-2. Why does Job repeat traditional teaching about God’s power in 12:10–25?
-3. How are the friends “showing partiality” to God?
-4. What does “Though he slay me, yet I will hope in him” reveal about Job’s faith?
-5. How does Job contrast a tree and a human being?
-6. Why does Garrett say taking death seriously is important, and what is the Bible’s answer to death?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job insists that the world is full of injustice. Why does honesty about that matter for faith?
-2. How does Job keep faith while facing hard facts?
+1. What does Job mean when he says to his friends, “wisdom will die with you.?”
+2. What is Job accusing his friends of in 13:8 when he says, “will you show him [God] partiality?”
+3. In Job’s statement of faith in 13:14-19, why is this a statement of faith in God, not just in himself? Why is this a step forward in his journey?
+4. How does Job describe death as a significant problem? How does he foreshadow God’s solution in 14:14-15?
 
 ### So what for my faith?
 
@@ -1104,12 +1007,12 @@ Job 12–14 · Luke 1:46–55 · Mark 12:18–27 · Daniel 12:2 · 1 Corinthians
 
 ### Answer key
 
-1. Nature shows the strong devouring the weak without penalty; the world is plainly unjust.
-2. To show he already knows their theology and to show that, true as it is, it does not apply to him.
-3. By lying about Job’s guilt, a man they know to be good, to protect their idea of God’s justice.
-4. He will keep trusting God even if God kills him, while still maintaining his innocence; the answer lies in God himself.
-5. A cut tree can sprout again from its stump, but a man dies and does not rise.
-6. Death is a real enemy, not a doorway to be shrugged off; the Bible’s answer is God’s power to raise the dead.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Sarcasm: “You are the people, and wisdom will die with you!” They act as if they alone possess wisdom; Job says he knows as much as they do.
+2. Of speaking deceitfully for God and taking his side unfairly: lying about a man they know to be good in order to defend their doctrine about God.
+3. “Though he slay me, yet I will hope in him”: Job clings to God himself, despite all the evidence and the collapse of his old system, not merely to his own innocence. It shows the solution lies in God, known and trusted, not in a doctrinal formula.
+4. Death is a dread enemy: humans are few of days and full of trouble, and unlike a cut tree that can sprout again, a man lies down and does not rise. Yet he asks, “If a man dies, will he live again?” and pictures waiting for his renewal, when God would call and he would answer, because God longs for the work of his hands, a hint of resurrection.
 
 ## Lesson 16: Eliphaz’s Second Response (Job 15)
 
@@ -1153,17 +1056,12 @@ Job 15 · Job 9:20 · Job 4:17–19 · Proverbs 1:10–19 · Proverbs 7:24–27
 
 ### Review questions
 
-1. How does Eliphaz turn Job’s words in 9:20 against him?
-2. What is good about the tradition of the elders, and what is its limit?
-3. Which part of 15:14–16 comes from the night spirit rather than tradition?
-4. How does Garrett define heresy, and what example does he give?
-5. How does the poem in 15:20–35 portray Job?
-6. What warning does Eliphaz’s progression give us?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Eliphaz mixes truth with accusation. How can we tell godly rebuke from false accusation?
-2. How do you respond when you are wrongly accused?
+1. How did Eliphaz try to use Job’s own words against him?
+2. What part of the teaching of the night spirit is Biblical? What part is not Biblical?
+3. Why does Eliphaz describe Job as being overweight?
+4. What causes Eliphaz and the other friends to become cynical and misanthropic? What is the warning to us? How do you avoid becoming like Job’s friends and the Pharisees?
 
 ### So what for my faith?
 
@@ -1171,12 +1069,12 @@ Eliphaz shows how a good person can slide into cruelty while defending the faith
 
 ### Answer key
 
-1. Job said even his own mouth would condemn him before God; Eliphaz takes it as Job confessing his guilt.
-2. It preserves hard-won moral wisdom; but it does not answer every question, including Job’s.
-3. That God trusts not his holy ones and the heavens are impure.
-4. A biblical truth distorted, exaggerated or mixed with error; the Arians kept Christ’s humanity but denied his deity.
-5. Each line matches Job’s suffering: torment, marauders, despair, fire, lost wealth, no children; it implies he is the wicked man.
-6. Defending doctrine in anger leads to hatred and false accusation, the path of the friends and the Pharisees.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Job had said his own mouth would condemn him because God had confounded him (9:20); Eliphaz says, “Your own mouth condemns you,” meaning Job’s words prove his guilt.
+2. Human sinfulness is real and biblical. But the claims that God places no trust in his holy ones, that the heavens are not pure, and that humans are nothing but evil, drinking evil like water, are not; humans also show compassion, honesty and conscience.
+3. In his poem on the wicked man, a face “covered with fat” is a mark of wealth and success in a world of constant hunger; it is a veiled reference to rich Job, now in ruins.
+4. Misapplied doctrine defended in anger, blended with the night spirit’s cynicism. The warning: if doctrinal disputes make us angry and hateful, quick to charge opponents with sins, we are following the three friends and the Pharisees who condemned Jesus. (Personal reflection; no set answer.)
 
 ## Lesson 17: Job and Bildad Speak (Job 16–18)
 
@@ -1228,17 +1126,12 @@ Job 16–18 · Job 9:33 · Hosea 14:9 · Hebrews 7:25 · Proverbs 26:27
 
 ### Review questions
 
-1. Describe the chiastic structure of Job 16–17 and its center.
-2. What does Job say he would do if he were in his friends’ place?
-3. Why can Job not simply call corruption his father and accept death?
-4. How do the mob, the friends and the righteous each respond to Job’s suffering?
-5. What does Job confess in 16:19–21, and how is it fulfilled in Christ?
-6. How does Bildad’s portrait of the wicked man point at Job?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. "My witness is in heaven." What does that confession mean for Job, and for you?
-2. How does Job's hope grow even as his suffering continues?
+1. As Job begins, how does he characterize what his friends have said to him? What does he say he would say to them if they were in his situation? How can you be an encouragement to someone you know who is going through trials?
+2. What is the central thought of Job’s confession of faith in 16:18-21? How does Jesus meet this need? How have you experienced this in your life?
+3. What is the central metaphor that Bildad uses in his speech? How does he think it applies to Job?
+4. Why does Job say that the righteous are appalled when they see what is happening to him? Why does Bildad think that the righteous are appalled when they see what is happening to Job?
 
 ### So what for my faith?
 
@@ -1246,12 +1139,12 @@ Job, abandoned by friends, said, “My witness is in heaven.” I can say that w
 
 ### Answer key
 
-1. Paired sections (the friends’ and Job’s speech; enemies against him; lament and readiness to die) surround the center, Job’s confession of a heavenly witness.
-2. He would encourage and comfort them, not argue.
-3. Giving up would abandon any hope of vindication; he must hold onto hope beyond death.
-4. The mob jeers; the friends’ minds are closed and they will not triumph; the righteous are appalled but hold to their ways.
-5. That he has a witness and advocate in heaven pleading his case before God; Jesus is our advocate and intercessor.
-6. The skin-devouring disease, fire, withered roots, no offspring and lost name all match Job’s losses.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. “Miserable comforters are you all!” If their places were reversed, he says, he would encourage them and his words would bring relief. (Personal reflection; no set answer.)
+2. “My witness is in heaven; my advocate is on high,” one who would argue a man’s case with God as one pleads for a neighbor. Job has moved from wishing for a mediator to confessing one. Jesus meets this need as our high priest who lives to intercede for us, fully human and able to speak to God as an equal (Hebrews 7:25). (Personal reflection; no set answer.)
+3. The proverbial wicked man: his lamp is snuffed out, he is caught in his own snares, disease (“death’s firstborn”) eats his skin, fire falls on his tent, his roots dry up, and he leaves no name or offspring. Each line points at Job, as if his suffering proves he is that wicked man.
+4. Job says the upright are appalled at the injustice of his suffering, yet the righteous hold to their way; his suffering troubles them but does not turn them from God. Bildad says people west and east are appalled at the severity of the wicked man’s judgment.
 
 ## Lesson 18: Job’s Fond Hope (Job 19)
 
@@ -1301,17 +1194,14 @@ Job 19 · Job 9:33 · Job 16:19 · Isaiah 44:6 · Isaiah 48:12 · Isaiah 9:6–7
 
 ### Review questions
 
-1. How is Job 19 structured, and why does that make the confession stand out?
-2. Why do the friends keep attacking Job?
-3. What image does Job use for God’s treatment of him in 19:7–12?
-4. What does Garrett mean by translating “the Last One will rise against the dust”?
-5. How does 19:25–27 bring together Job’s earlier hopes?
-6. How does messianic hope in Job differ from the rest of the Old Testament?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. "I know that my Redeemer lives." How does Job 19 point to Christ?
-2. Where do you need to hold on to that hope today?
+1. Why do Job’s friends continue to try to force him to repent? What is Job’s response in 19:2-6?
+2. Who does Job say has abandoned him and not been compassionate to him? What is a time in your life where you felt abandoned during a time when you were suffering? Who is a person that is in your sphere of influence that is suffering that you can be an encouragement to?
+3. How does the way that Job experienced “righteous” suffering relate to examples in the New Testament?
+4. In Job’s confession of faith in God, why does he proclaim his hope and faith in God even though he has just spoken about how he is completely miserable and broken and considers himself to be attacked and treated unjustly by God?
+5. What are the two universal human needs that Job points to throughout the book? What is the answer to these needs?
+6. How is the messianic theology of Job different from the rest of the Bible? What is the problem and the solution according to Job?
 
 ### So what for my faith?
 
@@ -1319,12 +1209,14 @@ Job’s greatest words came at his lowest point. When everything was gone, he sa
 
 ### Answer key
 
-1. Two appeals for mercy enclose a catalog of misery; the speech then rises to the confession, so it bursts out of the darkest point.
-2. Fear that their doctrinal world will collapse, and anger at being contradicted; they want to win.
-3. A city under siege, surrounded by God’s troops with no escape.
-4. The Redeemer, the divine “Last One,” will rise up and overcome death and mortality.
-5. It joins the hope of an intercessor (9:33; 16:19) with hope beyond death in one Redeemer who brings resurrection.
-6. Elsewhere it comes through Israel’s election and David’s line; Job reaches it through the human condition, God’s nature and death, without mentioning Israel.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. They fear that their doctrinal house of cards will collapse, and they are angry that their exaggerated doctrine is contradicted. Job asks how long they will torment him, says they have reproached him ten times, says that even if he had erred it is his own concern, and insists that God has wronged him.
+2. His family, acquaintances, guests, servants, even his wife and little boys, and his intimate friends. (Personal reflection; no set answer.)
+3. All righteous suffering is in some sense borne alone before God, as Jesus in Gethsemane. Yet believers are called to share and comfort others’ suffering, as Paul’s companions did and as Matthew 25:35–36 calls for; Job’s friends refused.
+4. His faith reaches beyond his present misery to a living Redeemer, the “Last One” who will rise against the dust and overcome death, so that after death Job will see God with his own eyes and find him no stranger. At his lowest point his hope rests on God, not on his circumstances.
+5. An intercessor between us and the high God, and redemption from death. Job finds both in one person, the Redeemer, fulfilled in Christ.
+6. Elsewhere messianic hope flows from Israel’s election, the promise to David and the prophets’ son and branch. Job never mentions Israel, the covenants or David; it reaches the same need from the human condition, God’s nature and the reality of evil and death. The problem is our need for a mediator and for deliverance from death; the solution is a Redeemer who is both.
 
 ## Lesson 19: Zophar Declares Job to Be God’s Enemy (Job 20)
 
@@ -1364,17 +1256,11 @@ Job 20 · Job 16:13 · Job 19:25 · Psalm 37:10, 35–36 · Habakkuk 2:5–17 ·
 
 ### Review questions
 
-1. What appeal does Zophar open with?
-2. What three main metaphors does Zophar use for the fate of the wicked?
-3. How are these metaphors biblical?
-4. How does Zophar use Job’s own words against him?
-5. How does 20:11 respond to Job’s confession in 19:25?
-6. What warning does Garrett draw from Zophar’s speech?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Zophar's teaching sounds orthodox but is aimed wrongly. How can sound doctrine be misused?
-2. How do we keep our theology from becoming a weapon?
+1. What characteristics of a dream does Zophar use when describing a godless person? How is that consistent with the doctrine of retribution?
+2. What metaphors does Zophar use to describe the wicked? What previous statements of Job is he referring to in order to accuse Job of being wicked?
+3. What is the warning that Dr. Garrett gives by using Zophar as an example? How does the leading of the Spirit help us to avoid this? What are you doing daily to know what the Bible says and to listen to the voice of the Spirit in your life?
 
 ### So what for my faith?
 
@@ -1382,12 +1268,11 @@ It is possible to quote nothing but Bible verses and still do wrong. Zophar neve
 
 ### Answer key
 
-1. An appeal to ancient tradition: this is how it has always been since humans were placed on earth.
-2. A fleeting dream, eating that turns to poison, and God as a warrior.
-3. Similar images appear in the Psalms (the wicked vanish) and Habakkuk (the greedy consumer judged).
-4. He takes Job’s complaint that God’s archers surround him and says that is what happens to the wicked.
-5. Job hopes his Redeemer will rise against the dust; Zophar says the wicked man’s vigor will just lie in the dust.
-6. True Scripture can be misused as a weapon when we are angry or want to win, applying it where it does not fit.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The joy of the godless is brief: though his head reaches the clouds, he perishes and flies away like a dream, no longer found. That fits retribution: the wicked may seem to prosper, but only briefly, and are soon punished.
+2. Evil is sweet in his mouth but turns to serpent’s venom, and he must vomit up the riches he swallowed; God the warrior pierces him with a bronze arrow; fire and flood destroy his house. The arrows echo Job’s complaint that God’s archers surround him (16:13), and “his youthful vigor will lie with him in the dust” contradicts Job’s hope that his Redeemer will rise against the dust (19:25).
+3. True Bible teaching used as a club where it does not apply becomes a weapon of injustice; even the devil quoted Scripture (Matthew 4:6), and angry people can club each other with true verses. (Personal reflection; no set answer.)
 
 ## Lesson 20: Job Begins the Third Cycle (Job 21)
 
@@ -1436,17 +1321,13 @@ Job 21 · Psalm 73:3–14
 
 ### Review questions
 
-1. Why doesn’t the book end after Job’s confession in chapter 19?
-2. What does Job mean when he tells the friends, “Don’t be stupid”?
-3. How does Job describe the life of the wicked in 21:7–16?
-4. Why does Job reject the idea that God punishes the children of the wicked?
-5. What point does Job make about death in 21:23–26?
-6. How does Job answer the friends’ appeal to the elders?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job's personal hope is settled, but the problem of evil in the world remains. How do you live with unanswered questions?
-2. Why do the wicked sometimes prosper?
+1. Why is Job confident that he will ultimately be redeemed? What is Job still wrestling with and why?
+2. At the beginning of Job’s speech, what does he say is the reason that his friends should be frightened?
+3. What is the problem that Job describes in verses 7-16? In what ways do you see the same thing happening today?
+4. In Job 21:22-26, what does Job say is unfair about everyone dying and becoming food for worms?
+5. Why do the three friends consider their beliefs to be consistent with scripture? What does Job say to show that their view is incomplete?
 
 ### So what for my faith?
 
@@ -1454,12 +1335,13 @@ Job refused to pretend that life is fair. Neither should I. Many who ignore God 
 
 ### Answer key
 
-1. The Redeemer settles Job’s personal hope, but the broader problem of injustice in the world remains.
-2. Stop denying obvious facts; look at him and at the world, and be appalled.
-3. They live long, have many thriving children and herds, celebrate, die in peace, and still reject God.
-4. Punishing children does not punish the wicked themselves, who are already dead and do not care.
-5. Good and wicked, happy and miserable, all die and lie in the dust alike; death does not fix the unfairness.
-6. He appeals to what travelers everywhere report: corrupt rulers prosper and are honored in death.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He has confessed a living Redeemer who will vindicate him and raise him from death, which settles his personal hope. But the problem of evil in the world remains: injustice is everywhere and the wicked often prosper, so he keeps wrestling with it.
+2. They should be appalled and clap their hands over their mouths at what has happened to him, because if an innocent man suffers like this, their whole theological world should collapse too.
+3. The wicked prosper: they grow old and powerful, see their children established, their herds breed and their children dance, and they die in peace, all while telling God to leave them alone. (Personal reflection; no set answer.)
+4. One person dies in full vigor and at ease, another in bitterness never having tasted good, yet both lie side by side in the dust covered by worms. If good and wicked simply die alike, death does not fix life’s unfairness.
+5. They rely on the tradition of the elders and on Scripture’s teaching that God punishes the wicked. Job appeals to the whole world’s testimony: ask the travelers; everywhere corrupt rulers prosper, escape calamity and are buried with honor.
 
 ## Lesson 21: Eliphaz’s Furious Final Speech (Job 22)
 
@@ -1504,17 +1386,13 @@ Job 22 · Job 21:14–16 · Job 7:19 · Job 10:6, 14 · Job 14:3, 6 · Job 1:16 
 
 ### Review questions
 
-1. Why does Eliphaz’s claim that righteousness does not benefit God undercut his own argument?
-2. How is “Is it for your piety that he rebukes you?” ironically true?
-3. What sins does Eliphaz accuse Job of, and why were they serious in Israel?
-4. How does Job’s actual speech contradict the claim that he thinks God doesn’t see?
-5. How does Eliphaz twist Job’s words from chapter 21?
-6. What is the irony in Eliphaz’s final promise about intercession?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Eliphaz invents sins to fit his theory. When are we tempted to make facts fit our assumptions?
-2. What does this teach about humility in counseling others?
+1. How does it benefit God when you live your life in a righteous way?
+2. How does Dr. Garrett summarize the nihilist theology of the, “night spirit?”
+3. What does Eliphaz say to twist Job’s words, be cruel to him and attribute things to Job that Job did not say? How do you respond to people when they do that to you?
+4. When someone who was poor was forced to borrow money to survive, what did they often offer as collateral? Why did Jewish law require that it be returned each night? Who is there in your sphere of influence that God wants you to help? How does he want you to do it in a way that is productive and compassionate? [12 minutes]
+5. How was the Jewish essence of the concept of righteousness more than avoiding certain activities? What does Eliphaz accuse Job of not being righteous?
 
 ### So what for my faith?
 
@@ -1522,12 +1400,13 @@ God is not indifferent to my righteousness. He takes joy in it, as a father in h
 
 ### Answer key
 
-1. If righteousness doesn’t matter to God, then sin shouldn’t either, and retribution collapses.
-2. God did allow Job’s suffering precisely because Job was righteous, to prove his faith.
-3. Taking poor men’s cloaks, refusing food and water to the needy, neglecting widows and orphans; righteousness required generosity and protection of the weak.
-4. Job repeatedly complains that God watches him too closely and will not look away.
-5. He quotes Job’s description of the wicked as if it were Job’s own view, and takes Job’s “I stand aloof” for himself.
-6. Job will indeed pray for a guilty man and see him forgiven: Eliphaz himself.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Strictly, we add nothing God lacks; but God loves us and delights in our good, as a parent rejoices in a child’s right choice. Eliphaz wrongly claims human righteousness means nothing to God.
+2. Humans are worthless and foul, God despises his creation and trusts no one, righteousness is impossible, and pursuing a devout life is pointless; Eliphaz now says even human righteousness is of no use to God.
+3. He claims Job said, “What does God know? Thick clouds veil him,” though Job complained God watches him too closely; he quotes Job’s description of the wicked as Job’s own view and takes Job’s “I stand aloof from the counsel of the wicked” for himself; he invents sins, and stabs at the fire that destroyed Job’s flocks. (Personal reflection; no set answer.)
+4. Their cloak. The law required it returned before night (Exodus 22:26–27) because the poor man needed it to sleep in. (Personal reflection; no set answer.)
+5. Old Testament righteousness is positive: generosity, compassion and intercession, as in Abraham with Lot and for Sodom. Eliphaz accuses Job of taking pledges for nothing, stripping the poor of clothing, denying food and water to the hungry, sending widows away empty and crushing orphans.
 
 ## Lesson 22: Job Wants Justice; Bildad Advises Despair (Job 23–25)
 
@@ -1579,17 +1458,13 @@ Job 23–25 · Romans 3:23 · Deuteronomy 19:14 · Deuteronomy 24:19–22 · Rut
 
 ### Review questions
 
-1. Why is Job confident he would be acquitted if he could meet God?
-2. What does Job mean by “when he has tested me, I shall come out as gold”?
-3. How is Job’s experience compared with the young Martin Luther’s?
-4. List several kinds of injustice Job describes in chapter 24.
-5. What partial answer to the problem of delayed judgment does Garrett offer?
-6. What are the three main failings of the friends’ theology?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job longs to meet God face to face. When has God seemed hidden from you?
-2. How did you keep seeking Him in that time?
+1. Why does Job want to state his case before God? How would you state your case before God for the way you are living your life? In what ways does God want you to improve?
+2. Why does Job describe God as a, “terror?” What is the solution that Job is hoping for?
+3. What are some of the examples Job gives of how evil people take advantage of others? What are some examples of ways that evil people have tried to exploit you? How do you deal with the emotions you experience when they aren’t punished right away?
+4. If God judged all evil immediately, there would be no more opportunities for anyone to repent. Who do you know that is not living in relationship to God right now? Are you praying for them? What are you doing to cultivate a relationship and show that you care about them?
+5. How does Dr. Garrett summarize what is wrong with the arguments of the three friends?
 
 ### So what for my faith?
 
@@ -1597,12 +1472,13 @@ Job felt God had become a terror. Many believers have felt the same. The answer 
 
 ### Answer key
 
-1. Because he truly is righteous, and he believes God is just and would find no sin.
-2. God’s testing will prove him pure, like refined gold, because he has kept God’s way.
-3. Both experienced God as a terrifying power they could not appease; both needed reconciliation through a mediator.
-4. Moving boundary stones, stealing flocks, seizing orphans’ and widows’ animals, debt slavery, unpaid laborers, murder, adultery and theft in the dark.
-5. Judging the whole world now would leave no future generations and no room for repentance.
-6. They make God hate his creation, reduce humans to worms, and produce a God no one could love.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He is sure that if he could find God and state his case, the upright could reason with him and he would be acquitted, and the suffering would stop. (Personal reflection; no set answer.)
+2. God is hidden, cannot be found, and does whatever he pleases, so Job is terrified before him. He hopes for reconciliation through a true mediator, the redeemer he has confessed.
+3. The wicked move boundary stones, steal flocks, seize the orphan’s donkey and the widow’s ox, shove the needy off the road, seize infants for debts, and make laborers press olives and tread winepresses while they go hungry and thirsty. (Personal reflection; no set answer.)
+4. (Personal reflection.) Garrett’s partial answer is that judgment now would cut off future generations and the chance to repent.
+5. They affirm God’s majesty but make him a God who abhors creation and people; their doctrine of depravity ends in “man is a maggot... a worm,” ignoring that we bear God’s image and are loved, the theology that made Luther hate God.
 
 ## Lesson 23: Job’s Last Address to the Friends (Job 26–27)
 
@@ -1657,17 +1533,11 @@ Job 26:2–14 · Job 27:1–23 · Job 25:1–6 · Ps 23:5 · Rev 20:13
 
 ### Review questions
 
-1. What does Job mean by asking “Whose spirit spoke from your mouth?”
-2. List three images Job uses for God’s power in Job 26.
-3. Why is Job’s refusal to confess sin in 27:1–6 not arrogance?
-4. How do some scholars rearrange chs. 26–27, and why does Garrett reject this?
-5. Why does Job’s agreement with the friends’ theology create his crisis rather than solve it?
-6. Describe the two journeys traced through the three cycles of speeches.
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Why does Job refuse to make a false confession?
-2. How does integrity matter even in suffering?
+1. How does Job use sarcasm to describe what his friends have told him? How do you avoid giving advice to people that could result in being hurtful or misapplied?
+2. What examples does Job use to describe God as being in control of everything?
+3. In what ways does Job agree theologically with his three friends? Why does this create a theological crisis for him? Have you had experiences in your life that have caused you to have a similar theological crisis?
 
 ### So what for my faith?
 
@@ -1675,12 +1545,11 @@ Job shows that faith can confess God’s greatness and justice while still not u
 
 ### Answer key
 
-1. He suggests their “wisdom” comes not from God but from a dark source, likely the night spirit Eliphaz described.
-2. Any three: he rules Sheol and the sea; hangs the earth on nothing; holds water in the clouds; veils the moon; marks the horizon; makes heaven’s pillars tremble; cuts Rahab to pieces; pierces the gliding serpent.
-3. The book’s premise is that Job really is righteous; confessing hidden sin he did not commit would be a lie.
-4. They give parts to Bildad (whose third speech is very short) or Zophar (who has none). Garrett holds that the friends’ speeches already reached fitting climaxes and that the words fit Job’s own beliefs.
-5. He believes God is great and punishes the wicked, yet he, a righteous man, is suffering; without that belief there would be no contradiction to wrestle with.
-6. The friends descend from compassion into lies, insults, and nihilism; Job rises from cursing his birth to honest faith, compassion for the poor, hope for a mediator, and a confession of God’s power and justice.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. “How you have helped the powerless!” He mocks Bildad’s “comfort,” and “Whose spirit spoke from your mouth?” likely points back to the night spirit. (Personal reflection; no set answer.)
+2. God rules the dead in Sheol and the sea, spreads the northern skies over empty space, hangs the earth on nothing, holds water in the clouds, veils the moon, marks the horizon between light and darkness, makes heaven’s pillars tremble, and cut Rahab to pieces; yet these are only the outer fringe of his works.
+3. He agrees that God is great and punishes the wicked. That is his crisis: believing this while knowing he is innocent, he cannot make sense of his suffering; if he did not believe it, he would have no problem. (Personal reflection; no set answer.)
 
 ## Lesson 24: Secret Wisdom (Job 28)
 
@@ -1736,17 +1605,14 @@ Job 28:1–28 · Job 9:5–10 · Prov 1:7 · Prov 1:20–33 · Prov 6:6–8 · P
 
 ### Review questions
 
-1. Why does Garrett think Job 28 should not be read as Job’s own speech?
-2. What is the point of the long description of mining in 28:1–11?
-3. How does the wisdom of Job 28 differ from Lady Wisdom in Proverbs 8?
-4. Name and explain the three types of wisdom.
-5. How does 1 Corinthians 1 illustrate type 3 wisdom?
-6. How does the closing line “The fear of the Lord, that is wisdom” fit a poem about hidden wisdom?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job 28 says true wisdom is found only in fearing the Lord. Where are you searching for wisdom?
-2. How does this poem reset the whole book?
+1. What is the word picture that begins chapter 28? What remarkable activities are people described as doing? How is this contrasted to the descriptions of animals?
+2. Where are the places that wisdom is not found? How is this related to Proverbs 8:22-31?
+3. How does Dr. Garrett use the examples of promiscuity and laziness to show how we are made according to wisdom? What is another example of a character trait that either helps or hinders people to flourish? How are each of these characteristics demonstrated in God’s character?
+4. How is the type of wisdom in Job 28 different from the kind of wisdom found in Proverbs?
+5. Why is the description of, “Christ, the wisdom of God” in 1 Corinthians an example of the wisdom described in Job 28?
+6. What does the last verse in Job 28 instruct us to do when we don’t understand God’s plan for our life or the world? What is a situation for you that is difficult to do that? What will you do to accomplish the instruction of Job 28?
 
 ### So what for my faith?
 
@@ -1754,12 +1620,14 @@ There are questions about my life that I cannot dig my way to answering, no matt
 
 ### Answer key
 
-1. It is unattributed, unlike every other speech, and it functions as the poet’s interlude dividing the book and pointing to its key theme.
-2. To show human ingenuity: people go where no animal goes and uncover hidden treasures, which sets up the contrast that wisdom cannot be found this way.
-3. Proverbs’ wisdom is built into creation and obvious to anyone; Job 28’s wisdom is hidden from every creature and known only to God.
-4. Type 1: learnable skills; Type 2: moral and practical wisdom for living, visible in creation; Type 3: God’s secret plan, which only he can reveal.
-5. God redeeming the world through his crucified Son confounded everyone, even the apostles; no one could have figured it out until God acted.
-6. It tells us how to live while God’s wisdom stays hidden: keep reverence and integrity, trusting God until he reveals his purposes.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Mining: people dig shafts far from human dwellings, carry lamps into darkness, and bring out silver, gold, iron, copper and lapis lazuli, overturning mountains at their roots. No falcon or lion ever goes where miners go; as image-bearers humans do God-like things no other creature can.
+2. Not in the deep, the sea or the land of the living; it cannot be bought with gold or gems, and Destruction and Death have only heard a rumor of it. By contrast, in Proverbs 8:22–31 Lady Wisdom was present at creation, built into the world and obvious to all.
+3. Promiscuity and laziness obviously damage lives, showing that wisdom is built into the world and into human nature, so living according to it lets people flourish. (Personal reflection; no set answer.)
+4. Proverbs’ wisdom is practical and self-evident (type 2); Job 28’s wisdom is God’s secret, counterintuitive plan (type 3), which no one can discover by searching.
+5. The cross confounded Jews and Greeks, and even Peter and John the Baptist did not grasp the plan; it is God’s hidden wisdom that we could only receive when God acted and revealed it.
+6. “The fear of the Lord, that is wisdom, and to shun evil is understanding”: when we do not understand what God is doing, we hold fast to reverence and integrity while we wait. (Personal reflection; no set answer.)
 
 ## Lesson 25: Job’s Final Discourse (Job 29–30)
 
@@ -1813,17 +1681,12 @@ Job 29:1–25 · Job 30:1–31 · Job 22:6–9 · Job 9:5–10 · Ps 1:3 · Ps 2
 
 ### Review questions
 
-1. What does the order of Job’s longings in 29:2–6 reveal about him?
-2. How does Job 29:12–17 answer Eliphaz’s charges in chapter 22?
-3. What leadership lesson does Garrett draw from 29:21–25?
-4. Why does Job describe society’s outcasts at such length in 30:1–8?
-5. What does Job mean by “God binds me like the neck of my garment”?
-6. What is the significance of Job calling himself a brother of jackals and companion of owls?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job remembers walking with God in better days. How do memories of God's past goodness affect you in hard times?
-2. What does Job's former life teach about using blessing well?
+1. As Job begins his speech, what does he miss the most?
+2. What had Job done to help people in need? How does this demonstrate the essence of the Old Testament ideal of righteousness?
+3. What characteristics of Job made him a good leader? How are you a good leader to people in your sphere of influence? What is something that you can do today to lift someone up and give them joy in their life?
+4. Job begins this discourse by longing for the days when he was close to God. Now he describes God as his enemy who terrifies him. When is a time when you have felt close to God? What caused you to feel like that? When was a time when you felt isolated from God? What caused you to feel like that? How did you overcome it?
 
 ### So what for my faith?
 
@@ -1831,12 +1694,12 @@ Job missed God more than his wealth, and even his reputation. When I lose things
 
 ### Answer key
 
-1. His relationship with God mattered most, then his children, and only then his prosperity; his deepest crisis is spiritual.
-2. Eliphaz accused him of cruelty to the poor; Job says he rescued the poor, cared for orphans and widows, and defended victims against the wicked.
-3. A good leader uses influence to encourage and lift people, so that they welcome his words rather than avoid him.
-4. Following the ancient poetic practice of extended description, he shows how low he has fallen: even these despised people now mock him.
-5. God has gripped him tightly and hemmed him in, so that he cannot escape his suffering.
-6. He has been cast out of human society, alienated and alone like wild creatures of the desert.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. His intimate friendship with God: “Oh, for the days… when God’s intimate friendship blessed my house.” He lists God first, then his children, and only then his wealth.
+2. He rescued the poor and the fatherless, made the widow’s heart sing, was eyes to the blind and feet to the lame, and “broke the fangs of the wicked” by defending victims in court. That active generosity and defense of the weak is the Old Testament ideal of righteousness, and it refutes Eliphaz’s charges.
+3. People waited for his words like spring rain, his smile encouraged them, he comforted mourners, and his presence brought joy, not fear. (Personal reflection; no set answer.)
+4. (Personal reflection; no set answer.) Garrett calls Job’s deepest pain a crisis of faith, a “dark night of the soul,” when God seems absent and prayers seem to hit a bronze ceiling (compare Psalm 22:1).
 
 ## Lesson 26: Job’s Negative Confession (Job 31)
 
@@ -1899,17 +1762,12 @@ Job 31:1–40 · Job 22:6–9, 24–25 · Gen 1:27 · Matt 5:28 · Matt 6:19–2
 
 ### Review questions
 
-1. What is a negative confession, and where does the term come from?
-2. How does the oath formula work, and how should we read “may my wife grind another man’s grain”?
-3. Why does Job begin with lust rather than outward sins?
-4. What does 31:15 teach about the dignity of servants, and why was that distinctive in the ancient world?
-5. What does “raising my hand against the fatherless” in court refer to?
-6. Why does Garrett insist Job’s negative confession is true and important for reading the book?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job's oaths in chapter 31 cover even hidden sins like lust. What does integrity of heart look like for you?
-2. Which of Job's commitments challenges you most?
+1. What are the sins that Job says that he has not committed? In what ways has the Lord helped you to become the kind of person that acts with honesty and integrity? What areas has the Spirit convicted you about? What are you doing to change?
+2. What are examples of Job treating people fairly and kindly who are subordinates to him? How do you treat people fairly and kindly that are in a lower class, either economically, socially or professionally?
+3. How is the Bible distinctive from ancient cultures in teaching that all people have equal value before God? How is this illustrated today in the contrast of laws and cultures of countries based on Judeo-Christian values from countries that are based on other world religions?
+4. In conclusion, Dr. Garrett said that it’s likely that Job gave his negative confession because he thinks he may die soon. What do you think would be important for you to say to people before you die?
 
 ### So what for my faith?
 
@@ -1917,12 +1775,12 @@ Job’s integrity reached into hidden places: his eyes, his attitude toward enem
 
 ### Answer key
 
-1. A list of sins the speaker swears he did not commit; the term comes from Egyptian texts in which the dead claim innocence before the gods.
-2. “If I did this, may that disaster happen to me” is a solemn way of saying “I absolutely did not do it”; the curse is not meant literally.
-3. Lust is an easy, hidden sin of the heart; guarding against it shows his integrity reached even where only God could see.
-4. Master and servant were formed by the same God, so servants deserve justice; elsewhere people were ranked as more or less human, with only the king as the god’s image.
-5. Swearing falsely, using one’s influence in court, to seize a poor person’s land or enslave them under cover of law.
-6. God never accuses Job of any of these sins, so the book is not about hidden sin; the chapter reminds the reader Job is righteous and serves as his last testament.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Lust (a covenant with his eyes), fraud and cheating in business, adultery, injustice to servants, neglect of the poor, using his influence in court against the poor, trusting in gold, worshiping the sun or moon, gloating over an enemy’s ruin or cursing anyone, inhospitality, hypocrisy, and unfairness to his tenants. (Personal reflection; no set answer.)
+2. He heard the grievances of his male and female servants and set things right; he fed widows and orphans, clothed the needy, raised orphans like a father, never used the courts against the poor, kept his door open to travelers, and was a fair landlord. (Personal reflection; no set answer.)
+3. Job says the one who made him in the womb made his servants too, reflecting Genesis 1’s teaching that all humans bear God’s image. Ancient cultures called only the king the image of a god and ranked people as more or less human. (Personal reflection; no set answer.)
+4. (Personal reflection; no set answer.) Garrett compares Job 31 to a last testament, like Samuel’s farewell (1 Samuel 12:3).
 
 ## Lesson 27: The Elihu Speech (Job 32–37)
 
@@ -1976,17 +1834,11 @@ Job 32:1–22 · Job 33:1–33 · Job 34:6–13 · Job 36:4–17 · Job 4:2–9 
 
 ### Review questions
 
-1. Why was Elihu angry with both Job and the three friends?
-2. Give two examples of Elihu’s overconfidence, and explain how they clash with Job 28.
-3. Show how Elihu’s teaching on suffering repeats what the friends already said.
-4. What is ironic about Elihu’s praise of night visions?
-5. What evidence suggests the book deliberately sidelines Elihu?
-6. According to Garrett, why are the Elihu speeches in the book at all?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Elihu claims to have the answers. Why are young, confident voices sometimes wrong and sometimes helpful?
-2. What, if anything, does Elihu add to the conversation?
+1. Elihu claims to have more wisdom and insight than Job or the three friends. In 36:4, he says that he is, “perfect in knowledge.” Have you had a situation in your life where you were convinced you understood something completely and found out later you were wrong? How do you manage the tension of being confident in what scripture says and what the Spirit reveals to you with the possibility that because of your limited perspective and your own motives that sometimes you may be wrong?
+2. Elihu boasts that his speech is long. What does Proverbs and Ecclesiastes say about verbosity? When people are talking to you, are you focusing on what they are saying or just on how you want to respond to them? When you are having a conversation, do you ask more questions or make more statements? When someone makes a comment to you, is your first response to give your opinion or to ask them a question?
+3. Elihu, like the three friends, assumes that Job is suffering because God is punishing him for sins he has committed. Do you make assumptions about others’ relationship to God based on their apparent circumstances? What are you doing on a regular basis to ask God and respond to the leading of the Spirit to know how he wants you to interact with people in your sphere of influence?
 
 ### So what for my faith?
 
@@ -1994,12 +1846,11 @@ When someone is suffering, it is tempting to rush in with my explanation, sure I
 
 ### Answer key
 
-1. He was angry with Job for justifying himself rather than God, and with the three for condemning Job without being able to refute him.
-2. Examples: “I am full of words,” “I will teach you wisdom,” “one perfect in knowledge is with you.” Job 28 says the deepest wisdom is hidden with God alone.
-3. Like Eliphaz and Zophar, he says God chastens sinners with pain and restores them when they repent, and that God always repays the wicked; he also assumes Job is under judgment.
-4. The only night visitor in the book is the nihilistic spirit Eliphaz heard, not a messenger from God.
-5. No one answers him, and God’s verdict in the epilogue addresses the three but never mentions Elihu.
-6. He mirrors readers who, dissatisfied, try to supply their own answer and end up blaming Job like the friends; he warns us to listen, because only God has the answer.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. (Personal reflection; no set answer.) Garrett contrasts Elihu’s claim to be “perfect in knowledge” with Job 28, which says true wisdom is hidden with God.
+2. Wisdom literature calls many words the mark of a fool (Proverbs 10:19; 17:28; 26:12; Ecclesiastes 5:3; 10:14); even a fool who keeps silent is thought wise. (Personal reflection; no set answer.)
+3. (Personal reflection; no set answer.) Garrett warns that readers, like Elihu, often build an answer that assumes Job must have had some sin God had to check, which is exactly the friends’ error; the book tells us to stop talking and listen to God.
 
 ## Lesson 28: God and Inanimate Nature (Job 38)
 
@@ -2052,17 +1903,14 @@ Job 38:1–38 · Job 3:3–9 · Job 40:3–5 · Job 42:1–6 · Job 1:9
 
 ### Review questions
 
-1. Describe the two-part structure of God’s speeches.
-2. Why do many readers find God’s speech disappointing, and what wrong question are they asking?
-3. What does God rebuke Job for, and what does he not accuse him of?
-4. What do the earth, sea, dawn, and stars have in common in God’s speech?
-5. Explain the image of the earth taking shape “like clay under a seal.”
-6. What point does God make by describing dangerous places and forces like hail, lightning, and the deep?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. God answers Job by pointing to creation. How does creation show God's wisdom and order?
-2. Why is God's answer not a put-down?
+1. For what theological conclusion did God rebuke Job? What was God’s purpose? What was a time in your life that, as a result of reading scripture, the leading of the spirit or someone explaining something about a scripture passage, you changed your mind about who God is and how you should live your life?
+2. God begins his speech by emphasizing the stability of creation. Why is that significant in the context of the book of Job? How is this a response to Job’s description of the world as he is experiencing it?
+3. When God asks Job about the creation of the world, what metaphors did he use to describe the stability built into creation? Why was that important for Job to hear?
+4. What is the metaphor that God uses to describe the dawn? How does God describe the effect of the dawn to illustrate how he deals with the wicked? Watch the sun come up in the morning and meditate on what it tells you about God as you see the light overcome the darkness and the sun itself appears.
+5. What characteristic of creation is God illustrating when he refers to the stars? Spend some time looking at the stars at night. What does it teach you about who God is? How does it affect your view of God to know that he created and sustains the universe, including the earth spinning in space in specific relation to the sun and other heavenly bodies, with ecosystems that continually function in a way that is continually orderly and predictable? How does it make a difference in the way you live?
+6. What are examples of dangerous and chaotic places that God mentions in his speech? What is the point he is making by referring to them? How does this affect your understanding of how God is working in the world? How does this encourage you to trust him and live by faith?
 
 ### So what for my faith?
 
@@ -2070,12 +1918,14 @@ When life feels chaotic, I see only a small piece of the world. God’s answer t
 
 ### Answer key
 
-1. Each half opens with God challenging Job and closes with Job answering; the first covers inanimate and animate nature, the second Behemoth and Leviathan.
-2. It seems to be only natural history and a put-down of mortality; readers ask “Why do the righteous suffer?” instead of the book’s real questions about serving God for nothing and God’s justice.
-3. He rebukes Job for implying God is unjust in running the world; he never says Job’s suffering was punishment or prevention of sin.
-4. Each is fixed and stable because God made it so, showing that God created an ordered world, not chaos.
-5. As a cylinder seal rolled over shapeless clay slowly reveals an image, dawn brings the shapes and detail of the world out of darkness.
-6. The world contains far more danger and chaos than Job knows, but God controls it all and even uses it to give life.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. For implying that God is unjust in how he runs the world. God rebuked Job’s theological conclusion, not his conduct, and his purpose was to change Job’s mind, not to accuse him of sin. (Personal reflection; no set answer.)
+2. Job 3 called for the undoing of creation and pictured a chaotic world; God answers by pointing to the stable, orderly world he made, showing he is the source of order, contrary to Job’s picture of moral chaos.
+3. The earth set on footings with a cornerstone while the morning stars sang, and the sea shut in behind doors and bars (“This far you may come and no farther”). Job needed to hear that the world is not falling into chaos; God holds it firm.
+4. The earth takes shape “like clay under a seal” as the dawn rolls over it, like a cylinder seal rolling out an image; and the light shakes the wicked out of the earth, exposing those who love darkness. (Personal reflection; no set answer.)
+5. Order and stability: the Pleiades, Orion and the Bear are fixed in their places and seasons by God. (Personal reflection; no set answer.)
+6. The springs of the sea and recesses of the deep, the gates of death, the vast earth, the dwelling of light and darkness, and the storehouses of snow, hail, lightning and rain. These dangerous forces are beyond human reach, yet God manages them so they sustain life, even watering the desert; if Job thinks the world has chaos, God manages far more than he knows. (Personal reflection; no set answer.)
 
 ## Lesson 29: The Ancient Perspective on Nature
 
@@ -2124,17 +1974,11 @@ Job 38:25–27 · Gen 1:26–28
 
 ### Review questions
 
-1. Why do modern Westerners tend to treasure wilderness, and how did ancient people see it differently?
-2. How does the civilizing of Enkidu illustrate the Mesopotamian view of nature?
-3. What were the black land and the red land in Egyptian thought?
-4. What is maat, and who was responsible for maintaining it?
-5. How did Job and his friends view violent creatures like lions?
-6. Why is it striking that God sends rain on a land where no one lives?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Ancient people saw wild nature as chaos. How does that change the way you hear God's speech?
-2. Where do you see chaos that only God can control?
+1. What is the difference between the way people in the ancient world viewed nature and Rousseau’s view of nature that many people in our modern culture have adopted? What are some practical reasons that would cause people to have these different points of view?
+2. In ancient Egypt, what did they name the land that was characterized by civilization? Why? What did they name the land that was characterized by chaos? Why? Why was the concept of maat important in their society?
+3. What does God say about the wild places? What does it prove? How is that different from the way Job and the societies of the ancient near east view nature?
 
 ### So what for my faith?
 
@@ -2142,12 +1986,11 @@ I tend to judge whether God is in control by whether things are going well for p
 
 ### Answer key
 
-1. We live in cities with shrinking wilderness and vanishing species, so wild nature seems precious; ancient people lived beside dangerous animals and saw wilderness as chaos to be tamed.
-2. Enkidu moves from living like an animal to eating bread, wearing clothes, using weapons, and protecting flocks from lions: civilization pushes back the wild.
-3. The black land was the fertile Nile valley where people farmed; the red land was the desert of Set, a place of chaos, danger, and death.
-4. Maat is order or justice in society and the cosmos; pharaoh maintained it, and every Egyptian was to live by it.
-5. As symbols of evil and chaos, outside the established order and deadly to people and flocks.
-6. It shows God cares for the wilderness for its own sake, not only for humans, and that he manages wild places that seem chaotic to people.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Ancient people saw wild nature as chaos and death, to be tamed by civilization; since Rousseau, the West romanticizes nature and the “noble savage.” Practically, ancient people had lions, wolves and bears right outside the door, while we live in cities, wild places are shrinking and species are vanishing, so we treasure wilderness.
+2. The fertile strip along the Nile was the “black land,” for its dark silt, the place of farming and civilization. The desert was the “red land,” the realm of Set, god of chaos, storms and death. Maat (order or justice), upheld by a strong pharaoh, kept society ordered, and every Egyptian was to live by it.
+3. God cares for, watches over and manages wild places that have nothing to do with humans, even sending rain on land where no one lives so the desert sprouts grass (38:25–27). It proves he controls more wildness and chaos than Job can imagine and it never gets out of control, while Job and the ancient Near East saw wild nature only as chaos to be pushed back.
 
 ## Lesson 30: God and Animate Nature (Job 38:39–40:5)
 
@@ -2207,17 +2050,15 @@ Job 38:39–41 · Job 39:1–30 · Job 40:3–5 · Job 4:10–11 · Job 4:17–1
 
 ### Review questions
 
-1. How does God’s attitude toward lions contrast with Eliphaz’s?
-2. What does God’s care for the doe and mountain goat show?
-3. Why is God’s statement about the ostrich so surprising to ancient wisdom?
-4. What is the point of describing the war horse?
-5. How does God’s speech answer the theology of the night spirit?
-6. Why does Garrett think Job’s reply in 40:3–5 is more than being overwhelmed by power?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What do the wild animals teach about God's care for a world we don't control?
-2. How does God's care for animals reassure you about His care for you?
+1. What is the difference between God’s perspective on predators and Eliphaz’s perspective?
+2. What is the point God makes when he uses the example of animals of prey?
+3. What is the point that God makes when he uses the examples of the wild donkey and wild ox?
+4. What is the point that God makes when he uses the example of the ostrich?
+5. In Job’s day, why would a horse used in battle be considered a terrifying instrument of war? Where does the horse get its strength? Why is this opposed to the conventional thought of Job’s culture?
+6. What are the 3 ways that God’s description of his relationship to the natural world challenge the assumptions about wisdom in Job’s culture? Based on Dr. Garrett’s definitions, what is the difference between type 2 wisdom and type 3 wisdom? What evidence do you see in your life and in the world that God operates on the basis of type 3 wisdom?
+7. How does God’s speech answer the demonic theology of the, “night spirit?
 
 ### So what for my faith?
 
@@ -2225,12 +2066,15 @@ When the news makes the world seem out of control, I can remember that God has b
 
 ### Answer key
 
-1. Eliphaz wanted lions starved and their teeth broken; God hunts prey for them and keeps them alive.
-2. That however dangerous the wilderness and however vulnerable a creature is, God watches over it and protects it.
-3. Sages believed wisdom was necessary for life, even for animals; God says the ostrich has no wisdom yet thrives.
-4. Even civilization’s mightiest tool, the war horse, gets its strength from God, not from humans.
-5. The night spirit said God despises all creatures; God shows care and delight in even the wildest creatures, consistent with Genesis 1:31.
-6. Job already knew God was powerful; what he learns is that God manages chaos, so the world is not out of control.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Eliphaz wanted lions’ teeth broken and their cubs scattered (4:10–11); God hunts prey for the lioness and feeds the raven’s young. What people think must be destroyed, God preserves.
+2. God watches over the doe through pregnancy and birth, when prey is most vulnerable: however dangerous the wilderness, he can protect the weakest.
+3. They could serve humans yet live free and thrive with no human rules, laughing at the town; life can flourish outside civilization.
+4. God did not give the ostrich wisdom, yet she thrives and laughs at horse and rider: God can sustain life even without wisdom, astonishing to sages who thought even animals needed it.
+5. It was the most extreme expression of human power in battle. Its strength comes from God, so even civilization’s greatest power is his gift, against the culture’s assumption that civilization is humanity’s own achievement.
+6. The world is more complex than “do good and thrive, do evil and perish”; life can thrive outside human order; and God sustains creatures even without wisdom. Type 2 wisdom is practical, self-evident wisdom for living well, valid but not all-encompassing; type 3 is God’s own secret order that depends on him alone. (Personal reflection; no set answer.)
+7. The night spirit said God despises everything, even angels, and Bildad called humans maggots; God shows no contempt for his creatures but, as in Genesis 1:31, sees creation as good, delights in it and protects it.
 
 ## Lesson 31: The Powers Above Nature (Job 40–41)
 
@@ -2286,17 +2130,12 @@ Job 40:6–14 · Job 24:1–12 · Job 21:7–13 · Ps 101:1–8 · Gen 18:22–2
 
 ### Review questions
 
-1. What did the ancient Near East expect of kings and those in authority?
-2. What advice does Ptahhotep give a leader about people who plead before him?
-3. Summarize the story and main appeal of the Eloquent Peasant.
-4. How does Psalm 101 express Israel’s ideal of kingship?
-5. How does Abraham’s plea in Genesis 18 connect to Job’s complaint?
-6. What is God really asking Job in 40:7–14, according to Garrett?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. God, not Job, rules justice in the world. How does that free you from having to fix everything?
-2. Where do you need to trust God's justice right now?
+1. What was the situation of the, “eloquent peasant?” How did his advice to the magistrate illustrate the assumption that it was the duty of rulers to uphold justice?
+2. In Genesis 18, when God tells Abraham about destroying Sodom, what does Abraham say that indicates he expects God to act justly, just like he would expect a human ruler to act justly?
+3. When Job speaks about why weak and poor people suffer and why evil people prosper, how is that inconsistent with his view of how God should behave based on his view of how human rulers should behave? How does God answer Job?
+4. Why does judging all the evil in the world involve more than just the power to do it?
 
 ### So what for my faith?
 
@@ -2304,12 +2143,12 @@ I often wonder why God doesn’t just wipe out evil right now. God’s challenge
 
 ### Answer key
 
-1. To uphold justice, protect the weak and powerless, and curb evil wherever they found it.
-2. To listen calmly and let the person pour out his heart, since a distressed person wants to be heard even more than to win.
-3. A peasant robbed by an aristocrat repeatedly pleads before a magistrate, urging him to punish robbers, save sufferers, and be like fair scales; in the end he receives justice.
-4. The king vows to live blamelessly, honor the faithful, exclude deceivers, and silence the wicked in the land.
-5. Both expect God, as Judge of all the earth, to act justly and not treat the righteous like the wicked.
-6. Whether Job understands what it would take to execute justice for the whole world: the power and wisdom needed to bring down evil without destroying everything.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. A peasant robbed by an aristocrat pleaded before a magistrate, who kept him coming back to hear his eloquent speeches before granting him justice. He called the magistrate a “destroyer of falsehood, creator of rightness” and urged him to punish robbers and save the sufferer, assuming a ruler’s duty is to uphold justice.
+2. “Will not the Judge of all the earth do right?” He expects God, like a just ruler, not to destroy the righteous with the wicked.
+3. Job expects God, like a good king, to protect the weak and punish the wicked, yet the poor freeze while their oppressors prosper. God answers by challenging Job to put on majesty and bring down every proud and wicked person himself, inviting him to consider what executing justice for the whole world would involve.
+4. Wiping out all the wicked at once would be like destroying Sodom with fifty righteous in it, ending life on earth. Justice requires wisdom as well as power, God’s secret wisdom and his struggle with the powers of evil above the world.
 
 ## Lesson 32: The Identity of Behemoth (Job 40:15–24)
 
@@ -2364,17 +2203,11 @@ Job 40:15–24 · Dan 2:31–45 · Dan 7:2–8 · Dan 8:3–8 · Eph 6:12 · Col
 
 ### Review questions
 
-1. Why does Garrett reject identifying Behemoth with a single animal?
-2. What does the word behemoth mean, and why is its plural form significant?
-3. What do the composite beasts of Daniel 7 represent?
-4. Give two reasons Daniel uses composite animals for empires.
-5. What does Behemoth represent in Job, according to Garrett?
-6. What is the point of the question “Can anyone capture it?”
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. If Behemoth represents the powers of this world, what does God's control over it mean for you?
-2. How does this reading change your view of the book?
+1. What animal is God referring to when he describes Behemoth? Why?
+2. What does the Hebrew word Behemoth mean?
+3. In what ways is Behemoth an accurate metaphor to describe spiritual forces and earthly kingdoms and rulers that are opposed to the kingdom of God? What is the implication about what Job can do and about what God is doing?
 
 ### So what for my faith?
 
@@ -2382,12 +2215,11 @@ I cannot fix the world’s systems of power and oppression, and no political mov
 
 ### Answer key
 
-1. Its features fit no single species: it lives in the marsh like a hippo but eats grass on the hills like cattle and has a tail like a cedar.
-2. It means “beasts” (plural of behemah); the plural and the lack of an ordinary name show it is a composite, unusual creature.
-3. Successive empires: Babylon, Medo-Persia, Greece, and Rome.
-4. Animal traits describe each empire’s character (e.g., speed), and composite form shows that empires are made of many peoples and are not unified.
-5. The power structures of the world, with their oppression, war, and chaos, close to Paul’s principalities and powers.
-6. No human can tame worldly evil or end oppression; only God can, and the implication is that he will.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. No specific animal. It is often identified as an elephant, hippopotamus or crocodile, but its traits fit no single species: a marsh-dweller like a hippo, a grass-eater like cattle, grazing on the hills, with a tail like a cedar. It is a composite, symbolic beast.
+2. It is the plural of behemah, “beast, animal”; in the plural the word means animals in general or wild beasts. The unusual plural name signals an unusual, composite creature.
+3. Like the composite beasts of Daniel that stand for empires, Behemoth pictures the world’s power structures, with rulers, armies, the rich and the oppressed, close to Paul’s “principalities and powers,” partly supernatural and partly earthly, and calling it a beast brings in war, bloodshed and oppression. No human, Job included, can capture or tame it; only God can, and he will.
 
 ## Lesson 33: Behemoth as the Beginning of the Ways of God (Job 40:19)
 
@@ -2444,17 +2276,11 @@ Job 40:19 · Gen 1:1–2 · Gen 1:24–25 · Prov 8:22–31 · Col 1:16 · Rev 1
 
 ### Review questions
 
-1. What does the second line of 40:19 tell us about Behemoth?
-2. Give three reasons Behemoth is not the animals of Genesis 1:24.
-3. Why doesn’t Lady Wisdom in Proverbs 8 fit as a parallel?
-4. How does Genesis 1:2 shed light on Behemoth as “the beginning of the ways of God”?
-5. How is the beast of Revelation 13 similar to Behemoth?
-6. How does Garrett use Mao’s China to illustrate the beast?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What does it mean that God made even Behemoth, and so rules over it?
-2. Where do you see God's sovereignty over powers that seem out of control?
+1. What are the two examples that Dr. Garrett says that Behemoth is NOT an allusion to? What reasons does he give?
+2. What connection does Dr. Garrett make between Behemoth as the beginning of the ways of God with the beginning of the account of creation in Genesis 1:1-2?
+3. What are some examples of individuals and tyrannical governments that have attempted to take the place of God and have opposed and persecuted the Church? In what ways has it seemed like God is not in control in these situations? In what ways is there evidence that God is still in control in these situations?
 
 ### So what for my faith?
 
@@ -2462,12 +2288,11 @@ Whenever a government or leader demands the loyalty that belongs to God, I am se
 
 ### Answer key
 
-1. Behemoth is dangerous, and God himself must bring his sword to subdue or slay it.
-2. Those animals are ordinary, not a sentient hostile power; they were not the beginning of God’s works; and God called them good.
-3. Lady Wisdom is the good moral order built into creation, while Behemoth is a dangerous beast that God must fight.
-4. Before creation there was a formless, dark, lifeless chaos; Behemoth is a creature of that kind of chaos and death that God must bring under control.
-5. Both are single composite beasts representing oppressive power with demonic power behind it, which only God can overthrow.
-6. Mao was elevated to god-like status, his book treated like scripture, his rule killed millions and persecuted the church: an example of the beast pattern.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Not the animals of Genesis 1:24, because those are ordinary beasts, not a sentient, pervasive power God must fight; they were not the beginning of God’s ways; and God called them good. Not Lady Wisdom of Proverbs 8:22, because she is the moral order built into creation, while Behemoth is a dangerous beast that must be tamed.
+2. “The beginning of the ways of God” points to the formless, empty, dark chaos of Genesis 1:2, hostile to life, over which the Spirit hovered before God brought light and life. Behemoth, a creature of chaos and death that God must control with his sword, parallels that primeval chaos.
+3. Garrett cites Mao’s China, where the leader was given god-like status, his little red book treated like scripture, millions died and the church was persecuted, an example of the beast of Revelation 13 as a recurring type. (Personal reflection; no set answer.)
 
 ## Lesson 34: Identifying Leviathan (Job 41)
 
@@ -2524,17 +2349,12 @@ Job 41:1–34 · Job 1:6–12 · Job 2:1–7 · Ps 74:12–15 · Ps 104:26 · Is
 
 ### Review questions
 
-1. List four features of Leviathan that rule out a crocodile.
-2. What does it mean that sling stones are “like chaff” to Leviathan?
-3. How is Leviathan used in Psalm 104:26 compared with Job 41?
-4. What does Ugaritic literature say about Lotan, and why does it matter?
-5. What does Leviathan represent in Isaiah 27:1 and its context?
-6. Why does Garrett identify Leviathan in Job with Satan?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Leviathan pictures a supernatural force of chaos. How does Revelation pick up this image?
-2. How does knowing God rules over evil powers encourage you?
+1. What are the unique characteristics of Leviathan that indicate it is not a typical animal?
+2. What are different ways the word Leviathan is used in the Bible?
+3. What does Leviathan represent in Ugaritic literature?
+4. How is Satan and his challenge addressed in the book of Job by how God deals with Leviathan?
 
 ### So what for my faith?
 
@@ -2542,12 +2362,12 @@ The evil behind the world’s suffering is stronger than any human weapon, and I
 
 ### Answer key
 
-1. Any four: invulnerable to all weapons; eyes and nostrils flash light; breathes fire and smoke; covered in impenetrable armor; rules over all the proud; implied to speak.
-2. Weapons are as insubstantial to it as the light husk blown away during threshing; it hardly notices them.
-3. In Psalm 104 it is simply a large sea creature God made to play in the sea; in Job 41 it is a supernatural monster of chaos.
-4. Lotan is a seven-headed, twisting serpent defeated by Baal; it shows the name and idea of a chaos dragon was known in the ancient world.
-5. The destructive Assyrian empire, a force of chaos that God promises to slay with his sword.
-6. Satan disappears after chapter 2, and Leviathan, “king over all the proud,” fits him as head of all rebels; God must defeat him to deal with evil.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. It is invulnerable to all human weapons, its eyes flash like dawn, it breathes fire and smoke, it is covered in impenetrable armor, it dominates all creatures as king over the proud, and it seems able to speak, more like a dragon (Smaug) than a crocodile.
+2. Sometimes simply a large sea creature, perhaps a whale (Psalm 104:26); more often, like “the sea,” a figure of death, evil and chaos that God defeats (Psalm 74:12–15; Isaiah 27:1, where it also stands for Assyria’s destructive power).
+3. Lotan, the same name, is the chaos sea serpent, “the fleeing serpent, the twisting serpent, the seven-headed one,” whom Baal smote in the Baal myth.
+4. Satan appears in chapters 1–2 and is never mentioned again; Leviathan, “king over all the proud,” brings closure. To deal with evil and injustice God must defeat the head of evil, Satan, and he declares that he will.
 
 ## Lesson 35: Combating Leviathan (Job 41)
 
@@ -2609,17 +2429,15 @@ Job 41:1–12 · Job 3:8 · Job 11:3 · Job 1:9 · Job 28:28 · Isa 16:6 · Isa 
 
 ### Review questions
 
-1. What problems does Garrett see in the standard translation of 41:9–12?
-2. Summarize Garrett’s translation and who is speaking in each part.
-3. Why does Garrett understand the verb in 41:10 as “magically invoke”?
-4. How does God’s attitude toward Leviathan differ from his attitude toward wild animals?
-5. Why doesn’t God simply eliminate all evil immediately?
-6. How does Revelation 12 answer what God leaves unsaid in Job?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. God is not impressed by Leviathan's boasts. What evil powers seem impressive to you?
-2. How does God's confidence give you courage?
+1. How do verses 41:9-10 show that God has ultimate control over Leviathan?
+2. Who does Dr. Garrett think is doing the boasting in verses 10 and 11? Why?
+3. Why does Dr. Garrett think that in verse 12, “limbs” is not a good translation? What is the point God is making in this verse?
+4. How is God’s attitude toward Leviathan different from his attitude toward beasts of the field?
+5. Why doesn’t God eliminate every moment of wrongful suffering and put an end to injustice? What does he do instead?
+6. How is God’s interaction with Leviathan an example of, “level 3” wisdom? How did God ultimately deal with Leviathan? Job chose to live by faith even though he didn’t see God’s final solution. How does it help you to live by faith as you see what is going on in your life and the world around you?
+7. In Revelation 12, why is the dragon cast out of heaven after the child is taken up to heaven? Who does the dragon and the child represent?
 
 ### So what for my faith?
 
@@ -2627,12 +2445,15 @@ Satan’s boasting is loud, but God is not impressed and not afraid. At the cros
 
 ### Answer key
 
-1. It has God suddenly boasting about himself in mid-speech, reads a challenge to Job where God never rebukes him for approaching, and mistranslates the word for boasting as “limbs.”
-2. God says Leviathan’s hope is false and he is not so deadly; Leviathan boasts that no one can stand before him and all under heaven is his; God says he will not stay silent at that boasting.
-3. The same idea appears in 3:8, where sorcerers are ready to rouse Leviathan; the word means ritual summoning, not provoking.
-4. God feeds and sustains animals and does not consider them evil; Leviathan he regards as arrogant and hostile and does nothing to sustain.
-5. Removing every wrong at once would require destroying creation; instead he deals with the source of evil and waits for the final judgment.
-6. It shows how God defeats the dragon: through Christ’s work, Satan the accuser is thrown down, answering his accusation against Job in chapter 1.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. In Garrett’s translation, Leviathan’s expectation of victory is false: God is not overthrown at the sight of him, and Leviathan is not so deadly even when sorcerers magically invoke him.
+2. Leviathan. God never rebukes Job for approaching him and challenges Job only at the start of his speeches, so boasting mid-speech is not God’s way; and “Whatever exists under all of heaven is mine” fits Satan, who offered Jesus the world.
+3. The Hebrew word bad means boasting or empty talk (Job 11:3; Isaiah 16:6; Jeremiah 48:30), also used of pagan divination chants. God is saying he will not stay silent at Leviathan’s boasting and claims of power.
+4. God sustains and feeds the wild animals and does not call them evil; he does nothing to sustain Leviathan, which is innately evil, a threat to the cosmos, and the boastful king of the arrogant.
+5. Eliminating every wrong at once would mean destroying creation, the “nuclear option” (compare the wheat and the weeds, Matthew 13:24–30). Instead God deals with the source of evil, Satan.
+6. God promises to subdue Leviathan but does not say how; that is his secret, type 3 wisdom. He did it at the cross, when the accuser was thrown down by the blood of the Lamb (Revelation 12). (Personal reflection; no set answer.)
+7. The child is Jesus, caught up to God’s throne; the dragon is “that ancient serpent called the devil or Satan.” After the child’s victory, war breaks out in heaven and the accuser of the brothers is hurled down, defeated by the blood of the Lamb, which answers Satan’s accusation of Job in Job 1.
 
 ## Lesson 36: Job Repents (Job 42)
 
@@ -2700,17 +2521,17 @@ Job 42:1–17 · Job 38:2 · Job 9:2–13 · Job 4:18–21 · Job 30:19 · Job 1
 
 ### Review questions
 
-1. What did Job already know about God, and what new understanding did he gain?
-2. Explain Garrett’s distinction between eschatological and historical acts.
-3. What are the problems with translating 42:6 as “I despise myself and repent”?
-4. What is the difference between shuv and naham?
-5. What was Job’s former opinion about “dust and ashes,” and what is his new one?
-6. What does the epilogue show about the friends, Job’s vindication, and his lasting pain?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Job does not repent of sin but rethinks his view of God and humanity. What changed in him?
-2. How has meeting God changed your perspective on suffering?
+1. At the beginning of Job’s speech, what did he say that he already knew? What does he know now, but didn’t know previously?
+2. How is it consistent with God’s nature to allow evil to exist in the world? How has it benefited you and people you know that God has delayed punishing all evil in the world?
+3. In what ways is God confronting evil in the world even though he hasn’t eradicated it? How are you being a part of that process in the way you think, pray and act?
+4. How does Dr. Garrett define, “eschatological?” Why must the removal of evil from the world be an eschatological process? What strategies have humans used in the past to attempt to rid the world of evil? What have the results been? Will the results be different if we attempt those same strategies today?
+5. How does Dr. Garrett translate Job 42:6? How is it different from most translations?
+6. At the beginning of the book how does Job’s opinion of humans agree with the view of the night spirit? How did Job’s opinion of, “dust and ashes” change? How did his understanding of God change?
+7. What is God’s attitude toward the three friends and how they treated Job? What did he ask them to do? Did they do it? Have you done something in your life for God to have a similar attitude toward you? How did God get your attention? How did you respond? Is there currently something in your life that God is speaking to you about?
+8. What was the most important aspect of Job being restored?
+9. What were the two areas of Job’s suffering that Dr. Garrett refers to as possibly not ever being fully restored? What lasting pain may Job have experienced in these areas? How are you dealing with situations in your life that cause lasting pain? How does it affect your view of who God is and your relationship with him? How has Job’s example been helpful to you?
 
 ### So what for my faith?
 
@@ -2718,12 +2539,17 @@ God is not indifferent to frail, dust-and-ashes people like me; he cares enough 
 
 ### Answer key
 
-1. He knew God was all-powerful; now he understands that defeating evil is complex and that God himself must confront it, in his own way and time.
-2. Eschatological acts are works purely of God breaking into history (incarnation, resurrection, return of Christ); historical events are the ordinary course of things, including human efforts, which cannot defeat evil.
-3. “Myself” is not in the Hebrew, the verb means “reject” not “despise,” the verb translated “repent” means change one’s mind, and Job had no sin to repent of.
-4. Shuv means to turn from sin and repent; naham means to change one’s mind or be comforted.
-5. Formerly, like the friends and the night spirit, he saw humans as insignificant before God; now he sees them as frail but precious to a compassionate God.
-6. God is furious with the friends and forgives them only through Job’s intercession; Job’s restoration publicly vindicates him; yet the loss of his children and possible scars remain as lasting, redemptive pain.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He already knew God could do all things (God’s omnipotence). Now he understands how God uses that power: not everything dangerous is evil, eradicating evil is complex, immediate total eradication would end creation, and God himself will confront Leviathan.
+2. God allows space for repentance and mercy (as with Nineveh in Jonah), and final eradication awaits the new heavens and earth. (Personal reflection; no set answer.)
+3. At the cross God struck at the root of evil, Satan, without destroying the world. (Personal reflection; no set answer.)
+4. “Eschatological” means a pure act of God breaking into history (the incarnation, the cross and resurrection, Christ’s return and the last judgment). Evil cannot be defeated within the historical process by governments, laws or reforms; only God’s direct work can defeat it. (Personal reflection; no set answer.)
+5. “Therefore I reject and rethink my former opinions concerning dust and ashes.” Most translations read “I despise myself and repent in dust and ashes,” but “myself” is not in the Hebrew, the verb means “reject,” and naham with “concerning” means to change one’s mind about something, not to repent of sin.
+6. His old view, like the night spirit’s, was that humans are creatures of clay, crushed like a moth, insignificant to a majestic God. Now he sees humans as frail but precious to God, and God as managing the world out of compassion and wanting to redeem them.
+7. God was furious with the friends for not speaking the truth about him as Job had. He required an expensive sacrifice of seven bulls and seven rams and had Job pray for them; they did, and were forgiven because Job interceded. (Personal reflection; no set answer.)
+8. Public vindication: God approved of Job’s life, showing his suffering was not punishment and that he was right to refuse a hollow confession.
+9. His children and his body: new children cannot replace the ten who died violently, and the text never explicitly says his skin disease was healed, hinting at scars. Like Paul’s thorn in the flesh, abiding pain can be redemptive. (Personal reflection; no set answer.)
 
 ## Lesson 37: The Theology of Job, Part 1
 
@@ -2775,17 +2601,14 @@ Job 1:9 · Job 29:2–5 · Job 19:25–27 · Exod 3:6 · Matt 22:31–32 · Jer 
 
 ### Review questions
 
-1. In what sense does Job not fear God “for nothing”?
-2. How did Job’s hope change from the beginning of the book to the end?
-3. Why does Garrett say our hope is in God rather than in the doctrine of resurrection?
-4. What does “orthodoxy is essential but never sufficient” mean?
-5. How do Jeremiah 7 and Matthew 9 illustrate misdirected orthodoxy?
-6. What do Job’s prayers and honesty show, in contrast to the three friends?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. What does Job gain through suffering? Is God Himself enough for you?
-2. How can suffering be redemptive?
+1. What is Satan’s challenge at the first of the book of Job? What is the answer that we get from the book of Job? How do you get to the point where that is the most important thing for you? In what ways have you experienced it already?
+2. At the beginning of the book, what did Job believe about why people experienced suffering? How is his belief about God different at the end of the book?
+3. Why does Job believe that there needs to be a heavenly redeemer?
+4. What two things did Job understand better as a result of going through the process of suffering?
+5. Why is orthodoxy important? Why is it not sufficient without a relationship with God? How does Dr. Garrett describe legalism? In what ways do you have a tendency toward legalism? In what ways does God wants you to improve in genuinely loving others and extending grace to them?
+6. What is the evidence that Job’s faith and orthodoxy is combined with honesty? What is the value in being honest with God about what you are experiencing and what you are feeling? In what ways are you honest and transparent with God now? In what ways does he want you to improve in this area?
 
 ### So what for my faith?
 
@@ -2793,12 +2616,14 @@ It is possible to believe all the right things and still not know God, and that 
 
 ### Answer key
 
-1. He gains God himself: God’s presence, friendship, and acceptance are the true reward, more than his restored wealth and family.
-2. He began trusting the principle of retribution; he ends hoping in the person of God, who will defeat Leviathan in his own way and time.
-3. Because hope is personal: God himself holds us as his own and will raise us, as Jesus showed by citing “I am the God of Abraham.”
-4. Right doctrine matters and heresy is destructive, but doctrine without a real relationship with God becomes brittle, harsh, and eventually heretical.
-5. Judah trusted the orthodox belief that the temple was God’s house while unrepentant and called Jeremiah a heretic; the teachers of the law used orthodox reasoning to call Jesus a blasphemer because they did not know God.
-6. Job’s frequent prayer shows a real relationship with God, and his honesty about injustice shows strong faith; the friends never pray and twist facts to defend their doctrine.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. “Does Job fear God for nothing?” The book’s answer is no, but his reward is not health, wealth or children; it is God himself, his friendship and acceptance. (Personal reflection; no set answer.)
+2. He believed in retribution: suffering is punishment for sin. At the end his hope rests not on a theory of retribution but on the person of God, who in his own way and time will destroy Leviathan and set things right.
+3. Job, though innocent, knew he was too small and mortal to stand before God, and he faced death; he needed someone to stand between him and God and to raise him from the dust (19:25–27).
+4. The reality of evil in the world, and God himself: his suffering gave him deeper compassion and deeper knowledge of God.
+5. Orthodoxy matters because heresy is destructive. But held without truly knowing God or repenting, it becomes hard, bitter and defensive (like the Pharisees) and can slide into heresy. Garrett describes legalism as rules imposed on others to justify oneself. (Personal reflection; no set answer.)
+6. Job refused to invent a sin to save his doctrine, honestly observed that the wicked prosper and the oppressed suffer, and kept praying to God throughout, never abandoning him. (Personal reflection; no set answer.)
 
 ## Lesson 38: The Theology of Job, Part 2
 
@@ -2850,17 +2675,13 @@ Job 28:28 · Dan 7–8 · Prov 24:19–20 · Rev 6:9–11 · 1 Cor 1:18–25 · 
 
 ### Review questions
 
-1. What is the central theme of biblical apocalyptic literature, according to Garrett?
-2. How do Daniel and Revelation each apply that theme?
-3. How does Job fit the same pattern?
-4. How does Job expand on Proverbs 24:19–20?
-5. What does Revelation 6:9–11 teach about waiting and perseverance?
-6. How does Ephesians 3 connect to the hidden wisdom of Job 28 and Behemoth?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How does a hidden heavenly struggle help explain suffering on earth?
-2. How does this book point to Christ's victory?
+1. What does Dr. Garrett say is the major theme of apocalyptic literature in the Bible? What are examples of this theme in Job? How does this affect your perspective on the opportunities and hardships that you face each day?
+2. What is the problem of evil? Why does it make it a challenge to understand God as being all good and all powerful, and also to live your life by faith?
+3. In what ways does Job show that evil is pervasive? In what ways is this still true in your community and the world today? How does the teaching of Job help you to understand this in your own life, explain it to others and also live by faith?
+4. How is the vision in Revelation 6:9-11 parallel to the message of Job?
+5. How did Christ being crucified and resurrected become the fulfillment of the apocalyptic hope of Job? Why does is it a mystery that seems like foolishness to people? As you consider how God accomplished his plan in an unexpected way through Jesus, how does it give you confidence to live in faith that he will redeem the situations that are going on in your life?
 
 ### So what for my faith?
 
@@ -2868,12 +2689,13 @@ When evil seems to be winning, I am only seeing the earthly side of the story. L
 
 ### Answer key
 
-1. God’s people suffer on earth, but a hidden heavenly reality governs events, and God’s plan will prevail, so they must persevere.
-2. Daniel encourages Israel during the times of the Gentiles with visions of God’s plan; Revelation encourages the persecuted church with an unveiling of God’s victory.
-3. Job suffers in a world where evil seems triumphant, receives a glimpse of God’s plan to defeat evil, and must persevere without knowing how or when.
-4. Proverbs says briefly not to fret over evildoers; Job explores at length and honestly the full extent of evil, suffering, and the prosperity of the wicked.
-5. The martyrs’ faithful testimony is their righteousness; they must wait until God’s time, even if more suffering comes first.
-6. Paul says God’s mystery, hidden for ages, is revealed in Christ and made known to the heavenly rulers and authorities, just as Job’s hidden wisdom concerns God’s victory over powers like Behemoth.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. God’s people suffer on earth, but a hidden heavenly reality stands over their struggles and God’s plan will prevail. In Job: the heavenly scene of chapters 1–2, symbolic numbers, the call to understand, and Behemoth and Leviathan revealing that God will defeat evil. (Personal reflection; no set answer.)
+2. The problem of evil: if God is all good and all powerful, why is the world full of undeserved suffering and injustice, with the righteous suffering and the wicked prospering? It makes faith hard because evidence seems to contradict God’s goodness or power.
+3. Job never hides the suffering of the righteous, the wretchedness of the poor, unchecked violence and the prosperity of the godless; it explores in a whole book what Proverbs 24:19–20 covers in two verses. (Personal reflection; no set answer.)
+4. The souls under the altar cry, “How long, Sovereign Lord, until you judge and avenge our blood?”, Job’s own cry; they receive white robes and are told to wait a little longer. Both call the faithful to persevere until God acts.
+5. In the cross and resurrection God struck at Satan and death in a way no one could work out, the hidden type 3 wisdom now revealed (1 Corinthians 1; Ephesians 3:7–13). It looked like folly to Jews and Greeks, but it is God’s wisdom and power. (Personal reflection; no set answer.)
 
 ## Lesson 39: The Theology of Job, Part 3
 
@@ -2931,17 +2753,11 @@ Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 
 
 ### Review questions
 
-1. Give three ways Job’s former life is described in language that echoes God.
-2. What was the “shortcoming” of Job’s former position, according to Garrett?
-3. How does Job 24 show what suffering taught Job?
-4. How does Job speak about sinners in 24:13–24, and what does it reveal?
-5. What two qualifications must a true mediator have, and why?
-6. Why is it significant that Jesus called himself the Son of Man?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. How did suffering shape Job's character in ways abundance could not?
-2. Where has God used hardship to shape you?
+1. In chapter 29, how did Job describe his life before his afflictions in ways that indicated a god-like status? What was Job’s purpose in describing himself like this? In what way could his position in life be considered a shortcoming? How did his experience of suffering change him? What was a time in your life that you experienced difficulty or suffering that caused you to have more compassion or empathy for people as a result? Explain.
+2. In Job 24:13ff, what characterizes Job’s description of evil people? How has he become more, “human” as a result of the suffering he experienced?
+3. Why does Job want a mediator between him and God? Why is he terrified and feels like these things shouldn’t be happening to him? How is that different from the reason that we need a mediator and redeemer? How does it affect the way you think and act each day to know that you have the opportunity to enter into a personal relationship with the one who redeems you and brings you into the presence of the God of the universe?
 
 ### So what for my faith?
 
@@ -2949,12 +2765,11 @@ I might wish to serve God from a place of strength where everything works and I 
 
 ### Answer key
 
-1. Any three: oil and cream flowed where he walked; people fell silent before him; he wore righteousness as clothing; he broke the teeth of the wicked; he was father to the fatherless and eyes to the blind.
-2. He was so blessed and powerful that he could not fully understand from experience what it is to be poor, weak, and suffering.
-3. Only after losing everything could he describe so vividly and painfully the suffering of the poor and ask where God is.
-4. He admits they are wicked yet describes them as pitiable, trapped in darkness and soon forgotten, showing deep compassion for all humanity.
-5. He must be equal with God to have standing before him, and fully human, sharing our suffering, to stand in our place.
-6. It stresses that he fully embraced humanity, serving and suffering rather than escaping human weakness, as a true mediator must.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. His path was drenched with cream and oil, people fell silent in his presence, he put on righteousness as clothing, broke the fangs of the wicked, and was eyes to the blind and feet to the lame, language Scripture uses of God. His purpose was to show his past righteousness; he never claimed deity. The shortcoming was that, so blessed and powerful, he could not fully understand being poor, weak and oppressed. Suffering made him a voice for all sufferers. (Personal reflection; no set answer.)
+2. Murderers, adulterers and thieves who rebel against the light are truly wicked, yet Job describes them as pitiable: trapped in darkness, friends only with terrors of the night, foam on the water, soon forgotten. Having moved from high status to low, he has become more fully human and compassionate even toward sinners.
+3. Job, though innocent, knew he was too small and mortal to stand before God and could not understand why he suffered. We need a mediator because we are guilty; we need someone to stand between us and God, conquer death and raise us. Jesus, truly God and truly man, is that mediator. (Personal reflection; no set answer.)
 
 ## Lesson 40: Does Job Serve God for Nothing?
 
@@ -3000,17 +2815,11 @@ Job 1:9 · Luke 14:12–14 · Matt 19:29 · 2 Tim 4:1–8 · Job 42:10–17
 
 ### Review questions
 
-1. What is “disinterested piety,” and what truth is there in the idea?
-2. Why does Garrett say purely disinterested virtue is unrealistic?
-3. How does Matthew 19:29 show that Jesus does not expect disinterested discipleship?
-4. How does Paul’s testimony in 2 Timothy 4 combine suffering and reward?
-5. What is Garrett’s answer to Satan’s question?
-6. What does Job ultimately learn about his reward?
+*From the official Student Guide (BiblicalTraining.org).*
 
-### For discussion
-
-1. Does anyone serve God "for nothing"? How is your devotion mixed with self-interest?
-2. What would it look like to love God for who He is?
+1. How is disinterested piety inconsistent with what it means to be human? When you are serving God, how do you evaluate your motives? Was there something you did for God and you didn’t get out of it as much as you expected? How did you deal with that? Is there something you did for God and you got more out of it than you expected, maybe even in an unexpected way?
+2. In verses like Matt 19:29, does Jesus expect that our devotion to him will be exclusively disinterested? In what ways is expressing our devotion to God not always easy or rewarded in this life, as in Hebrews 11:36-40?
+3. What is the answer to Satan’s question, “Does Job serve God for nothing?” What does Job conclude is his true reward for serving God? In what ways are you experiencing that in your life? What can you do to experience this more consistently at a deeper level? Are you willing to do it?
 
 ### So what for my faith?
 
@@ -3018,12 +2827,11 @@ I do not have to pretend I serve God with no hope of reward; Jesus himself promi
 
 ### Answer key
 
-1. Serving God or doing good purely for its own sake, with no thought of benefit; it rightly warns against phony virtue done only for payback.
-2. Humans naturally consider how choices affect them; even keeping marriage vows involves knowing adultery is self-destructive.
-3. Jesus promises those who leave everything for him a hundredfold reward and eternal life.
-4. Paul’s life has been poured out in suffering, yet he looks forward to the crown of righteousness the Lord will give him and all who long for his appearing.
-5. Job does not fear God for nothing, but his love is real because it endures through terrible suffering.
-6. His true reward is God himself, a relationship with God that holds firm whether he is rich or poor.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Asking for devotion with no self-interest at all is almost asking someone to renounce being human; even marriage vows are kept out of love but also because adultery is self-destructive. (Personal reflection; no set answer.)
+2. No. Jesus promises that whoever leaves houses or family for his sake will receive a hundredfold and eternal life (Matthew 19:29). Yet service to God can be painful, and suffering does not always end in this life (Hebrews 11:36–40); it is the way of the cross.
+3. No, Job does not fear God for nothing; his love is not disinterested, but it is real, proved by perseverance through terrible suffering. His true reward is God himself: knowing God, trusting him to set everything right, and holding fast to him whether rich or poor. (Personal reflection; no set answer.)
 
 ## Glossary
 

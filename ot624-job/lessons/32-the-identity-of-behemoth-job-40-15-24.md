@@ -53,17 +53,11 @@ Job 40:15–24 · Dan 2:31–45 · Dan 7:2–8 · Dan 8:3–8 · Eph 6:12 · Col
 
 ## Review questions
 
-1. Why does Garrett reject identifying Behemoth with a single animal?
-2. What does the word behemoth mean, and why is its plural form significant?
-3. What do the composite beasts of Daniel 7 represent?
-4. Give two reasons Daniel uses composite animals for empires.
-5. What does Behemoth represent in Job, according to Garrett?
-6. What is the point of the question “Can anyone capture it?”
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. If Behemoth represents the powers of this world, what does God's control over it mean for you?
-2. How does this reading change your view of the book?
+1. What animal is God referring to when he describes Behemoth? Why?
+2. What does the Hebrew word Behemoth mean?
+3. In what ways is Behemoth an accurate metaphor to describe spiritual forces and earthly kingdoms and rulers that are opposed to the kingdom of God? What is the implication about what Job can do and about what God is doing?
 
 ## So what for my faith?
 
@@ -71,12 +65,11 @@ I cannot fix the world’s systems of power and oppression, and no political mov
 
 ## Answer key
 
-1. Its features fit no single species: it lives in the marsh like a hippo but eats grass on the hills like cattle and has a tail like a cedar.
-2. It means “beasts” (plural of behemah); the plural and the lack of an ordinary name show it is a composite, unusual creature.
-3. Successive empires: Babylon, Medo-Persia, Greece, and Rome.
-4. Animal traits describe each empire’s character (e.g., speed), and composite form shows that empires are made of many peoples and are not unified.
-5. The power structures of the world, with their oppression, war, and chaos, close to Paul’s principalities and powers.
-6. No human can tame worldly evil or end oppression; only God can, and the implication is that he will.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. No specific animal. It is often identified as an elephant, hippopotamus or crocodile, but its traits fit no single species: a marsh-dweller like a hippo, a grass-eater like cattle, grazing on the hills, with a tail like a cedar. It is a composite, symbolic beast.
+2. It is the plural of behemah, “beast, animal”; in the plural the word means animals in general or wild beasts. The unusual plural name signals an unusual, composite creature.
+3. Like the composite beasts of Daniel that stand for empires, Behemoth pictures the world’s power structures, with rulers, armies, the rich and the oppressed, close to Paul’s “principalities and powers,” partly supernatural and partly earthly, and calling it a beast brings in war, bloodshed and oppression. No human, Job included, can capture or tame it; only God can, and he will.
 
 ---
 

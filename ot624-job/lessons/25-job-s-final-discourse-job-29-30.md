@@ -52,17 +52,12 @@ Job 29:1–25 · Job 30:1–31 · Job 22:6–9 · Job 9:5–10 · Ps 1:3 · Ps 2
 
 ## Review questions
 
-1. What does the order of Job’s longings in 29:2–6 reveal about him?
-2. How does Job 29:12–17 answer Eliphaz’s charges in chapter 22?
-3. What leadership lesson does Garrett draw from 29:21–25?
-4. Why does Job describe society’s outcasts at such length in 30:1–8?
-5. What does Job mean by “God binds me like the neck of my garment”?
-6. What is the significance of Job calling himself a brother of jackals and companion of owls?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job remembers walking with God in better days. How do memories of God's past goodness affect you in hard times?
-2. What does Job's former life teach about using blessing well?
+1. As Job begins his speech, what does he miss the most?
+2. What had Job done to help people in need? How does this demonstrate the essence of the Old Testament ideal of righteousness?
+3. What characteristics of Job made him a good leader? How are you a good leader to people in your sphere of influence? What is something that you can do today to lift someone up and give them joy in their life?
+4. Job begins this discourse by longing for the days when he was close to God. Now he describes God as his enemy who terrifies him. When is a time when you have felt close to God? What caused you to feel like that? When was a time when you felt isolated from God? What caused you to feel like that? How did you overcome it?
 
 ## So what for my faith?
 
@@ -70,12 +65,12 @@ Job missed God more than his wealth, and even his reputation. When I lose things
 
 ## Answer key
 
-1. His relationship with God mattered most, then his children, and only then his prosperity; his deepest crisis is spiritual.
-2. Eliphaz accused him of cruelty to the poor; Job says he rescued the poor, cared for orphans and widows, and defended victims against the wicked.
-3. A good leader uses influence to encourage and lift people, so that they welcome his words rather than avoid him.
-4. Following the ancient poetic practice of extended description, he shows how low he has fallen: even these despised people now mock him.
-5. God has gripped him tightly and hemmed him in, so that he cannot escape his suffering.
-6. He has been cast out of human society, alienated and alone like wild creatures of the desert.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. His intimate friendship with God: “Oh, for the days… when God’s intimate friendship blessed my house.” He lists God first, then his children, and only then his wealth.
+2. He rescued the poor and the fatherless, made the widow’s heart sing, was eyes to the blind and feet to the lame, and “broke the fangs of the wicked” by defending victims in court. That active generosity and defense of the weak is the Old Testament ideal of righteousness, and it refutes Eliphaz’s charges.
+3. People waited for his words like spring rain, his smile encouraged them, he comforted mourners, and his presence brought joy, not fear. (Personal reflection; no set answer.)
+4. (Personal reflection; no set answer.) Garrett calls Job’s deepest pain a crisis of faith, a “dark night of the soul,” when God seems absent and prayers seem to hit a bronze ceiling (compare Psalm 22:1).
 
 ---
 

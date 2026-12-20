@@ -56,17 +56,11 @@ Job 29:6–20 · Job 14:1 · Job 24:5–24 · Job 9:33 · Job 16:19–21 · Job 
 
 ## Review questions
 
-1. Give three ways Job’s former life is described in language that echoes God.
-2. What was the “shortcoming” of Job’s former position, according to Garrett?
-3. How does Job 24 show what suffering taught Job?
-4. How does Job speak about sinners in 24:13–24, and what does it reveal?
-5. What two qualifications must a true mediator have, and why?
-6. Why is it significant that Jesus called himself the Son of Man?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How did suffering shape Job's character in ways abundance could not?
-2. Where has God used hardship to shape you?
+1. In chapter 29, how did Job describe his life before his afflictions in ways that indicated a god-like status? What was Job’s purpose in describing himself like this? In what way could his position in life be considered a shortcoming? How did his experience of suffering change him? What was a time in your life that you experienced difficulty or suffering that caused you to have more compassion or empathy for people as a result? Explain.
+2. In Job 24:13ff, what characterizes Job’s description of evil people? How has he become more, “human” as a result of the suffering he experienced?
+3. Why does Job want a mediator between him and God? Why is he terrified and feels like these things shouldn’t be happening to him? How is that different from the reason that we need a mediator and redeemer? How does it affect the way you think and act each day to know that you have the opportunity to enter into a personal relationship with the one who redeems you and brings you into the presence of the God of the universe?
 
 ## So what for my faith?
 
@@ -74,12 +68,11 @@ I might wish to serve God from a place of strength where everything works and I 
 
 ## Answer key
 
-1. Any three: oil and cream flowed where he walked; people fell silent before him; he wore righteousness as clothing; he broke the teeth of the wicked; he was father to the fatherless and eyes to the blind.
-2. He was so blessed and powerful that he could not fully understand from experience what it is to be poor, weak, and suffering.
-3. Only after losing everything could he describe so vividly and painfully the suffering of the poor and ask where God is.
-4. He admits they are wicked yet describes them as pitiable, trapped in darkness and soon forgotten, showing deep compassion for all humanity.
-5. He must be equal with God to have standing before him, and fully human, sharing our suffering, to stand in our place.
-6. It stresses that he fully embraced humanity, serving and suffering rather than escaping human weakness, as a true mediator must.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. His path was drenched with cream and oil, people fell silent in his presence, he put on righteousness as clothing, broke the fangs of the wicked, and was eyes to the blind and feet to the lame, language Scripture uses of God. His purpose was to show his past righteousness; he never claimed deity. The shortcoming was that, so blessed and powerful, he could not fully understand being poor, weak and oppressed. Suffering made him a voice for all sufferers. (Personal reflection; no set answer.)
+2. Murderers, adulterers and thieves who rebel against the light are truly wicked, yet Job describes them as pitiable: trapped in darkness, friends only with terrors of the night, foam on the water, soon forgotten. Having moved from high status to low, he has become more fully human and compassionate even toward sinners.
+3. Job, though innocent, knew he was too small and mortal to stand before God and could not understand why he suffered. We need a mediator because we are guilty; we need someone to stand between us and God, conquer death and raise us. Jesus, truly God and truly man, is that mediator. (Personal reflection; no set answer.)
 
 ---
 

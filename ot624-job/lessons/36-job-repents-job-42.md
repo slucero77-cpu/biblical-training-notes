@@ -66,17 +66,17 @@ Job 42:1–17 · Job 38:2 · Job 9:2–13 · Job 4:18–21 · Job 30:19 · Job 1
 
 ## Review questions
 
-1. What did Job already know about God, and what new understanding did he gain?
-2. Explain Garrett’s distinction between eschatological and historical acts.
-3. What are the problems with translating 42:6 as “I despise myself and repent”?
-4. What is the difference between shuv and naham?
-5. What was Job’s former opinion about “dust and ashes,” and what is his new one?
-6. What does the epilogue show about the friends, Job’s vindication, and his lasting pain?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Job does not repent of sin but rethinks his view of God and humanity. What changed in him?
-2. How has meeting God changed your perspective on suffering?
+1. At the beginning of Job’s speech, what did he say that he already knew? What does he know now, but didn’t know previously?
+2. How is it consistent with God’s nature to allow evil to exist in the world? How has it benefited you and people you know that God has delayed punishing all evil in the world?
+3. In what ways is God confronting evil in the world even though he hasn’t eradicated it? How are you being a part of that process in the way you think, pray and act?
+4. How does Dr. Garrett define, “eschatological?” Why must the removal of evil from the world be an eschatological process? What strategies have humans used in the past to attempt to rid the world of evil? What have the results been? Will the results be different if we attempt those same strategies today?
+5. How does Dr. Garrett translate Job 42:6? How is it different from most translations?
+6. At the beginning of the book how does Job’s opinion of humans agree with the view of the night spirit? How did Job’s opinion of, “dust and ashes” change? How did his understanding of God change?
+7. What is God’s attitude toward the three friends and how they treated Job? What did he ask them to do? Did they do it? Have you done something in your life for God to have a similar attitude toward you? How did God get your attention? How did you respond? Is there currently something in your life that God is speaking to you about?
+8. What was the most important aspect of Job being restored?
+9. What were the two areas of Job’s suffering that Dr. Garrett refers to as possibly not ever being fully restored? What lasting pain may Job have experienced in these areas? How are you dealing with situations in your life that cause lasting pain? How does it affect your view of who God is and your relationship with him? How has Job’s example been helpful to you?
 
 ## So what for my faith?
 
@@ -84,12 +84,17 @@ God is not indifferent to frail, dust-and-ashes people like me; he cares enough 
 
 ## Answer key
 
-1. He knew God was all-powerful; now he understands that defeating evil is complex and that God himself must confront it, in his own way and time.
-2. Eschatological acts are works purely of God breaking into history (incarnation, resurrection, return of Christ); historical events are the ordinary course of things, including human efforts, which cannot defeat evil.
-3. “Myself” is not in the Hebrew, the verb means “reject” not “despise,” the verb translated “repent” means change one’s mind, and Job had no sin to repent of.
-4. Shuv means to turn from sin and repent; naham means to change one’s mind or be comforted.
-5. Formerly, like the friends and the night spirit, he saw humans as insignificant before God; now he sees them as frail but precious to a compassionate God.
-6. God is furious with the friends and forgives them only through Job’s intercession; Job’s restoration publicly vindicates him; yet the loss of his children and possible scars remain as lasting, redemptive pain.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. He already knew God could do all things (God’s omnipotence). Now he understands how God uses that power: not everything dangerous is evil, eradicating evil is complex, immediate total eradication would end creation, and God himself will confront Leviathan.
+2. God allows space for repentance and mercy (as with Nineveh in Jonah), and final eradication awaits the new heavens and earth. (Personal reflection; no set answer.)
+3. At the cross God struck at the root of evil, Satan, without destroying the world. (Personal reflection; no set answer.)
+4. “Eschatological” means a pure act of God breaking into history (the incarnation, the cross and resurrection, Christ’s return and the last judgment). Evil cannot be defeated within the historical process by governments, laws or reforms; only God’s direct work can defeat it. (Personal reflection; no set answer.)
+5. “Therefore I reject and rethink my former opinions concerning dust and ashes.” Most translations read “I despise myself and repent in dust and ashes,” but “myself” is not in the Hebrew, the verb means “reject,” and naham with “concerning” means to change one’s mind about something, not to repent of sin.
+6. His old view, like the night spirit’s, was that humans are creatures of clay, crushed like a moth, insignificant to a majestic God. Now he sees humans as frail but precious to God, and God as managing the world out of compassion and wanting to redeem them.
+7. God was furious with the friends for not speaking the truth about him as Job had. He required an expensive sacrifice of seven bulls and seven rams and had Job pray for them; they did, and were forgiven because Job interceded. (Personal reflection; no set answer.)
+8. Public vindication: God approved of Job’s life, showing his suffering was not punishment and that he was right to refuse a hollow confession.
+9. His children and his body: new children cannot replace the ten who died violently, and the text never explicitly says his skin disease was healed, hinting at scars. Like Paul’s thorn in the flesh, abiding pain can be redemptive. (Personal reflection; no set answer.)
 
 ---
 
