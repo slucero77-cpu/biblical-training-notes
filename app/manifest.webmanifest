@@ -1,6 +1,6 @@
 {
-  "name": "Bible Study Notes",
-  "short_name": "Study Notes",
+  "name": "Biblical Training",
+  "short_name": "Biblical Training",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
