@@ -67,6 +67,11 @@ John 3:3–8 · John 13:34–35 · Rom 14:23 · Eph 2:8 · 1 John 1:1–10 · 1 
 5. What is docetism, and why is it heresy?
 6. How do the perfect-tense verbs in 1 John support the view that regeneration precedes faith?
 
+## For discussion
+
+1. John gives tests of true faith: confessing sin, obeying, loving others, and believing Jesus came in the flesh. Which test encourages or challenges you most?
+2. How can these letters give assurance without making us proud?
+
 ## So what for my faith?
 
 1 John gives me both a mirror and a hug. The mirror asks whether my life shows a new direction: honesty about my sin, obedience, love for other believers, and a true confession of Jesus. The hug says God wants me to know I have eternal life, not to live in fear of judgment. When I fail, I don’t hide it; I confess it, and Jesus my advocate is faithful to forgive.

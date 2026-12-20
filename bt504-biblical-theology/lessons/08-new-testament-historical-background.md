@@ -69,6 +69,11 @@ Num 24:17 · Deut 17:15 · Dan 7; 8; 11 · Matt 22:15–22 · Luke 2:1–2 · Lu
 5. What were the three key symbols of Jewish identity, and why did they matter?
 6. How did Romans view the Jews, and how did Jews view their separation from Gentiles?
 
+## For discussion
+
+1. Different Jewish groups had different answers to "What is wrong, and how will God fix it?" How would you answer that question today?
+2. How does knowing the world between the Testaments help you read the Gospels?
+
 ## So what for my faith?
 
 Israel in Jesus’ day kept asking, “What’s wrong, and how will God fix it?” Their answers were try harder, fight harder, or withdraw. I give the same answers when life doesn’t go as I hoped. The New Testament gives a surprising answer: God’s King came, not as a rebel general or a stricter rule-keeper, but as a servant who dies for sin. My hope is in him, not in my own effort or in political victories.

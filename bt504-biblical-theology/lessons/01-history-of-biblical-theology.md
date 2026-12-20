@@ -69,6 +69,11 @@
 5. What did Schlatter mean by observation rather than free creation?
 6. What is the fundamental choice behind all the approaches surveyed?
 
+## For discussion
+
+1. No one reads the Bible neutrally. What assumptions do you bring to Scripture, and how can you hold them up to its light?
+2. Where are you tempted to put your own judgment above what the Bible says?
+
 ## So what for my faith?
 
 No one comes to the Bible neutral, including me. I can approach it with humble observation, expecting always to see more, or I can quietly trim it to fit what I already think. I want Scripture to judge my reason and preferences, not the other way around.

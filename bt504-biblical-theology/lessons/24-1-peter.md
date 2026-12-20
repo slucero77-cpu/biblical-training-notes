@@ -60,6 +60,11 @@
 5. What does 1 Peter 2:24 and 3:18 teach about the atonement?
 6. What are the main views of the “spirits in prison,” and which does Schreiner hold?
 
+## For discussion
+
+1. Peter calls believers exiles in this world. Where do you feel like an exile, and how does your future inheritance encourage you?
+2. How can suffering well be a witness to those around you?
+
 ## So what for my faith?
 
 Peter reminds me that I am an exile here. When I’m mocked or passed over for following Jesus, I’m not forgotten; I’m part of God’s chosen people, a living stone in his house. Jesus shows me how to respond to insults: not by striking back, but by entrusting myself to the God who judges justly. And my hope isn’t a consolation prize. An inheritance that never fades is waiting, secured by the one who bore my sins on the tree.

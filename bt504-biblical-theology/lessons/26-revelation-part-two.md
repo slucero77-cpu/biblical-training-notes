@@ -71,6 +71,11 @@ Rev 1:4–8 · Rev 1:12–18 · Rev 3:7, 12 · Rev 5:5–14 · Rev 6:16 · Rev 7
 5. What are Schreiner’s two main problems with amillennialism, and his main problem with premillennialism?
 6. How does Schreiner answer the claim that eternal punishment is unjust?
 
+## For discussion
+
+1. Revelation shows the Lamb receiving the same worship as the Father. What does that say about who Jesus is?
+2. How does the promise of the new creation change the way you live today?
+
 ## So what for my faith?
 
 The Jesus I trust is not a lesser being but the first and the last, worshiped alongside the Father. He won the victory by being slain, and my standing before God rests on his blood, not on my record, so the accuser has nothing left to say. And the end of the story is better than I can imagine: no more tears, no more night, every good thing made new, and best of all, God’s face. Whatever I believe about the millennium, that hope can carry me through today.

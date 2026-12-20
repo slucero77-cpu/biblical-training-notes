@@ -60,6 +60,11 @@ Joel 2:28–32 · Isa 52:13 · Ezek 36:26–27 · Ezek 37 · Luke 3:16 · John 1
 5. What is the significance of the Spirit’s coming on Cornelius and on the twelve Ephesian disciples?
 6. What is the difference between the sealing and the filling of the Spirit?
 
+## For discussion
+
+1. Acts shows the word of God spreading by the Spirit's power. Where have you seen the gospel advance in your own lifetime?
+2. What part could you play in bearing witness "to the ends of the earth"?
+
 ## So what for my faith?
 
 Acts is really the acts of the risen Jesus, still going on through his church. The same Spirit who filled Peter to speak boldly fills ordinary believers when we share the gospel. I don’t need to wonder whether I have some higher second blessing; if I belong to Christ, I have been baptized and sealed by the Spirit. What I need is to keep asking to be filled as I speak his word to others.

@@ -59,6 +59,11 @@ Gen 11:1–9 · Gen 12:1–3 · Gen 12:10–20 · Gen 15 · Gen 15:6 · Gen 17 �
 5. Name three threats to the promise in the lives of Abraham, Isaac, and Jacob.
 6. What does the patriarchs’ life as sojourners teach about how God keeps his promises?
 
+## For discussion
+
+1. God bound Himself by covenant to Abraham. Which of His promises are you trusting in a season of waiting?
+2. How do grace and obedience fit together in Abraham's life, and in yours?
+
 ## So what for my faith?
 
 God’s promises often take longer and come by stranger roads than I expect. Abraham waited decades, lived in a tent, and still died without owning the land, yet he trusted the God who had bound himself by oath. When my own life seems to stall, the question is not whether God will keep his word but whether I will keep walking by faith and obedience while I wait.

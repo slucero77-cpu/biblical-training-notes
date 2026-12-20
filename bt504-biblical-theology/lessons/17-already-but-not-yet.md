@@ -62,6 +62,11 @@ Rom 5:1 · Rom 6:11–14 · Rom 8:15, 23 · Rom 13:11, 14 · 1 Cor 5:6–8 · 1 
 5. What are over-realized and under-realized eschatology? Give an example of each.
 6. Apply the already-not-yet to marriage or the local church.
 
+## For discussion
+
+1. You are already a new creation but not yet perfected. How does that tension help you deal with ongoing struggles with sin?
+2. Which "already" blessing in Christ do you most need to remember today?
+
 ## So what for my faith?
 
 I live between two ages. I really am a new creation, forgiven, adopted, and justified, and that is my identity. But I’m not finished, so I shouldn’t be shocked by my own sin, my spouse’s flaws, or my church’s weaknesses, nor should I settle for them. This frees me from both despair and perfectionism, and it pushes me to depend daily on the Spirit and on other believers.

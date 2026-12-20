@@ -66,6 +66,11 @@ Num 21:8–9 · Isa 44:3 · Isa 52:13–53:12 · Joel 3:18 · Amos 9:13 · John 
 5. List at least five images John uses to describe believing.
 6. What examples does John give of false belief, and what marks true belief?
 
+## For discussion
+
+1. John calls the cross Jesus' glorification. How does that turn our ideas of glory upside down?
+2. What does it mean for you to believe in Jesus, as John uses the word?
+
 ## So what for my faith?
 
 John won’t let me treat faith as a box I once checked. Believing means coming to Jesus, drinking from him, listening for his voice, and staying with him when his words are hard. When others walk away, I want to say with Peter, “Lord, to whom shall we go?” And I need to watch the quiet obstacle John names: wanting people’s approval more than God’s.

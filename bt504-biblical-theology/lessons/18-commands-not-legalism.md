@@ -63,6 +63,11 @@ Isa 54:13 · Rom 6:12 · Rom 12:2 · Rom 13:8–10 · 1 Cor 6:12–20 · 1 Cor 7
 5. How does love relate to the commandments, and what is the river illustration?
 6. How does Schreiner answer whether God is more loving or more holy?
 
+## For discussion
+
+1. Why do Spirit-filled believers still need commands? How do word and Spirit work together in your life?
+2. How can we obey God's commands without falling into legalism?
+
 ## So what for my faith?
 
 I can fall into either ditch: wanting a rulebook so I don’t have to think and pray, or brushing off commands as “legalism” when they actually confront me. Paul shows a better way. God’s Spirit writes love on my heart, and God’s commands show me what that love looks like. If I am breaking his commands, I’m not loving, whatever I feel. And keeping rules is not enough; I need the Spirit to make me patient, kind, and humble.

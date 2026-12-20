@@ -60,6 +60,11 @@ Gen 3:15 · 2 Sam 7:11–16 · 1 Kgs 4:20 · 1 Kgs 11 · 2 Kgs 17 · 2 Kgs 25 ·
 5. What do the prophets mean by the day of the Lord, and why was it bad news for Israel?
 6. Name the four “news” the prophets promise and give one text for the new covenant.
 
+## For discussion
+
+1. Why did the story need a perfect King after the failures of David's line?
+2. How do the prophets' promises of a new covenant and a new heart point you to Christ?
+
 ## So what for my faith?
 
 Israel’s story is my story in miniature: blessing, then drifting, then ruin. Even its best kings failed. That is why I need a King who never fails, and the Bible tells me he has come in Jesus, the Son of David. When I see the same failures repeating in my life, I don’t need a stronger resolution so much as the new heart God promised and gives by his Spirit.

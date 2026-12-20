@@ -68,6 +68,11 @@ Exod 1 · Exod 3–14 · Exod 19:4–6 · Exod 20:2–17 · Exod 24 · Exod 25:8
 5. Trace the theme of God’s dwelling presence from the tabernacle to Revelation 21.
 6. What do Leviticus 17:11 and the Day of Atonement teach about sacrifice, and why do animal sacrifices point beyond themselves?
 
+## For discussion
+
+1. Israel received the law after being rescued, not in order to be rescued. Why does that order matter for how you obey God?
+2. What does the tabernacle teach about God's desire to dwell with His people?
+
 ## So what for my faith?
 
 God did not give Israel the law so they could earn their rescue; he rescued them first and then showed them how to live as his people. My obedience is the same: a grateful answer to grace, not a ladder to climb. And the golden calf warns me that external privileges are not enough. I need what Israel lacked, a new heart by the Spirit, and the presence of God that I now have through Christ.

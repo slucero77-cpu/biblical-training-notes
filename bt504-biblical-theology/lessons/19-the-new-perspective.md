@@ -67,6 +67,11 @@ Isa 49:1 · Jer 1:5 · Mark 8:36 · Rom 9:3 · 1 Cor 15:9–10 · Gal 1:8–9, 1
 5. What did Stendahl claim about Paul’s conversion and about justification?
 6. List four pieces of evidence from Paul’s letters that he was converted, not merely called.
 
+## For discussion
+
+1. What is the New Perspective on Paul, and why has it stirred so much debate?
+2. How can we be fair to views we disagree with while still testing them by Scripture?
+
 ## So what for my faith?
 
 It’s easy to think legalism was only a problem for first-century Pharisees, but Donald Hagner’s warning hits home: people can be legalists without knowing it. I can say “grace” while quietly trusting my record. Paul, the most zealous religious man of his day, counted all of it loss to gain Christ. I want to hold my own goodness that loosely, and to listen humbly to people I disagree with, as Schreiner models here.

@@ -68,6 +68,11 @@ Job 9:8 · Ps 72:10–11 · Ps 107:29 · Isa 60:6 · Dan 7 · Joel 3:18 · Matt 
 5. How does Schreiner hold together grace (the kingdom for the poor in spirit) and Jesus’ demands for obedience?
 6. How does Matthew show that the gospel is for both Jews and Gentiles, and what does “on this rock” mean?
 
+## For discussion
+
+1. Jesus claimed authority that belongs to God alone. How should that shape how you respond to His words?
+2. How does the "already but not yet" kingdom help you live with both joy and longing?
+
 ## So what for my faith?
 
 Jesus asks for what only God can ask: first place over family, my whole life, my trust in storms. That is either madness or the voice of God. The kingdom he brings is hidden and small for now, which helps when I don’t see it winning. And it belongs to the poor in spirit, so I can come in by admitting my need, then let that grace shape a new direction in how I forgive, show mercy, and deal with anger.

@@ -68,6 +68,11 @@ Exod 23:7 · Deut 25:1 · Judg 5:11 · 1 Sam 12:7 · Job · Ps 98:2–3 · Ps 14
 5. How does Schreiner answer Wright’s courtroom objection to imputation?
 6. Why does the final basis of justification matter for assurance?
 
+## For discussion
+
+1. Justification means God the judge declares sinners righteous. How does that truth free you from trying to earn His favor?
+2. How would you explain justification by faith to a friend in plain words?
+
 ## So what for my faith?
 
 When I stand before God, my hope cannot be “I did enough.” Like Machen at the end of his life, I’ll be keenly aware of my failures. Justification means God has already declared me in the right because Christ’s perfect obedience is counted as mine. That doesn’t make holiness optional; it makes it possible, because I obey as a forgiven child, not as a defendant still hoping for a verdict.

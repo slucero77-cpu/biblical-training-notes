@@ -70,6 +70,11 @@ Deut 18:15 · Ps 75:8 · Ps 103:19 · Isa 6:5 · Isa 50:7 · Isa 53:12 · Isa 61
 5. How do the stories of the sinful woman and the Pharisee and tax collector show that Jesus’ gospel matches Paul’s?
 6. What does Luke teach about possessions, and why is there no single legalistic rule?
 
+## For discussion
+
+1. Mark's disciples are slow and half-seeing. Where are you slow to understand what Jesus is teaching you?
+2. Luke shows Jesus fulfilling God's covenants. How does seeing that fulfillment build your confidence in Scripture?
+
 ## So what for my faith?
 
 The disciples saw Jesus but only partly, and he kept patiently touching their eyes again. That gives me hope when my own understanding is fuzzy. But Mark and Luke also expose my ambition and my desire to be great, and they ask whether Jesus really comes before my family, my plans, and my money. The good news is that the kingdom belongs to the tax collector who beats his chest and says, “God, be merciful to me, a sinner.”

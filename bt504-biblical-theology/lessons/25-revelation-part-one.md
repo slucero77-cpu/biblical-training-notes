@@ -76,6 +76,11 @@ Rev 1:4, 8 · Rev 2–3 · Rev 2:9–11 · Rev 4 · Rev 6:12–17 · Rev 7:1–1
 5. How does Revelation 13 show God’s sovereignty over evil?
 6. Who are the 144,000, and what are they protected from?
 
+## For discussion
+
+1. Revelation was written for the whole church age. How does its call to persevere speak to you now?
+2. How does God's sovereignty over evil comfort you when the world seems out of control?
+
 ## So what for my faith?
 
 Revelation is written for me, not just for people at the very end. Evil is real in governments, in false religion and in the culture around me, and the pull to give my loyalty to something other than Christ is strong. But God is on the throne, even the beast can do only what God allows, and the Lamb has sealed his people. Suffering may come, but God’s wrath won’t touch me. My call is to keep drinking the water of life and to hold on to the testimony of Jesus to the end.

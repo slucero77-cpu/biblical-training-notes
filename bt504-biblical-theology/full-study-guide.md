@@ -106,6 +106,11 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 5. What did Schlatter mean by observation rather than free creation?
 6. What is the fundamental choice behind all the approaches surveyed?
 
+### For discussion
+
+1. No one reads the Bible neutrally. What assumptions do you bring to Scripture, and how can you hold them up to its light?
+2. Where are you tempted to put your own judgment above what the Bible says?
+
 ### So what for my faith?
 
 No one comes to the Bible neutral, including me. I can approach it with humble observation, expecting always to see more, or I can quietly trim it to fit what I already think. I want Scripture to judge my reason and preferences, not the other way around.
@@ -177,6 +182,11 @@ No one comes to the Bible neutral, including me. I can approach it with humble o
 4. Why does Schreiner call systematic theology the culminating discipline?
 5. How does Vanhoozer critique modern biblical criticism?
 6. What does it mean to read the final form of the canon?
+
+### For discussion
+
+1. How do biblical theology (following the storyline) and systematic theology (organizing by topic) help each other?
+2. How would knowing the Bible's big story change the way you read a single verse?
 
 ### So what for my faith?
 
@@ -255,6 +265,11 @@ Genesis 1:26–28 · Genesis 2:15 · Genesis 3:1–15 · Jeremiah 10:11 · Psalm
 5. What does Genesis 3:15 promise, and how does the conflict play out?
 6. How does the covenant with Noah echo creation, and what does it show about sin?
 
+### For discussion
+
+1. God made people to be priest-kings in His presence. What does that say about your purpose today?
+2. How does the summary "God's people in God's place under God's rule" help you see the whole Bible as one story?
+
 ### So what for my faith?
 
 Every sin I commit starts with believing the serpent’s lie that God is holding out on me. The cure is to trust his goodness, and obedience follows. I’m also reminded that I’m more sinful than I like to think, which makes Christ’s victory over the serpent all the more precious.
@@ -326,6 +341,11 @@ Gen 11:1–9 · Gen 12:1–3 · Gen 12:10–20 · Gen 15 · Gen 15:6 · Gen 17 �
 4. In what sense is the covenant conditional, and how does Schreiner relate Abraham’s obedience to his faith?
 5. Name three threats to the promise in the lives of Abraham, Isaac, and Jacob.
 6. What does the patriarchs’ life as sojourners teach about how God keeps his promises?
+
+### For discussion
+
+1. God bound Himself by covenant to Abraham. Which of His promises are you trusting in a season of waiting?
+2. How do grace and obedience fit together in Abraham's life, and in yours?
 
 ### So what for my faith?
 
@@ -408,6 +428,11 @@ Exod 1 · Exod 3–14 · Exod 19:4–6 · Exod 20:2–17 · Exod 24 · Exod 25:8
 5. Trace the theme of God’s dwelling presence from the tabernacle to Revelation 21.
 6. What do Leviticus 17:11 and the Day of Atonement teach about sacrifice, and why do animal sacrifices point beyond themselves?
 
+### For discussion
+
+1. Israel received the law after being rescued, not in order to be rescued. Why does that order matter for how you obey God?
+2. What does the tabernacle teach about God's desire to dwell with His people?
+
 ### So what for my faith?
 
 God did not give Israel the law so they could earn their rescue; he rescued them first and then showed them how to live as his people. My obedience is the same: a grateful answer to grace, not a ladder to climb. And the golden calf warns me that external privileges are not enough. I need what Israel lacked, a new heart by the Spirit, and the presence of God that I now have through Christ.
@@ -483,6 +508,11 @@ Gen 15:16 · Gen 49:10 · Num 22–24 · Num 24:10, 17 · Num 31:8 · Deut 6:5 �
 5. What do Judges and Ruth teach about Israel’s need?
 6. How does Hannah’s song preview the story of Saul and David?
 
+### For discussion
+
+1. Each generation in Israel repeated Adam's failure. Where do you see the same pattern in your own heart?
+2. How does God's faithfulness through Israel's failures encourage you?
+
 ### So what for my faith?
 
 When I sin, the deeper issue is usually that I am not trusting God to provide, protect, or satisfy me. The wilderness generation saw miracles and still doubted. I want to trace my worry, temptations, and disobedience back to that root and bring them to God in faith. And when his work in my life seems slow, I can remember he took a thousand years to bring David, and he never failed a single promise.
@@ -555,6 +585,11 @@ Gen 3:15 · 2 Sam 7:11–16 · 1 Kgs 4:20 · 1 Kgs 11 · 2 Kgs 17 · 2 Kgs 25 ·
 4. Why does the story keep repeating the pattern of Adam’s fall, from Solomon to the exile?
 5. What do the prophets mean by the day of the Lord, and why was it bad news for Israel?
 6. Name the four “news” the prophets promise and give one text for the new covenant.
+
+### For discussion
+
+1. Why did the story need a perfect King after the failures of David's line?
+2. How do the prophets' promises of a new covenant and a new heart point you to Christ?
 
 ### So what for my faith?
 
@@ -638,6 +673,11 @@ Num 24:17 · Deut 17:15 · Dan 7; 8; 11 · Matt 22:15–22 · Luke 2:1–2 · Lu
 5. What were the three key symbols of Jewish identity, and why did they matter?
 6. How did Romans view the Jews, and how did Jews view their separation from Gentiles?
 
+### For discussion
+
+1. Different Jewish groups had different answers to "What is wrong, and how will God fix it?" How would you answer that question today?
+2. How does knowing the world between the Testaments help you read the Gospels?
+
 ### So what for my faith?
 
 Israel in Jesus’ day kept asking, “What’s wrong, and how will God fix it?” Their answers were try harder, fight harder, or withdraw. I give the same answers when life doesn’t go as I hoped. The New Testament gives a surprising answer: God’s King came, not as a rebel general or a stricter rule-keeper, but as a servant who dies for sin. My hope is in him, not in my own effort or in political victories.
@@ -710,6 +750,11 @@ Exod 4:22–23 · 2 Sam 7:14 · Ps 2:7 · Ps 103:3 · Ps 110:1 · Isa 7:14 · Is
 4. What layers of meaning does the title “Son” carry in Matthew?
 5. How does the Father’s voice at Jesus’ baptism connect Jesus to Isaiah’s Servant, and why does that matter for salvation?
 6. Where does the title Son of Man come from, and how does the healing of the paralytic reveal its meaning?
+
+### For discussion
+
+1. Matthew shows Jesus fulfilling Israel's whole story. Which title of Jesus in Matthew means the most to you, and why?
+2. What does it mean to you that Jesus is "God with us"?
 
 ### So what for my faith?
 
@@ -791,6 +836,11 @@ Job 9:8 · Ps 72:10–11 · Ps 107:29 · Isa 60:6 · Dan 7 · Joel 3:18 · Matt 
 4. What is the “mystery of the kingdom,” and how do the mustard seed and leaven parables illustrate it?
 5. How does Schreiner hold together grace (the kingdom for the poor in spirit) and Jesus’ demands for obedience?
 6. How does Matthew show that the gospel is for both Jews and Gentiles, and what does “on this rock” mean?
+
+### For discussion
+
+1. Jesus claimed authority that belongs to God alone. How should that shape how you respond to His words?
+2. How does the "already but not yet" kingdom help you live with both joy and longing?
 
 ### So what for my faith?
 
@@ -875,6 +925,11 @@ Deut 18:15 · Ps 75:8 · Ps 103:19 · Isa 6:5 · Isa 50:7 · Isa 53:12 · Isa 61
 5. How do the stories of the sinful woman and the Pharisee and tax collector show that Jesus’ gospel matches Paul’s?
 6. What does Luke teach about possessions, and why is there no single legalistic rule?
 
+### For discussion
+
+1. Mark's disciples are slow and half-seeing. Where are you slow to understand what Jesus is teaching you?
+2. Luke shows Jesus fulfilling God's covenants. How does seeing that fulfillment build your confidence in Scripture?
+
 ### So what for my faith?
 
 The disciples saw Jesus but only partly, and he kept patiently touching their eyes again. That gives me hope when my own understanding is fuzzy. But Mark and Luke also expose my ambition and my desire to be great, and they ask whether Jesus really comes before my family, my plans, and my money. The good news is that the kingdom belongs to the tax collector who beats his chest and says, “God, be merciful to me, a sinner.”
@@ -950,6 +1005,11 @@ Gen 1:1–3 · Exod 3:14 · Exod 7:1 · Job 9:8 · Ps 33:6 · Ps 82:1–7 · Ps 
 4. What do John 1:1 and 1:14 teach about the Word, and why is “a god” an impossible translation?
 5. What is the Old Testament background of the “I am” sayings, and which saying is the clearest claim to deity?
 6. How does Schreiner explain Jesus’ use of Psalm 82 in John 10?
+
+### For discussion
+
+1. John says eternal life begins now. How does already possessing that life change the way you live this week?
+2. Why does it matter that Jesus is fully God, the eternal Word?
 
 ### So what for my faith?
 
@@ -1029,6 +1089,11 @@ Num 21:8–9 · Isa 44:3 · Isa 52:13–53:12 · Joel 3:18 · Amos 9:13 · John 
 4. How does Caiaphas’s statement illustrate both human responsibility and divine sovereignty?
 5. List at least five images John uses to describe believing.
 6. What examples does John give of false belief, and what marks true belief?
+
+### For discussion
+
+1. John calls the cross Jesus' glorification. How does that turn our ideas of glory upside down?
+2. What does it mean for you to believe in Jesus, as John uses the word?
 
 ### So what for my faith?
 
@@ -1112,6 +1177,11 @@ Exod 12:46 · Ps 22:18 · Ps 34:20 · Ps 69:21 · Isa 54:13 · Ezek 36:25–27 �
 5. Name three roles of the Paraclete in John 14–16.
 6. How does John show that God was in control of Jesus’ arrest, trial, and death?
 
+### For discussion
+
+1. How do God's sovereign grace and our real responsibility to believe fit together in John?
+2. How does Jesus' promise to keep all those the Father gives Him bring you assurance?
+
 ### So what for my faith?
 
 If I believe, I can’t take credit for it; the Father drew me and the Spirit gave me new birth. That humbles me and also steadies me: the same God who brought me to Jesus has promised that no one can snatch me from his hand. When my faith feels weak, I can pray Augustine’s prayer, “Give what you command,” and trust the Spirit to keep pointing me to Jesus.
@@ -1192,6 +1262,11 @@ John 3:3–8 · John 13:34–35 · Rom 14:23 · Eph 2:8 · 1 John 1:1–10 · 1 
 5. What is docetism, and why is it heresy?
 6. How do the perfect-tense verbs in 1 John support the view that regeneration precedes faith?
 
+### For discussion
+
+1. John gives tests of true faith: confessing sin, obeying, loving others, and believing Jesus came in the flesh. Which test encourages or challenges you most?
+2. How can these letters give assurance without making us proud?
+
 ### So what for my faith?
 
 1 John gives me both a mirror and a hug. The mirror asks whether my life shows a new direction: honesty about my sin, obedience, love for other believers, and a true confession of Jesus. The hug says God wants me to know I have eternal life, not to live in fear of judgment. When I fail, I don’t hide it; I confess it, and Jesus my advocate is faithful to forgive.
@@ -1264,6 +1339,11 @@ Joel 2:28–32 · Isa 52:13 · Ezek 36:26–27 · Ezek 37 · Luke 3:16 · John 1
 4. Why were the Samaritans given the Spirit only after Peter and John arrived?
 5. What is the significance of the Spirit’s coming on Cornelius and on the twelve Ephesian disciples?
 6. What is the difference between the sealing and the filling of the Spirit?
+
+### For discussion
+
+1. Acts shows the word of God spreading by the Spirit's power. Where have you seen the gospel advance in your own lifetime?
+2. What part could you play in bearing witness "to the ends of the earth"?
 
 ### So what for my faith?
 
@@ -1340,6 +1420,11 @@ Rom 5:1 · Rom 6:11–14 · Rom 8:15, 23 · Rom 13:11, 14 · 1 Cor 5:6–8 · 1 
 5. What are over-realized and under-realized eschatology? Give an example of each.
 6. Apply the already-not-yet to marriage or the local church.
 
+### For discussion
+
+1. You are already a new creation but not yet perfected. How does that tension help you deal with ongoing struggles with sin?
+2. Which "already" blessing in Christ do you most need to remember today?
+
 ### So what for my faith?
 
 I live between two ages. I really am a new creation, forgiven, adopted, and justified, and that is my identity. But I’m not finished, so I shouldn’t be shocked by my own sin, my spouse’s flaws, or my church’s weaknesses, nor should I settle for them. This frees me from both despair and perfectionism, and it pushes me to depend daily on the Spirit and on other believers.
@@ -1415,6 +1500,11 @@ Isa 54:13 · Rom 6:12 · Rom 12:2 · Rom 13:8–10 · 1 Cor 6:12–20 · 1 Cor 7
 4. How do vice and virtue lists function in Paul’s ethic?
 5. How does love relate to the commandments, and what is the river illustration?
 6. How does Schreiner answer whether God is more loving or more holy?
+
+### For discussion
+
+1. Why do Spirit-filled believers still need commands? How do word and Spirit work together in your life?
+2. How can we obey God's commands without falling into legalism?
 
 ### So what for my faith?
 
@@ -1496,6 +1586,11 @@ Isa 49:1 · Jer 1:5 · Mark 8:36 · Rom 9:3 · 1 Cor 15:9–10 · Gal 1:8–9, 1
 5. What did Stendahl claim about Paul’s conversion and about justification?
 6. List four pieces of evidence from Paul’s letters that he was converted, not merely called.
 
+### For discussion
+
+1. What is the New Perspective on Paul, and why has it stirred so much debate?
+2. How can we be fair to views we disagree with while still testing them by Scripture?
+
 ### So what for my faith?
 
 It’s easy to think legalism was only a problem for first-century Pharisees, but Donald Hagner’s warning hits home: people can be legalists without knowing it. I can say “grace” while quietly trusting my record. Paul, the most zealous religious man of his day, counted all of it loss to gain Christ. I want to hold my own goodness that loosely, and to listen humbly to people I disagree with, as Schreiner models here.
@@ -1567,6 +1662,11 @@ Lev 12:3 · Lev 18:5 · Num 25 · Deut 27:26 · 1 Kgs 8:46 · Ps 32:1–2 · Pro
 4. Lay out the three-step argument of Galatians 3:10, including the unstated premise.
 5. How does Philippians 3:2–11 show Paul’s confidence went beyond boundary markers?
 6. According to Schreiner, why do works of the law not justify, and where does legalism come in?
+
+### For discussion
+
+1. Why can no one be justified by keeping the law?
+2. Where do you see a quiet legalism creep into your own thinking about God's approval?
 
 ### So what for my faith?
 
@@ -1648,6 +1748,11 @@ Exod 23:7 · Deut 25:1 · Judg 5:11 · 1 Sam 12:7 · Job · Ps 98:2–3 · Ps 14
 4. What evidence shows that “justify” is declarative rather than transformative?
 5. How does Schreiner answer Wright’s courtroom objection to imputation?
 6. Why does the final basis of justification matter for assurance?
+
+### For discussion
+
+1. Justification means God the judge declares sinners righteous. How does that truth free you from trying to earn His favor?
+2. How would you explain justification by faith to a friend in plain words?
 
 ### So what for my faith?
 
@@ -1732,6 +1837,11 @@ Heb 1:1–2 · Heb 2:1–4, 9 · Heb 3:1, 14 · Heb 3:7–4:13 · Heb 5:11–6:1
 5. What evidence shows the warnings are addressed to believers?
 6. How can warnings be addressed to believers if true believers will persevere?
 
+### For discussion
+
+1. Hebrews shows that Christ is better than everything that came before. In what area of life do you need to see Christ as better?
+2. How do the warning passages serve as a means of keeping believers faithful?
+
 ### So what for my faith?
 
 The warnings in Hebrews are not there to make me doubt whether God loves me. They are God’s loving hand on my shoulder, telling me not to drift. When I read them, the right response isn’t panic but faith: to look again to Jesus, the better priest whose one sacrifice is enough, and to pray, “Father, keep me.” If I am worried that I have fallen away, that worry is itself a sign God is still at work in me.
@@ -1813,6 +1923,11 @@ Jas 1:2–8 · Jas 1:9–11 · Jas 1:12–18 · Jas 1:19–27 · Jas 2:1–13 ·
 5. What are the four main ways of relating James 2 to Paul, and which does Schreiner favor?
 6. How does James 3:2 keep us from reading James 2 as perfectionism?
 
+### For discussion
+
+1. How do James and Paul agree, even though James says we are justified by works?
+2. What "fruit" in your life shows that your faith is real and alive?
+
 ### So what for my faith?
 
 James won’t let me settle for a faith that only agrees with the right answers. If I really trust Christ, it will show up in how I speak, how I treat the poor, and how I handle anger and hard times. At the same time, James admits we all stumble in many ways. My works don’t earn God’s verdict; they are the fruit that shows my faith is alive. And when trials come, I can ask God for wisdom, knowing he gives generously and never changes.
@@ -1885,6 +2000,11 @@ James won’t let me settle for a faith that only agrees with the right answers.
 4. How does Schreiner answer the charge that hope of heaven is just a way to keep sufferers quiet?
 5. What does 1 Peter 2:24 and 3:18 teach about the atonement?
 6. What are the main views of the “spirits in prison,” and which does Schreiner hold?
+
+### For discussion
+
+1. Peter calls believers exiles in this world. Where do you feel like an exile, and how does your future inheritance encourage you?
+2. How can suffering well be a witness to those around you?
 
 ### So what for my faith?
 
@@ -1975,6 +2095,11 @@ Rev 1:4, 8 · Rev 2–3 · Rev 2:9–11 · Rev 4 · Rev 6:12–17 · Rev 7:1–1
 5. How does Revelation 13 show God’s sovereignty over evil?
 6. Who are the 144,000, and what are they protected from?
 
+### For discussion
+
+1. Revelation was written for the whole church age. How does its call to persevere speak to you now?
+2. How does God's sovereignty over evil comfort you when the world seems out of control?
+
 ### So what for my faith?
 
 Revelation is written for me, not just for people at the very end. Evil is real in governments, in false religion and in the culture around me, and the pull to give my loyalty to something other than Christ is strong. But God is on the throne, even the beast can do only what God allows, and the Lamb has sealed his people. Suffering may come, but God’s wrath won’t touch me. My call is to keep drinking the water of life and to hold on to the testimony of Jesus to the end.
@@ -2058,6 +2183,11 @@ Rev 1:4–8 · Rev 1:12–18 · Rev 3:7, 12 · Rev 5:5–14 · Rev 6:16 · Rev 7
 4. Why does Schreiner say the whole new creation is a holy of holies?
 5. What are Schreiner’s two main problems with amillennialism, and his main problem with premillennialism?
 6. How does Schreiner answer the claim that eternal punishment is unjust?
+
+### For discussion
+
+1. Revelation shows the Lamb receiving the same worship as the Father. What does that say about who Jesus is?
+2. How does the promise of the new creation change the way you live today?
 
 ### So what for my faith?
 

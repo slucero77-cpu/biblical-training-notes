@@ -62,6 +62,11 @@ Gen 15:16 · Gen 49:10 · Num 22–24 · Num 24:10, 17 · Num 31:8 · Deut 6:5 �
 5. What do Judges and Ruth teach about Israel’s need?
 6. How does Hannah’s song preview the story of Saul and David?
 
+## For discussion
+
+1. Each generation in Israel repeated Adam's failure. Where do you see the same pattern in your own heart?
+2. How does God's faithfulness through Israel's failures encourage you?
+
 ## So what for my faith?
 
 When I sin, the deeper issue is usually that I am not trusting God to provide, protect, or satisfy me. The wilderness generation saw miracles and still doubted. I want to trace my worry, temptations, and disobedience back to that root and bring them to God in faith. And when his work in my life seems slow, I can remember he took a thousand years to bring David, and he never failed a single promise.

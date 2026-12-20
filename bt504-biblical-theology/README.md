@@ -5,7 +5,7 @@ Dr. Thomas Schreiner · BiblicalTraining.org (BT504) · Institute Core course ·
 This guide follows Dr. Thomas Schreiner’s 26 lectures on biblical theology: how the field developed, the Old Testament storyline from creation to the prophets, the world of Second Temple Judaism, and the theology of the Gospels, Acts, Paul, Hebrews, James, 1 Peter and Revelation. The unifying theme is God’s kingdom: God’s people in God’s place under God’s rule, promised in the Old Testament and fulfilled, already but not yet, in Christ.
 
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short "So what for my faith?" application and an answer key.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short "So what for my faith?" application and an answer key.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

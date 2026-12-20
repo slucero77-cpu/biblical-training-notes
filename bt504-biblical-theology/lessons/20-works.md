@@ -59,6 +59,11 @@ Lev 12:3 · Lev 18:5 · Num 25 · Deut 27:26 · 1 Kgs 8:46 · Ps 32:1–2 · Pro
 5. How does Philippians 3:2–11 show Paul’s confidence went beyond boundary markers?
 6. According to Schreiner, why do works of the law not justify, and where does legalism come in?
 
+## For discussion
+
+1. Why can no one be justified by keeping the law?
+2. Where do you see a quiet legalism creep into your own thinking about God's approval?
+
 ## So what for my faith?
 
 I’m wired to justify myself by performance, at work, in church, even in my own head. Luther is right that this lesson takes a lifetime. When I catch myself feeling proud of how I’m doing, or crushed because I’m not doing well, both are signs I’ve taken my eyes off Christ. The cure is the same each time: hunger again for the righteousness God gives freely to those who trust his Son.

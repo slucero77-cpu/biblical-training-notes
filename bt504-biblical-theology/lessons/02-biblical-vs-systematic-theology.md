@@ -59,6 +59,11 @@
 5. How does Vanhoozer critique modern biblical criticism?
 6. What does it mean to read the final form of the canon?
 
+## For discussion
+
+1. How do biblical theology (following the storyline) and systematic theology (organizing by topic) help each other?
+2. How would knowing the Bible's big story change the way you read a single verse?
+
 ## So what for my faith?
 
 I shouldn’t try to read the Bible as a lone ranger. My beliefs shape how I read, and that’s fine as long as I keep letting Scripture correct them. Reading with the church, past and present, keeps me humble and helps me see the whole Bible as God’s one story.

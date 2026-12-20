@@ -68,6 +68,11 @@ Jas 1:2–8 · Jas 1:9–11 · Jas 1:12–18 · Jas 1:19–27 · Jas 2:1–13 ·
 5. What are the four main ways of relating James 2 to Paul, and which does Schreiner favor?
 6. How does James 3:2 keep us from reading James 2 as perfectionism?
 
+## For discussion
+
+1. How do James and Paul agree, even though James says we are justified by works?
+2. What "fruit" in your life shows that your faith is real and alive?
+
 ## So what for my faith?
 
 James won’t let me settle for a faith that only agrees with the right answers. If I really trust Christ, it will show up in how I speak, how I treat the poor, and how I handle anger and hard times. At the same time, James admits we all stumble in many ways. My works don’t earn God’s verdict; they are the fruit that shows my faith is alive. And when trials come, I can ask God for wisdom, knowing he gives generously and never changes.

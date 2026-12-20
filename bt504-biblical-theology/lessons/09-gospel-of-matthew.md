@@ -60,6 +60,11 @@ Exod 4:22–23 · 2 Sam 7:14 · Ps 2:7 · Ps 103:3 · Ps 110:1 · Isa 7:14 · Is
 5. How does the Father’s voice at Jesus’ baptism connect Jesus to Isaiah’s Servant, and why does that matter for salvation?
 6. Where does the title Son of Man come from, and how does the healing of the paralytic reveal its meaning?
 
+## For discussion
+
+1. Matthew shows Jesus fulfilling Israel's whole story. Which title of Jesus in Matthew means the most to you, and why?
+2. What does it mean to you that Jesus is "God with us"?
+
 ## So what for my faith?
 
 Jesus is not just one more hero in Israel’s story; he is the point of the whole story. Every promise God made finds its “yes” in him, often in ways deeper than anyone expected. That gives me confidence when God’s work in my life looks different from what I imagined. The same Jesus who is “God with us” at the start of Matthew promises at the end to be with me always.

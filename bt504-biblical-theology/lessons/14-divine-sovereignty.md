@@ -69,6 +69,11 @@ Exod 12:46 · Ps 22:18 · Ps 34:20 · Ps 69:21 · Isa 54:13 · Ezek 36:25–27 �
 5. Name three roles of the Paraclete in John 14–16.
 6. How does John show that God was in control of Jesus’ arrest, trial, and death?
 
+## For discussion
+
+1. How do God's sovereign grace and our real responsibility to believe fit together in John?
+2. How does Jesus' promise to keep all those the Father gives Him bring you assurance?
+
 ## So what for my faith?
 
 If I believe, I can’t take credit for it; the Father drew me and the Spirit gave me new birth. That humbles me and also steadies me: the same God who brought me to Jesus has promised that no one can snatch me from his hand. When my faith feels weak, I can pray Augustine’s prayer, “Give what you command,” and trust the Spirit to keep pointing me to Jesus.

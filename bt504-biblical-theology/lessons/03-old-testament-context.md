@@ -64,6 +64,11 @@ Genesis 1:26–28 · Genesis 2:15 · Genesis 3:1–15 · Jeremiah 10:11 · Psalm
 5. What does Genesis 3:15 promise, and how does the conflict play out?
 6. How does the covenant with Noah echo creation, and what does it show about sin?
 
+## For discussion
+
+1. God made people to be priest-kings in His presence. What does that say about your purpose today?
+2. How does the summary "God's people in God's place under God's rule" help you see the whole Bible as one story?
+
 ## So what for my faith?
 
 Every sin I commit starts with believing the serpent’s lie that God is holding out on me. The cure is to trust his goodness, and obedience follows. I’m also reminded that I’m more sinful than I like to think, which makes Christ’s victory over the serpent all the more precious.

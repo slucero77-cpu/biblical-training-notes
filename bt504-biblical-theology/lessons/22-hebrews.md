@@ -70,6 +70,11 @@ Heb 1:1–2 · Heb 2:1–4, 9 · Heb 3:1, 14 · Heb 3:7–4:13 · Heb 5:11–6:1
 5. What evidence shows the warnings are addressed to believers?
 6. How can warnings be addressed to believers if true believers will persevere?
 
+## For discussion
+
+1. Hebrews shows that Christ is better than everything that came before. In what area of life do you need to see Christ as better?
+2. How do the warning passages serve as a means of keeping believers faithful?
+
 ## So what for my faith?
 
 The warnings in Hebrews are not there to make me doubt whether God loves me. They are God’s loving hand on my shoulder, telling me not to drift. When I read them, the right response isn’t panic but faith: to look again to Jesus, the better priest whose one sacrifice is enough, and to pray, “Father, keep me.” If I am worried that I have fallen away, that worry is itself a sign God is still at work in me.

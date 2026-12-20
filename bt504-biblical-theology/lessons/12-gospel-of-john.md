@@ -63,6 +63,11 @@ Gen 1:1–3 · Exod 3:14 · Exod 7:1 · Job 9:8 · Ps 33:6 · Ps 82:1–7 · Ps 
 5. What is the Old Testament background of the “I am” sayings, and which saying is the clearest claim to deity?
 6. How does Schreiner explain Jesus’ use of Psalm 82 in John 10?
 
+## For discussion
+
+1. John says eternal life begins now. How does already possessing that life change the way you live this week?
+2. Why does it matter that Jesus is fully God, the eternal Word?
+
 ## So what for my faith?
 
 Eternal life is not just endless time someday; it is knowing God through Jesus right now. That changes how I see an ordinary day: the life of the age to come is already flowing in me by the Spirit. And because 1 John was written so I can know I have that life, I don’t have to live in fear about my standing with God. I can rest in the “I am” who holds me.
