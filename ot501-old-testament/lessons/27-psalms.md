@@ -39,7 +39,7 @@
    - Liturgies: the leftover category.
    - R. K. Harrison: most Scripture is God’s word to us; the Psalms are words God gives us to speak to him.
 5. Three patterns for prayer (“constructs for your affections”)
-   - Lament, ACTSAP: Address, Complaint, Trust, Salvation (plea), Assurance, Praise. Example: Psalm 3, when David fled from Absalom. The order can change, and some parts may be short or missing.
+   - Lament, ACTSAD on the handout: Address, Complaint, Trust, Deliverance (the plea to be saved), Assurance, and a closing word of Praise. Example: Psalm 3, when David fled from Absalom. The order can change, and some parts may be short or missing.
    - Thanksgiving, IMART: Introduction, Misery, Appeal, Rescue, Testimony. Example: Jonah 2, ending “Salvation belongs to the LORD.”
    - Hymn, S-R-S-R: Summons to praise, Reasons, repeated. Example: Psalm 100 (“for the LORD is good”).
 6. Q&A: Psalm 90’s heading

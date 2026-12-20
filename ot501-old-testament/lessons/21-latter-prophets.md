@@ -29,7 +29,7 @@
    - Sign acts: a command from God plus its interpretation. About 30 in all, most of them in Ezekiel (about 15) and Jeremiah. Examples: Isaiah walking stripped and barefoot (Isa 20); Ezekiel forbidden to mourn his wife (Ezek 24:15–27).
 5. The covenant lawsuit form
    - Mirrors the treaty form: the judge is identified, God’s innocence is stated, the charges are read, witnesses are called (heaven and earth), curses are announced, and a call to repent is given.
-   - Isaiah 1 is a clear example.
+   - Isaiah 1:2–17 and Micah 6:1–16 are clear examples: in Micah 6 the mountains are called as witnesses, God recalls the exodus, and the people are told what He requires: to do justice, love kindness and walk humbly with their God (6:8).
 6. Deuteronomy 32, the “broken lawsuit” (G. Ernest Wright)
    - Instead of ending with a call to repent, it ends with restoration: God “will atone for his land and people” (v. 43).
    - Verse 8 speaks of the nations divided by the “sons of God” (a theme Michael Heiser develops).
@@ -50,7 +50,7 @@
 
 ## Scripture references
 
-1 Kings 8 · Hos 12:13 · Exod 20:18–19 · Deut 18:9–22 · Isa 6 · Jer 1:4–19 · Ezek 1:1–3:11 · Acts 9 · Isa 20 · Ezek 24:15–27 · Isa 1 · Deut 32:8, 43
+1 Kings 8 · Hos 12:13 · Exod 20:18–19 · Deut 18:9–22 · Isa 6 · Jer 1:4–19 · Ezek 1:1–3:11 · Acts 9 · Isa 20 · Ezek 24:15–27 · Isa 1 · Mic 6:1–16 · Deut 32:8, 43
 
 ## Review questions
 
@@ -71,15 +71,15 @@ Three handouts go with this lesson.
 | Prophet | Date | Audience |
 |---|---|---|
 | Amos | 760 | Israel |
+| Jonah | about 760 (under Jeroboam II, 2 Kgs 14:25) | Nineveh (Assyria) |
 | Hosea | 750 | Israel |
 | Isaiah | 740–700 | Jerusalem |
 | Micah | 725 | Samaria and Jerusalem |
-| Jonah | 700 | Nineveh (Assyria) |
 | Nahum | 630 | Nineveh |
 | Jeremiah | 627–585 | Jerusalem and Egypt |
 | Habakkuk | 605 | The rise of Babylon |
 | Zephaniah | about 630 (Josiah's reign) | Judah and the nations |
-| Ezekiel | 593–571 | Babylon |
+| Ezekiel | 593–571 | Jerusalem and Babylon |
 | Obadiah | 580 | Edom |
 | Haggai, Zechariah | 520 | The returned remnant |
 | Malachi | 460 | The returned remnant |
