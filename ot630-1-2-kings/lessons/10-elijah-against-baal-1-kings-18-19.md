@@ -58,7 +58,7 @@
 
 ## Scripture references
 
-1 Kgs 18–19 · Gen 35:1 · Exod 19; 33:18–23 · Luke 18:1–8 · Rom 11:2–5 · Jas 5:17–18 · Ruth 1–4
+1 Kgs 18–19 · Gen 35:1 · Exod 19; 33:18–23 · Luke 18:1–8 · Rom 11:2–5 · Ruth 1–4
 
 ## Review questions
 

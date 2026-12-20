@@ -1326,7 +1326,7 @@ No sin is too great for God’s grace when I truly confess and forsake it. I can
 
 ### Scripture references
 
-Ps 44 · Rom 8:35–37 · Ps 73:1–3 · Ps 51 · Josh 24:12 · Matt 27:39–44 · Heb 11:4–7 · 2 Tim 3:12 · 1 Pet 4:12–13
+Ps 44 · Rom 8:35–37 · Ps 73:1–3 · Ps 51 · Josh 24:12 · Matt 27:39–44 · Heb 11:4–7 · 1 Pet 4:12–13
 
 ### Review questions
 
@@ -2139,7 +2139,7 @@ I only ever see part of the picture, so trusting my own judgment alone can lead 
 
 ### Scripture references
 
-Ps 19 · John 1:1–3 · Rom 1:20 · Job 28 · Prov 30:1–5 · Ruth 4:15 · Ps 2:3 · Prov 1:22 · Matt 6:13 · 1 John 1:7–9 · Jude 24
+Ps 19 · John 1:1–3 · Rom 1:20 · Job 28 · Prov 30:1–5 · Ruth 4:15 · Ps 2:3 · Prov 1:22 · Matt 6:13 · 1 John 1:7–9
 
 ### Review questions
 

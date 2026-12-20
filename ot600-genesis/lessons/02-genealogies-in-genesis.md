@@ -41,7 +41,7 @@
 
 ## Scripture references
 
-Genesis 2:4 · Genesis 5:1 · Genesis 6:9 · Genesis 10:1, 32 · Genesis 11:1–32 · Genesis 25:12, 19 · Genesis 36:1 · Genesis 37:2 · Genesis 38 · Genesis 46:27 · John 3:13
+Genesis 2:4 · Genesis 5:1 · Genesis 6:9 · Genesis 10:1, 32 · Genesis 11:1–32 · Genesis 25:12, 19 · Genesis 36:1 · Genesis 37:2 · Genesis 38 · Genesis 46:27
 
 ## Review questions
 

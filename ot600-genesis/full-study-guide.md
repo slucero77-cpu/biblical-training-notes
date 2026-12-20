@@ -152,7 +152,7 @@ I often come to the Bible looking for support for what I already believe. Oswalt
 
 ### Scripture references
 
-Genesis 2:4 · Genesis 5:1 · Genesis 6:9 · Genesis 10:1, 32 · Genesis 11:1–32 · Genesis 25:12, 19 · Genesis 36:1 · Genesis 37:2 · Genesis 38 · Genesis 46:27 · John 3:13
+Genesis 2:4 · Genesis 5:1 · Genesis 6:9 · Genesis 10:1, 32 · Genesis 11:1–32 · Genesis 25:12, 19 · Genesis 36:1 · Genesis 37:2 · Genesis 38 · Genesis 46:27
 
 ### Review questions
 
@@ -1227,7 +1227,7 @@ God often lets us run out of schemes before he changes us. Jacob had to be left 
 
 ### Scripture references
 
-Genesis 32:30 · Genesis 33:1–20 · Genesis 34:1–31 · Genesis 35:1–29 · Psalm 1:1 · Matthew 5:30 · John 8:10–11 · Colossians 3:3–5 · 1 John 2:15–17
+Genesis 32:30 · Genesis 33:1–20 · Genesis 34:1–31 · Genesis 35:1–29 · Psalm 1:1 · Matthew 5:30 · John 8:10–11 · 1 John 2:15–17
 
 ### Review questions
 

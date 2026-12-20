@@ -28,7 +28,7 @@
    - Daniel has a double chiasm marked by its two languages (Aramaic 2–7, Hebrew 8–12).
 5. Chiasm in Solomon’s story (1 Kgs 1–11)
    - 1 Kgs 1–2: Adonijah’s plots and David’s charge revolve around David’s death as the pivot.
-   - Prophets frame his reign: Nathan secures Solomon’s throne; Ahijah gives ten tribes to Jeroboam.
+   - Prophets frame his reign: Nathan secures Solomon’s throne; Ahijah gives ten tribes to Jeroboam (1 Kgs 11; the recording says Shemaiah here).
    - Wisdom in the case of the two mothers is matched by wisdom later used for his own wealth.
    - The pivot: Solomon spent thirteen years on his own palace (1 Kgs 7:1) after seven on the temple; putting his house before God’s marks the turn. Put God’s house first.
 6. The chiasm of the preamble (1:2–7)

@@ -12,7 +12,7 @@
    - After Solomon’s first temptation (4:1–5:1), the woman, overwhelmed, longs for her beloved in a second dream (5:2–7), followed by the modified oath (5:8), the hinge that halves Part 3.
    - Parts of the dream: identification, the beloved’s voice, her two questions, his advance, her response, his departure and the guards.
 2. Euphemism
-   - Head, hands, fingers and feet can be euphemisms for intimate parts (compare “covering his feet” for relieving oneself, Judg 3:24). The dream speaks delicately; a sanctified imagination can connect the dots without crudeness.
+   - Head, hands, fingers and feet can be euphemisms for intimate parts. The dream speaks delicately; a sanctified imagination can connect the dots without crudeness.
 3. “I slept, but my heart was awake” (5:2a)
    - The mark of a dream (compare “on my bed through the nights,” 3:1).
    - Akkadian love poetry, in which the king also features, includes a separated lover dreaming (“my eyes were closed… but my mind was working”), showing the Song draws on a shared stock of ancient love poetry.
@@ -46,7 +46,7 @@
 
 ## Scripture references
 
-Song 3:1–5 · Song 4:1–5:1 · Song 5:2–9 · Song 2:5 · Judg 3:24 · Gen 2:24 · 1 Kgs 11:1–3
+Song 3:1–5 · Song 4:1–5:1 · Song 5:2–9 · Song 2:5 · Gen 2:24 · 1 Kgs 11:1–3
 
 ## Review questions
 

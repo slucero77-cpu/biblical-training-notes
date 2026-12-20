@@ -26,9 +26,9 @@
    - Sackcloth, dust, a face red with weeping, “yet my hands are free of violence and my prayer is pure.”
    - The grave awaits him, yet he must cling to hope of vindication.
 5. The pivot: “My witness is in heaven” (16:18–21)
-   - “O earth, do not cover my blood” (compare Abel’s blood crying out, Gen 4:10).
+   - “O earth, do not cover my blood”.
    - “My witness is in heaven; my advocate is on high... that he would argue the case of a man with God as one does for a neighbor.”
-   - From imagining a mediator (9:33) to confessing one: answered in Christ, our high priest who lives to intercede for us, fully human and able to speak to God as an equal (Heb 7:25; 1 John 2:1).
+   - From imagining a mediator (9:33) to confessing one: answered in Christ, our high priest who lives to intercede for us, fully human and able to speak to God as an equal (Heb 7:25).
 6. Bildad’s second speech (ch. 18)
    - Why do you regard us as cattle? (answering Job’s “you closed their minds”). Must the earth be abandoned for you? Reality won’t change for Job; in fact it is the friends who won’t face reality.
    - The proverbial wicked man: his lamp snuffed out, caught in his own snares; disease eats his skin (“death’s firstborn”); fire in his tent; roots dry, branches wither; no name, no offspring. Each line points at Job.
@@ -46,7 +46,7 @@
 
 ## Scripture references
 
-Job 16–18 · Job 9:33 · Genesis 4:10 · Hosea 14:9 · Hebrews 7:25 · 1 John 2:1 · Proverbs 26:27
+Job 16–18 · Job 9:33 · Hosea 14:9 · Hebrews 7:25 · Proverbs 26:27
 
 ## Review questions
 

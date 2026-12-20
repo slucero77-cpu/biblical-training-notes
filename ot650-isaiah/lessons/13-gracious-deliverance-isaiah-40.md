@@ -51,7 +51,7 @@
 
 ## Scripture references
 
-Isaiah 40:1–31 · Isaiah 44:28–45:1 · Isaiah 41:21–24 · Isaiah 43:9–12 · Ezra 1:1–4 · 2 Kings 23:29–25:21 · Daniel 9:2 · Jeremiah 25:11–12 · Matthew 3:3 · 1 Peter 1:24–25
+Isaiah 40:1–31 · Isaiah 44:28–45:1 · Isaiah 41:21–24 · Isaiah 43:9–12 · Ezra 1:1–4 · 2 Kings 23:29–25:21 · Daniel 9:2 · Jeremiah 25:11–12
 
 ## Review questions
 

@@ -43,7 +43,7 @@
 
 ## Scripture references
 
-Ezra 3–6 · John 2:20 · John 5:1–15 · John 9:1–11 · John 11:1, 18 · Matthew 21:1–11 · Zechariah 9:9 · Matthew 26:30–57 · Luke 23:1–25 · John 19:16–20
+Ezra 3–6 · John 5:1–15 · John 9:1–11 · John 11:1, 18 · Matthew 21:1–11 · Zechariah 9:9 · Matthew 26:30–57 · Luke 23:1–25 · John 19:16–20
 
 ## Review questions
 

@@ -1042,7 +1042,7 @@ Hezekiah’s prayer gives me a model: I can spread my troubles before the living
 
 ### Scripture references
 
-Isaiah 40:1–31 · Isaiah 44:28–45:1 · Isaiah 41:21–24 · Isaiah 43:9–12 · Ezra 1:1–4 · 2 Kings 23:29–25:21 · Daniel 9:2 · Jeremiah 25:11–12 · Matthew 3:3 · 1 Peter 1:24–25
+Isaiah 40:1–31 · Isaiah 44:28–45:1 · Isaiah 41:21–24 · Isaiah 43:9–12 · Ezra 1:1–4 · 2 Kings 23:29–25:21 · Daniel 9:2 · Jeremiah 25:11–12
 
 ### Review questions
 
@@ -1123,7 +1123,7 @@ When I feel like the exiles, saying “my way is hidden from the Lord,” chapte
 
 ### Scripture references
 
-Isaiah 41:1–29 · Isaiah 41:10 · Isaiah 42:1–9 · Isaiah 42:10–25 · Isaiah 43:1–7 · Isaiah 61:1–2 · Matthew 3:13–17 · Matthew 12:18–21 · Luke 4:16–21 · John 8:58 · Ezekiel 1 · Psalm 2
+Isaiah 41:1–29 · Isaiah 41:10 · Isaiah 42:1–9 · Isaiah 42:10–25 · Isaiah 43:1–7 · Isaiah 61:1–2 · Matthew 3:13–17 · Matthew 12:18–21 · John 8:58 · Ezekiel 1 · Psalm 2
 
 ### Review questions
 
@@ -1265,7 +1265,7 @@ I will either carry my idols or be carried by my God. Success, approval and secu
    - “Awake, awake, put on strength, O arm of the Lord… Was it not you who cut Rahab in pieces?… who dried up the sea?” (51:9–10). Isaiah uses mythic language for real history: the exodus. “The ransomed of the Lord shall return… everlasting joy” (51:11; repeating 35:10). “I, I am he who comforts you” (51:12).
    - “Wake yourself, O Jerusalem, you who have drunk the cup of his wrath… I have taken from your hand the cup of staggering” (51:17–22). Jesus took that cup in Gethsemane (Matthew 26:39).
    - “Awake… shake yourself from the dust and arise, O Jerusalem” (52:1–2), reversing Babylon’s fall to the dust (47:1). “You were sold for nothing, and you shall be redeemed without money” (52:3). “My people shall know my name” (52:6).
-   - **The messenger (52:7–10):** “How beautiful upon the mountains are the feet of him who brings good news… who says to Zion, ‘Your God reigns.’” Like a besieged city watching a runner bring news that its king has defeated the enemy (compare Romans 10:15). “The Lord has bared his holy arm before the eyes of all the nations.”
+   - **The messenger (52:7–10):** “How beautiful upon the mountains are the feet of him who brings good news… who says to Zion, ‘Your God reigns.’” Like a besieged city watching a runner bring news that its king has defeated the enemy. “The Lord has bared his holy arm before the eyes of all the nations.”
    - “Depart, depart… touch no unclean thing… the Lord will go before you, and the God of Israel will be your rear guard” (52:11–12).
    - Deliverance language fills these chapters, yet Babylon is never mentioned: Israel’s deepest problem is spiritual. God cares about our material struggles, but his ultimate goal is to change our hearts.
 
@@ -1286,7 +1286,7 @@ I will either carry my idols or be carried by my God. Success, approval and secu
 
 ### Scripture references
 
-Isaiah 49:1–26 · Isaiah 49:6 · Isaiah 49:15–16 · Isaiah 50:1–11 · Isaiah 51:1–23 · Isaiah 52:1–12 · Isaiah 52:7 · Ezekiel 36:20–27 · Luke 9:51 · John 5:19 · Matthew 26:39 · Acts 13:47 · Romans 10:15 · 2 Corinthians 6:17
+Isaiah 49:1–26 · Isaiah 49:6 · Isaiah 49:15–16 · Isaiah 50:1–11 · Isaiah 51:1–23 · Isaiah 52:1–12 · Isaiah 52:7 · Ezekiel 36:20–27 · Luke 9:51 · John 5:19 · Matthew 26:39 · Acts 13:47 · 2 Corinthians 6:17
 
 ### Review questions
 
@@ -1604,7 +1604,7 @@ I cannot make myself righteous, and God never asked me to try alone. He came to 
 
 ### Scripture references
 
-Isaiah 63:1–6 · Isaiah 59:16 · Isaiah 34 · Isaiah 61:2 · Isaiah 63:7–19 · Isaiah 64 · Isaiah 65 · Isaiah 11:6–9 · Isaiah 66 · Isaiah 1 · Ezekiel 8–11 · 2 Corinthians 5:21 · 1 John 2:15–17 · Revelation 21:1–4
+Isaiah 63:1–6 · Isaiah 59:16 · Isaiah 34 · Isaiah 61:2 · Isaiah 63:7–19 · Isaiah 64 · Isaiah 65 · Isaiah 11:6–9 · Isaiah 66 · Isaiah 1 · Ezekiel 8–11 · 1 John 2:15–17 · Revelation 21:1–4
 
 ### Review questions
 

@@ -16,7 +16,7 @@
    - The book ends with a promise to restore David’s fallen tent (9:11–15), later quoted in Acts 15.
 2. Hosea
    - Ministered about 760–720 BC, in the last decades of the northern kingdom.
-   - The marriage metaphor: “a wife of prostitution” pictures Israel’s covenant unfaithfulness; Stuart reads Gomer as representing an unfaithful people rather than requiring a literal prostitute.
+   - The marriage metaphor: “a wife of prostitution” pictures Israel’s covenant unfaithfulness; Stuart reads her as representing an unfaithful people rather than requiring a literal prostitute.
    - Divorce, judgment, then restoration.
    - Chapter 14 invites Israel to return, bringing words of repentance rather than sacrifices.
 3. Jonah in four movements

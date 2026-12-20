@@ -43,7 +43,7 @@
 
 ## Scripture references
 
-Job 21 · Psalm 73:3–14 · Jeremiah 12:1 · Ecclesiastes 9:2–3
+Job 21 · Psalm 73:3–14
 
 ## Review questions
 

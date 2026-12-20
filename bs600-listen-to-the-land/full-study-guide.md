@@ -68,7 +68,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 ### Scripture references
 
-Psalm 23 · 1 Samuel 16:11 · 1 Samuel 17:34–35
+Psalm 23 · 1 Samuel 16:11
 
 ### Review questions
 
@@ -759,7 +759,7 @@ Jerusalem was not impressive by nature; God’s presence made it great. The same
 
 ### Scripture references
 
-Ezra 3–6 · John 2:20 · John 5:1–15 · John 9:1–11 · John 11:1, 18 · Matthew 21:1–11 · Zechariah 9:9 · Matthew 26:30–57 · Luke 23:1–25 · John 19:16–20
+Ezra 3–6 · John 5:1–15 · John 9:1–11 · John 11:1, 18 · Matthew 21:1–11 · Zechariah 9:9 · Matthew 26:30–57 · Luke 23:1–25 · John 19:16–20
 
 ### Review questions
 
@@ -978,7 +978,7 @@ Israel lived with enemies always pushing at the door, so trusting God instead of
 
 ### Scripture references
 
-Genesis 41:50–52 · Genesis 37:25 · Joshua 3:16 · Joshua 17:14–18 · 1 Kings 18:19–40 · 2 Kings 5:1–14 · Acts 10:1 · Acts 23:33–27:2
+Genesis 41:50–52 · Genesis 37:25 · Joshua 3:16 · Joshua 17:14–18 · 1 Kings 18:19–40 · 2 Kings 5:1–14 · Acts 23:33–27:2
 
 ### Review questions
 

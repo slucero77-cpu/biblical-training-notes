@@ -43,7 +43,7 @@
 
 ## Scripture references
 
-Ps 19 · John 1:1–3 · Rom 1:20 · Job 28 · Prov 30:1–5 · Ruth 4:15 · Ps 2:3 · Prov 1:22 · Matt 6:13 · 1 John 1:7–9 · Jude 24
+Ps 19 · John 1:1–3 · Rom 1:20 · Job 28 · Prov 30:1–5 · Ruth 4:15 · Ps 2:3 · Prov 1:22 · Matt 6:13 · 1 John 1:7–9
 
 ## Review questions
 
