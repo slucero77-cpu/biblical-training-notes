@@ -518,7 +518,7 @@ God’s commands come to me after his rescue, not before it. I do not obey to ea
    - People could always pray directly to God
 5. The role of the priests
    - Priests guided worshipers through sacrifices, inspected for disease, served the community and above all taught God’s law
-   - The prophets most often criticized priests for failing to teach (cf. Mal 2:7); under Jehoshaphat priests were sent out to teach the law (2 Chr 17:7–9)
+   - The prophets most often criticized priests for failing to teach (cf. Mal 2:7); in one reform priests were sent out to teach the law (House thought it was under Joash; the passage is 2 Chr 17:7–9, under Jehoshaphat)
    - Priests and people could abuse each other (Eli’s sons); priestly standards resemble those for ministers in the Pastoral Epistles
 6. Clean, unclean and holy (Leviticus 11–26)
    - “Unclean” means not advisable to be in community for a time, not dirty or hated
@@ -1282,7 +1282,7 @@ The psalmist asked, “Where is your faithfulness to David?” and God answered 
    - God makes him a fortified city against kings, officials, priests and people: “They will fight against you, but they will not overcome you” (1:19). Compare Paul (Acts 9:16).
    - His laments (chs. 11–20): hometown plots, stocks and prison, mockery; God’s word is a fire in his bones he cannot hold in (20:8–9). God’s presence is real, and badly needed.
 7. Jeremiah’s faithful end
-   - After the governor Gedaliah is murdered (ch. 41), the survivors ask for God’s word, ignore it and drag Jeremiah to Egypt (chs. 42–44).
+   - After the governor is murdered (ch. 41), the survivors ask for God’s word, ignore it and drag Jeremiah to Egypt (chs. 42–44).
    - He had bought land in Judah as a sign of hope (ch. 32).
    - Few responded: Ebed-melech, who rescued him from the cistern, and Baruch, told not to seek great things but to accept his life as a prize (ch. 45).
    - His suffering was redemptive for Baruch, Ebed-melech and us, but brought condemnation to those who refused God’s word.

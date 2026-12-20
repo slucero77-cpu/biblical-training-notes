@@ -34,7 +34,7 @@ This guide follows Dr. Stein’s 37 lectures on how to interpret the Bible: how 
 | 24 | [Hermeneutics for Parables, Part 4](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-24-hermeneutics-for-parables-part-4) | Finding the main point: main characters, the end, direct speech and space. |
 | 25 | [Allegory in Parables, Part 1](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-25-allegory-in-parables-part-1) | A few parables really are allegories whose details carry meaning. |
 | 26 | [Allegory in Parables, Part 2](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-26-allegory-in-parables-part-2) | Using a concordance to read the sheep and the goats. |
-| 27 | [Hermeneutics for Historical Narrative, Part 1](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-27-hermeneutics-for-biblical-narrative-part-1) | Reading historical narrative: genre and the long habit of simply believing it. |
+| 27 | [Hermeneutics for Historical Narrative, Part 1](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-27-hermeneutics-for-historical-narrative-part-1) | Reading historical narrative: genre and the long habit of simply believing it. |
 | 28 | [Hermeneutics for Historical Narrative, Part 2](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-28-hermeneutics-for-historical-narrative-part-2) | Rationalist, supernaturalist, accommodationist and mythical readings of narrative. |
 | 29 | [Understanding the Letters in the New Testament (Hermeneutics for Epistles, Part 1)](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-29-hermeneutics-for-epistles-part-1) | From a word’s possible meanings to the meaning the author actually used. |
 | 30 | [Hermeneutics for Epistles, Part 2](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-30-hermeneutics-for-epistles-part-2) | The funnel of sources for finding a word’s specific meaning. |
@@ -1996,7 +1996,7 @@ How I treat Christ’s people, especially those who carry his message, is how I 
 
 ## Lesson 27: Hermeneutics for Historical Narrative, Part 1
 
-[Lesson page](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-27-hermeneutics-for-biblical-narrative-part-1)
+[Lesson page](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-27-hermeneutics-for-historical-narrative-part-1)
 
 **Big idea:** For most of church history, readers knew an account was historical by its genre and simply believed it. In the 1700s the Enlightenment separated “what the text says” from “what really happened.” Those who no longer believed the accounts still needed to find them meaningful, and that search shaped modern interpretation.
 
@@ -2328,7 +2328,7 @@ Suffering for Christ is not just something to endure; it is a gift of grace. And
 
 ### Scripture references
 
-Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13 · Titus 3:5
+Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13
 
 ### Review questions
 

@@ -44,7 +44,7 @@
 
 ## Scripture references
 
-Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corinthians 1:10–12 · James 1:2–4
+Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corinthians 1:10–12
 
 ## Review questions
 

@@ -48,7 +48,7 @@
 
 ## Scripture references
 
-Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2 · Acts 20:28 · Colossians 1:13 · Ephesians 1:5 · Romans 12:4–8 · 1 Corinthians 12 · Ephesians 5:25–27 · 2 Corinthians 11:2 · 1 Peter 2:5, 9 · Ephesians 4:11–13 · Hebrews 10:24
+Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2 · Acts 20:28 · Colossians 1:13 · Ephesians 1:5 · Romans 12:4–8 · 1 Corinthians 12 · Ephesians 5:25–27 · 2 Corinthians 11:2 · 1 Peter 2:5, 9 · Ephesians 4:11–13
 
 ## Review questions
 

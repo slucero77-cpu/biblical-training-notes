@@ -42,7 +42,7 @@
 
 ## Scripture references
 
-Ephesians 4:11–12 · 1 Peter 2:5, 9 · Matthew 5–7 · Mark 3:14 · 1 Corinthians 12:4–7 · Colossians 1:18
+Ephesians 4:11–12 · 1 Peter 2:5, 9 · Matthew 5–7 · 1 Corinthians 12:4–7 · Colossians 1:18
 
 ## Review questions
 

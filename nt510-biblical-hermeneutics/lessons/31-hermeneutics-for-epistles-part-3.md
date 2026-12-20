@@ -40,7 +40,7 @@
 
 ## Scripture references
 
-Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13 · Titus 3:5
+Ephesians 2:8–9 · Romans 12:1–2 · Philippians 2:12–13
 
 ## Review questions
 

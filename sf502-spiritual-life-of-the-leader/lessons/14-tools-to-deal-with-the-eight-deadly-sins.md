@@ -51,7 +51,7 @@
 
 ## Scripture references
 
-Romans 2:8 · John 6:35 · Ephesians 1:12 · Matthew 5:3–5 · 1 Corinthians 13:13 · 2 Corinthians 6:10 · Joshua 6 · Matthew 6:8, 32
+Romans 2:8 · John 6:35 · Matthew 5:3–5 · 1 Corinthians 13:13 · Joshua 6 · Matthew 6:8, 32
 
 ## Review questions
 

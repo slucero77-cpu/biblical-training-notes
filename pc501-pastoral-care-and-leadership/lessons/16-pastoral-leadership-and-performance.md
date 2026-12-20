@@ -43,7 +43,7 @@
 
 ## Scripture references
 
-Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · Luke 9:57–62 · John 15:8
+Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · John 15:8
 
 ## Review questions
 

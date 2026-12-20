@@ -37,7 +37,7 @@
 
 ## Scripture references
 
-Gen 1:26–27 · Rom 8:29 · Eph 2:8–9 · Mark 6:31
+Gen 1:26–27 · Rom 8:29 · Eph 2:8–9
 
 ## Review questions
 

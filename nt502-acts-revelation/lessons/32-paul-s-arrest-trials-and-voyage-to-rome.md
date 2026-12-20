@@ -10,7 +10,7 @@
 
 1. End of the third journey (Acts 20–21)
    - A delegation from the churches accompanies Paul, fitting the transport of the collection (20:4).
-   - At Miletus he bids the Ephesian elders farewell, warned by the Spirit of chains ahead (20:22–23); Agabus and others urge him not to go; Paul goes, fulfilling his call to testify before kings (9:15).
+   - At Miletus he bids the Ephesian elders farewell, warned by the Spirit of chains ahead (20:22–23); two prophetesses (Philip’s daughters) urge him not to go; Paul goes, fulfilling his call to testify before kings (9:15).
 2. Paul takes a vow (21:17–26)
    - Rumor: Paul teaches Jews to abandon Moses (21:21). Remedy: join four men in a vow and pay their expenses.
    - Being truly free, Paul can keep Jewish customs (1 Cor 9:19–23).

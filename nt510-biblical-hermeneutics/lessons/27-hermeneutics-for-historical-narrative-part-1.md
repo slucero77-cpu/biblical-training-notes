@@ -2,7 +2,7 @@
 
 # Lesson 27: Hermeneutics for Historical Narrative, Part 1
 
-[Lesson page](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-27-hermeneutics-for-biblical-narrative-part-1)
+[Lesson page](https://www.biblicaltraining.org/learn/institute/nt510-biblical-hermeneutics/nt510-27-hermeneutics-for-historical-narrative-part-1)
 
 **Big idea:** For most of church history, readers knew an account was historical by its genre and simply believed it. In the 1700s the Enlightenment separated “what the text says” from “what really happened.” Those who no longer believed the accounts still needed to find them meaningful, and that search shaped modern interpretation.
 

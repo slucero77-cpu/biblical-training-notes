@@ -43,7 +43,7 @@
 
 ## Scripture references
 
-Matthew 13:24–30 · Hebrews 4:15 · James 4:14 · Philippians 3:12 · 2 Timothy 4:7 · Ecclesiastes 7:2–4
+Matthew 13:24–30 · Hebrews 4:15 · Philippians 3:12 · 2 Timothy 4:7 · Ecclesiastes 7:2–4
 
 ## Review questions
 

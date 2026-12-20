@@ -35,7 +35,7 @@
 7. Purim
    - The only biblical festival not in the Pentateuch. Named from *pur*, “lot” (plural *purim*), because Haman cast lots for the day of destruction (3:7; 9:24). An ironic reversal.
    - The king could not revoke his decree, but allowed the Jews to defend themselves.
-   - Kept on 14–15 Adar (February–March), a month before Passover. The scroll (*megillah*) of Esther is read, with noise at Haman’s name; Amalek passages are read (Haman is an Agagite, Esth 3:1; 1 Sam 15); a carnival atmosphere.
+   - Kept a month before Passover. The scroll (*megillah*) of Esther is read, with noise at Haman’s name; Amalek passages are read; a carnival atmosphere.
    - The Purim appendix (9:20–32) uses covenant-establishing language; Esther’s command confirms it in writing. Some rabbis therefore ranked Esther with the Torah.
 8. Shalom in exile (ch. 10)
    - Mordecai, second to the king, “sought the welfare \[*shalom*\] of his people” (10:3). Like the Song’s heroine, wisdom brings shalom to an anti-shalom world.
@@ -60,7 +60,7 @@
 
 ## Scripture references
 
-Esth 1–2 · Esth 2:21–23 · Esth 3:1, 7 · Esth 4:14, 16 · Esth 5:14 · Esth 7:10 · Esth 9:20–32 · Esth 10:1–3 · 1 Sam 15 · Dan 3 · Gen 3:15 · Luke 24:27
+Esth 1–2 · Esth 2:21–23 · Esth 3:1, 7 · Esth 4:14, 16 · Esth 5:14 · Esth 7:10 · Esth 9:20–32 · Esth 10:1–3 · Dan 3 · Gen 3:15 · Luke 24:27
 
 ## Review questions
 
@@ -93,7 +93,7 @@ Most days, God doesn’t speak audibly or part seas; he works quietly through or
 5. Mordecai is sure deliverance will come from somewhere, and suggests Esther’s position is God’s appointment for this moment.
 6. It creates a silence that makes readers sense God’s quiet, controlling presence behind events.
 7. “If I perish, I perish” (4:16).
-8. “Lots,” after Haman’s lot-casting. It is kept on 14–15 Adar with reading the scroll, noise at Haman’s name, and festive celebration.
+8. “Lots,” after Haman’s lot-casting. It is kept a month before Passover with reading the scroll, noise at Haman’s name, and festive celebration.
 9. Like Esther, Jesus approached the King to save his people, but he went knowing he would die, and he preserved the true seed.
 
 ---

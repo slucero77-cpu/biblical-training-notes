@@ -42,7 +42,7 @@
 
 ## Scripture references
 
-1 Chronicles 12:32 · Isaiah 43:18–19 · Luke 15:4–7 · Acts 17:6 · Matthew 13:52 · Romans 12:2
+Acts 17:6
 
 ## Review questions
 

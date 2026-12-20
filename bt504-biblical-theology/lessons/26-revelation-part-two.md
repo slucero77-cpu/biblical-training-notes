@@ -42,7 +42,7 @@
 6. Is eternal punishment just?
    - Start with exegesis: Rev 14:10–11; Matt 25:46 (eternal punishment parallels eternal life); Rom 2:8–9.
    - The same objection is raised against any judgment, and leads some to universalism.
-   - We underestimate sin by looking at it from our view, not God’s. Sin against an infinitely majestic God is infinitely serious. Some respected believers (John Stott) held annihilationism; Schreiner doesn’t.
+   - We underestimate sin by looking at it from our view, not God’s. Sin against an infinitely majestic God is infinitely serious. Some respected believers hold annihilationism; Schreiner doesn’t.
 
 ## Key terms
 

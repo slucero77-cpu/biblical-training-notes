@@ -35,7 +35,7 @@
 
 ## Scripture references
 
-1 John 5:14–16 · 2 Cor 4:7 · John 11:1–44 · Gal 1:10 · Eph 4:26–27
+1 John 5:14–16 · 2 Cor 4:7 · John 11:1–44 · Eph 4:26–27
 
 ## Review questions
 

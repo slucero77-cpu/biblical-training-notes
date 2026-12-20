@@ -30,7 +30,7 @@
    - People could always pray directly to God
 5. The role of the priests
    - Priests guided worshipers through sacrifices, inspected for disease, served the community and above all taught God’s law
-   - The prophets most often criticized priests for failing to teach (cf. Mal 2:7); under Jehoshaphat priests were sent out to teach the law (2 Chr 17:7–9)
+   - The prophets most often criticized priests for failing to teach (cf. Mal 2:7); in one reform priests were sent out to teach the law (House thought it was under Joash; the passage is 2 Chr 17:7–9, under Jehoshaphat)
    - Priests and people could abuse each other (Eli’s sons); priestly standards resemble those for ministers in the Pastoral Epistles
 6. Clean, unclean and holy (Leviticus 11–26)
    - “Unclean” means not advisable to be in community for a time, not dirty or hated

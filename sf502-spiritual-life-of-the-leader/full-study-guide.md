@@ -285,7 +285,7 @@ When I feel irritated, resentful or sorry for myself in my service, I should sto
 
 ### Scripture references
 
-Gen 1:26–27 · Rom 8:29 · Eph 2:8–9 · Mark 6:31
+Gen 1:26–27 · Rom 8:29 · Eph 2:8–9
 
 ### Review questions
 
@@ -349,7 +349,7 @@ My worth was settled when God made and redeemed me, not by how much I accomplish
 
 ### Scripture references
 
-1 John 5:14–16 · 2 Cor 4:7 · John 11:1–44 · Gal 1:10 · Eph 4:26–27
+1 John 5:14–16 · 2 Cor 4:7 · John 11:1–44 · Eph 4:26–27
 
 ### Review questions
 
@@ -489,7 +489,7 @@ I should actually do this exercise for my last normal week. If my list of what I
 
 ### Scripture references
 
-Prov 29:11 · Matt 9:15 · Luke 22:19 · Gal 6:10 · Acts 2:42 · Mark 1:35
+Prov 29:11 · Matt 9:15 · Luke 22:19 · Gal 6:10 · Mark 1:35
 
 ### Review questions
 
@@ -641,7 +641,7 @@ My first calling is to follow Jesus, whatever role I hold. I should check each o
 
 ### Scripture references
 
-James 1:20 · 1 Samuel 18:20; 19:11–17; 25:44 · 2 Samuel 3:14–16; 6:16–23 · Ephesians 4:31 · Colossians 3:1–3, 12–13 · Psalm 51:10–12 · Matthew 5:5; 6:12 · 1 Timothy 1:15 · 1 Corinthians 15:9
+James 1:20 · 1 Samuel 18:20; 19:11–17; 25:44 · 2 Samuel 3:14–16; 6:16–23 · Ephesians 4:31 · Colossians 3:1–3, 12–13 · Psalm 51:10–12 · Matthew 5:5; 6:12 · 1 Timothy 1:15
 
 ### Review questions
 
@@ -984,7 +984,7 @@ The next time a worry rises, I will treat it as a prompt to pray instead of a re
 
 ### Scripture references
 
-Romans 2:8 · John 6:35 · Ephesians 1:12 · Matthew 5:3–5 · 1 Corinthians 13:13 · 2 Corinthians 6:10 · Joshua 6 · Matthew 6:8, 32
+Romans 2:8 · John 6:35 · Matthew 5:3–5 · 1 Corinthians 13:13 · Joshua 6 · Matthew 6:8, 32
 
 ### Review questions
 
@@ -1508,7 +1508,7 @@ Next time I gather for worship I will come as a participant, not a spectator, an
 
 ### Scripture references
 
-Mark 12:30 · Matthew 4:10 · John 13:13 · Psalm 136:1 · 1 Corinthians 11:23–26 · Acts 18:24–26 · Romans 1:17–18 · Romans 2:5–8 · Philippians 2:5–7 · Philippians 4:19
+Mark 12:30 · Matthew 4:10 · John 13:13 · Psalm 136:1 · 1 Corinthians 11:23–26 · Acts 18:24–26 · Romans 1:17–18 · Romans 2:5–8
 
 ### Review questions
 
@@ -1717,7 +1717,7 @@ I will test myself: can I explain in plain words justification, new birth, sanct
 
 ### Scripture references
 
-Ephesians 4:11–12 · 1 Peter 2:5, 9 · Matthew 5–7 · Mark 3:14 · 1 Corinthians 12:4–7 · Colossians 1:18
+Ephesians 4:11–12 · 1 Peter 2:5, 9 · Matthew 5–7 · 1 Corinthians 12:4–7 · Colossians 1:18
 
 ### Review questions
 

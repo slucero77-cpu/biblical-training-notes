@@ -981,7 +981,7 @@ The disciples saw Jesus but only partly, and he kept patiently touching their ey
    - Absolute claims: “Unless you believe that I am, you will die in your sins” (8:24, 28); “Before Abraham was, I am” (8:58), so they try to stone him. He predicts Judas’s betrayal “so that you may believe that I am” (13:19); at his arrest the soldiers fall back at “I am” (18:5–6).
 7. Theological implications
    - Eternal life comes only from the divine Son; the whole Bible is about Jesus.
-   - Intertextual links (for example, God treading the waves in Job 9:8 and Jesus walking on water) are best explained by Scripture’s divine author; the original human authors did not necessarily foresee them, and Jesus was not staging fulfillments.
+   - Intertextual links (for example, Jesus walking on the water and saying “It is I”) are best explained by Scripture’s divine author; the original human authors did not necessarily foresee them, and Jesus was not staging fulfillments.
 
 ### Key terms
 
@@ -995,7 +995,7 @@ The disciples saw Jesus but only partly, and he kept patiently touching their ey
 
 ### Scripture references
 
-Gen 1:1–3 · Exod 3:14 · Exod 7:1 · Job 9:8 · Ps 33:6 · Ps 82:1–7 · Ps 107:20 · Ps 147:15 · Isa 41:4 · Isa 43:10, 25 · Isa 45:22 · Isa 46:9 · Ezek 34:23–24 · John 1:1–14, 49 · John 3:15–21, 36 · John 4:14, 26 · John 5:17–29 · John 6:20, 35 · John 8:12, 21–28, 58 · John 9:9 · John 10:7–11, 30–36 · John 11:25–27 · John 13:19 · John 14:6 · John 15:1 · John 17:1–3 · John 18:5–6 · John 20:28–31 · 1 John 2:8 · 1 John 5:13
+Gen 1:1–3 · Exod 3:14 · Exod 7:1 · Ps 33:6 · Ps 82:1–7 · Ps 107:20 · Ps 147:15 · Isa 41:4 · Isa 43:10, 25 · Isa 45:22 · Isa 46:9 · Ezek 34:23–24 · John 1:1–14, 49 · John 3:15–21, 36 · John 4:14, 26 · John 5:17–29 · John 6:20, 35 · John 8:12, 21–28, 58 · John 9:9 · John 10:7–11, 30–36 · John 11:25–27 · John 13:19 · John 14:6 · John 15:1 · John 17:1–3 · John 18:5–6 · John 20:28–31 · 1 John 2:8 · 1 John 5:13
 
 ### Review questions
 
@@ -2155,7 +2155,7 @@ Revelation is written for me, not just for people at the very end. Evil is real 
 6. Is eternal punishment just?
    - Start with exegesis: Rev 14:10–11; Matt 25:46 (eternal punishment parallels eternal life); Rom 2:8–9.
    - The same objection is raised against any judgment, and leads some to universalism.
-   - We underestimate sin by looking at it from our view, not God’s. Sin against an infinitely majestic God is infinitely serious. Some respected believers (John Stott) held annihilationism; Schreiner doesn’t.
+   - We underestimate sin by looking at it from our view, not God’s. Sin against an infinitely majestic God is infinitely serious. Some respected believers hold annihilationism; Schreiner doesn’t.
 
 ### Key terms
 

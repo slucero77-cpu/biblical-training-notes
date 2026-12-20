@@ -82,7 +82,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 
 ### Scripture references
 
-Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2 · Acts 20:28 · Colossians 1:13 · Ephesians 1:5 · Romans 12:4–8 · 1 Corinthians 12 · Ephesians 5:25–27 · 2 Corinthians 11:2 · 1 Peter 2:5, 9 · Ephesians 4:11–13 · Hebrews 10:24
+Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2 · Acts 20:28 · Colossians 1:13 · Ephesians 1:5 · Romans 12:4–8 · 1 Corinthians 12 · Ephesians 5:25–27 · 2 Corinthians 11:2 · 1 Peter 2:5, 9 · Ephesians 4:11–13
 
 ### Review questions
 
@@ -453,7 +453,7 @@ Because death is real and appointed, I can number my days and let it sort out wh
 
 ### Scripture references
 
-Matthew 13:24–30 · Hebrews 4:15 · James 4:14 · Philippians 3:12 · 2 Timothy 4:7 · Ecclesiastes 7:2–4
+Matthew 13:24–30 · Hebrews 4:15 · Philippians 3:12 · 2 Timothy 4:7 · Ecclesiastes 7:2–4
 
 ### Review questions
 
@@ -1133,7 +1133,7 @@ How I handle meetings and disagreements is part of my discipleship. I can come p
 
 ### Scripture references
 
-Ephesians 4:11–12 · Leviticus 25:1–7
+
 
 ### Review questions
 
@@ -1205,7 +1205,7 @@ Faithfulness includes following through. When I commit to something in my church
 
 ### Scripture references
 
-Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · Luke 9:57–62 · John 15:8
+Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · John 15:8
 
 ### Review questions
 
@@ -1278,7 +1278,7 @@ Faithfulness and fruitfulness go together. I can name one or two outcomes I want
 
 ### Scripture references
 
-Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corinthians 1:10–12 · James 1:2–4
+Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corinthians 1:10–12
 
 ### Review questions
 
@@ -1358,7 +1358,7 @@ Conflict doesn’t mean God has abandoned me; he often uses it to refine me. Whe
 
 ### Scripture references
 
-Exodus 15:1–21 · 1 Timothy 6:12 · Acts 15 · Philippians 4:2–3 · Matthew 10:16 · 2 Timothy 2:1 · 1 Corinthians 10:31 · Titus 3:10 · Matthew 18:15 · Ephesians 4:26
+1 Timothy 6:12 · Acts 15 · Philippians 4:2–3 · Matthew 10:16 · 2 Timothy 2:1 · 1 Corinthians 10:31 · Titus 3:10 · Matthew 18:15 · Ephesians 4:26
 
 ### Review questions
 
@@ -1431,7 +1431,7 @@ In my own disagreements, I can slow down, ask what the real issue is, consider w
 
 ### Scripture references
 
-Ephesians 4:11–16 · 1 Corinthians 12:4–27 · Romans 12:4–8 · Matthew 5:13–16 · John 17:15–18 · Galatians 6:9
+Ephesians 4:11–16 · Matthew 5:13–16 · John 17:15–18
 
 ### Review questions
 
@@ -1583,7 +1583,7 @@ What I do with money shows where my heart is. I can review my budget, set aside 
 
 ### Scripture references
 
-James 2:1–4 · Luke 16:10–11 · 2 Corinthians 8:20–21 · 1 Corinthians 4:2 · Matthew 6:21
+James 2:1–4
 
 ### Review questions
 
@@ -1654,7 +1654,7 @@ Giving to my church is an act of trust in God and in the leaders he has placed t
 
 ### Scripture references
 
-1 Chronicles 12:32 · Isaiah 43:18–19 · Luke 15:4–7 · Acts 17:6 · Matthew 13:52 · Romans 12:2
+Acts 17:6
 
 ### Review questions
 
