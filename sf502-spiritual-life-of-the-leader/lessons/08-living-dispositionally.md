@@ -61,6 +61,11 @@ Mark 12:30–31 · Matt 28:19–20 · Exod 20:8–11 · 1 Cor 6:19–20 · Mark 
 5. What does Augustine mean by a “severe mercy,” and how does it relate to the Sabbath?
 6. Why did the early church study the deadly sins?
 
+## For discussion
+
+1. Which of the four "big rocks" (devotional, relational, vocational, physical care) is weakest in your life right now?
+2. What would it take to strengthen that area over the next month?
+
 ## So what for my faith?
 
 My first calling is to follow Jesus, whatever role I hold. I should check each of the four big rocks honestly and ask the hard question: if the enemy wanted to take me out right now, where would he hook me?

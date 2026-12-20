@@ -46,6 +46,21 @@ Luke 10:38–42 · 1 Cor 12:12–27 · Eph 4:11–12
 5. What does Maclaren mean by “life is the root of work”?
 6. What warning is carried by his image of a galvanic current?
 
+## From the course handouts
+
+The course includes Alexander Maclaren's 1901 address "Evangelical Mysticism," given to Baptist churches in Edinburgh near the end of his life. His main points, in brief:
+
+- **Healthy "mysticism"** simply means direct communion between the believer and God's Spirit, and it sits at the very heart of Christianity, not on its edges.
+- **The New Testament is full of it.** Jesus' vine and branches (John 15), the new birth, the living water, and Paul's constant phrase "in Christ" all speak of a real life flowing from Christ into His people.
+- **Two truths belong together:** "Christ for us" (His death in our place) and "Christ in us" (His life within us). Each is weak without the other.
+- **The fruit:** an inner certainty of faith, a hope that death cannot break, and power to live a holy life. Morality says "do this and live"; the gospel gives life first, and then the power to do.
+- **The warning:** the churches were busy with many activities, but life is the root of work and so matters more. Service must flow from sitting at Jesus' feet.
+
+## For discussion
+
+1. Maclaren warned that life with God is the root of work. In your own life, which comes first in practice: work for God or time with Him?
+2. What signs would tell you that activity has started to crowd out communion with Christ?
+
 ## So what for my faith?
 
 I can be busy in church work and still be spiritually dry. Before I add another commitment, I should ask whether my activity is flowing out of time with Christ or replacing it.

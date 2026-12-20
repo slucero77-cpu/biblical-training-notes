@@ -53,6 +53,11 @@ Ephesians 4:11–12 · 1 Peter 2:5, 9 · Matthew 5–7 · Mark 3:14 · 1 Corinth
 5. Name the three from-to movements for laity.
 6. Why did Martyn rejoice when the pastors were called last?
 
+## For discussion
+
+1. How can every believer, not only pastors, take part in making disciples?
+2. What step could you take to move from spectator to participant in your church?
+
 ## So what for my faith?
 
 I will stop thinking of myself as someone who goes to church and start acting as the church where I work and live: this week I’ll pray before work to be present to people and look for one conversation where I can serve as Christ’s minister.

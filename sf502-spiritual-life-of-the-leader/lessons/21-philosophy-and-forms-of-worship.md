@@ -61,6 +61,11 @@ Mark 12:30 路 Matthew 4:10 路 John 13:13 路 Psalm 136:1 路 1 Corinthians 11:23鈥
 5. According to Romans 1, what is humanity鈥檚 greatest problem, and what is its cure?
 6. How can a leader change an established worship culture without blowing the church apart?
 
+## For discussion
+
+1. How do kneeling, exalting, receiving, and going out to serve shape a worship service?
+2. Which of these movements is most missing from your own worship?
+
 ## So what for my faith?
 
 In my own times of worship I will practice the four movements: kneel (in heart or body), exalt God鈥檚 character aloud, receive what he gives with gratitude, and then ask where he is sending me to serve.

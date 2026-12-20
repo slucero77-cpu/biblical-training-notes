@@ -46,6 +46,11 @@
 5. How can a preacher handle the tension of wanting approval?
 6. What does “let Lazarus die” mean for ministry expectations?
 
+## For discussion
+
+1. Why can't we see our own motives clearly on our own?
+2. Who in your life has permission to speak honestly about your motives?
+
 ## So what for my faith?
 
 I need people close enough to tell me the truth about my motives, and I should invite them in. And when others disappoint me, my first response should be to pray life into them, not to nurse anger.

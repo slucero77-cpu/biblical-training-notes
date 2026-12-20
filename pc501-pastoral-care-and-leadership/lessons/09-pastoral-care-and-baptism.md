@@ -57,6 +57,11 @@ Matthew 28:19 · Titus 3:5 · Acts 22:16 · Romans 6:3–4 · 1 Corinthians 12:1
 5. What guideline helps decide when a child is ready?
 6. What are the arguments for immediate baptism versus a season of discipleship first?
 
+## For discussion
+
+1. What does baptism picture about cleansing, union with Christ, and joining His body?
+2. How can a church make a baptism a meaningful moment for the whole congregation?
+
 ## So what for my faith?
 
 My baptism declared that my old life died and I rose with Christ into his family. I can live from that identity today, and if I’ve never been baptized as a believer, I can lay aside pride and obey.

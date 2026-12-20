@@ -58,6 +58,11 @@ Jonah 1:1–3 · Numbers 27:18–23 · Deuteronomy 34:9 · Judges 2:7–10 · Is
 5. What questions help a leader know when to leave?
 6. Describe the four types of departing leaders and which to imitate.
 
+## For discussion
+
+1. What are you building now that you would want to leave behind?
+2. How can you tell the difference between God's call to move on and the pull of "greener grass"?
+
 ## So what for my faith?
 
 Faithfulness where God has placed me matters more than dreaming of somewhere easier. I can invest in someone who could carry on my work, and pray that God would grow my character to match whatever influence he gives me.

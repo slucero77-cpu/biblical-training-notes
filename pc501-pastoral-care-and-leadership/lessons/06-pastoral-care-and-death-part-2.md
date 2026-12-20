@@ -54,6 +54,23 @@ Matthew 13:24–30 · Hebrews 4:15 · James 4:14 · Philippians 3:12 · 2 Timoth
 5. What practices help a pastor stay prepared for funerals?
 6. How can believers hold grief and celebration together?
 
+## From the course handouts
+
+Dr. Johnson provides a simple "Memorial Instructions" form that people can fill out ahead of time to help their family and pastor. It asks for:
+
+- **A representative** to carry out your wishes.
+- **The setting** (church, funeral home or other) and **who should lead** the service.
+- **What to remember:** key events in your life, the people and experiences that shaped you, how you came to faith and what it has meant, the convictions you cared about most, what your family has meant to you, and what you most want to be remembered for.
+- **Songs or Scripture** that touched your life most, and any **keepsakes** to display.
+- **Remembrances** (flowers or a memorial gift) and **burial or cremation** preferences.
+
+Filling it out is itself a spiritual exercise: it makes you think about how your life points to Christ, and it lifts a heavy burden from those you leave behind.
+
+## For discussion
+
+1. What would you want said at your own memorial service, and what Scripture would you choose?
+2. How can a church family carry the grieving long after the funeral is over?
+
 ## So what for my faith?
 
 I don’t have to fear these hard questions. God is both merciful and just, and one day everything will be made right. I can prepare now so my family won’t have to guess, and I can learn to sit with others in grief without rushing to clichés.

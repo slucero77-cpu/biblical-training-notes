@@ -56,6 +56,11 @@ Prov 29:11 · Matt 9:15 · Luke 22:19 · Gal 6:10 · Acts 2:42 · Mark 1:35
 5. What lesson does the big-rocks illustration teach?
 6. What makes a practice dispositional rather than occasional?
 
+## For discussion
+
+1. Are you living more like a reservoir or a canal right now? Why?
+2. What practices help you stay filled before you overflow to others?
+
 ## So what for my faith?
 
 I need to name my own big rocks, such as daily time with God in prayer and Scripture and honest fellowship, and schedule them before the small demands fill my day. Over time I want them to become who I am, not a checklist.

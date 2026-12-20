@@ -48,6 +48,11 @@ Gen 1:26–27 · Rom 8:29 · Eph 2:8–9 · Mark 6:31
 5. What is the difference between a full schedule and a hurried soul?
 6. Why is reception called our greatest capacity?
 
+## For discussion
+
+1. Do you tend to let what you do define who you are? How does that affect your service?
+2. How does knowing who God created you to be free you to serve without hurry?
+
 ## So what for my faith?
 
 My worth was settled when God made and redeemed me, not by how much I accomplish. I can let my work flow from what I receive from him, and notice hurry in my soul as a sign I need to slow down and listen.

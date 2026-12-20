@@ -93,6 +93,11 @@ Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2
 5. What are the four parts of the church’s mission?
 6. How can a pastor move a congregation from passivity to involvement?
 
+### For discussion
+
+1. Who are you called to serve, and how do your gifts fit that calling?
+2. What does it look like for a pastor, or any leader, to act as a shepherd rather than a manager?
+
 ### So what for my faith?
 
 If I am part of a church, I am not an audience member but a minister. This week I will ask God to show me my gifts and look for one “one another” I can practice, perhaps opening my home or encouraging someone in their walk with the Lord.
@@ -156,6 +161,11 @@ Hebrews 10:25 · Proverbs 4:23 · 1 Timothy 4:16 · Acts 20:28 · 1 Timothy 3:4�
 4. What practical boundaries help guard sexual and emotional purity in counseling?
 5. How do Scripture reading and solitude feed the pastor’s own soul?
 6. Why does reading widely matter for a pastor?
+
+### For discussion
+
+1. Which area of self-care (family, time, motives, purity, money, growth) do you most neglect?
+2. How can you keep feeding your own soul while caring for others?
 
 ### So what for my faith?
 
@@ -233,6 +243,11 @@ Hebrews 13:17 · Mark 1:35–38 · Luke 10:38–42 · John 5:1–9 · Acts 5:42 
 5. How does visitation enhance preaching?
 6. What are three risks of visitation, and why is it still worth it?
 
+### For discussion
+
+1. Jesus went to people where they lived and worked. Who in your church or neighborhood could you visit this month?
+2. What makes a home visit encouraging rather than awkward?
+
 ### So what for my faith?
 
 Texts and screens can’t replace being present. I can choose one person in my circle this week, even someone I’d rather avoid, and go to their world: share a meal, listen to their story, and ask how I can pray for them.
@@ -303,6 +318,11 @@ Mark 1:29–38 · John 5:1–9 · John 14:12 · 1 Peter 2:24 · Ephesians 3:20�
 5. Give three practical guidelines for a hospital visit.
 6. Why should a senior pastor still visit the sick even with a care pastor on staff?
 
+### For discussion
+
+1. How do you pray for the sick when you believe God can heal but healing is not guaranteed?
+2. How can you be present with someone who is ill without offering easy answers?
+
 ### So what for my faith?
 
 When I or someone I love is sick, I can pray boldly for healing without treating it as a test of my faith. God may be doing something deeper. This week I can reach out to someone who is ill, keep it brief, listen, hold their hand and pray.
@@ -372,6 +392,11 @@ Psalm 90:12 · Hebrews 9:27 · Job 1:21 · Luke 23:43 · 1 Corinthians 15:20 · 
 5. How should a pastor speak at the service of someone whose faith is uncertain?
 6. Why is follow-up after the service so important?
 
+### For discussion
+
+1. How does a biblical view of death and resurrection shape the way you comfort the grieving?
+2. What have you found most helpful, or least helpful, when you were grieving?
+
 ### So what for my faith?
 
 Because death is real and appointed, I can number my days and let it sort out what truly matters. I can put my own affairs in order, write down what I want remembered, and check in on someone grieving well after the funeral is over.
@@ -438,6 +463,23 @@ Matthew 13:24–30 · Hebrews 4:15 · James 4:14 · Philippians 3:12 · 2 Timoth
 4. How can the parable of the weeds help a family after a murder?
 5. What practices help a pastor stay prepared for funerals?
 6. How can believers hold grief and celebration together?
+
+### From the course handouts
+
+Dr. Johnson provides a simple "Memorial Instructions" form that people can fill out ahead of time to help their family and pastor. It asks for:
+
+- **A representative** to carry out your wishes.
+- **The setting** (church, funeral home or other) and **who should lead** the service.
+- **What to remember:** key events in your life, the people and experiences that shaped you, how you came to faith and what it has meant, the convictions you cared about most, what your family has meant to you, and what you most want to be remembered for.
+- **Songs or Scripture** that touched your life most, and any **keepsakes** to display.
+- **Remembrances** (flowers or a memorial gift) and **burial or cremation** preferences.
+
+Filling it out is itself a spiritual exercise: it makes you think about how your life points to Christ, and it lifts a heavy burden from those you leave behind.
+
+### For discussion
+
+1. What would you want said at your own memorial service, and what Scripture would you choose?
+2. How can a church family carry the grieving long after the funeral is over?
 
 ### So what for my faith?
 
@@ -509,6 +551,11 @@ Acts 2:42 · Acts 20:7 · 1 Corinthians 10:16 · 1 Corinthians 11:17–34 · Jer
 5. What was Paul’s main concern in 1 Corinthians 11 about unworthy participation?
 6. Name four principles for leading communion well.
 
+### For discussion
+
+1. How does the Lord's Supper look back, look inward, and look forward?
+2. How could you prepare your heart more deliberately before the next communion service?
+
 ### So what for my faith?
 
 Communion is not just a ritual to get through. Next time I take it, I can slow down, look at the bread and cup, remember Christ’s broken body, examine my heart and my relationships, and expect to meet him there with gratitude.
@@ -571,6 +618,11 @@ Acts 2:42 · Acts 20:7 · 1 Corinthians 11:17–34 · 1 Corinthians 11:29–30
 4. Why does he discourage communion at weddings?
 5. How should someone struggling with sin approach the table?
 6. How might a pastor address corporate division through communion?
+
+### For discussion
+
+1. Where Scripture is silent on communion practice, how can believers hold their views with charity?
+2. Why should the table stay central in the life of the church?
 
 ### So what for my faith?
 
@@ -642,6 +694,11 @@ Matthew 28:19 · Titus 3:5 · Acts 22:16 · Romans 6:3–4 · 1 Corinthians 12:1
 5. What guideline helps decide when a child is ready?
 6. What are the arguments for immediate baptism versus a season of discipleship first?
 
+### For discussion
+
+1. What does baptism picture about cleansing, union with Christ, and joining His body?
+2. How can a church make a baptism a meaningful moment for the whole congregation?
+
 ### So what for my faith?
 
 My baptism declared that my old life died and I rose with Christ into his family. I can live from that identity today, and if I’ve never been baptized as a believer, I can lay aside pride and obey.
@@ -711,6 +768,11 @@ My baptism declared that my old life died and I rose with Christ into his family
 4. What policies should a church settle before doing weddings?
 5. How can a chosen Scripture passage shape the ceremony and vows?
 6. List the main elements of the wedding ritual.
+
+### For discussion
+
+1. Why should a wedding be both joyful and serious?
+2. What kind of preparation would most help a couple you know before marriage?
 
 ### So what for my faith?
 
@@ -783,6 +845,11 @@ Matthew 28:19–20 · Hebrews 10:25 · Ephesians 4:11–13 · 1 Corinthians 5 ·
 5. What are the first steps in church discipline, and why avoid triangulation?
 6. How can a church guard against accountability becoming abusive?
 
+### For discussion
+
+1. Who holds you accountable in your walk with Christ?
+2. How can accountability be loving rather than harsh or controlling?
+
 ### So what for my faith?
 
 I grow best when someone knows me well enough to ask hard questions. I can invite one trusted friend to ask me Wesley’s questions about the state of my soul, my sins and my temptations, and return the favor in love.
@@ -850,6 +917,11 @@ Ephesians 4:11–13 · 1 Thessalonians 5:12 · Hebrews 13:17 · Romans 12:8 · 1
 5. What does the APEST model propose, and what concerns does it raise?
 6. Where does any church leader’s authority ultimately come from?
 
+### For discussion
+
+1. Which areas of your life are organized and purposeful, and which need more order?
+2. Why is administration a spiritual task and not just a business one?
+
 ### So what for my faith?
 
 Order isn’t the enemy of the Spirit; it serves love. Whatever role I hold, I can bring both care for people and faithful organization to it, so the work actually gets done and people aren’t neglected.
@@ -914,6 +986,11 @@ Hebrews 13:17 · Ephesians 4:11–12 · Acts 6:1–7 · Philippians 1:1 · 1 Tim
 4. What is “ministry creep,” and how can it be remedied?
 5. Why does the lecturer favor a single board?
 6. What are Bolman and Deal’s four frames, and why does the symbolic frame matter?
+
+### For discussion
+
+1. Why does Scripture put character first in its qualifications for church leaders?
+2. How can church structure serve the mission instead of becoming the mission?
 
 ### So what for my faith?
 
@@ -996,6 +1073,11 @@ Structures are meant to serve people, not the other way around. In my church or 
 5. What should a healthy pastoral review include?
 6. Why is the board chair and pastor relationship so important?
 
+### For discussion
+
+1. What helps a church develop new leaders rather than wear out the same few?
+2. Why is planning for succession an act of faithfulness?
+
 ### So what for my faith?
 
 How I handle meetings and disagreements is part of my discipleship. I can come prepared, disagree without attacking, speak to people directly instead of around them, and support a decision once it’s made.
@@ -1061,6 +1143,11 @@ Ephesians 4:11–12 · Leviticus 25:1–7
 4. What is a corrective action plan, and why does it matter before releasing staff?
 5. How can a board be helped to see the value of a sabbatical?
 6. What safeguards help protect leaders from false accusations or temptation?
+
+### For discussion
+
+1. What makes a church staff, or any team, work well together?
+2. How can a leader give honest feedback in a way that builds people up?
 
 ### So what for my faith?
 
@@ -1129,6 +1216,11 @@ Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · Luke 9:57�
 5. What guidelines make metrics relevant?
 6. How can outcomes guide where a leader invests time?
 
+### For discussion
+
+1. God calls us to be fruitful as well as faithful. How would you measure fruitfulness in your own ministry or service?
+2. What are the dangers of measuring spiritual growth, and how can we avoid them?
+
 ### So what for my faith?
 
 Faithfulness and fruitfulness go together. I can name one or two outcomes I want in my spiritual life this year, such as meaningful spiritual conversations or growth in Scripture, and honestly check my progress instead of assuming I’m doing fine.
@@ -1196,6 +1288,11 @@ Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corin
 4. Why does change create conflict between leaders and congregations?
 5. Name four other common sources of church conflict.
 6. How does a clear pastoral identity reduce conflict?
+
+### For discussion
+
+1. Why is conflict unavoidable in ministry, and how might God use it to refine us?
+2. Is there an unresolved conflict you need to address?
 
 ### So what for my faith?
 
@@ -1272,6 +1369,11 @@ Exodus 15:1–21 · 1 Timothy 6:12 · Acts 15 · Philippians 4:2–3 · Matthew 
 5. What critical questions should leaders ask in conflict?
 6. What is pulpit abuse, and why should it be avoided?
 
+### For discussion
+
+1. What does it mean to build trust before making changes?
+2. How can you ground a disagreement in Scripture rather than personal preference?
+
 ### So what for my faith?
 
 In my own disagreements, I can slow down, ask what the real issue is, consider what I might be doing wrong, watch for the enemy’s schemes, and refuse to wound others, even when I’m right.
@@ -1339,6 +1441,11 @@ Ephesians 4:11–16 · 1 Corinthians 12:4–27 · Romans 12:4–8 · Matthew 5:1
 4. Why are mentors at handoff points so important?
 5. How do churches often misuse volunteers, and what is the alternative?
 6. Describe the four models of how the church relates to culture.
+
+### For discussion
+
+1. How can you help a newcomer find their place in your church's story?
+2. What part of your church's mission are you personally invested in?
 
 ### So what for my faith?
 
@@ -1415,6 +1522,11 @@ I’m not meant to be a spectator. I can look for the next step in my church, su
 5. Why does he say Christian giving isn’t bound to the tithe?
 6. How can a church give its general offering more dignity?
 
+### For discussion
+
+1. How does your handling of your own money affect your credibility in teaching others about giving?
+2. What would it look like for your giving to be truly sacrificial?
+
 ### So what for my faith?
 
 What I do with money shows where my heart is. I can review my budget, set aside God’s portion first, cut a bad-debt habit, and ask whether my giving costs me anything.
@@ -1482,6 +1594,11 @@ James 2:1–4 · Luke 16:10–11 · 2 Corinthians 8:20–21 · 1 Corinthians 4:2
 5. What are the arguments for and against a pastor knowing what people give?
 6. How should a church handle the pastor’s salary in budget reporting?
 
+### For discussion
+
+1. Why might giving to the general budget serve the church better than designating gifts?
+2. How can a church handle money in a way that builds trust?
+
 ### So what for my faith?
 
 Giving to my church is an act of trust in God and in the leaders he has placed there. I can give faithfully to the general work, not only to causes I like, and support careful accountability so God’s money is handled honorably.
@@ -1547,6 +1664,11 @@ Giving to my church is an act of trust in God and in the leaders he has placed t
 4. What steps help close a church’s back door?
 5. What three paradigm shifts does a post-Christendom church need?
 6. What does an “ancient-future” church look like?
+
+### For discussion
+
+1. How can a church engage its culture without becoming like the world?
+2. What new approach might help your church reach people today?
 
 ### So what for my faith?
 
@@ -1618,6 +1740,11 @@ Jonah 1:1–3 · Numbers 27:18–23 · Deuteronomy 34:9 · Judges 2:7–10 · Is
 4. List five of Fred Smith’s clues to a potential successor.
 5. What questions help a leader know when to leave?
 6. Describe the four types of departing leaders and which to imitate.
+
+### For discussion
+
+1. What are you building now that you would want to leave behind?
+2. How can you tell the difference between God's call to move on and the pull of "greener grass"?
 
 ### So what for my faith?
 

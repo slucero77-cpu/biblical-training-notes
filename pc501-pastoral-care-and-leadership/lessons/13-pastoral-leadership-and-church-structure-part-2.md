@@ -52,6 +52,11 @@ Hebrews 13:17 · Ephesians 4:11–12 · Acts 6:1–7 · Philippians 1:1 · 1 Tim
 5. Why does the lecturer favor a single board?
 6. What are Bolman and Deal’s four frames, and why does the symbolic frame matter?
 
+## For discussion
+
+1. Why does Scripture put character first in its qualifications for church leaders?
+2. How can church structure serve the mission instead of becoming the mission?
+
 ## So what for my faith?
 
 Structures are meant to serve people, not the other way around. In my church or ministry I can ask whether our meetings and committees help people grow and serve, and support the leaders God has gifted rather than only the ones who are nice.

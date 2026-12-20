@@ -4,7 +4,7 @@ Dr. Stephen Martyn · BiblicalTraining.org (SF502) · Institute Core course · D
 
 This guide follows Dr. Stephen Martyn’s 26 lectures on the spiritual life of the Christian leader. Martyn, a Wesleyan scholar of spiritual formation, draws on Scripture, John Cassian, Adrian van Kaam, Dallas Willard and John Wesley to show how leaders receive God’s grace before they serve, face the eight deadly sins and seasons of crisis, understand the whole human person, lead God’s people in worship, and make disciples.
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

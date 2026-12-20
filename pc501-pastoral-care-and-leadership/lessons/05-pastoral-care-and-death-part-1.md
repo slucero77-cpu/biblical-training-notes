@@ -56,6 +56,11 @@ Psalm 90:12 · Hebrews 9:27 · Job 1:21 · Luke 23:43 · 1 Corinthians 15:20 · 
 5. How should a pastor speak at the service of someone whose faith is uncertain?
 6. Why is follow-up after the service so important?
 
+## For discussion
+
+1. How does a biblical view of death and resurrection shape the way you comfort the grieving?
+2. What have you found most helpful, or least helpful, when you were grieving?
+
 ## So what for my faith?
 
 Because death is real and appointed, I can number my days and let it sort out what truly matters. I can put my own affairs in order, write down what I want remembered, and check in on someone grieving well after the funeral is over.

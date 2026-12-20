@@ -57,6 +57,11 @@
 5. How can a chosen Scripture passage shape the ceremony and vows?
 6. List the main elements of the wedding ritual.
 
+## For discussion
+
+1. Why should a wedding be both joyful and serious?
+2. What kind of preparation would most help a couple you know before marriage?
+
 ## So what for my faith?
 
 Marriage is a covenant, not a contract. Whether I’m married or supporting others who are, I can treat “divorce is not an option” as a settled commitment and let a passage like Colossians 3 shape how I love.

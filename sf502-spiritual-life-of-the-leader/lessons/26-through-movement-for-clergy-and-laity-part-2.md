@@ -61,6 +61,11 @@
 5. What is Wesley’s definition of Christian maturity, and what accompanies holiness?
 6. What does “be perfect” (telos) mean in Matthew 5:48?
 
+## For discussion
+
+1. What would a covenant community where sin is brought into Christ's light look like in your church?
+2. What does maturity in Christ look like for you in the next year?
+
 ## So what for my faith?
 
 I will choose one discipline (prayer, Scripture, Sabbath or exercise) and ask a trusted friend to check in with me weekly. When I fall short, I’ll treat it as light exposing something for Christ to heal, and celebrate small steps rather than quitting.

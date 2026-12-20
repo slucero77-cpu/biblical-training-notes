@@ -54,6 +54,11 @@ Ephesians 4:11–13 · 1 Thessalonians 5:12 · Hebrews 13:17 · Romans 12:8 · 1
 5. What does the APEST model propose, and what concerns does it raise?
 6. Where does any church leader’s authority ultimately come from?
 
+## For discussion
+
+1. Which areas of your life are organized and purposeful, and which need more order?
+2. Why is administration a spiritual task and not just a business one?
+
 ## So what for my faith?
 
 Order isn’t the enemy of the Spirit; it serves love. Whatever role I hold, I can bring both care for people and faithful organization to it, so the work actually gets done and people aren’t neglected.

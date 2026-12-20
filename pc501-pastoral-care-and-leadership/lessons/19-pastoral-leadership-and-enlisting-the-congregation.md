@@ -55,6 +55,11 @@ Ephesians 4:11–16 · 1 Corinthians 12:4–27 · Romans 12:4–8 · Matthew 5:1
 5. How do churches often misuse volunteers, and what is the alternative?
 6. Describe the four models of how the church relates to culture.
 
+## For discussion
+
+1. How can you help a newcomer find their place in your church's story?
+2. What part of your church's mission are you personally invested in?
+
 ## So what for my faith?
 
 I’m not meant to be a spectator. I can look for the next step in my church, such as a class, a group or a ministry that fits my gifts, and I can be the person who notices and welcomes someone new this Sunday.

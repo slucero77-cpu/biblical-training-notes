@@ -58,6 +58,11 @@ Matthew 28:19–20 · Hebrews 10:25 · Ephesians 4:11–13 · 1 Corinthians 5 ·
 5. What are the first steps in church discipline, and why avoid triangulation?
 6. How can a church guard against accountability becoming abusive?
 
+## For discussion
+
+1. Who holds you accountable in your walk with Christ?
+2. How can accountability be loving rather than harsh or controlling?
+
 ## So what for my faith?
 
 I grow best when someone knows me well enough to ask hard questions. I can invite one trusted friend to ask me Wesley’s questions about the state of my soul, my sins and my temptations, and return the favor in love.

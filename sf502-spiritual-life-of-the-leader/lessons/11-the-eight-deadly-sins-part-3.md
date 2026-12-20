@@ -52,6 +52,11 @@ Psalm 9:1–2 · Psalm 100:4 · 1 Corinthians 13:13 · Hebrews 11:1 · Hebrews 1
 5. How does infused hope differ from ordinary wishing?
 6. Why does Martyn call hopelessness selfish?
 
+## For discussion
+
+1. How does wholehearted thanksgiving fight bitterness and spiritual apathy?
+2. What are three things you can thank God for today, even in a hard season?
+
 ## So what for my faith?
 
 This week I will take a “blessings walk” like Martyn did, naming specific things to thank God for, and replace one “if only they would...” thought with the question, “How is the Lord calling me to love this person?”

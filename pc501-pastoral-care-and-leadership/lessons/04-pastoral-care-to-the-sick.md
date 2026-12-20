@@ -57,6 +57,11 @@ Mark 1:29–38 · John 5:1–9 · John 14:12 · 1 Peter 2:24 · Ephesians 3:20�
 5. Give three practical guidelines for a hospital visit.
 6. Why should a senior pastor still visit the sick even with a care pastor on staff?
 
+## For discussion
+
+1. How do you pray for the sick when you believe God can heal but healing is not guaranteed?
+2. How can you be present with someone who is ill without offering easy answers?
+
 ## So what for my faith?
 
 When I or someone I love is sick, I can pray boldly for healing without treating it as a test of my faith. God may be doing something deeper. This week I can reach out to someone who is ill, keep it brief, listen, hold their hand and pray.

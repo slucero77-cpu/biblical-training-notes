@@ -4,7 +4,7 @@ Dr. John Johnson · BiblicalTraining.org (PC501) · Institute Core course · Dec
 
 This guide follows Dr. John Johnson’s 23 lectures on pastoral care and pastoral leadership. Drawing on 33 years of pastoring in Oregon and the Netherlands and on voices like Eugene Peterson and Thomas Oden, Johnson first covers caring for people (self-care, visitation, the sick, death, communion, baptism, weddings and accountability) and then leading the church (structure, staff, performance, conflict, the congregation, finances, innovation and transitions).
 
-Each lesson has a big idea, outline, key terms, Scripture references, review questions, a short personal application, and an answer key. A glossary of key terms is at the end.
+Each lesson has a big idea, outline, key terms, Scripture references, review questions, "For discussion" questions, a short personal application, and an answer key. A glossary of key terms is at the end.
 
 - [Glossary](glossary.md)
 - [Whole guide on one page](full-study-guide.md) (good for printing or searching)

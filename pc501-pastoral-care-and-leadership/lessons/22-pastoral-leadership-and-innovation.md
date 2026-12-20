@@ -53,6 +53,11 @@
 5. What three paradigm shifts does a post-Christendom church need?
 6. What does an “ancient-future” church look like?
 
+## For discussion
+
+1. How can a church engage its culture without becoming like the world?
+2. What new approach might help your church reach people today?
+
 ## So what for my faith?
 
 I can be both rooted and fresh. Holding firmly to the faith handed down, I can ask how to live and share it in today’s world, and I can reach out to someone who has drifted from church rather than let them slip away unnoticed.

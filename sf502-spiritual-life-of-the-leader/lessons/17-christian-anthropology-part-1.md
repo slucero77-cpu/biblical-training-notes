@@ -55,6 +55,11 @@ Genesis 1:26–27 · Psalm 139:14 · John 1:14 · Mark 11:1–7; 14:13–15 · J
 5. How do the Spirit’s invitations differ from “I must” thinking?
 6. What is the difference between functional transcendence and transcendent functionality?
 
+## For discussion
+
+1. Which dimension of your life (body, emotions, mind, relationships, spirit) most needs God's healing touch?
+2. Why does life only work when the Spirit-led dimension is in charge?
+
 ## So what for my faith?
 
 I will notice how often I say “I must” about my spiritual life or work, and reframe it as a question: “How is Christ inviting me to respond today?” I’ll also check whether I’ve been treating God as a tool for success rather than the one who sets my agenda.

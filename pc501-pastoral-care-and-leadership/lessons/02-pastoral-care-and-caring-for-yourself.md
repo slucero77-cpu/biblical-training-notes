@@ -51,6 +51,11 @@ Hebrews 10:25 · Proverbs 4:23 · 1 Timothy 4:16 · Acts 20:28 · 1 Timothy 3:4�
 5. How do Scripture reading and solitude feed the pastor’s own soul?
 6. Why does reading widely matter for a pastor?
 
+## For discussion
+
+1. Which area of self-care (family, time, motives, purity, money, growth) do you most neglect?
+2. How can you keep feeding your own soul while caring for others?
+
 ## So what for my faith?
 
 Whoever I serve, at home, at work or at church, I can’t give what I haven’t received. This week I can set aside an unhurried time with Scripture just for my own soul, and name one boundary (time, money or purity) I need to strengthen.

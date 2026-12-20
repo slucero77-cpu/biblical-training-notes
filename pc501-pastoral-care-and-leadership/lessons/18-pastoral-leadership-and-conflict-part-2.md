@@ -62,6 +62,11 @@ Exodus 15:1–21 · 1 Timothy 6:12 · Acts 15 · Philippians 4:2–3 · Matthew 
 5. What critical questions should leaders ask in conflict?
 6. What is pulpit abuse, and why should it be avoided?
 
+## For discussion
+
+1. What does it mean to build trust before making changes?
+2. How can you ground a disagreement in Scripture rather than personal preference?
+
 ## So what for my faith?
 
 In my own disagreements, I can slow down, ask what the real issue is, consider what I might be doing wrong, watch for the enemy’s schemes, and refuse to wound others, even when I’m right.

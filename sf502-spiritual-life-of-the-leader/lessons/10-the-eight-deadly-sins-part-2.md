@@ -41,6 +41,11 @@ Romans 12:15 · Psalm 23:4 · Ephesians 6:13–14 · John 18:10–11 · Matthew 
 5. What should a leader do first when a congregant angrily accuses them?
 6. Why does Martyn say a leader can stand even when their integrity is attacked?
 
+## For discussion
+
+1. How can you grieve honestly without letting what is wrong become a way of life?
+2. How can you stand firm in Christ when someone opposes you, without firing back?
+
 ## So what for my faith?
 
 Think of someone who is upset with me. Before defending myself, I will ask God to show me any grain of truth in their complaint, own it if it is there, and then refuse to retaliate, trusting Jesus to sort out the rest.

@@ -62,6 +62,11 @@ Romans 2:8 · John 6:35 · Ephesians 1:12 · Matthew 5:3–5 · 1 Corinthians 13
 5. How did serving others help the early church grow?
 6. What is the difference between expectation and anticipation?
 
+## For discussion
+
+1. Which deadly sin and its matching grace speak most to you right now?
+2. What does it look like to move from a self curved in on itself to a life turned toward God and others?
+
 ## So what for my faith?
 
 I will write down one “I’ll be happy if...” script I’ve been holding, lay it before God in prayer, and replace it with thanks in advance for whatever good he will bring.

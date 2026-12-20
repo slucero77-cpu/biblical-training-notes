@@ -59,6 +59,11 @@ Luke 1:78–79 · Mark 6:30–52 · Exodus 3:14; 33:19–22 · 2 Corinthians 3:1
 5. What is formative abandonment, and how does it differ from despair?
 6. What does active waiting involve?
 
+## For discussion
+
+1. In a storm, Jesus says, "It is I; do not be afraid." How have you heard that in a hard time?
+2. What does active waiting on God look like in a season of uncertainty?
+
 ## So what for my faith?
 
 In the storm I’m rowing against right now, I will listen for Jesus’ words, “It is I; do not be afraid,” and practice active waiting: tell one trusted believer what I’m facing, let go of what I’m gripping too tightly, and thank God ahead of time for the path of life he will show me.

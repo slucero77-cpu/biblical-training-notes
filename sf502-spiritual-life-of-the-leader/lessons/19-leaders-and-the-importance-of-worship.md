@@ -56,6 +56,11 @@ Matthew 22:37–40 · Mark 12:30 · John 4:23–24 · Matthew 4:10, 17 · Luke 1
 5. What concern did John Stott raise about evangelical worship?
 6. Name four ways God reveals himself that move us to worship.
 
+## For discussion
+
+1. Why is worship the first job of every servant-leader?
+2. How can you lead others, at home or in church, toward praise of God?
+
 ## So what for my faith?
 
 I will spend time in Scripture this week simply to know and love God, not to prepare anything, and I’ll let one walk outdoors become a time of praise for what his “second book” shows me.

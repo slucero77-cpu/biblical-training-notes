@@ -57,6 +57,11 @@ Acts 2:42 · Acts 20:7 · 1 Corinthians 10:16 · 1 Corinthians 11:17–34 · Jer
 5. What was Paul’s main concern in 1 Corinthians 11 about unworthy participation?
 6. Name four principles for leading communion well.
 
+## For discussion
+
+1. How does the Lord's Supper look back, look inward, and look forward?
+2. How could you prepare your heart more deliberately before the next communion service?
+
 ## So what for my faith?
 
 Communion is not just a ritual to get through. Next time I take it, I can slow down, look at the bread and cup, remember Christ’s broken body, examine my heart and my relationships, and expect to meet him there with gratitude.

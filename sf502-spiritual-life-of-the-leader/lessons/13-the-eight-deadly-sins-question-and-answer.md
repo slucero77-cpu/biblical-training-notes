@@ -43,6 +43,11 @@ Philippians 4:4–7 · 2 Corinthians 10:5 · Psalm 70:1 · Matthew 4:5–7 · He
 5. What is the difference between temptation and sin?
 6. How authoritative is the claim that gluttony must be overcome first?
 
+## For discussion
+
+1. Why is every sin deadly, and what does that teach us about the cross?
+2. What worry or temptation do you need to take captive and bring to God with thanksgiving?
+
 ## So what for my faith?
 
 The next time a worry rises, I will treat it as a prompt to pray instead of a reason to “pray to myself”: name it, hand it to God with thanks, and ask for the peace that guards my heart and mind.

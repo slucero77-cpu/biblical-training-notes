@@ -62,6 +62,11 @@
 5. Why does he say Christian giving isn’t bound to the tithe?
 6. How can a church give its general offering more dignity?
 
+## For discussion
+
+1. How does your handling of your own money affect your credibility in teaching others about giving?
+2. What would it look like for your giving to be truly sacrificial?
+
 ## So what for my faith?
 
 What I do with money shows where my heart is. I can review my budget, set aside God’s portion first, cut a bad-debt habit, and ask whether my giving costs me anything.

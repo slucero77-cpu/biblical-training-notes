@@ -83,6 +83,21 @@ Luke 10:38–42 · 1 Cor 12:12–27 · Eph 4:11–12
 5. What does Maclaren mean by “life is the root of work”?
 6. What warning is carried by his image of a galvanic current?
 
+### From the course handouts
+
+The course includes Alexander Maclaren's 1901 address "Evangelical Mysticism," given to Baptist churches in Edinburgh near the end of his life. His main points, in brief:
+
+- **Healthy "mysticism"** simply means direct communion between the believer and God's Spirit, and it sits at the very heart of Christianity, not on its edges.
+- **The New Testament is full of it.** Jesus' vine and branches (John 15), the new birth, the living water, and Paul's constant phrase "in Christ" all speak of a real life flowing from Christ into His people.
+- **Two truths belong together:** "Christ for us" (His death in our place) and "Christ in us" (His life within us). Each is weak without the other.
+- **The fruit:** an inner certainty of faith, a hope that death cannot break, and power to live a holy life. Morality says "do this and live"; the gospel gives life first, and then the power to do.
+- **The warning:** the churches were busy with many activities, but life is the root of work and so matters more. Service must flow from sitting at Jesus' feet.
+
+### For discussion
+
+1. Maclaren warned that life with God is the root of work. In your own life, which comes first in practice: work for God or time with Him?
+2. What signs would tell you that activity has started to crowd out communion with Christ?
+
 ### So what for my faith?
 
 I can be busy in church work and still be spiritually dry. Before I add another commitment, I should ask whether my activity is flowing out of time with Christ or replacing it.
@@ -150,6 +165,11 @@ Luke 10:38–42 · 1 John 4:19 · Mark 12:30 · Mark 4:18–19 · Phil 2:7
 5. What two things does Jesus’ repeating of “Martha, Martha” convey?
 6. What is the “one thing” needed, and how is it practiced?
 
+### For discussion
+
+1. Like Martha, where has your service for Jesus turned into worry or resentment?
+2. What would choosing "the one thing" look like in your schedule this week?
+
 ### So what for my faith?
 
 I can identify with Martha when my service for Jesus leaves me anxious and resentful. That is a signal to stop and sit at his feet, because what I do for him has to flow from being with him.
@@ -209,6 +229,11 @@ Luke 10:38–42
 4. How does Martyn distinguish anxiety from specific fear?
 5. Why is self-pity spiritually dangerous?
 6. What is the blame-shame equation, and why is it so destructive?
+
+### For discussion
+
+1. Which red flag (fear of failure, needing to measure up, anxiety, self-pity, blame, control) do you recognize in yourself?
+2. What might that red flag be revealing about your heart?
 
 ### So what for my faith?
 
@@ -271,6 +296,11 @@ Gen 1:26–27 · Rom 8:29 · Eph 2:8–9 · Mark 6:31
 5. What is the difference between a full schedule and a hurried soul?
 6. Why is reception called our greatest capacity?
 
+### For discussion
+
+1. Do you tend to let what you do define who you are? How does that affect your service?
+2. How does knowing who God created you to be free you to serve without hurry?
+
 ### So what for my faith?
 
 My worth was settled when God made and redeemed me, not by how much I accomplish. I can let my work flow from what I receive from him, and notice hurry in my soul as a sign I need to slow down and listen.
@@ -329,6 +359,11 @@ My worth was settled when God made and redeemed me, not by how much I accomplish
 4. How should we respond when we see red flags in other leaders?
 5. How can a preacher handle the tension of wanting approval?
 6. What does “let Lazarus die” mean for ministry expectations?
+
+### For discussion
+
+1. Why can't we see our own motives clearly on our own?
+2. Who in your life has permission to speak honestly about your motives?
 
 ### So what for my faith?
 
@@ -390,6 +425,11 @@ Luke 10:38–42 · John 15:5 · Mal 3:8–10
 4. What does the contour-farming image teach?
 5. What happens when giving far outweighs receiving?
 6. How can one activity appear on both sides?
+
+### For discussion
+
+1. List a normal week's sources of renewal and the things that drain you. Are they in balance?
+2. What one change would help you receive more of God's grace before you pour out?
 
 ### So what for my faith?
 
@@ -459,6 +499,11 @@ Prov 29:11 · Matt 9:15 · Luke 22:19 · Gal 6:10 · Acts 2:42 · Mark 1:35
 4. Name Wesley’s instituted means of grace.
 5. What lesson does the big-rocks illustration teach?
 6. What makes a practice dispositional rather than occasional?
+
+### For discussion
+
+1. Are you living more like a reservoir or a canal right now? Why?
+2. What practices help you stay filled before you overflow to others?
 
 ### So what for my faith?
 
@@ -534,6 +579,11 @@ Mark 12:30–31 · Matt 28:19–20 · Exod 20:8–11 · 1 Cor 6:19–20 · Mark 
 5. What does Augustine mean by a “severe mercy,” and how does it relate to the Sabbath?
 6. Why did the early church study the deadly sins?
 
+### For discussion
+
+1. Which of the four "big rocks" (devotional, relational, vocational, physical care) is weakest in your life right now?
+2. What would it take to strengthen that area over the next month?
+
 ### So what for my faith?
 
 My first calling is to follow Jesus, whatever role I hold. I should check each of the four big rocks honestly and ask the hard question: if the enemy wanted to take me out right now, where would he hook me?
@@ -602,6 +652,11 @@ James 1:20 · 1 Samuel 18:20; 19:11–17; 25:44 · 2 Samuel 3:14–16; 6:16–23
 5. What does Paul tell us to put off and put on in Ephesians 4 and Colossians 3?
 6. What realization does Cassian say is the beginning of holiness?
 
+### For discussion
+
+1. How does tristitia, a bitter spirit that shrinks God's goodness, show up in leaders and in ordinary believers?
+2. Where are you tempted to dwell on what is wrong rather than on God's goodness?
+
 ### So what for my faith?
 
 Where am I staring at a pencil line of smoke? Name one injustice or loss I keep rehearsing, and this week practice saying yes to what God is asking me to walk through, while thanking him for three good things on the wider horizon.
@@ -655,6 +710,11 @@ Romans 12:15 · Psalm 23:4 · Ephesians 6:13–14 · John 18:10–11 · Matthew 
 4. What questions should a staff member ask before leaving a difficult boss?
 5. What should a leader do first when a congregant angrily accuses them?
 6. Why does Martyn say a leader can stand even when their integrity is attacked?
+
+### For discussion
+
+1. How can you grieve honestly without letting what is wrong become a way of life?
+2. How can you stand firm in Christ when someone opposes you, without firing back?
 
 ### So what for my faith?
 
@@ -720,6 +780,11 @@ Psalm 9:1–2 · Psalm 100:4 · 1 Corinthians 13:13 · Hebrews 11:1 · Hebrews 1
 4. What is acedia, and why does Merton call it a disease of the best minds?
 5. How does infused hope differ from ordinary wishing?
 6. Why does Martyn call hopelessness selfish?
+
+### For discussion
+
+1. How does wholehearted thanksgiving fight bitterness and spiritual apathy?
+2. What are three things you can thank God for today, even in a hard season?
 
 ### So what for my faith?
 
@@ -789,6 +854,11 @@ Psalm 70:1 · Matthew 6:1–4 · James 4:6–7 · 2 Chronicles 20:1–22 · Psal
 5. When should a leader not submit to church authority?
 6. How did Jehoshaphat fight his battle in 2 Chronicles 20?
 
+### For discussion
+
+1. Where are you tempted to take credit for what God has done?
+2. How do prayer, accountability, and submission guard you against pride?
+
 ### So what for my faith?
 
 The next time I am praised or criticized, I will pray Psalm 70:1 right away. And in the battle I’m facing now, I will “put the singers out front” by starting each day with thanks that God’s steadfast love endures forever.
@@ -844,6 +914,11 @@ Philippians 4:4–7 · 2 Corinthians 10:5 · Psalm 70:1 · Matthew 4:5–7 · He
 4. What does Philippians 4:6–7 command, and what does it promise?
 5. What is the difference between temptation and sin?
 6. How authoritative is the claim that gluttony must be overcome first?
+
+### For discussion
+
+1. Why is every sin deadly, and what does that teach us about the cross?
+2. What worry or temptation do you need to take captive and bring to God with thanksgiving?
 
 ### So what for my faith?
 
@@ -920,6 +995,11 @@ Romans 2:8 · John 6:35 · Ephesians 1:12 · Matthew 5:3–5 · 1 Corinthians 13
 5. How did serving others help the early church grow?
 6. What is the difference between expectation and anticipation?
 
+### For discussion
+
+1. Which deadly sin and its matching grace speak most to you right now?
+2. What does it look like to move from a self curved in on itself to a life turned toward God and others?
+
 ### So what for my faith?
 
 I will write down one “I’ll be happy if...” script I’ve been holding, lay it before God in prayer, and replace it with thanks in advance for whatever good he will bring.
@@ -989,6 +1069,11 @@ Psalm 16:1 · Luke 22:44 · Colossians 1:17 · Psalm 2:4 · Psalm 11:3 · John 6
 4. Why is profound fatigue a red flag, and what rhythms does Martyn prescribe?
 5. What is a crucifying epiphany?
 6. What inordinate attachments can a ministry crisis expose?
+
+### For discussion
+
+1. Think of a crisis you have faced. How did God use it to bring something to death so that Christ's light could shine?
+2. How can a church family walk with someone through a crisis?
 
 ### So what for my faith?
 
@@ -1062,6 +1147,11 @@ Luke 1:78–79 · Mark 6:30–52 · Exodus 3:14; 33:19–22 · 2 Corinthians 3:1
 5. What is formative abandonment, and how does it differ from despair?
 6. What does active waiting involve?
 
+### For discussion
+
+1. In a storm, Jesus says, "It is I; do not be afraid." How have you heard that in a hard time?
+2. What does active waiting on God look like in a season of uncertainty?
+
 ### So what for my faith?
 
 In the storm I’m rowing against right now, I will listen for Jesus’ words, “It is I; do not be afraid,” and practice active waiting: tell one trusted believer what I’m facing, let go of what I’m gripping too tightly, and thank God ahead of time for the path of life he will show me.
@@ -1130,6 +1220,11 @@ Genesis 1:26–27 · Psalm 139:14 · John 1:14 · Mark 11:1–7; 14:13–15 · J
 5. How do the Spirit’s invitations differ from “I must” thinking?
 6. What is the difference between functional transcendence and transcendent functionality?
 
+### For discussion
+
+1. Which dimension of your life (body, emotions, mind, relationships, spirit) most needs God's healing touch?
+2. Why does life only work when the Spirit-led dimension is in charge?
+
 ### So what for my faith?
 
 I will notice how often I say “I must” about my spiritual life or work, and reframe it as a question: “How is Christ inviting me to respond today?” I’ll also check whether I’ve been treating God as a tool for success rather than the one who sets my agenda.
@@ -1194,6 +1289,11 @@ Colossians 1:17 · John 17:21–24 · Psalm 27:14 · Acts 4:36 · 1 Corinthians 
 4. Which virtue corresponds to each of the four poles?
 5. Why must firmness and gentleness be held together?
 6. What is concentus, and how does it relate to holiness and happiness?
+
+### For discussion
+
+1. Which sphere of your life (inner, relational, situational, global) feels most out of balance?
+2. How does putting Christ at the center bring harmony to the rest?
 
 ### So what for my faith?
 
@@ -1263,6 +1363,11 @@ Matthew 22:37–40 · Mark 12:30 · John 4:23–24 · Matthew 4:10, 17 · Luke 1
 4. According to Martyn, what is a leader’s first and primary purpose?
 5. What concern did John Stott raise about evangelical worship?
 6. Name four ways God reveals himself that move us to worship.
+
+### For discussion
+
+1. Why is worship the first job of every servant-leader?
+2. How can you lead others, at home or in church, toward praise of God?
 
 ### So what for my faith?
 
@@ -1334,6 +1439,11 @@ Matthew 28:9 · Matthew 4:10 · Luke 1:74–75 · Luke 10:39–42 · Hebrews 12:
 4. Name the four obstacles to leading true worship.
 5. What did Evelyn Underhill mean by calling worship “disinterested”?
 6. What does “form follows purpose” mean for church structures?
+
+### For discussion
+
+1. What does it mean to offer your whole life as a living sacrifice?
+2. Which obstacle to true worship do you most need to watch for?
 
 ### So what for my faith?
 
@@ -1409,6 +1519,11 @@ Mark 12:30 · Matthew 4:10 · John 13:13 · Psalm 136:1 · 1 Corinthians 11:23�
 5. According to Romans 1, what is humanity’s greatest problem, and what is its cure?
 6. How can a leader change an established worship culture without blowing the church apart?
 
+### For discussion
+
+1. How do kneeling, exalting, receiving, and going out to serve shape a worship service?
+2. Which of these movements is most missing from your own worship?
+
 ### So what for my faith?
 
 In my own times of worship I will practice the four movements: kneel (in heart or body), exalt God’s character aloud, receive what he gives with gratitude, and then ask where he is sending me to serve.
@@ -1470,6 +1585,11 @@ Revelation 4:8–11 · Revelation 21–22 · Matthew 26:6–13 · Mark 14:3–9 
 4. What does “the end determines the now” mean for worship?
 5. How does the woman who anointed Jesus model worship?
 6. What sequence of worship does Martyn commend for gathered worship?
+
+### For discussion
+
+1. What do the 24 elders casting their crowns teach about the heart of worship?
+2. How should the worship of heaven shape your worship this Sunday?
 
 ### So what for my faith?
 
@@ -1537,6 +1657,11 @@ John 1:43 · Matthew 22:37–39 · Matthew 28:16–20 · Luke 9:23 · Genesis 2:
 5. What did the engineer’s story reveal about the church’s discipleship?
 6. What does Willard identify as the elephant in the church, and what feeds it?
 
+### For discussion
+
+1. Could you explain the basics of the Christian faith to a new believer? What would you need to learn?
+2. Why does discipleship need both content and practice?
+
 ### So what for my faith?
 
 I will test myself: can I explain in plain words justification, new birth, sanctification, the Trinity and the atonement, and show how each changes my Monday? I’ll pick the weakest one to study this month and ask someone to help me practice it.
@@ -1602,6 +1727,11 @@ Ephesians 4:11–12 · 1 Peter 2:5, 9 · Matthew 5–7 · Mark 3:14 · 1 Corinth
 4. What question did Willard press on every minister?
 5. Name the three from-to movements for laity.
 6. Why did Martyn rejoice when the pastors were called last?
+
+### For discussion
+
+1. How can every believer, not only pastors, take part in making disciples?
+2. What step could you take to move from spectator to participant in your church?
 
 ### So what for my faith?
 
@@ -1671,6 +1801,11 @@ Matthew 5–7 · Mark 3:14 · Luke 10:38–42 · Luke 24:13–35 · John 15:15 �
 4. List the high-bar standards of Wesley’s small groups.
 5. Why is a family atmosphere essential, especially for pastors?
 6. What does Willard mean by “make disciples and let converts happen”?
+
+### For discussion
+
+1. Why do disciples grow best in environments rather than packaged programs?
+2. Where have you experienced a family atmosphere of real friendship in the church?
 
 ### So what for my faith?
 
@@ -1745,6 +1880,11 @@ I will look for (or start) a small group with a real covenant, regular meetings 
 4. How should a leader respond when a group member struggles to keep their commitments?
 5. What is Wesley’s definition of Christian maturity, and what accompanies holiness?
 6. What does “be perfect” (telos) mean in Matthew 5:48?
+
+### For discussion
+
+1. What would a covenant community where sin is brought into Christ's light look like in your church?
+2. What does maturity in Christ look like for you in the next year?
 
 ### So what for my faith?
 

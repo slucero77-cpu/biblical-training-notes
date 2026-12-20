@@ -58,6 +58,11 @@ Matthew 28:9 · Matthew 4:10 · Luke 1:74–75 · Luke 10:39–42 · Hebrews 12:
 5. What did Evelyn Underhill mean by calling worship “disinterested”?
 6. What does “form follows purpose” mean for church structures?
 
+## For discussion
+
+1. What does it mean to offer your whole life as a living sacrifice?
+2. Which obstacle to true worship do you most need to watch for?
+
 ## So what for my faith?
 
 Next time I gather for worship I will come as a participant, not a spectator, and practice joyful self-forgetfulness: before the service I’ll pray, “Lord, this is for you alone,” and put my own wants in second place.

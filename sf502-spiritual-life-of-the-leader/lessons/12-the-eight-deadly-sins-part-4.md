@@ -55,6 +55,11 @@ Psalm 70:1 · Matthew 6:1–4 · James 4:6–7 · 2 Chronicles 20:1–22 · Psal
 5. When should a leader not submit to church authority?
 6. How did Jehoshaphat fight his battle in 2 Chronicles 20?
 
+## For discussion
+
+1. Where are you tempted to take credit for what God has done?
+2. How do prayer, accountability, and submission guard you against pride?
+
 ## So what for my faith?
 
 The next time I am praised or criticized, I will pray Psalm 70:1 right away. And in the battle I’m facing now, I will “put the singers out front” by starting each day with thanks that God’s steadfast love endures forever.

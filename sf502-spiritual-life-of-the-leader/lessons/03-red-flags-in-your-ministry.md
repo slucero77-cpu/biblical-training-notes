@@ -47,6 +47,11 @@ Luke 10:38–42
 5. Why is self-pity spiritually dangerous?
 6. What is the blame-shame equation, and why is it so destructive?
 
+## For discussion
+
+1. Which red flag (fear of failure, needing to measure up, anxiety, self-pity, blame, control) do you recognize in yourself?
+2. What might that red flag be revealing about your heart?
+
 ## So what for my faith?
 
 When I feel irritated, resentful or sorry for myself in my service, I should stop and ask whose kingdom I am building. Those feelings are an invitation to return to Jesus’ feet.

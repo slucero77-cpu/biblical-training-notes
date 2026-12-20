@@ -56,6 +56,11 @@ Matthew 5–7 · Mark 3:14 · Luke 10:38–42 · Luke 24:13–35 · John 15:15 �
 5. Why is a family atmosphere essential, especially for pastors?
 6. What does Willard mean by “make disciples and let converts happen”?
 
+## For discussion
+
+1. Why do disciples grow best in environments rather than packaged programs?
+2. Where have you experienced a family atmosphere of real friendship in the church?
+
 ## So what for my faith?
 
 I will look for (or start) a small group with a real covenant, regular meetings and loving accountability, and I’ll name the two or three people I am truly “doing life” with. If the answer is no one, I’ll ask God to show me who to begin with.

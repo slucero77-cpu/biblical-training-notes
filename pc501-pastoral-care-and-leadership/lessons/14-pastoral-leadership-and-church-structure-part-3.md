@@ -68,6 +68,11 @@
 5. What should a healthy pastoral review include?
 6. Why is the board chair and pastor relationship so important?
 
+## For discussion
+
+1. What helps a church develop new leaders rather than wear out the same few?
+2. Why is planning for succession an act of faithfulness?
+
 ## So what for my faith?
 
 How I handle meetings and disagreements is part of my discipleship. I can come prepared, disagree without attacking, speak to people directly instead of around them, and support a decision once it’s made.

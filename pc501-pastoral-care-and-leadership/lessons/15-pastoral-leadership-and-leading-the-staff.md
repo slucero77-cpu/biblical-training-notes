@@ -53,6 +53,11 @@ Ephesians 4:11–12 · Leviticus 25:1–7
 5. How can a board be helped to see the value of a sabbatical?
 6. What safeguards help protect leaders from false accusations or temptation?
 
+## For discussion
+
+1. What makes a church staff, or any team, work well together?
+2. How can a leader give honest feedback in a way that builds people up?
+
 ## So what for my faith?
 
 Faithfulness includes following through. When I commit to something in my church, job or family, I can set a date, report honestly on my progress, and welcome others asking me about it.

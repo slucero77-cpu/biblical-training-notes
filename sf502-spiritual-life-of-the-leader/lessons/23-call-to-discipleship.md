@@ -53,6 +53,11 @@ John 1:43 · Matthew 22:37–39 · Matthew 28:16–20 · Luke 9:23 · Genesis 2:
 5. What did the engineer’s story reveal about the church’s discipleship?
 6. What does Willard identify as the elephant in the church, and what feeds it?
 
+## For discussion
+
+1. Could you explain the basics of the Christian faith to a new believer? What would you need to learn?
+2. Why does discipleship need both content and practice?
+
 ## So what for my faith?
 
 I will test myself: can I explain in plain words justification, new birth, sanctification, the Trinity and the atonement, and show how each changes my Monday? I’ll pick the weakest one to study this month and ask someone to help me practice it.

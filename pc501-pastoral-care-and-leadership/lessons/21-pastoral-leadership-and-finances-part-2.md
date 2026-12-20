@@ -54,6 +54,11 @@ James 2:1–4 · Luke 16:10–11 · 2 Corinthians 8:20–21 · 1 Corinthians 4:2
 5. What are the arguments for and against a pastor knowing what people give?
 6. How should a church handle the pastor’s salary in budget reporting?
 
+## For discussion
+
+1. Why might giving to the general budget serve the church better than designating gifts?
+2. How can a church handle money in a way that builds trust?
+
 ## So what for my faith?
 
 Giving to my church is an act of trust in God and in the leaders he has placed there. I can give faithfully to the general work, not only to causes I like, and support careful accountability so God’s money is handled honorably.

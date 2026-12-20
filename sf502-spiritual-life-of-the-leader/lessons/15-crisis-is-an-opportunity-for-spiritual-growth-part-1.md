@@ -57,6 +57,11 @@ Psalm 16:1 · Luke 22:44 · Colossians 1:17 · Psalm 2:4 · Psalm 11:3 · John 6
 5. What is a crucifying epiphany?
 6. What inordinate attachments can a ministry crisis expose?
 
+## For discussion
+
+1. Think of a crisis you have faced. How did God use it to bring something to death so that Christ's light could shine?
+2. How can a church family walk with someone through a crisis?
+
 ## So what for my faith?
 
 Looking at my last real crisis, I will ask: what was God asking to die in me, and where did his light show up? Then I will check my rhythms, guarding a daily and weekly Sabbath so fatigue doesn’t make me run from people.

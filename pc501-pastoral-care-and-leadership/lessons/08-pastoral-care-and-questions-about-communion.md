@@ -50,6 +50,11 @@ Acts 2:42 · Acts 20:7 · 1 Corinthians 11:17–34 · 1 Corinthians 11:29–30
 5. How should someone struggling with sin approach the table?
 6. How might a pastor address corporate division through communion?
 
+## For discussion
+
+1. Where Scripture is silent on communion practice, how can believers hold their views with charity?
+2. Why should the table stay central in the life of the church?
+
 ## So what for my faith?
 
 The table is not for the perfect but for the forgiven. Instead of staying away when I feel unworthy, I can use communion to confess, make things right with others, and celebrate grace, while asking whether my church family is truly at peace.

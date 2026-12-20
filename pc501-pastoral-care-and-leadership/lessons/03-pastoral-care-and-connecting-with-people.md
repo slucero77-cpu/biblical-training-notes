@@ -63,6 +63,11 @@ Hebrews 13:17 · Mark 1:35–38 · Luke 10:38–42 · John 5:1–9 · Acts 5:42 
 5. How does visitation enhance preaching?
 6. What are three risks of visitation, and why is it still worth it?
 
+## For discussion
+
+1. Jesus went to people where they lived and worked. Who in your church or neighborhood could you visit this month?
+2. What makes a home visit encouraging rather than awkward?
+
 ## So what for my faith?
 
 Texts and screens can’t replace being present. I can choose one person in my circle this week, even someone I’d rather avoid, and go to their world: share a meal, listen to their story, and ask how I can pray for them.

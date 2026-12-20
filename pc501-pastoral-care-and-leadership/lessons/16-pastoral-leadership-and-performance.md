@@ -54,6 +54,11 @@ Matthew 25:14–30 · 2 Corinthians 5:10 · 1 Corinthians 3:6–7 · Luke 9:57�
 5. What guidelines make metrics relevant?
 6. How can outcomes guide where a leader invests time?
 
+## For discussion
+
+1. God calls us to be fruitful as well as faithful. How would you measure fruitfulness in your own ministry or service?
+2. What are the dangers of measuring spiritual growth, and how can we avoid them?
+
 ## So what for my faith?
 
 Faithfulness and fruitfulness go together. I can name one or two outcomes I want in my spiritual life this year, such as meaningful spiritual conversations or growth in Scripture, and honestly check my progress instead of assuming I’m doing fine.

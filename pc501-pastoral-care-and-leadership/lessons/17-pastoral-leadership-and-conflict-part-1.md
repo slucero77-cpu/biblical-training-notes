@@ -55,6 +55,11 @@ Genesis 4 · Galatians 5:17 · Acts 15:36–41 · Philippians 4:2–3 · 1 Corin
 5. Name four other common sources of church conflict.
 6. How does a clear pastoral identity reduce conflict?
 
+## For discussion
+
+1. Why is conflict unavoidable in ministry, and how might God use it to refine us?
+2. Is there an unresolved conflict you need to address?
+
 ## So what for my faith?
 
 Conflict doesn’t mean God has abandoned me; he often uses it to refine me. When I face it, I can deal with it rather than bury it, and ask what God might be shaping in me through even the hardest people.

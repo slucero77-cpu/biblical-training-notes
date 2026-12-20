@@ -48,6 +48,11 @@ Luke 10:38–42 · John 15:5 · Mal 3:8–10
 5. What happens when giving far outweighs receiving?
 6. How can one activity appear on both sides?
 
+## For discussion
+
+1. List a normal week's sources of renewal and the things that drain you. Are they in balance?
+2. What one change would help you receive more of God's grace before you pour out?
+
 ## So what for my faith?
 
 I should actually do this exercise for my last normal week. If my list of what I give out is long and my list of how God fills me is short, I need to change something before the soil of my soul washes away.

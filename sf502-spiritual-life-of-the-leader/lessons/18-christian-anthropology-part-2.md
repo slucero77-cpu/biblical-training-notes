@@ -52,6 +52,11 @@ Colossians 1:17 · John 17:21–24 · Psalm 27:14 · Acts 4:36 · 1 Corinthians 
 5. Why must firmness and gentleness be held together?
 6. What is concentus, and how does it relate to holiness and happiness?
 
+## For discussion
+
+1. Which sphere of your life (inner, relational, situational, global) feels most out of balance?
+2. How does putting Christ at the center bring harmony to the rest?
+
 ## So what for my faith?
 
 I will rate my life this week in each sphere (time alone with God, relationships, my daily place of work, and my concern for the wider world) and ask the Holy Spirit which one he is inviting me to bring back into balance.

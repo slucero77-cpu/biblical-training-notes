@@ -59,6 +59,11 @@ Mark 10:45 · Psalm 23; 80:1; 95:7 · John 10:11–16; 21:15–17 · 1 Peter 5:2
 5. What are the four parts of the church’s mission?
 6. How can a pastor move a congregation from passivity to involvement?
 
+## For discussion
+
+1. Who are you called to serve, and how do your gifts fit that calling?
+2. What does it look like for a pastor, or any leader, to act as a shepherd rather than a manager?
+
 ## So what for my faith?
 
 If I am part of a church, I am not an audience member but a minister. This week I will ask God to show me my gifts and look for one “one another” I can practice, perhaps opening my home or encouraging someone in their walk with the Lord.

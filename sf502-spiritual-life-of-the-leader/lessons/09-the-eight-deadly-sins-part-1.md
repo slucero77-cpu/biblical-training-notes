@@ -55,6 +55,11 @@ James 1:20 · 1 Samuel 18:20; 19:11–17; 25:44 · 2 Samuel 3:14–16; 6:16–23
 5. What does Paul tell us to put off and put on in Ephesians 4 and Colossians 3?
 6. What realization does Cassian say is the beginning of holiness?
 
+## For discussion
+
+1. How does tristitia, a bitter spirit that shrinks God's goodness, show up in leaders and in ordinary believers?
+2. Where are you tempted to dwell on what is wrong rather than on God's goodness?
+
 ## So what for my faith?
 
 Where am I staring at a pencil line of smoke? Name one injustice or loss I keep rehearsing, and this week practice saying yes to what God is asking me to walk through, while thanking him for three good things on the wider horizon.

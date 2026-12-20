@@ -49,6 +49,11 @@ Revelation 4:8–11 · Revelation 21–22 · Matthew 26:6–13 · Mark 14:3–9 
 5. How does the woman who anointed Jesus model worship?
 6. What sequence of worship does Martyn commend for gathered worship?
 
+## For discussion
+
+1. What do the 24 elders casting their crowns teach about the heart of worship?
+2. How should the worship of heaven shape your worship this Sunday?
+
 ## So what for my faith?
 
 I will name one “crown” I like to hold onto, an achievement, title or recognition, and in prayer lay it before Jesus, thanking him that it came from his mercy. Then I’ll spend a few minutes simply speaking well of God.

@@ -54,6 +54,11 @@ Luke 10:38–42 · 1 John 4:19 · Mark 12:30 · Mark 4:18–19 · Phil 2:7
 5. What two things does Jesus’ repeating of “Martha, Martha” convey?
 6. What is the “one thing” needed, and how is it practiced?
 
+## For discussion
+
+1. Like Martha, where has your service for Jesus turned into worry or resentment?
+2. What would choosing "the one thing" look like in your schedule this week?
+
 ## So what for my faith?
 
 I can identify with Martha when my service for Jesus leaves me anxious and resentful. That is a signal to stop and sit at his feet, because what I do for him has to flow from being with him.
