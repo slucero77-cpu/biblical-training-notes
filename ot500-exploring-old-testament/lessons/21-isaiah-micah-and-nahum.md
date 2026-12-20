@@ -60,17 +60,11 @@
 
 ## Review questions
 
-1. Name four roles of a prophet.
-2. How did urbanization contribute to social injustice?
-3. How does Isaiah’s Servant connect Christ and his people?
-4. What does Sennacherib’s own record say about Jerusalem, and why does it matter?
-5. What is the structure of Micah?
-6. Against whom is Nahum directed, and how can we date it?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does Isaiah move from judgment to hope?
-2. Which promise in Isaiah do you hold onto most?
+1. Are any roles of the prophets applicable to us today? If so, how can we model our lives after the prophets? And speak to people in prophetic ways?
+2. What are the prophets preaching for and against? What can we learn from their prophetic message that is applicable to our world today?
+3. What is the concept of apocalyptic? How did Christians (like the author of Revelation) think in apocalyptic ways similar to Isaiah? Should Christians today think in apocalyptic categories as well?
 
 ## So what for my faith?
 
@@ -78,12 +72,11 @@ Isaiah shows that rescue depends on God’s opportunity, not my resources. When 
 
 ## Answer key
 
-1. Any four: officeholder, reporter from the divine council, messenger, intercessor, preacher to the nations, writer of Scripture.
-2. People who left their land for the cities lost their means of support and became dependent on, and exploitable by, the wealthy.
-3. The Servant is sometimes Israel and sometimes an individual; Christ is the head and his people are his body.
-4. He boasts only that he shut Hezekiah up like a bird in a cage, implicitly admitting he did not capture Jerusalem, which matches the Bible’s account.
-5. Three cycles of woe followed by weal (chapters 1–2, 3–5, 6–7).
-6. Against Nineveh and Assyria; it mentions the fall of Thebes (663 BC) and predicts Nineveh’s fall (612 BC).
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Prophets held an office as reporters from God’s heavenly council, messengers, intercessors and preachers to the world, and the writing prophets preserved their words as Scripture. (Personal reflection.) Some roles, such as intercession and faithfully passing on God’s word, can still shape how we speak to others.
+2. They preached against covenant breaking: idolatry, Yahweh reduced to a national god, social injustice and the rich exploiting the poor (“add field to field,” Isaiah 5:8), and corrupt kingship. They called for both social justice and personal holiness, warning that judgment falls on individuals and nations. (Personal reflection; no set answer.)
+3. Apocalyptic refers to revealed or uncovered material that looks through the sweep of history to grand, cataclysmic events where God intervenes. Isaiah 24–27, the “Isaiah Apocalypse,” is the first example and uses language like Revelation’s; Daniel, Ezekiel and Zechariah follow. (Personal reflection; no set answer.)
 
 ---
 

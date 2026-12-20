@@ -46,17 +46,11 @@ Joel 2:11 · Joel 2:28–32 · Joel 3:1–16 · Acts 2:16–21 · Matthew 11:11 
 
 ## Review questions
 
-1. What ancient idea lies behind the phrase “the Day of the Lord”?
-2. What does the “democratization of the Spirit” mean?
-3. Why do the prophets condemn Edom so often, and what did Edom do during the Babylonian siege?
-4. What were Habakkuk’s two complaints and God’s answers?
-5. Why was Habakkuk 2:4 important to Paul and Luther?
-6. How does Zephaniah connect to Josiah’s revival?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. What is the Day of the Lord, and why is it both fearful and hopeful?
-2. How does Habakkuk teach us to trust God when we don't understand His ways?
+1. Why is the “day” of the Lord significant? What does it convey about God’s sovereign strength against his enemies? How can this bring you hope in the midst of injustice you have experienced in your life?
+2. Why was God upset with Edom? What does this reveal about how God views vindictive attitudes and behavior towards others? How can this inform the way you treat your enemies?
+3. Habakkuk questions why God allowed evil to come upon Israel. How is there a mixture of judgment and hope in God’s response to Habakkuk? How are the faithful to live in the midst of this? In what ways can this message be applied to the church today?
 
 ## So what for my faith?
 
@@ -64,12 +58,11 @@ Habakkuk gives me permission to bring honest questions to God, and an answer for
 
 ## Answer key
 
-1. Ancient kings claimed a truly great sovereign could defeat his enemy in a single day; God, the supreme King, will win decisively.
-2. In the new covenant the Spirit is poured out on all God’s people, regardless of gender, age or status, not just on prophets and leaders.
-3. Edom was a constant enemy from Esau onward; during the siege it gloated, took Judah’s land, looted Jerusalem and handed refugees to the Babylonians.
-4. First: how can God allow the wicked Babylonians to triumph? They are his instruments of judgment. Second: how can he let them succeed? It is temporary; they too will fall.
-5. It shows that the righteous receive life by faith, the basis of Paul’s teaching on justification and Luther’s break with salvation by works.
-6. He preached during Josiah’s reign, warning of judgment and calling for repentance, helping prepare for the revival of 622 BC.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Ancient kings boasted that a great sovereign could win a war in a single day; the Day of the Lord says God, the greatest King, will decisively defeat evil. (Personal reflection; no set answer.)
+2. Edom, hostile since Jacob and Esau, gloated during Babylon’s siege of Jerusalem, moved onto Judah’s farmland, looted the city and handed refugees over to the enemy. God’s verdict: “As you have done, it will be done to you” (Obadiah 15). (Personal reflection; no set answer.)
+3. God answers that the Babylonians are his agents of judgment, but their success is temporary and Babylon will fall. Meanwhile “the righteous will live by faith” (2:4), and chapter 3 ends “yet I will rejoice in the Lord” even when crops fail. (Personal reflection; no set answer.)
 
 ---
 

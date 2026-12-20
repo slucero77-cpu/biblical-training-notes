@@ -51,17 +51,14 @@ Exodus 3:4 · Exodus 4:10 · Exodus 12:38 · Exodus 18 · Exodus 19–23 · Exod
 
 ## Review questions
 
-1. What three main subjects does Exodus cover, and why did Israel stay at Sinai so long?
-2. What does it mean when God says a person’s name twice?
-3. How should we understand Moses’ claim to be “slow of speech”?
-4. What is the difference between apodictic and casuistic law? Give an example of each.
-5. What is paradigmatic law, and how did an Israelite judge use it?
-6. What does it mean that Exodus is “bifid”?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. God rescued Israel before giving the law. How does that order shape your obedience?
-2. What does the tabernacle tell you about God's desire to live among His people?
+1. How might the recounting of Israelite oppression in Exodus be made paradigmatic for God’s people today? Are there other groups of people that suffer and are in need of an exodus? How might you get involved in hearing the cry of these people?
+2. Based on the phenomena of ritual protests, what are some attitudes that seem to be essential for leading God’s people? What happens when these attitudes are missing from leaders in the church?
+3. As God is establishing the covenant with Moses, the Israelites are rebelling. Discuss.
+4. Why might God give both apodictic and casuistic laws? What does this say about God’s concern to order our lives? How should you respond to this?
+5. What might Exodus 18 say about leadership? Why is the practice outlined in Exodus 18 important for every person who is making disciples?
+6. Write a list of the necessary ethical commitments a judge in ancient Israel would need to possess to arbitrate justly.
 
 ## So what for my faith?
 
@@ -69,12 +66,14 @@ When God calls “Moses, Moses,” he speaks as a close friend. He also saw Isra
 
 ## Answer key
 
-1. Israel’s deliverance from Egypt, the establishment of the covenant, and the tabernacle. They stayed about a year to learn the covenant and who they were as God’s people.
-2. It is a Semitic expression of endearment and close friendship.
-3. As customary Semitic humility, not a literal speech defect; Moses went on to speak to the whole nation.
-4. Apodictic law is unconditional (“You shall have no other gods before me”); casuistic law applies when its conditions are met (“If someone digs a pit and an animal falls in, he must pay”).
-5. Law given as examples; judges reasoned from the stated case to similar situations, such as other animals or other hazards, so no one escaped on technicalities.
-6. It has two major parts: narrative of rescue (chapters 1–19) and covenant law and worship instructions (chapters 20–40).
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. God saw Israel’s long suffering in Egypt and acted to deliver them, a comfort to people in hard times and a pattern for how God cares for the oppressed. (Which groups and how you might get involved are personal reflection.)
+2. The “ritual protests” of called leaders (Moses’ “slow of speech,” Abraham’s “dust and ashes,” Solomon’s “a little child,” Isaiah, Jeremiah, Paul) were customary expressions of humility, not refusals. Humility and dependence on God are essential; without them leaders become proud and self-reliant. (The rest is personal reflection.)
+3. While Moses was on the mountain receiving the covenant, the people made a golden calf (Exod 32): even at the moment God was binding himself to them, they rebelled, showing the depth of human sin and God’s patience and mercy. (Discussion is personal.)
+4. Apodictic laws are unconditional commands that state God’s will absolutely (“You shall have no other gods”); casuistic laws are case laws that apply when conditions are met. Together they show God’s concern both for basic principles and for the details of daily life; the laws are paradigms to reason from. (Your response is personal reflection.)
+5. On Jethro’s advice, Moses set up lower courts with capable, trustworthy judges and served as the final court (Exod 18). Leaders must delegate and develop others rather than carry everything alone. (The rest is personal reflection.)
+6. (From Exod 18:21 and the lecture.) Capable, God-fearing, trustworthy, hating dishonest gain (no bribes), impartial, and applying God’s law faithfully. (Your list is your exercise.)
 
 ---
 

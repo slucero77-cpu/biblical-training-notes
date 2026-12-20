@@ -46,17 +46,14 @@ Joshua 10:42 · Judges 1–3 · Judges 2:7–19 · Judges 13–16 · Judges 17�
 
 ## Review questions
 
-1. Why is it wrong to see the conquest either as total or as a failure?
-2. What are the four planes of decline in Judges?
-3. Describe the Deuteronomic cycle from Judges 2.
-4. Why do only six judges get full stories?
-5. What does the closing line of Judges, “everyone did as he saw fit,” mean?
-6. What lessons does the book of Ruth teach, and why is its genealogy significant?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Where do you see the cycle of Judges (sin, trouble, crying out, rescue) in your own life?
-2. How does Ruth show God's faithfulness in an ordinary family during dark times?
+1. How does knowing the extent of the conquest of Joshua help frame your reading of Judges?
+2. What does the Deuteronomic cycle reveals about God’s faithfulness to his covenant promises? If the same God who was faithful to Israel is also our God, how might that inform the way you trust in his promises?
+3. Israel declines in multiple ways during the period of the Judges. Discuss. How might their decline have prevented? And how might their decline be a warning to us?
+4. Which of the emphases in Ruth could be relevant in your life? How might this emphasis change the way you feel towards God?
+5. Boaz is cunning in his dealing with the men at the city gate. Is there integrity in this action? How can Boaz’s craftiness be applicable to your life?
+6. God is able to be involved in messy situations. How does this change your view of God’s holiness and transcendence? Do you believe God is able to involve himself in the messy stuff in your life and use it for good? How might this belief cause you to change certain behaviors in your life?
 
 ## So what for my faith?
 
@@ -64,12 +61,14 @@ Judges warns me how quickly a generation, a church or a person can drift once th
 
 ## Answer key
 
-1. Joshua did take many cities, a supernatural gift, but often only “once”; Canaanites returned, and the conquest was not completed until David.
-2. Military, spiritual, religious and moral decline.
-3. Faithful and free, apostasy, God’s anger, enemy oppression, crying out, deliverance through a judge, then faithfulness again, until the next apostasy.
-4. The author is selective: six stories are enough to show the pattern of decline, and the other six judges are simply listed, giving twelve in all.
-5. Israel had no good king and lived in moral chaos; it is a tragic statement of their need for godly leadership.
-6. God controls history, a faithful few can be exceptions, obedience includes kindness to others, and God welcomes outsiders; Ruth, a Moabite, becomes an ancestor of David and of Jesus.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Joshua’s conquest was real but incomplete: many cities were hit-and-run campaigns, Canaanites returned, and large areas remained unconquered until David. So Judges’ struggles with Canaanites and enemies follow from that incomplete obedience.
+2. God repeatedly showed mercy: whenever Israel fell into apostasy and cried out under oppression, he raised a judge to rescue them, faithful to his covenant though they were unfaithful. (Trusting his promises is personal reflection.)
+3. Israel declined militarily, spiritually (trust), religiously (beliefs) and morally (behavior), ending with “everyone did as he saw fit” (21:25). Revival faded quickly and values were not passed on to the next generation; faithful obedience and teaching the next generation could have prevented it. (The warning for us is personal reflection.)
+4. (Your choice.) Emphases in Ruth: God controls history; the godly can be exceptions in a bad culture; God allows hardship to the righteous; obedience includes faithfulness to others; the Messiah’s line has common and noble strands. (The rest is personal reflection.)
+5. Boaz handled the matter legally and openly at the city gate before the elders; the nearer kinsman refused because he would not protect his heirs’ inheritance. Boaz acted shrewdly but with integrity, within the law. (Application is personal reflection.)
+6. (Personal reflection; no set answer.) Ruth, a Moabite, became David’s great-grandmother, and Jesus’ line includes Judah and Tamar and David and Bathsheba: no sin is beyond God’s power to redeem.
 
 ---
 

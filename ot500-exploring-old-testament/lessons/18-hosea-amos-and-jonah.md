@@ -41,17 +41,11 @@ Amos 1–2 · Amos 5:21–24 · Amos 7:14–15 · Amos 9:11–15 · Acts 15:16�
 
 ## Review questions
 
-1. What was Amos’s background, and why does it matter?
-2. According to Amos, what was wrong with Israel’s religion?
-3. What does Hosea’s marriage represent?
-4. What does Hosea 14 ask Israel to bring to God?
-5. Name the four “actions” of Jonah.
-6. What is the main lesson of God’s final question to Jonah?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Which picture of God moves you most: Amos's justice, Hosea's faithful love, or Jonah's mercy?
-2. Are there people you, like Jonah, would rather not see God bless?
+1. Amos is not professionally trained, and yet God calls him to prophesy. How should this example impact the way the church thinks and feels about new believers? And about those who have never earned an accredited degree?
+2. Jonah exhibits a disregard for foreign people. In what ways does the church sometime replicate this exclusive behavior? And how can we work for a church that reflects the heart of God?
+3. Hosea shows that Israel has prostituted herself to other foreign gods. According to the end of the book, does the God of Israel divorce his spiritual wife or remain faithful to her? How should this impact the way we help others repent of sin? And how should this influence the way we feel about them?
 
 ## So what for my faith?
 
@@ -59,12 +53,11 @@ Amos asks whether my worship is matched by justice in how I treat people. Hosea 
 
 ## Answer key
 
-1. He was a sheep breeder and fig grower, not a professional prophet; his authority came from God’s call, not a religious guild.
-2. It was full of ritual but empty of justice and righteousness; worship without moral obedience is rejected.
-3. The covenant between God and Israel, with Israel’s idolatry pictured as adultery.
-4. Words of repentance and a request for forgiveness, rather than sacrifices.
-5. Sea action, knee action, reaction, me action.
-6. God has compassion even on Israel’s enemies and on people who don’t know him, and his people should share that compassion.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. Amos was a sheep breeder and tender of fig trees, not a professional prophet, yet God called him to preach to the northern kingdom. (Personal reflection.) God can use people without formal training or status.
+2. Jonah fled rather than preach to Nineveh, then resented God’s mercy when the city repented; God’s closing question asks whether he should not care for 120,000 people and their animals. (Personal reflection.) The church should share God’s compassion for outsiders and even enemies.
+3. God remains faithful: after divorce and judgment comes restoration, and chapter 14 invites Israel to return with words of repentance. (Personal reflection.) We should call others to repentance with the same patient, faithful love.
 
 ---
 

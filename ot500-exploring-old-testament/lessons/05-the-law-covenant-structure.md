@@ -42,17 +42,11 @@ Exodus 20:1–17 · Exodus 25:16 · Leviticus 19:18 · Deuteronomy 4:26 · Deute
 
 ## Review questions
 
-1. What are the six parts of an ancient covenant?
-2. What kind of covenant is the Sinai covenant, and why was its form familiar to Israel?
-3. Why were there two tablets, according to the lecturer?
-4. What does it mean to call covenant “extended kinship”?
-5. Explain the hierarchy of 2, 10 and 601 commandments. Which carry into the New Covenant?
-6. What is the biggest difference between the Old and New Covenants?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. How does seeing the law as a covenant of family belonging change how you view it?
-2. How do the two great commandments sum up the whole law?
+1. The preamble of any covenant contains what type of information? What is the significance of this? How does this relate to agreements we make with people in our lives today? And how might you draw on the significance of the preamble material in your dealings with other people?
+2. Since covenant is akin to extended kinship, how should we think about God? In turn, what kind of emotions are appropriate when we consider the covenant that God has now established with us in Christ? And how should that affect the way we approach God and treat others?
+3. Discuss the hierarchy of the law and the role of the Holy Spirit in the new covenant. How should we view ourselves and other believers in light of the new covenant promise of Jeremiah 31? If you kept this view in mind, how might it change the way you think and act towards other believers?
 
 ## So what for my faith?
 
@@ -60,12 +54,11 @@ God did not hand Israel a list of rules and walk away; he rescued them first and
 
 ## Answer key
 
-1. Preamble, prologue, stipulations, sanctions, witnesses and documentation.
-2. A suzerainty covenant, given by a great king to his vassals; such covenants were common throughout the ancient Near East, so Israel understood the form.
-3. They were probably two complete copies of the Ten Words, one for God and one for Israel, both placed together in the ark.
-4. A covenant creates a family-like bond between parties who are not related, so God’s people become his kin.
-5. The two great commandments sum up the law; the Ten Words spell out the two (four about God, six about neighbor); the 601 are paradigms that apply the Ten. The two and the ten are renewed in the New Testament; the 601 are no longer binding as specific laws.
-6. The Holy Spirit now lives in every believer, writing God’s law on their hearts.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. The preamble identifies the parties to the covenant (“I am the LORD your God”); it establishes who is making the covenant and on what authority. (Its relation to agreements today and how you use it are personal reflection.)
+2. A covenant makes people act like family (Frank Cross): God calls Israel his son, and in Christ we become God’s children. So we can think of God as Father and approach him with love, gratitude and trust, and treat other believers as family. (The rest is personal reflection.)
+3. The law has a hierarchy: two great commandments (love God, love neighbor); ten words that spell them out (four about God, six about neighbor); and 601 further laws that are paradigms of the Ten. The Two and the Ten are renewed in the NT; the 601 are removed as specific rules. The biggest change in the new covenant is that every believer has the Holy Spirit, who writes the law on our hearts (Jer 31:31–34). So we should see ourselves and other believers as Spirit-indwelt members of God’s family. (The rest is personal reflection.)
 
 ---
 

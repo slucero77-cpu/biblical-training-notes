@@ -45,17 +45,11 @@ Psalm 1 · Psalm 3 · Psalm 12 · Psalm 22 · Psalm 23 · Psalm 110 · Psalm 119
 
 ## Review questions
 
-1. What are the four kinds of misery described in lament psalms, and why is the language standardized?
-2. What are the six elements of a lament (ACTDAP)?
-3. How should we understand imprecatory psalms?
-4. What are the parts of a thanksgiving psalm and of a hymn?
-5. What is biblical wisdom, and how do wisdom psalms teach it?
-6. Why should we be cautious about the historical notes in psalm headings?
+*From the official Student Guide (BiblicalTraining.org).*
 
-## For discussion
-
-1. Which type of psalm fits your life right now: lament, thanksgiving, praise, or trust?
-2. How could knowing the psalm types help you pray them?
+1. Why are the psalms so full of lament? How could practicing lament change your prayer life?
+2. What is the structure of a thanksgiving Psalm? Why is it important to not forget the second element in a thanksgiving Psalm? How can you implement this in your prayer life?
+3. Which Psalm types have both individual and corporate elements? How could you find a way to pray some of these Psalms in a corporate gathering?
 
 ## So what for my faith?
 
@@ -63,12 +57,11 @@ No matter what I am facing, the psalmists have been there, or worse, and they in
 
 ## Answer key
 
-1. Enemies about to kill you, facing death, confinement and drowning; the standard language lets any sufferer apply the psalm to their own trouble.
-2. Address, complaint, trust, deliverance plea, assurance and praise.
-3. As vivid pleas for God to destroy the believer’s troubles (the “enemies”); Psalm 137 is a special case asking God to repay Babylon.
-4. Thanksgiving: introduction, misery, appeal, rescue, testimonial. Hymn: summons, reasons, recapitulation.
-5. The ability to make right choices; wisdom psalms contrast the good way and the bad way, as in Psalm 1.
-6. The headings differ widely among the Hebrew, Greek, Latin and Syriac versions, showing that many were added later.
+*Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
+
+1. About 70 psalms are laments because life is full of trouble; their stereotyped miseries (enemies, death, confinement, drowning) are meant for maximum use, so “enemies” can stand for whatever overwhelms you and you can fill in the blank. Their pattern (address, complaint, trust, deliverance plea, assurance, praise) moves from honest complaint to trust and praise. (Personal reflection.) Praying them teaches us to bring real troubles to God while still trusting and praising him.
+2. A thanksgiving psalm follows IMART: introduction (an intention to praise), misery (the past trouble described), appeal (“I prayed to the Lord”), rescue, and testimonial (a vow to tell others of God’s goodness). The misery is past, and recalling it is what shows how great the rescue was, so thanks stays specific and honest. (Personal reflection; no set answer.)
+3. Stuart says laments can be individual or corporate (the nation, a church, a Bible study or a family crying out; Psalm 137 is a corporate lament), and thanksgiving psalms can also be individual (some royal psalms) or corporate (some overlap with hymns). (Personal reflection; no set answer.)
 
 ---
 
