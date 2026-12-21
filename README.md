@@ -43,3 +43,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Survey of the Gospels and Acts](nt511-gospels-acts/README.md) (Dr. Craig Blomberg, 41 lessons)
 - [Survey of Acts to Revelation](nt504-survey-acts-revelation/README.md) (Dr. Thomas R. Schreiner, 32 lessons)
 - [Life of Christ](nt520-life-of-christ/README.md) (Dr. Darrell Bock, 13 lessons)
+- [Survey of Romans through Revelation](nt512-romans-revelation/README.md) (Dr. Craig L. Blomberg, 37 lessons)
