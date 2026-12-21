@@ -40,3 +40,5 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Isaiah](ot650-isaiah/README.md) (Dr. John N. Oswalt, 20 lessons)
 - [Ezekiel](ot664-ezekiel/README.md) (Dr. Daniel I. Block, 50 lessons)
 - [Daniel](ot666-daniel/README.md) (Dr. Tremper Longman III, 22 lessons)
+- [Survey of the Gospels and Acts](nt511-gospels-acts/README.md) (Dr. Craig Blomberg, 41 lessons)
+- [Survey of Acts to Revelation](nt504-survey-acts-revelation/README.md) (Dr. Thomas R. Schreiner, 32 lessons)
