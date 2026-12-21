@@ -135,6 +135,20 @@ details[open]>summary{border-bottom:1px solid var(--rule)}
 .nt .sv{font:12.5px -apple-system,system-ui,sans-serif;color:var(--mut);margin:6px 2px 4px;min-height:1em}
 .ls .bm{color:var(--g);margin-left:6px;font-size:.9em}
 .sl2 .res b .bm{color:var(--g)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 14px}.acts .ext{margin:0}
+.shr{font:600 14px -apple-system,system-ui,sans-serif;border:1px solid var(--rule);background:var(--card);color:var(--at);border-radius:16px;padding:6px 12px;cursor:pointer}
+.streak{display:flex;gap:10px;margin:0 0 14px}.streak div{flex:1;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:12px 14px;box-shadow:var(--sh)}
+.streak b{display:block;font:700 24px/1.1 -apple-system,system-ui,sans-serif;color:var(--ink)}.streak span{font:12.5px -apple-system,system-ui,sans-serif;color:var(--mut)}
+.vr{color:var(--at);text-decoration:underline dotted;text-underline-offset:3px}
+mark.hl{background:color-mix(in srgb,#f2c94c 45%,transparent);color:inherit;border-radius:2px;padding:0}
+html[data-th=dark] mark.hl{background:color-mix(in srgb,#c9a227 40%,transparent)}
+#hlb{position:fixed;z-index:30;font:600 14px -apple-system,system-ui,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:18px;padding:9px 14px;box-shadow:0 6px 20px rgba(0,0,0,.3);cursor:pointer}
+.fc{min-height:260px;display:flex;flex-direction:column;justify-content:center;text-align:center;background:var(--card);border:1px solid var(--rule);border-radius:20px;box-shadow:var(--sh);padding:24px 20px;margin:8px 0 14px;cursor:pointer;width:100%;color:var(--ink);font:inherit}
+.fc .ft{font-size:1.4em;font-weight:700;line-height:1.25}.fc .fd{line-height:1.55}.fc small{display:block;font:600 12px -apple-system,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--g);margin-top:16px}
+.hlx{display:flex;gap:8px;align-items:flex-start}.hlx .res{flex:1}.hlx button{margin-top:12px;width:34px;height:34px;border-radius:17px;border:1px solid var(--rule);background:var(--card);color:var(--mut);cursor:pointer}
+.mtime{display:flex;gap:8px}.mtime select{flex:1;font:600 15px -apple-system,system-ui,sans-serif;padding:0 10px;min-height:44px;border-radius:12px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink)}
+.mtime a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--a);color:#fff;font:600 15px -apple-system,system-ui,sans-serif;text-decoration:none}
+.ms p.mt{font-size:13px;color:var(--mut);margin-top:8px;line-height:1.45}
 .ext{font:600 14px -apple-system,system-ui,sans-serif;display:inline-block;margin:0 0 14px}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 85%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-top:1px solid var(--rule)}
 .bar .btn{flex:1;min-height:50px;padding:6px 8px;font-size:15px}
@@ -168,7 +182,8 @@ footer{text-align:center;color:var(--mut);font:13px -apple-system,system-ui,sans
     <a class="mi" href="#/" ><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>All courses</a>
     <a class="mi" href="#/saved"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.4 6.4 20.3l1.1-6.2L3 9.7l6.2-.9z"/></svg>Saved lessons &amp; notes</a>
     <button class="mi" id="hb" type="button" aria-expanded="false" aria-controls="hw"><span class="mic" aria-hidden="true">?</span>How to use this</button>
-    <ul class="hw" id="hw" hidden><li>On the home page, tap <b>Core courses</b> or <b>Elective courses</b>, then pick a course and a lesson.</li><li>Each lesson starts with its <b>Big idea</b>. Tap any heading (Outline, Key terms, Scripture…) to open or close it.</li><li>The link under each lesson title opens the lecture video and transcript on BiblicalTraining.org.</li><li>In <b>Review questions</b>, tap <b>Show answer</b> to check yourself.</li><li>Tap <b>Mark studied</b> at the bottom when you finish a lesson. Your progress is saved on this phone, and the home page shows a <b>Continue</b> button.</li><li>Tap <b>☆</b> next to a lesson title to bookmark it, and open <b>My notes</b> at the end of a lesson to write your own. Find both under <b>Saved</b> in this menu.</li><li>On a lesson, swipe left for the next lesson and right for the previous one. On a course page, swipe left for its glossary.</li><li>The search box at the top looks through every course: terms, people, Scripture references and your own notes.</li><li>To keep it on your Home Screen: in Safari tap Share, then <b>Add to Home Screen</b>. It works offline once opened.</li></ul>
+    <ul class="hw" id="hw" hidden><li>On the home page, tap <b>Core courses</b> or <b>Elective courses</b>, then pick a course and a lesson.</li><li>Each lesson starts with its <b>Big idea</b>. Tap any heading (Outline, Key terms, Scripture…) to open or close it.</li><li>The link under each lesson title opens the lecture video and transcript on BiblicalTraining.org.</li><li>In <b>Review questions</b>, tap <b>Show answer</b> to check yourself.</li><li>Tap <b>Mark studied</b> at the bottom when you finish a lesson. Your progress is saved on this phone, and the home page shows a <b>Continue</b> button.</li><li>Tap <b>☆</b> next to a lesson title to bookmark it, and open <b>My notes</b> at the end of a lesson to write your own. Find both under <b>Saved</b> in this menu.</li><li>On a lesson, swipe left for the next lesson and right for the previous one. On a course page, swipe left for its glossary.</li><li>On a course page, tap <b>Flashcards</b> to practice its glossary terms. Terms you miss come back first.</li><li>Tap an underlined Bible reference to read it in the ESV on Bible Gateway. Select words and tap <b>Highlight</b> to mark them; tap a highlight to remove it.</li><li>Tap <b>Share lesson</b> to send its big idea and key points by text.</li><li>Use <b>Daily reminder</b> below to add a daily study alert to your Calendar.</li><li>The search box at the top looks through every course: terms, people, Scripture references and your own notes.</li><li>To keep it on your Home Screen: in Safari tap Share, then <b>Add to Home Screen</b>. It works offline once opened.</li></ul>
+    <div class="ms"><div class="ml" id="l-rm">Daily reminder</div><div class="mtime"><select id="rmt" aria-labelledby="l-rm"><option value="0500">5:00 AM</option><option value="0530">5:30 AM</option><option value="0600">6:00 AM</option><option value="0630">6:30 AM</option><option value="0700" selected>7:00 AM</option><option value="0730">7:30 AM</option><option value="0800">8:00 AM</option><option value="0830">8:30 AM</option><option value="0900">9:00 AM</option><option value="0930">9:30 AM</option><option value="1000">10:00 AM</option><option value="1030">10:30 AM</option><option value="1100">11:00 AM</option><option value="1130">11:30 AM</option><option value="1200">12:00 PM</option><option value="1230">12:30 PM</option><option value="1300">1:00 PM</option><option value="1330">1:30 PM</option><option value="1400">2:00 PM</option><option value="1430">2:30 PM</option><option value="1500">3:00 PM</option><option value="1530">3:30 PM</option><option value="1600">4:00 PM</option><option value="1630">4:30 PM</option><option value="1700">5:00 PM</option><option value="1730">5:30 PM</option><option value="1800">6:00 PM</option><option value="1830">6:30 PM</option><option value="1900">7:00 PM</option><option value="1930">7:30 PM</option><option value="2000">8:00 PM</option><option value="2030">8:30 PM</option><option value="2100">9:00 PM</option><option value="2130">9:30 PM</option><option value="2200">10:00 PM</option><option value="2230">10:30 PM</option></select><a id="rma" href="reminders/0700.ics">Add to Calendar</a></div><p class="mt">Adds a daily “Study a lesson” event with an alert to your phone’s Calendar. To stop it, delete the event in Calendar.</p></div>
     <div class="ms"><div class="ml" id="l-th">Appearance</div><div class="seg" role="group" aria-labelledby="l-th" data-k="th"><button type="button" data-v="auto" aria-pressed="false">Match phone</button><button type="button" data-v="light" aria-pressed="false">Light</button><button type="button" data-v="dark" aria-pressed="false">Dark</button></div></div>
     <div class="ms"><div class="ml" id="l-fs">Text size</div><div class="sz"><span aria-hidden="true">A</span><input id="fsr" type="range" min="14" max="26" step="1" aria-labelledby="l-fs"><span aria-hidden="true">A</span></div></div>
     <div class="ms"><div class="ml" id="l-ff">Font</div><div class="seg" role="group" aria-labelledby="l-ff" data-k="ff"><button type="button" data-v="serif" aria-pressed="false">Serif</button><button type="button" data-v="sans" aria-pressed="false">Sans</button></div></div>
@@ -187,7 +202,7 @@ footer{text-align:center;color:var(--mut);font:13px -apple-system,system-ui,sans
 (function(){
 var C=window.COURSES||[],M=document.getElementById('main'),B=document.getElementById('bar'),Q=document.getElementById('q'),QX=document.getElementById('qx');
 var st={};try{st=JSON.parse(localStorage.getItem('st')||'{}')}catch(e){}
-st.done=st.done||{};st.bm=st.bm||{};st.notes=st.notes||{};
+st.done=st.done||{};st.bm=st.bm||{};st.notes=st.notes||{};st.hl=st.hl||{};st.days=st.days||{};st.fc=st.fc||{};
 function save(){try{localStorage.setItem('st',JSON.stringify(st))}catch(e){}}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function catName(c){return (c.cat||'core')==='elective'?'Elective':'Core'}
@@ -195,10 +210,14 @@ function course(id){for(var i=0;i<C.length;i++)if(C[i].id===id)return C[i]}
 function lesson(c,n){for(var i=0;i<c.lessons.length;i++)if(c.lessons[i].n===n)return c.lessons[i]}
 function doneCount(c){var k=0;c.lessons.forEach(function(l){if(st.done[c.id+':'+l.n])k++});return k}
 function plain(h){var d=document.createElement('div');d.innerHTML=String(h).replace(/<(li|p|ol|ul|h[1-6]|div|br)\b/g,' <$1');return d.textContent.replace(/\s+/g,' ').trim()}
+function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function streak(){var n=0,d=new Date();function k(x){return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2)}
+ if(!st.days[k(d)])d.setDate(d.getDate()-1);while(st.days[k(d)]){n++;d.setDate(d.getDate()-1)}return n}
 function bar(html){if(html){B.innerHTML=html;B.hidden=false}else{B.hidden=true;B.innerHTML=''}}
 
 function home(){
  var h='<div class="inst"><h2 class="it">Institute</h2><p class="meta im">BiblicalTraining.org Institute courses. Tap Core or Elective to open the list. Your progress is saved on this phone.</p></div>';
+ var tot=Object.keys(st.done).length;if(tot){var sk=streak();h+='<div class="streak"><div><b>'+(sk?'🔥 '+sk:'0')+'</b><span>day'+(sk===1?'':'s')+' in a row</span></div><div><b>'+tot+'</b><span>lessons studied</span></div><div><b>'+Object.keys(st.days).length+'</b><span>study days</span></div></div>'}
  if(st.last){var c=course(st.last.c),l=c&&lesson(c,st.last.n);if(l)h+='<a class="btn pri full" href="#/c/'+c.id+'/'+l.n+'">Continue: '+esc(c.title)+', Lesson '+l.n+'</a>'}
  [['core','Core courses','The 10 required Institute courses, in the recommended order.'],['elective','Elective courses','Optional Institute courses.']].forEach(function(g){
   var cs=C.filter(function(c){return (c.cat||'core')===g[0]});if(!cs.length)return;
@@ -207,7 +226,7 @@ function home(){
   cs.forEach(function(c){var d=doneCount(c),p=Math.round(100*d/c.lessons.length);
    h+='<a class="card" href="#/c/'+c.id+'"><span class="tag">Institute · '+catName(c)+'</span><h3>'+esc(c.title)+'</h3><p class="sans">'+esc(c.teacher)+' · '+c.lessons.length+' lessons</p><div class="prog"><i style="width:'+p+'%"></i></div><div class="pl sans">'+d+' of '+c.lessons.length+' studied</div></a>'});
   h+='</div>'});
- var nb=Object.keys(st.bm).length,nn=Object.keys(st.notes).length;if(nb||nn)h+='<a class="gh" href="#/saved" style="text-decoration:none"><span class="gt">★ Saved</span><span class="gc">'+[nb?nb+' bookmarked':'',nn?nn+' with notes':''].filter(Boolean).join(' · ')+'</span><span class="gv" aria-hidden="true">›</span></a>';
+ var nb=Object.keys(st.bm).length,nn=Object.keys(st.notes).length,nh=Object.keys(st.hl).reduce(function(a,k){return a+st.hl[k].length},0);if(nb||nn||nh)h+='<a class="gh" href="#/saved" style="text-decoration:none"><span class="gt">★ Saved</span><span class="gc">'+[nb?nb+' bookmarked':'',nh?nh+' highlight'+(nh===1?'':'s'):'',nn?nn+' with notes':''].filter(Boolean).join(' · ')+'</span><span class="gv" aria-hidden="true">›</span></a>';
  h+='<p class="note">Tip: add this page to your home screen (Share, then Add to Home Screen on iPhone, or the ⋮ menu, then Add to Home screen on Android). It also works offline once you have opened it.</p>';
  M.innerHTML=h;bar();document.title='Bible Study Notes';
  M.querySelectorAll('.gh').forEach(function(b){b.addEventListener('click',function(){var g=b.dataset.g,bd=document.getElementById('gb-'+g),op=bd.hidden;bd.hidden=!op;b.setAttribute('aria-expanded',op);st.grp=st.grp||{};if(op)st.grp[g]=1;else delete st.grp[g];save()})});
@@ -218,7 +237,7 @@ function courseView(c){
  var dc=doneCount(c);h+='<div class="prog" style="margin-top:0"><i style="width:'+Math.round(100*dc/c.lessons.length)+'%"></i></div><div class="pl sans" style="margin-bottom:14px">'+dc+' of '+c.lessons.length+' studied</div>';
  if(c.intro)h+='<p style="margin-bottom:14px">'+c.intro+'</p>';
  var next=null;for(var i=0;i<c.lessons.length;i++)if(!st.done[c.id+':'+c.lessons[i].n]){next=c.lessons[i];break}
- h+='<div class="row2">'+(next?'<a class="btn pri" href="#/c/'+c.id+'/'+next.n+'">'+(doneCount(c)?'Next: Lesson ':'Start: Lesson ')+next.n+'</a>':'')+'<a class="btn" href="#/c/'+c.id+'/glossary">Glossary</a></div>';
+ h+='<div class="row2">'+(next?'<a class="btn pri" href="#/c/'+c.id+'/'+next.n+'">'+(doneCount(c)?'Next: Lesson ':'Start: Lesson ')+next.n+'</a>':'')+'<a class="btn" href="#/c/'+c.id+'/glossary">Glossary</a><a class="btn" href="#/c/'+c.id+'/cards">Flashcards</a></div>';
  if(c.dl&&c.dl.length)h+='<div class="dl"><div class="unit" style="margin-top:4px">Course downloads</div><p class="meta" style="margin:0 2px 8px">Free handouts from BiblicalTraining.org (opens the file).</p><div class="refs">'+c.dl.map(function(d){return '<a href="'+esc(d[1])+'" target="_blank" rel="noopener">⬇ '+esc(d[0])+'</a>'}).join('')+'</div></div>';
  h+='<p class="swh sans">Swipe left for the glossary ›</p>';
  c.units.forEach(function(u){
@@ -232,24 +251,75 @@ function courseView(c){
 function lessonView(c,l){
  st.last={c:c.id,n:l.n};save();
  var h='<div class="crumb"><a href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a></div><div class="th2"><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2><button id="bmk" class="star" type="button" aria-label="Bookmark this lesson" aria-pressed="'+(st.bm[c.id+':'+l.n]?'true':'false')+'">'+(st.bm[c.id+':'+l.n]?'★':'☆')+'</button></div>';
- if(l.url)h+='<a class="ext" href="'+esc(l.url)+'" target="_blank" rel="noopener">▶ Watch or read the lecture on BiblicalTraining.org ↗</a>';
- h+='<div class="big"><b class="k">Big idea</b>'+l.big+'</div>';
+ h+='<div class="acts">'+(l.url?'<a class="ext" href="'+esc(l.url)+'" target="_blank" rel="noopener">▶ Watch or read the lecture ↗</a>':'')+'<button id="shr" class="shr" type="button">Share lesson</button></div>';
+ h+='<div class="big hz"><b class="k">Big idea</b>'+l.big+'</div>';
  var rq=null,ak=null;l.secs.forEach(function(s){var t=s.t.toLowerCase();if(t.indexOf('review')===0)rq=s;if(t.indexOf('answer')===0)ak=s});
  l.secs.forEach(function(s){
   if(s===ak&&rq)return;
   var body=s.h,open=s!==ak;
   if(s===rq&&ak){body=quiz(rq.h,ak.h);}
-  h+='<details'+(open?' open':'')+'><summary>'+esc(s===rq&&ak?'Review questions (tap to check answers)':s.t)+'</summary><div class="body">'+body+'</div></details>'});
+  h+='<details'+(open?' open':'')+'><summary>'+esc(s===rq&&ak?'Review questions (tap to check answers)':s.t)+'</summary><div class="body hz">'+body+'</div></details>'});
  var nk=c.id+':'+l.n;h+='<details class="nt"'+(st.notes[nk]?' open':'')+'><summary>My notes</summary><div class="body"><textarea id="nta" placeholder="Write your own notes for this lesson. They are saved on this phone." aria-label="My notes for this lesson">'+esc(st.notes[nk]||'')+'</textarea><p class="sv" id="nsv"></p></div></details>';
  h+='<p class="swh sans">Swipe left or right for the next or previous lesson</p>';
  M.innerHTML=h;
  var bk=document.getElementById('bmk');bk.addEventListener('click',function(){var on=!st.bm[nk];if(on)st.bm[nk]=Date.now();else delete st.bm[nk];save();bk.setAttribute('aria-pressed',on);bk.textContent=on?'★':'☆';bk.setAttribute('aria-label',on?'Remove bookmark':'Bookmark this lesson')});
  var ta=document.getElementById('nta'),sv=document.getElementById('nsv'),nt;ta.addEventListener('input',function(){clearTimeout(nt);nt=setTimeout(function(){var v=ta.value.trim();if(v)st.notes[nk]=ta.value;else delete st.notes[nk];save();IDX=null;sv.textContent=v?'Saved':''},400)});
- M.querySelectorAll('.qa button').forEach(function(b){b.addEventListener('click',function(){var a=b.nextElementSibling;a.hidden=!a.hidden;b.textContent=a.hidden?'Show answer':'Hide answer'})});
+ M.querySelectorAll('.hz').forEach(function(z){verses(z);applyHl(z,st.hl[nk]||[])});
+ document.getElementById('shr').addEventListener('click',function(){shareLesson(c,l)});
+ M.querySelectorAll('.qa>li>button').forEach(function(b){b.addEventListener('click',function(){var a=b.nextElementSibling;a.hidden=!a.hidden;b.textContent=a.hidden?'Show answer':'Hide answer'})});
  var i=c.lessons.indexOf(l),p=c.lessons[i-1],n=c.lessons[i+1],key=c.id+':'+l.n,d=st.done[key];
  bar('<a class="btn" href="'+(p?'#/c/'+c.id+'/'+p.n:'#')+'"'+(p?'':' aria-disabled="true"')+' aria-label="Previous lesson">‹ Prev</a><button id="dn" class="btn'+(d?' on':'')+'" type="button" aria-pressed="'+(d?'true':'false')+'">'+(d?'✓ Studied':'Mark studied')+'</button><a class="btn" href="'+(n?'#/c/'+c.id+'/'+n.n:'#/c/'+c.id)+'" aria-label="Next lesson">'+(n?'Next ›':'Done ›')+'</a>');
- document.getElementById('dn').addEventListener('click',function(){var on=!st.done[key];if(on)st.done[key]=1;else delete st.done[key];save();this.classList.toggle('on',on);this.setAttribute('aria-pressed',on);this.textContent=on?'✓ Studied':'Mark studied'});
+ document.getElementById('dn').addEventListener('click',function(){var on=!st.done[key];if(on){st.done[key]=1;var t=today();st.days[t]=(st.days[t]||0)+1}else delete st.done[key];save();this.classList.toggle('on',on);this.setAttribute('aria-pressed',on);this.textContent=on?'✓ Studied':'Mark studied'});
  document.title=l.n+'. '+l.title;
+}
+
+var BK={gen:'Genesis',genesis:'Genesis',ex:'Exodus',exod:'Exodus',exodus:'Exodus',lev:'Leviticus',leviticus:'Leviticus',num:'Numbers',numbers:'Numbers',deut:'Deuteronomy',deuteronomy:'Deuteronomy',josh:'Joshua',joshua:'Joshua',judg:'Judges',judges:'Judges',ruth:'Ruth','1 sam':'1 Samuel','1 samuel':'1 Samuel','2 sam':'2 Samuel','2 samuel':'2 Samuel','1 kgs':'1 Kings','1 kings':'1 Kings','2 kgs':'2 Kings','2 kings':'2 Kings','1 chr':'1 Chronicles','1 chron':'1 Chronicles','1 chronicles':'1 Chronicles','2 chr':'2 Chronicles','2 chron':'2 Chronicles','2 chronicles':'2 Chronicles',ezra:'Ezra',neh:'Nehemiah',nehemiah:'Nehemiah',esth:'Esther',esther:'Esther',job:'Job',ps:'Psalms',pss:'Psalms',psalm:'Psalms',psalms:'Psalms',prov:'Proverbs',proverbs:'Proverbs',eccl:'Ecclesiastes',ecclesiastes:'Ecclesiastes',song:'Song of Solomon',isa:'Isaiah',isaiah:'Isaiah',jer:'Jeremiah',jeremiah:'Jeremiah',lam:'Lamentations',lamentations:'Lamentations',ezek:'Ezekiel',ezekiel:'Ezekiel',dan:'Daniel',daniel:'Daniel',hos:'Hosea',hosea:'Hosea',joel:'Joel',amos:'Amos',obad:'Obadiah',obadiah:'Obadiah',jonah:'Jonah',mic:'Micah',micah:'Micah',nah:'Nahum',nahum:'Nahum',hab:'Habakkuk',habakkuk:'Habakkuk',zeph:'Zephaniah',zephaniah:'Zephaniah',hag:'Haggai',haggai:'Haggai',zech:'Zechariah',zechariah:'Zechariah',mal:'Malachi',malachi:'Malachi',matt:'Matthew',matthew:'Matthew',mark:'Mark',luke:'Luke',john:'John',acts:'Acts',rom:'Romans',romans:'Romans','1 cor':'1 Corinthians','1 corinthians':'1 Corinthians','2 cor':'2 Corinthians','2 corinthians':'2 Corinthians',gal:'Galatians',galatians:'Galatians',eph:'Ephesians',ephesians:'Ephesians',phil:'Philippians',philippians:'Philippians',col:'Colossians',colossians:'Colossians','1 thess':'1 Thessalonians','1 thessalonians':'1 Thessalonians','2 thess':'2 Thessalonians','2 thessalonians':'2 Thessalonians','1 tim':'1 Timothy','1 timothy':'1 Timothy','2 tim':'2 Timothy','2 timothy':'2 Timothy',titus:'Titus',philem:'Philemon',philemon:'Philemon',heb:'Hebrews',hebrews:'Hebrews',jas:'James',james:'James','1 pet':'1 Peter','1 peter':'1 Peter','2 pet':'2 Peter','2 peter':'2 Peter','1 john':'1 John','2 john':'2 John','3 john':'3 John',jude:'Jude',rev:'Revelation',revelation:'Revelation'};
+var VRX=/\b((?:[123] )?[A-Z][a-z]+)\.? (\d{1,3}):(\d{1,3})(?:\s?[–-]\s?(\d{1,3})(?::(\d{1,3}))?)?/g;
+function verses(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),ns=[],t;while(t=w.nextNode()){if(!t.parentNode.closest('a,button,summary,textarea'))ns.push(t)}
+ ns.forEach(function(t){var s=t.nodeValue,m,last=0,fr=null;VRX.lastIndex=0;
+  while(m=VRX.exec(s)){var bk=BK[m[1].toLowerCase()];if(!bk)continue;fr=fr||document.createDocumentFragment();
+   fr.appendChild(document.createTextNode(s.slice(last,m.index)));var ref=bk+' '+m[2]+':'+m[3]+(m[4]?'-'+(m[5]?m[4]+':'+m[5]:m[4]):'');
+   var b=document.createElement('a');b.className='vr';b.href='https://www.biblegateway.com/passage/?search='+encodeURIComponent(ref)+'&version=ESV';b.target='_blank';b.rel='noopener';b.setAttribute('aria-label',m[0]+' (ESV on Bible Gateway)');b.textContent=m[0];fr.appendChild(b);last=m.index+m[0].length}
+  if(fr){fr.appendChild(document.createTextNode(s.slice(last)));t.parentNode.replaceChild(fr,t)}})}
+function applyHl(root,list){list.forEach(function(q){if(!q)return;var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),t;
+ while(t=w.nextNode()){var i=t.nodeValue.indexOf(q);if(i<0||t.parentNode.closest('mark.hl,textarea'))continue;
+  var r=document.createRange();r.setStart(t,i);r.setEnd(t,i+q.length);var m=document.createElement('mark');m.className='hl';m.dataset.q=q;r.surroundContents(m);return}})}
+(function(){var HB=document.createElement('button');HB.id='hlb';HB.type='button';HB.hidden=true;document.body.appendChild(HB);var pend=null,rm=null;
+ function hide(){HB.hidden=true;pend=null;rm=null}
+ function key(){var p=(location.hash||'').slice(2).split('/');return p[0]==='c'&&p[2]&&/^\d+$/.test(p[2])?p[1]+':'+p[2]:null}
+ function place(rect){HB.hidden=false;var top=rect.top-48;if(top<8)top=rect.bottom+10;HB.style.top=top+'px';HB.style.left=Math.max(8,Math.min(innerWidth-170,rect.left+rect.width/2-60))+'px'}
+ document.addEventListener('selectionchange',function(){var sel=getSelection();if(!sel||sel.isCollapsed||!key()){if(pend)hide();return}
+  var r=sel.getRangeAt(0),z=r.commonAncestorContainer;z=z.nodeType===1?z:z.parentNode;if(!z.closest('.hz')&&!z.querySelector('.hz')){hide();return}
+  var parts=[],w=document.createTreeWalker(z.closest('.hz')||z,NodeFilter.SHOW_TEXT,null),t;
+  while(t=w.nextNode()){if(!r.intersectsNode(t))continue;var a=t===r.startContainer?r.startOffset:0,b=t===r.endContainer?r.endOffset:t.nodeValue.length;var q=t.nodeValue.slice(a,b);if(q.trim().length>=3)parts.push(q.trim())}
+  if(!parts.length){hide();return}pend=parts;rm=null;HB.textContent='Highlight';place(r.getBoundingClientRect())});
+ document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('mark.hl');if(e.target===HB)return;if(m&&!pend){rm=m.dataset.q;HB.textContent='Remove highlight';place(m.getBoundingClientRect());return}if(!pend)hide()});
+ HB.addEventListener('click',function(e){e.stopPropagation();var k=key();if(!k){hide();return}var L=st.hl[k]=st.hl[k]||[];
+  if(pend){pend.forEach(function(q){if(L.indexOf(q)<0)L.push(q)});getSelection().removeAllRanges()}else if(rm){L.splice(L.indexOf(rm),1);if(!L.length)delete st.hl[k]}
+  save();hide();var y=scrollY;route();scrollTo(0,y)});
+ window.addEventListener('hashchange',hide);window.addEventListener('scroll',function(){if(rm)hide()},{passive:true});
+})();
+
+function shareLesson(c,l){var d=document.createElement('div');d.innerHTML=l.secs[0]?l.secs[0].h:'';
+ var pts=[].map.call(d.querySelectorAll(':scope>ol>li,:scope>ul>li'),function(li){var x=li.cloneNode(true);[].forEach.call(x.querySelectorAll('ul,ol'),function(u){u.remove()});return '• '+plain(x.innerHTML)}).slice(0,8);
+ var txt=c.title+', Lesson '+l.n+': '+plain(l.title)+'\n\nBig idea: '+plain(l.big)+(pts.length?'\n\nKey points:\n'+pts.join('\n'):'')+(l.url?'\n\nLecture: '+l.url:'');
+ if(navigator.share){navigator.share({title:l.title,text:txt}).catch(function(){})}
+ else if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){var b=document.getElementById('shr');if(b){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Share lesson'},1800)}})}}
+
+function cardsView(c){
+ var fc=st.fc[c.id]=st.fc[c.id]||{},idx=c.gloss.map(function(g,i){return i});
+ for(var i=idx.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=idx[i];idx[i]=idx[j];idx[j]=t}
+ idx.sort(function(a,b){return (fc[b]||0)-(fc[a]||0)});
+ var q=idx.slice(),got=0,flip=false;
+ function draw(){var h='<div class="crumb"><a href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a></div><h2 class="t">Flashcards</h2>';
+  if(!q.length){h+='<p class="meta">All '+c.gloss.length+' terms done. Terms you missed will come first next time.</p><div class="row2"><button class="btn pri" id="fr" type="button">Start again</button><a class="btn" href="#/c/'+c.id+'">Back to course</a></div>';M.innerHTML=h;bar();document.getElementById('fr').onclick=function(){cardsView(c)};return}
+  var g=c.gloss[q[0]];h+='<p class="meta">'+q.length+' left · '+got+' known · missed terms come back</p><button class="fc" id="fcc" type="button" aria-live="polite">'+(flip?'<span class="fd">'+g[1]+'</span><small>'+g[2].map(function(n){return 'Lesson '+n}).join(', ')+'</small>':'<span class="ft">'+g[0]+'</span><small>Tap to see the meaning</small>')+'</button>';
+  M.innerHTML=h;document.getElementById('fcc').addEventListener('click',function(){flip=!flip;draw()});
+  bar(flip?'<button class="btn" id="fa" type="button">↺ Again</button><button class="btn pri" id="fg" type="button">✓ Got it</button>':'<button class="btn pri" id="ff" type="button">Show meaning</button>');
+  if(flip){document.getElementById('fa').onclick=function(){fc[q[0]]=(fc[q[0]]||0)+1;save();q.push(q.shift());flip=false;draw()};
+   document.getElementById('fg').onclick=function(){if(fc[q[0]]){fc[q[0]]--;if(!fc[q[0]])delete fc[q[0]];save()}q.shift();got++;flip=false;draw()}}
+  else document.getElementById('ff').onclick=function(){flip=true;draw()}}
+ draw();document.title='Flashcards · '+c.title;
 }
 
 function quiz(qh,ah){
@@ -278,12 +348,14 @@ function glossView(c){
 }
 
 function savedView(){
- var h='<div class="crumb"><a href="#/">‹ All courses</a></div><h2 class="t">Saved</h2><p class="meta">Bookmarked lessons and your own notes, saved on this phone.</p>';
+ var h='<div class="crumb"><a href="#/">‹ All courses</a></div><h2 class="t">Saved</h2><p class="meta">Your bookmarks, highlights and own notes, saved on this phone.</p>';
  function row(k,txt){var p=k.split(':'),c=course(p[0]),l=c&&lesson(c,+p[1]);if(!l)return '';return '<a class="res" href="#/c/'+c.id+'/'+l.n+'"><small>'+esc(c.title)+' · Lesson '+l.n+'</small><b>'+esc(l.title)+'</b>'+(txt?'<span>'+esc(txt.length>160?txt.slice(0,160)+'…':txt)+'</span>':'')+'</a>'}
  var bk=Object.keys(st.bm).sort(function(a,b){return st.bm[b]-st.bm[a]}),nk=Object.keys(st.notes);
  h+='<div class="unit">★ Bookmarks</div>'+(bk.length?bk.map(function(k){return row(k)}).join(''):'<p class="empty">Tap ☆ next to a lesson title to bookmark it.</p>');
+ var hk=Object.keys(st.hl);h+='<div class="unit">🖍 Highlights</div>'+(hk.length?hk.map(function(k){return st.hl[k].map(function(q,i){return '<div class="hlx">'+row(k,q)+'<button type="button" data-k="'+esc(k)+'" data-i="'+i+'" aria-label="Remove highlight">×</button></div>'}).join('')}).join(''):'<p class="empty">Select words in a lesson and tap Highlight.</p>');
  h+='<div class="unit">✎ My notes</div>'+(nk.length?nk.map(function(k){return row(k,st.notes[k])}).join(''):'<p class="empty">Open “My notes” at the end of any lesson to write your own.</p>');
  M.innerHTML=h;bar();document.title='Saved';
+ M.querySelectorAll('.hlx button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k,L=st.hl[k];L.splice(+b.dataset.i,1);if(!L.length)delete st.hl[k];save();savedView()})});
 }
 
 var IDX=null;
@@ -313,6 +385,7 @@ function route(){
  if(p[0]==='saved'){savedView();window.scrollTo(0,0);return}
  if(p[0]==='c'){var c=course(p[1]);if(c){
   if(p[2]==='glossary')glossView(c);
+  else if(p[2]==='cards')cardsView(c);
   else if(p[2]){var l=lesson(c,+p[2]);if(l)lessonView(c,l);else courseView(c)}
   else courseView(c);
   window.scrollTo(0,0);return}}
@@ -357,6 +430,7 @@ document.querySelectorAll('.seg').forEach(function(g){var k=g.getAttribute('data
 paint();
 var FR=document.getElementById('fsr');FR.value=parseFloat(getComputedStyle(R).getPropertyValue('--fs'))||17;
 FR.addEventListener('input',function(){R.style.setProperty('--fs',FR.value+'px');sv('fs',FR.value)});
+var RT=document.getElementById('rmt'),RA=document.getElementById('rma');RT.addEventListener('change',function(){RA.href='reminders/'+RT.value+'.ics'});
 var HB=document.getElementById('hb'),HW=document.getElementById('hw');
 HB.addEventListener('click',function(){HW.hidden=!HW.hidden;HB.setAttribute('aria-expanded',HW.hidden?'false':'true')});
 route();

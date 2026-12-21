@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Biblical Training Study Notes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bt-study-reminder-1930@slucero77-cpu.github.io
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T193000
+DURATION:PT15M
+RRULE:FREQ=DAILY
+SUMMARY:Study a Biblical Training lesson
+DESCRIPTION:Open your Biblical Training app and study today's lesson.\nhttps://slucero77-cpu.github.io/biblical-training-notes/app/
+URL:https://slucero77-cpu.github.io/biblical-training-notes/app/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Time to study a Biblical Training lesson
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
