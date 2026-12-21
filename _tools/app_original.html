@@ -344,17 +344,36 @@ function shareLesson(c,l){var d=document.createElement('div');d.innerHTML=l.secs
  else if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){var b=document.getElementById('shr');if(b){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Share lesson'},1800)}})}}
 
 function cardsHome(){
- var h='<h2 class="t" style="margin-top:4px">Flashcards</h2><p class="meta">Pick a course to practice its glossary terms. Terms you miss come back first.</p><ul class="ls">';
+ var h='<h2 class="t" style="margin-top:4px">Flashcards</h2><p class="meta">Each course has its own deck. Pick one, then choose all its terms, just the lessons you\'ve studied, or a single lesson.</p>';
+ var lc=st.last&&course(st.last.c);if(lc)h+='<a class="btn pri full" href="#/c/'+lc.id+'/cards">Continue: '+esc(lc.title)+'</a>';
+ h+='<ul class="ls" style="margin-top:12px">';
  C.forEach(function(c){var m=Object.keys(st.fc[c.id]||{}).length;h+='<li><a href="#/c/'+c.id+'/cards"><span class="num">'+c.gloss.length+'</span><span><b>'+esc(c.title)+'</b><span class="o">'+c.gloss.length+' terms'+(m?' · '+m+' to review':'')+'</span></span></a></li>'});
  M.innerHTML=h+'</ul>';bar();document.title='Flashcards';
 }
-function cardsView(c){
- var fc=st.fc[c.id]=st.fc[c.id]||{},idx=c.gloss.map(function(g,i){return i});
+function inLessons(g,set){return g[2].some(function(n){return set[n]})}
+function cardsPick(c){
+ var fc=st.fc[c.id]||{},sd={};c.lessons.forEach(function(l){if(st.done[c.id+':'+l.n])sd[l.n]=1});
+ var ns=c.gloss.filter(function(g){return inLessons(g,sd)}).length,nm=Object.keys(fc).length;
+ var h='<div class="crumb"><a href="#/cards">‹ All flashcard decks</a></div><span class="tag">Flashcards</span><h2 class="t">'+esc(c.title)+'</h2><p class="meta">'+c.gloss.length+' terms in this course. Choose what to practice.</p><div style="display:grid;gap:10px;margin-top:6px">';
+ h+='<a class="btn pri" href="#/c/'+c.id+'/cards/all">All '+c.gloss.length+' terms</a>';
+ h+=ns?'<a class="btn" href="#/c/'+c.id+'/cards/studied">Lessons I\'ve studied ('+ns+' terms)</a>':'<span class="btn" aria-disabled="true" style="opacity:.45">Lessons I\'ve studied (mark lessons studied first)</span>';
+ if(nm)h+='<a class="btn" href="#/c/'+c.id+'/cards/missed">Only terms I\'ve missed ('+nm+')</a>';
+ h+='<label class="mtime" style="display:flex;min-width:0"><select id="cpl" style="width:100%;min-width:0" aria-label="Practice one lesson"><option value="">Just one lesson…</option>'+c.lessons.map(function(l){var k=c.gloss.filter(function(g){return g[2].indexOf(l.n)>=0}).length;return k?'<option value="'+l.n+'">'+l.n+'. '+esc(plain(l.title)).slice(0,50)+' ('+k+')</option>':''}).join('')+'</select></label></div>';
+ M.innerHTML=h;bar();document.title='Flashcards · '+c.title;
+ document.getElementById('cpl').addEventListener('change',function(){if(this.value)location.hash='#/c/'+c.id+'/cards/'+this.value});
+}
+function cardsView(c,scope){
+ var fc=st.fc[c.id]=st.fc[c.id]||{},sd={},lbl='All terms';
+ if(scope==='studied'){c.lessons.forEach(function(l){if(st.done[c.id+':'+l.n])sd[l.n]=1});lbl='Lessons I\'ve studied'}
+ else if(/^\d+$/.test(scope||'')){sd[+scope]=1;lbl='Lesson '+scope}
+ else if(scope==='missed')lbl='Terms I\'ve missed';
+ var idx=c.gloss.map(function(g,i){return i}).filter(function(i){return scope==='missed'?fc[i]:(scope==='studied'||/^\d+$/.test(scope||''))?inLessons(c.gloss[i],sd):true});
+ var total=idx.length;
  for(var i=idx.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=idx[i];idx[i]=idx[j];idx[j]=t}
  idx.sort(function(a,b){return (fc[b]||0)-(fc[a]||0)});
  var q=idx.slice(),got=0,flip=false;
- function draw(){var h='<div class="crumb"><a href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a></div><h2 class="t">Flashcards</h2>';
-  if(!q.length){h+='<p class="meta">All '+c.gloss.length+' terms done. Terms you missed will come first next time.</p><div class="row2"><button class="btn pri" id="fr" type="button">Start again</button><a class="btn" href="#/c/'+c.id+'">Back to course</a></div>';M.innerHTML=h;bar();document.getElementById('fr').onclick=function(){cardsView(c)};return}
+ function draw(){var h='<div class="crumb"><a href="#/c/'+c.id+'/cards">‹ '+esc(c.title)+' · Flashcards</a></div><h2 class="t">'+esc(lbl)+'</h2>';
+  if(!q.length){h+='<p class="meta">All '+total+' terms done. Terms you missed will come first next time.</p><div class="row2"><button class="btn pri" id="fr" type="button">Start again</button><a class="btn" href="#/c/'+c.id+'/cards">Choose another set</a></div>';M.innerHTML=h;bar();document.getElementById('fr').onclick=function(){cardsView(c,scope)};return}
   var g=c.gloss[q[0]];h+='<p class="meta">'+q.length+' left · '+got+' known · missed terms come back</p><button class="fc" id="fcc" type="button" aria-live="polite">'+(flip?'<span class="fd">'+g[1]+'</span><small>'+g[2].map(function(n){return 'Lesson '+n}).join(', ')+'</small>':'<span class="ft">'+g[0]+'</span><small>Tap to see the meaning</small>')+'</button>';
   M.innerHTML=h;document.getElementById('fcc').addEventListener('click',function(){flip=!flip;draw()});
   bar(flip?'<button class="btn" id="fa" type="button">↺ Again</button><button class="btn pri" id="fg" type="button">✓ Got it</button>':'<button class="btn pri" id="ff" type="button">Show meaning</button>');
@@ -432,7 +451,7 @@ function route(){
  if(p[0]==='cards'){cardsHome();done();return}
  if(p[0]==='c'){var c=course(p[1]);if(c){
   if(p[2]==='glossary')glossView(c);
-  else if(p[2]==='cards')cardsView(c);
+  else if(p[2]==='cards'){if(p[3])cardsView(c,p[3]);else cardsPick(c)}
   else if(p[2]){var l=lesson(c,+p[2]);if(l)lessonView(c,l);else courseView(c)}
   else courseView(c);
   done();return}}
