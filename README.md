@@ -46,3 +46,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Survey of Romans through Revelation](nt512-romans-revelation/README.md) (Dr. Craig L. Blomberg, 37 lessons)
 - [New Testament Introduction](nt521-new-testament-introduction/README.md) (Dr. Ben Witherington III, 17 lessons)
 - [Acts](nt619-acts/README.md) (Dr. Craig S. Keener, 23 lessons)
+- [Romans](nt620-romans/README.md) (Dr. Douglas J. Moo, 53 lessons)
