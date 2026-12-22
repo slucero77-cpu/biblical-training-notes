@@ -45,3 +45,4 @@ Optional courses from the Institute's elective list, in the order BiblicalTraini
 - [Life of Christ](nt520-life-of-christ/README.md) (Dr. Darrell Bock, 13 lessons)
 - [Survey of Romans through Revelation](nt512-romans-revelation/README.md) (Dr. Craig L. Blomberg, 37 lessons)
 - [New Testament Introduction](nt521-new-testament-introduction/README.md) (Dr. Ben Witherington III, 17 lessons)
+- [Acts](nt619-acts/README.md) (Dr. Craig S. Keener, 23 lessons)
