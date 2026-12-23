@@ -497,6 +497,7 @@ function keepPlace(){if(!LRX.test(CUR)||!document.getElementById('sx-big'))retur
 function goPlace(hs){var m=GOHL!==null&&M.querySelector('mark.hl[data-i="'+GOHL+'"]'),at=PLACE[hs],e;GOHL=null;
  if(m){scrollTo(0,scrollY+m.getBoundingClientRect().top-innerHeight/3);return}
  e=at&&spots()[at[0]];scrollTo(0,e?scrollY+e.getBoundingClientRect().top-at[1]:0)}
+var KT;window.addEventListener('scroll',function(){clearTimeout(KT);KT=setTimeout(keepPlace,600)},{passive:true});
 window.addEventListener('pagehide',keepPlace);document.addEventListener('visibilitychange',function(){if(document.hidden)keepPlace()});
 function tabs(p){var t=p[0]==='saved'?'saved':(p[0]==='cards'||p[2]==='cards')?'cards':'home';document.querySelectorAll('.tabs [data-t]').forEach(function(a){if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 function route(){
@@ -573,7 +574,11 @@ FR.addEventListener('input',function(){R.style.setProperty('--fs',FR.value+'px')
 var RT=document.getElementById('rmt'),RA=document.getElementById('rma');RT.addEventListener('change',function(){RA.href='reminders/'+RT.value+'.ics'});
 var HB=document.getElementById('hb'),HW=document.getElementById('hw');
 HB.addEventListener('click',function(){HW.hidden=!HW.hidden;HB.setAttribute('aria-expanded',HW.hidden?'false':'true')});
-hlUpgrade();route();
+hlUpgrade();
+// Opening the app (its address has no page yet) goes straight to the last lesson, at your place. The Home tab still opens Home.
+(function(){var app=navigator.standalone||matchMedia('(display-mode: standalone)').matches,h=location.hash;if(h&&h!=='#'&&!(app&&h==='#/'))return;
+ var c=st.last&&course(st.last.c);if(c&&lesson(c,st.last.n))history.replaceState(null,'','#/c/'+c.id+'/'+st.last.n)})();
+route();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 })();
 </script>
