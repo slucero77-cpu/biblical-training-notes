@@ -159,7 +159,7 @@ html[data-th=dark] mark.hl{background:color-mix(in srgb,#c9a227 40%,transparent)
 #hlb{-webkit-user-select:none;user-select:none;touch-action:manipulation;position:fixed;z-index:30;font:600 14px -apple-system,system-ui,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:18px;padding:9px 14px;box-shadow:0 6px 20px rgba(0,0,0,.3);cursor:pointer}
 .fc{min-height:260px;display:flex;flex-direction:column;justify-content:center;text-align:center;background:var(--card);border:1px solid var(--rule);border-radius:20px;box-shadow:var(--sh);padding:24px 20px;margin:8px 0 14px;cursor:pointer;width:100%;color:var(--ink);font:inherit}
 .fc .ft{font-size:1.4em;font-weight:700;line-height:1.25}.fc .fd{line-height:1.55}.fc small{display:block;font:600 12px -apple-system,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--g);margin-top:16px}
-.hlg{border-bottom:1px solid var(--rule);padding-bottom:10px}.hlg .res{border-bottom:0}.hlx{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px}.hlx p{flex:1;margin:0;padding:6px 10px;border-left:3px solid #c9a227;line-height:1.5}
+.hlg{border-bottom:1px solid var(--rule);padding-bottom:10px}.hlg .res{border-bottom:0}.hlx{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px}.hlt{color:var(--ink);text-decoration:none;flex:1;margin:0;padding:6px 10px;border-left:3px solid #c9a227;line-height:1.5}
 .hlx button{flex:none;width:44px;height:44px;border-radius:22px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
 .hla{font:600 14px -apple-system,system-ui,sans-serif;border:1px solid var(--rule);background:var(--card);color:var(--at);border-radius:16px;padding:10px 14px;cursor:pointer}
 .mtime{display:flex;gap:8px}.mtime select{flex:1;font:600 15px -apple-system,system-ui,sans-serif;padding:0 10px;min-height:44px;border-radius:12px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink)}
@@ -168,6 +168,7 @@ html[data-th=dark] mark.hl{background:color-mix(in srgb,#c9a227 40%,transparent)
 .ext{font:600 14px -apple-system,system-ui,sans-serif;display:inline-block;margin:0 0 14px}
 .bar{position:fixed;left:0;right:0;bottom:calc(58px + env(safe-area-inset-bottom));z-index:9;display:flex;gap:8px;padding:8px 10px;background:color-mix(in srgb,var(--bg) 85%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-top:1px solid var(--rule)}
 .bar .btn{flex:1;min-height:46px;padding:6px 8px;font-size:15px}
+.bar[hidden]{display:none}.bkl span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar .bkl{min-width:0}
 .bar .btn.on{background:var(--ok);border-color:transparent;color:#fff}
 .bar .btn[aria-disabled=true]{opacity:.4;pointer-events:none}
 .gf input{width:100%;font-size:16px;padding:11px 14px;border-radius:10px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);margin-bottom:10px}
@@ -247,6 +248,8 @@ function plain(h){var d=document.createElement('div');d.innerHTML=String(h).repl
 function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
 function streak(){var n=0,d=new Date();function k(x){return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2)}
  if(!st.days[k(d)])d.setDate(d.getDate()-1);while(st.days[k(d)]){n++;d.setDate(d.getDate()-1)}return n}
+// Bottom button on Saved and Flashcards that returns to the lesson you were reading.
+function backBar(){var c=st.last&&course(st.last.c),l=c&&lesson(c,st.last.n);bar(l&&'<a class="btn pri bkl" href="#/c/'+c.id+'/'+l.n+'"><span>‹ Back to Lesson '+l.n+': '+esc(plain(l.title))+'</span></a>')}
 function bar(html){if(html){B.innerHTML=html;B.hidden=false}else{B.hidden=true;B.innerHTML=''}}
 
 function home(){
@@ -283,7 +286,7 @@ function courseView(c){
 }
 
 function lessonView(c,l){
- st.last={c:c.id,n:l.n};save();
+ if(!st.last||st.last.c!==c.id||st.last.n!==l.n)st.last={c:c.id,n:l.n};save();
  var li=c.lessons.indexOf(l);
  var h='<div class="sh"><a class="bk" href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a><label class="jl"><span>Lesson '+l.n+' of '+c.lessons.length+'</span><select id="jls" aria-label="Jump to lesson">'+c.lessons.map(function(x){return '<option value="'+x.n+'"'+(x===l?' selected':'')+'>'+x.n+'. '+esc(plain(x.title)).slice(0,60)+(st.done[c.id+':'+x.n]?' ✓':'')+'</option>'}).join('')+'</select></label></div><div class="th2"><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2><button id="bmk" class="star" type="button" aria-label="Bookmark this lesson" aria-pressed="'+(st.bm[c.id+':'+l.n]?'true':'false')+'">'+(st.bm[c.id+':'+l.n]?'★':'☆')+'</button></div>';
  h+='<div class="acts">'+(l.url?'<a class="ext" href="'+esc(l.url)+'" target="_blank" rel="noopener">▶ Watch or read the lecture ↗</a>':'')+'<button id="shr" class="shr" type="button">Share lesson</button></div>';
@@ -380,7 +383,7 @@ function cardsHome(){
  var lc=st.last&&course(st.last.c);if(lc)h+='<a class="btn pri full" href="#/c/'+lc.id+'/cards">Continue: '+esc(lc.title)+'</a>';
  h+='<ul class="ls" style="margin-top:12px">';
  C.forEach(function(c){var m=Object.keys(st.fc[c.id]||{}).length;h+='<li><a href="#/c/'+c.id+'/cards"><span class="num">'+c.gloss.length+'</span><span><b>'+esc(c.title)+'</b><span class="o">'+c.gloss.length+' terms'+(m?' · '+m+' to review':'')+'</span></span></a></li>'});
- M.innerHTML=h+'</ul>';bar();document.title='Flashcards';
+ M.innerHTML=h+'</ul>';backBar();document.title='Flashcards';
 }
 function inLessons(g,set){return g[2].some(function(n){return set[n]})}
 function cardsPick(c){
@@ -391,7 +394,7 @@ function cardsPick(c){
  h+=ns?'<a class="btn" href="#/c/'+c.id+'/cards/studied">Lessons I\'ve studied ('+ns+' terms)</a>':'<span class="btn" aria-disabled="true" style="opacity:.45">Lessons I\'ve studied (mark lessons studied first)</span>';
  if(nm)h+='<a class="btn" href="#/c/'+c.id+'/cards/missed">Only terms I\'ve missed ('+nm+')</a>';
  h+='<label class="mtime" style="display:flex;min-width:0"><select id="cpl" style="width:100%;min-width:0" aria-label="Practice one lesson"><option value="">Just one lesson…</option>'+c.lessons.map(function(l){var k=c.gloss.filter(function(g){return g[2].indexOf(l.n)>=0}).length;return k?'<option value="'+l.n+'">'+l.n+'. '+esc(plain(l.title)).slice(0,50)+' ('+k+')</option>':''}).join('')+'</select></label></div>';
- M.innerHTML=h;bar();document.title='Flashcards · '+c.title;
+ M.innerHTML=h;backBar();document.title='Flashcards · '+c.title;
  document.getElementById('cpl').addEventListener('change',function(){if(this.value)location.hash='#/c/'+c.id+'/cards/'+this.value});
 }
 function cardsView(c,scope){
@@ -453,11 +456,12 @@ function savedView(){
  function row(k,txt){var p=k.split(':'),c=course(p[0]),l=c&&lesson(c,+p[1]);if(!l)return '';return '<a class="res" href="#/c/'+c.id+'/'+l.n+'"><small>'+esc(c.title)+' · Lesson '+l.n+'</small><b>'+esc(l.title)+'</b>'+(txt?'<span>'+esc(txt.length>160?txt.slice(0,160)+'…':txt)+'</span>':'')+'</a>'}
  var bk=Object.keys(st.bm).sort(function(a,b){return st.bm[b]-st.bm[a]}),nk=Object.keys(st.notes);
  h+='<div class="unit">★ Bookmarks</div>'+(bk.length?bk.map(function(k){return row(k)}).join(''):'<p class="empty">Tap ☆ next to a lesson title to bookmark it.</p>');
- var hk=Object.keys(st.hl);h+='<div class="unit">🖍 Highlights</div>'+(hk.length?hk.map(function(k){var L=st.hl[k];return '<div class="hlg">'+row(k)+L.map(function(o,i){var q=o.q.replace(/\s+/g,' ');return '<div class="hlx"><p>'+esc(q.length>400?q.slice(0,400)+'…':q)+'</p><button type="button" data-k="'+esc(k)+'" data-i="'+i+'" aria-label="Remove this highlight">×</button></div>'}).join('')+(L.length>1?'<button type="button" class="hla" data-k="'+esc(k)+'">Remove all '+L.length+' from this lesson</button>':'')+'</div>'}).join(''):'<p class="empty">Select words in a lesson and tap Highlight. Tap a highlight to remove it.</p>');
+ var hk=Object.keys(st.hl);h+='<div class="unit">🖍 Highlights</div>'+(hk.length?hk.map(function(k){var L=st.hl[k];return '<div class="hlg">'+row(k)+L.map(function(o,i){var q=o.q.replace(/\s+/g,' ');return '<div class="hlx"><a class="hlt" data-i="'+i+'" href="#/c/'+esc(k.replace(':','/'))+'">'+esc(q.length>400?q.slice(0,400)+'…':q)+'</a><button type="button" data-k="'+esc(k)+'" data-i="'+i+'" aria-label="Remove this highlight">×</button></div>'}).join('')+(L.length>1?'<button type="button" class="hla" data-k="'+esc(k)+'">Remove all '+L.length+' from this lesson</button>':'')+'</div>'}).join(''):'<p class="empty">Select words in a lesson and tap Highlight. Tap a highlight to remove it.</p>');
  h+='<div class="unit">✎ My notes</div>'+(nk.length?nk.map(function(k){return row(k,st.notes[k])}).join(''):'<p class="empty">Open “My notes” at the end of any lesson to write your own.</p>');
- M.innerHTML=h;bar();document.title='Saved';
+ M.innerHTML=h;backBar();document.title='Saved';
  function redo(){save();var y=scrollY;savedView();scrollTo(0,y)}
  M.querySelectorAll('.hlx button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k,L=st.hl[k];L.splice(+b.dataset.i,1);if(!L.length)delete st.hl[k];redo()})});
+ M.querySelectorAll('.hlt').forEach(function(a){a.addEventListener('click',function(){GOHL=a.dataset.i})});
  M.querySelectorAll('.hla').forEach(function(b){b.addEventListener('click',function(){if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Tap again to remove them all';return}delete st.hl[b.dataset.k];redo()})});
 }
 
@@ -482,13 +486,27 @@ function searchView(q){
  M.innerHTML=h;bar();
 }
 
-var POS={},CUR='';
+var POS={},CUR='',GOHL=null;
+// Where you are in a lesson: which paragraph is at the top of the screen, and how far down it sits. Works after a text size change too.
+var PLACE={},LRX=/^#\/c\/[^\/]+\/\d+$/;if(st.last&&st.last.at)PLACE['#/c/'+st.last.c+'/'+st.last.n]=st.last.at;
+function spots(){return [].filter.call(M.querySelectorAll('.big,summary,.hz li,.hz p,#nta'),function(e){return !e.closest('.ans')})}
+function keepPlace(){if(!LRX.test(CUR)||!document.getElementById('sx-big'))return;var at=null;
+ if(scrollY>40)spots().some(function(e,i){var r=e.getBoundingClientRect();if(r.height&&r.top>=150){at=[i,Math.round(r.top)];return true}});
+ if(at)PLACE[CUR]=at;else delete PLACE[CUR];
+ if(st.last&&CUR==='#/c/'+st.last.c+'/'+st.last.n){if(at)st.last.at=at;else delete st.last.at;save()}}
+function goPlace(hs){var m=GOHL!==null&&M.querySelector('mark.hl[data-i="'+GOHL+'"]'),at=PLACE[hs],e;GOHL=null;
+ if(m){scrollTo(0,scrollY+m.getBoundingClientRect().top-innerHeight/3);return}
+ e=at&&spots()[at[0]];scrollTo(0,e?scrollY+e.getBoundingClientRect().top-at[1]:0)}
+window.addEventListener('pagehide',keepPlace);document.addEventListener('visibilitychange',function(){if(document.hidden)keepPlace()});
 function tabs(p){var t=p[0]==='saved'?'saved':(p[0]==='cards'||p[2]==='cards')?'cards':'home';document.querySelectorAll('.tabs [data-t]').forEach(function(a){if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 function route(){
+ keepPlace();
  var q=Q.value.trim();if(q){QX.hidden=false;searchView(q);return}QX.hidden=true;
  var hs=location.hash||'#/',p=hs.slice(2).split('/');tabs(p);
  var lessonish=p[0]==='c'&&p[2]&&p[2]!=='glossary';
- function done(){CUR=hs;window.scrollTo(0,!lessonish&&POS[hs]||0);topBtn()}
+ // Prev, Next and the course list start a lesson at the top. Coming back from anywhere else returns to your place.
+ var fp=CUR.slice(2).split('/'),fresh=CUR!==hs&&fp[0]==='c'&&fp[2]!=='cards';
+ function done(){CUR=hs;if(LRX.test(hs)&&(!fresh||GOHL!==null))goPlace(hs);else window.scrollTo(0,!lessonish&&POS[hs]||0);GOHL=null;topBtn()}
  if(p[0]==='saved'){savedView();done();return}
  if(p[0]==='cards'){cardsHome();done();return}
  if(p[0]==='c'){var c=course(p[1]);if(c){
