@@ -195,6 +195,7 @@ mark{background:color-mix(in srgb,var(--g) 30%,transparent);color:inherit;border
 html[data-th=dark] .tabs [aria-current=page]{color:var(--at)}
 .sh{position:sticky;top:var(--hh,0px);z-index:4;display:flex;align-items:center;gap:8px;margin:-14px -14px 10px;padding:8px 12px;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--rule);font-family:-apple-system,system-ui,'Segoe UI',Roboto,sans-serif}
 .sh .bk{flex:0 1 auto;min-width:0;display:flex;align-items:center;gap:4px;font:600 14px -apple-system,system-ui,sans-serif;color:var(--at);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.sh .bks{background:var(--a);color:#fff;border-radius:16px;padding:8px 14px 8px 11px}
 .jl{position:relative;margin-left:auto;flex:0 0 auto}
 .jl span{display:inline-flex;align-items:center;gap:6px;font:700 13.5px -apple-system,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:7px 12px;box-shadow:var(--sh)}
 .jl span:after{content:"▾";color:var(--g);font-size:12px}
@@ -219,7 +220,7 @@ footer{text-align:center;color:var(--mut);font:13px -apple-system,system-ui,sans
     <a class="mi" href="#/" ><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>All courses</a>
     <a class="mi" href="#/saved"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.4 6.4 20.3l1.1-6.2L3 9.7l6.2-.9z"/></svg>Saved lessons &amp; notes</a>
     <button class="mi" id="hb" type="button" aria-expanded="false" aria-controls="hw"><span class="mic" aria-hidden="true">?</span>How to use this</button>
-    <ul class="hw" id="hw" hidden><li>On the home page, tap <b>Core courses</b> or <b>Elective courses</b>, then pick a course and a lesson.</li><li><b>In progress</b> on the home page lists the courses you have started. Tap one to pick up at its next lesson.</li><li>When you search, tap a result to go straight to the matching words. Tap <b>‹ Search results</b> at the top to return to your list, and use the menu above the results to see one course only.</li><li>Each lesson starts with its <b>Big idea</b>. Tap any heading (Outline, Key terms, Scripture…) to open or close it.</li><li>The link under each lesson title opens the lecture video and transcript on BiblicalTraining.org.</li><li>In <b>Review questions</b>, tap <b>Show answer</b> to check yourself.</li><li>Tap <b>Mark studied</b> at the bottom when you finish a lesson. Your progress is saved on this phone, and the home page shows a <b>Continue</b> button.</li><li>Tap <b>☆</b> next to a lesson title to bookmark it, and open <b>My notes</b> at the end of a lesson to write your own. Find both under <b>Saved</b> in this menu.</li><li>On a lesson, swipe left for the next lesson and right for the previous one. On a course page, swipe left for its glossary.</li><li>On a course page, tap <b>Flashcards</b> to practice its glossary terms. Terms you miss come back first.</li><li>Tap an underlined Bible reference to read it in the ESV on Bible Gateway. Select words and tap <b>Highlight</b> to mark them; tap a highlight to remove it.</li><li>Tap <b>Share lesson</b> to send its big idea and key points by text.</li><li>Use <b>Daily reminder</b> below to add a daily study alert to your Calendar.</li><li>Use the tabs at the bottom for Home, Saved, Flashcards and Settings. On a lesson, tap <b>Lesson X of Y</b> at the top to jump to any lesson, or tap a section name to jump to that part.</li><li>The search box at the top looks through every course: terms, people, Scripture references and your own notes.</li><li>To keep it on your Home Screen: in Safari tap Share, then <b>Add to Home Screen</b>. It works offline once opened.</li></ul>
+    <ul class="hw" id="hw" hidden><li>On the home page, tap <b>Core courses</b> or <b>Elective courses</b>, then pick a course and a lesson.</li><li><b>In progress</b> on the home page lists the courses you have started. Tap one to pick up at its next lesson.</li><li>When you search, tap a result to go straight to the matching words. Tap <b>‹ Search results</b> to return to your list, and the <b>‹ Back to</b> button on the list to return to where you were. Use the menu above the results to see one course only.</li><li>Each lesson starts with its <b>Big idea</b>. Tap any heading (Outline, Key terms, Scripture…) to open or close it.</li><li>The link under each lesson title opens the lecture video and transcript on BiblicalTraining.org.</li><li>In <b>Review questions</b>, tap <b>Show answer</b> to check yourself.</li><li>Tap <b>Mark studied</b> at the bottom when you finish a lesson. Your progress is saved on this phone, and the home page shows a <b>Continue</b> button.</li><li>Tap <b>☆</b> next to a lesson title to bookmark it, and open <b>My notes</b> at the end of a lesson to write your own. Find both under <b>Saved</b> in this menu.</li><li>On a lesson, swipe left for the next lesson and right for the previous one. On a course page, swipe left for its glossary.</li><li>On a course page, tap <b>Flashcards</b> to practice its glossary terms. Terms you miss come back first.</li><li>Tap an underlined Bible reference to read it in the ESV on Bible Gateway. Select words and tap <b>Highlight</b> to mark them; tap a highlight to remove it.</li><li>Tap <b>Share lesson</b> to send its big idea and key points by text.</li><li>Use <b>Daily reminder</b> below to add a daily study alert to your Calendar.</li><li>Use the tabs at the bottom for Home, Saved, Flashcards and Settings. On a lesson, tap <b>Lesson X of Y</b> at the top to jump to any lesson, or tap a section name to jump to that part.</li><li>The search box at the top looks through every course: terms, people, Scripture references and your own notes.</li><li>To keep it on your Home Screen: in Safari tap Share, then <b>Add to Home Screen</b>. It works offline once opened.</li></ul>
     <div class="ms"><div class="ml" id="l-rm">Daily reminder</div><div class="mtime"><select id="rmt" aria-labelledby="l-rm"><option value="0500">5:00 AM</option><option value="0530">5:30 AM</option><option value="0600">6:00 AM</option><option value="0630">6:30 AM</option><option value="0700" selected>7:00 AM</option><option value="0730">7:30 AM</option><option value="0800">8:00 AM</option><option value="0830">8:30 AM</option><option value="0900">9:00 AM</option><option value="0930">9:30 AM</option><option value="1000">10:00 AM</option><option value="1030">10:30 AM</option><option value="1100">11:00 AM</option><option value="1130">11:30 AM</option><option value="1200">12:00 PM</option><option value="1230">12:30 PM</option><option value="1300">1:00 PM</option><option value="1330">1:30 PM</option><option value="1400">2:00 PM</option><option value="1430">2:30 PM</option><option value="1500">3:00 PM</option><option value="1530">3:30 PM</option><option value="1600">4:00 PM</option><option value="1630">4:30 PM</option><option value="1700">5:00 PM</option><option value="1730">5:30 PM</option><option value="1800">6:00 PM</option><option value="1830">6:30 PM</option><option value="1900">7:00 PM</option><option value="1930">7:30 PM</option><option value="2000">8:00 PM</option><option value="2030">8:30 PM</option><option value="2100">9:00 PM</option><option value="2130">9:30 PM</option><option value="2200">10:00 PM</option><option value="2230">10:30 PM</option></select><a id="rma" href="reminders/0700.ics">Add to Calendar</a></div><p class="mt">Adds a daily “Study a lesson” event with an alert to your phone’s Calendar. To stop it, delete the event in Calendar.</p></div>
     <div class="ms"><div class="ml" id="l-th">Appearance</div><div class="seg" role="group" aria-labelledby="l-th" data-k="th"><button type="button" data-v="auto" aria-pressed="false">Match phone</button><button type="button" data-v="light" aria-pressed="false">Light</button><button type="button" data-v="dark" aria-pressed="false">Dark</button></div></div>
     <div class="ms"><div class="ml" id="l-fs">Text size</div><div class="sz"><span aria-hidden="true">A</span><input id="fsr" type="range" min="14" max="26" step="1" aria-labelledby="l-fs"><span aria-hidden="true">A</span></div></div>
@@ -309,7 +310,7 @@ function lessonView(c,l){
  var sb=fromSearch();if(!sb)st.cl[c.id]={n:l.n,t:Date.now(),at:(st.cl[c.id]||{}).n===l.n?st.cl[c.id].at:undefined};
  if(!st.last||st.last.c!==c.id||st.last.n!==l.n)st.last={c:c.id,n:l.n};save();
  var li=c.lessons.indexOf(l);
- var h='<div class="sh"><a class="bk" href="'+(sb?esc(sb):'#/c/'+c.id)+'">‹ '+(sb?'Search results':esc(c.title))+'</a><label class="jl"><span>Lesson '+l.n+' of '+c.lessons.length+'</span><select id="jls" aria-label="Jump to lesson">'+c.lessons.map(function(x){return '<option value="'+x.n+'"'+(x===l?' selected':'')+'>'+x.n+'. '+esc(plain(x.title)).slice(0,60)+(st.done[c.id+':'+x.n]?' ✓':'')+'</option>'}).join('')+'</select></label></div><div class="th2"><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2><button id="bmk" class="star" type="button" aria-label="Bookmark this lesson" aria-pressed="'+(st.bm[c.id+':'+l.n]?'true':'false')+'">'+(st.bm[c.id+':'+l.n]?'★':'☆')+'</button></div>';
+ var h='<div class="sh"><a class="bk'+(sb?' bks':'')+'" href="'+(sb?esc(sb):'#/c/'+c.id)+'">‹ '+(sb?'Search results':esc(c.title))+'</a><label class="jl"><span>Lesson '+l.n+' of '+c.lessons.length+'</span><select id="jls" aria-label="Jump to lesson">'+c.lessons.map(function(x){return '<option value="'+x.n+'"'+(x===l?' selected':'')+'>'+x.n+'. '+esc(plain(x.title)).slice(0,60)+(st.done[c.id+':'+x.n]?' ✓':'')+'</option>'}).join('')+'</select></label></div><div class="th2"><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2><button id="bmk" class="star" type="button" aria-label="Bookmark this lesson" aria-pressed="'+(st.bm[c.id+':'+l.n]?'true':'false')+'">'+(st.bm[c.id+':'+l.n]?'★':'☆')+'</button></div>';
  h+='<div class="acts">'+(l.url?'<a class="ext" '+lectureLink(l.url)+'>▶ Watch or read the lecture ↗</a>':'')+'<button id="shr" class="shr" type="button">Share lesson</button></div>';
  var rq=null,ak=null;l.secs.forEach(function(s){var t=s.t.toLowerCase();if(t.indexOf('review')===0)rq=s;if(t.indexOf('answer')===0)ak=s});
  h+='<nav class="chips" aria-label="Jump to section"><a href="#" data-j="sx-big">Big idea</a>';l.secs.forEach(function(s,i){if(s===ak&&rq)return;var t=s===rq&&ak?'Review':s.t.replace(/\s*\(.*\)$/,'');h+='<a href="#" data-j="sx-'+i+'">'+esc(t.length>22?t.slice(0,20)+'…':t)+'</a>'});h+='<a href="#" data-j="sx-nt">My notes</a></nav>';
@@ -459,7 +460,7 @@ function quiz(qh,ah){
 
 function glossView(c){
  var sb=fromSearch(),h='<div class="crumb"><a href="'+(sb?esc(sb):'#/c/'+c.id)+'">‹ '+(sb?'Search results':esc(c.title))+'</a></div><h2 class="t">Glossary</h2><p class="meta">'+c.gloss.length+' terms. Tap a number to open that lesson. Swipe right to go back to the course.</p><div class="gf"><input id="gq" type="search" placeholder="Filter terms…" aria-label="Filter terms" autocomplete="off"></div><div class="letters" id="lt"></div><div id="gl"></div>';
- M.innerHTML=h;bar();document.title='Glossary · '+c.title;
+ M.innerHTML=h;if(sb)backBtn(sb,'search results');else bar();document.title='Glossary · '+c.title;
  var gl=document.getElementById('gl'),lt=document.getElementById('lt');
  function letter(t){var s=plain(t).replace(/^(the|a|an)\s+/i,'').replace(/^[^A-Za-z0-9]+/,'');return (s[0]||'#').toUpperCase()}
  function draw(f){f=(f||'').toLowerCase();var out='',seen={},ls='';
@@ -489,6 +490,10 @@ function savedView(){
 // Search has its own address, #/s/words or #/s/words/course, so going back returns to the results.
 // GOQ: what to find in the page a result opens. FROM: the page opened from a result, and the results to go back to. SB: the page before the search.
 var IDX=null,GOQ=null,FROM=null,SB='#/';
+// Label for the button on the results that returns to the page you searched from.
+function sbName(){var p=SB.slice(2).split('/'),c=p[0]==='c'&&course(p[1]),l=c&&/^\d+$/.test(p[2]||'')&&lesson(c,+p[2]);
+ return l?'Lesson '+l.n+': '+plain(l.title):c?c.title:p[0]==='saved'?'Saved':p[0]==='cards'?'Flashcards':'Home'}
+function backBtn(to,txt){bar('<a class="btn pri bkl" href="'+esc(to)+'"><span>‹ Back to '+esc(txt)+'</span></a>')}
 function fromSearch(){return FROM&&FROM.to===location.hash?FROM.back:''}
 function buildIdx(){IDX=[];function add(r){r.hd=norm(r.head);r.tx=norm(r.text);IDX.push(r)}C.forEach(function(c){
  c.lessons.forEach(function(l){var ss=l.secs.filter(function(s){return !isKey(s)}).concat(l.secs.filter(isKey));
@@ -503,11 +508,14 @@ function rx(ws,sep){return new RegExp(ws.map(function(w){return w.replace(/[.*+?
 function all(t,re){var o=[],m;while(m=re.exec(t))o.push([m.index,m.index+m[0].length]);return o}
 // Every match in text t: the whole phrase if it is there, otherwise the separate words where they are closest together (best).
 function matches(t,ws){var L=all(t,rx(ws,'\\s+'));if(L.length||ws.length<2)return{all:L,best:L[0]};
- var per=ws.map(function(w){return all(t,rx([w],''))}).filter(function(x){return x.length});if(!per.length)return{all:[]};
+ var big=ws.filter(function(w){return w.length>2}),per=(big.length?big:ws).map(function(w){return all(t,rx([w],''))}).filter(function(x){return x.length});if(!per.length)return{all:[]};
  per.sort(function(a,b){return a.length-b.length});var best=per[0][0],top=Infinity;
  per[0].forEach(function(m){var d=0;per.forEach(function(o){d+=o.reduce(function(n,x){return Math.min(n,Math.abs(x[0]-m[0]))},Infinity)});if(d<top){top=d;best=m}});
- var big=ws.filter(function(w){return w.length>2});return{all:all(t,rx(big.length?big:ws,'|')).filter(function(x){return Math.abs(x[0]-best[0])<200}),best:best}}
-function snip(r,ws){var t=r.text,m=matches(r.tx,ws).best;if(!m)return esc(t.slice(0,140))+(t.length>140?'…':'');var s=Math.max(0,m[0]-60),e=Math.min(t.length,m[1]+80);
+ return{all:all(t,rx(big.length?big:ws,'|')).filter(function(x){return Math.abs(x[0]-best[0])<200}),best:best}}
+function phrase(t,ws){return all(t,rx(ws,'\\s+'))[0]}
+function headHtml(r,ws){var m=phrase(r.hd,ws),t=r.head;return m?esc(t.slice(0,m[0]))+'<mark>'+esc(t.slice(m[0],m[1]))+'</mark>'+esc(t.slice(m[1])):r.g?r.g[0]:esc(t)}
+// If only the title has the whole phrase, the text is shown without marking stray words from it.
+function snip(r,ws){var t=r.text,m=phrase(r.tx,ws)||(phrase(r.hd,ws)?null:matches(r.tx,ws).best);if(!m)return esc(t.slice(0,140))+(t.length>140?'…':'');var s=Math.max(0,m[0]-60),e=Math.min(t.length,m[1]+80);
  return (s?'…':'')+esc(t.slice(s,m[0]))+'<mark>'+esc(t.slice(m[0],m[1]))+'</mark>'+esc(t.slice(m[1],e))+(e<t.length?'…':'')}
 function searchHash(q,id){return '#/s/'+encodeURIComponent(q)+(id?'/'+id:'')}
 function searchView(q,id){
@@ -518,14 +526,14 @@ function searchView(q,id){
   if(r.g)sc+=1;if(r.mine)sc+=10;per[r.c.id]=(per[r.c.id]||0)+1;hits.push([sc,r])});
  var tot=hits.length;if(on)hits=hits.filter(function(x){return x[1].c===on});
  hits.sort(function(a,b){return b[0]-a[0]});
- var h='<p class="meta sans">'+hits.length+' result'+(hits.length===1?'':'s')+' for “'+esc(q)+'”'+(on?' in '+esc(on.title):'')+'</p>';
+ var h='<div class="crumb"><a href="'+esc(SB)+'">‹ Back to '+esc(sbName())+'</a></div><p class="meta sans">'+hits.length+' result'+(hits.length===1?'':'s')+' for “'+esc(q)+'”'+(on?' in '+esc(on.title):'')+'</p>';
  if(on||Object.keys(per).length>1)h+='<div class="mtime sf"><select id="sfc" aria-label="Show results from"><option value="">All courses ('+tot+')</option>'+C.filter(function(c){return per[c.id]||c===on}).map(function(c){return '<option value="'+c.id+'"'+(c===on?' selected':'')+'>'+esc(c.title)+' ('+(per[c.id]||0)+')</option>'}).join('')+'</select></div>';
  var show=on?hits:hits.slice(0,80);
  show.forEach(function(x,i){var r=x[1],to='#/c/'+r.c.id+'/'+(r.g?'glossary':r.l.n);
-  h+='<a class="res" data-r="'+i+'" href="'+to+'"><small>'+esc(r.c.title)+' · '+(r.g?'Glossary':'Lesson '+r.l.n+(r.mine?' · My notes':''))+'</small><b>'+(r.g?r.g[0]:esc(r.head))+'</b><span>'+snip(r,words)+'</span></a>'});
+  h+='<a class="res" data-r="'+i+'" href="'+to+'"><small>'+esc(r.c.title)+' · '+(r.g?'Glossary':'Lesson '+r.l.n+(r.mine?' · My notes':''))+'</small><b>'+headHtml(r,words)+'</b><span>'+snip(r,words)+'</span></a>'});
  if(show.length<hits.length)h+='<p class="empty">These are the best 80. Choose a course above to see all of its results.</p>';
  if(!hits.length)h+='<p class="empty">Nothing found'+(on&&tot?' in this course. Choose All courses above to see the rest':'. Try a shorter word')+'.</p>';
- M.innerHTML=h;bar();document.title='Search';
+ M.innerHTML=h;backBtn(SB,sbName());document.title='Search';
  var sf=document.getElementById('sfc');if(sf)sf.addEventListener('change',function(){history.replaceState(null,'',searchHash(q,sf.value));route()});
  M.querySelectorAll('.res').forEach(function(a){a.addEventListener('click',function(){var r=show[+a.dataset.r][1];GOQ={ws:words,g:r.g?r.i:-1,mine:r.mine};FROM={to:a.getAttribute('href'),back:location.hash}})});
 }
@@ -567,7 +575,9 @@ function route(){
  var lessonish=p[0]==='c'&&p[2]&&p[2]!=='glossary';
  // Prev, Next and the course list start a lesson at the top. Coming back from anywhere else returns to your place.
  var fp=CUR.slice(2).split('/'),fresh=CUR!==hs&&fp[0]==='c'&&fp[2]!=='cards';
- function done(){CUR=hs;if(gq&&goFind(gq)){}else if(gq)window.scrollTo(0,0);else if(LRX.test(hs)&&(!fresh||GOHL!==null))goPlace(hs);else window.scrollTo(0,!lessonish&&POS[hs]||0);GOHL=null;topBtn()}
+ function done(){CUR=hs;if(gq&&goFind(gq)){}else if(gq)window.scrollTo(0,0);else if(LRX.test(hs)&&(!fresh||GOHL!==null))goPlace(hs);else window.scrollTo(0,!lessonish&&POS[hs]||0);GOHL=null;topBtn();
+  // A jump to a place in the page is not the reader scrolling down, so keep the buttons showing.
+  LY=scrollY;R.classList.toggle('sc',LY>140);showBars()}
  if(q){searchView(q,p[2]);done();return}
  if(p[0]==='saved'){savedView();done();return}
  if(p[0]==='cards'){cardsHome();done();return}
