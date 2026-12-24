@@ -285,11 +285,18 @@ function courseView(c){
  M.innerHTML=h;bar();document.title=c.title;
 }
 
+// In the iPhone Home Screen app, a normal new-tab link opens on top of the lesson. x-safari-https (iOS 17+) opens the
+// Safari app instead, so the lesson stays open here. Everywhere else a new tab already does that.
+function lectureLink(u){
+ var v=navigator.standalone===true&&/ OS (\d+)_/.exec(navigator.userAgent),ios=v?+v[1]:navigator.standalone===true&&/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1?17:0;
+ return ios>=17&&/^https:/.test(u)?'href="x-safari-'+esc(u)+'"':'href="'+esc(u)+'" target="_blank" rel="noopener"';
+}
+
 function lessonView(c,l){
  if(!st.last||st.last.c!==c.id||st.last.n!==l.n)st.last={c:c.id,n:l.n};save();
  var li=c.lessons.indexOf(l);
  var h='<div class="sh"><a class="bk" href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a><label class="jl"><span>Lesson '+l.n+' of '+c.lessons.length+'</span><select id="jls" aria-label="Jump to lesson">'+c.lessons.map(function(x){return '<option value="'+x.n+'"'+(x===l?' selected':'')+'>'+x.n+'. '+esc(plain(x.title)).slice(0,60)+(st.done[c.id+':'+x.n]?' ✓':'')+'</option>'}).join('')+'</select></label></div><div class="th2"><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2><button id="bmk" class="star" type="button" aria-label="Bookmark this lesson" aria-pressed="'+(st.bm[c.id+':'+l.n]?'true':'false')+'">'+(st.bm[c.id+':'+l.n]?'★':'☆')+'</button></div>';
- h+='<div class="acts">'+(l.url?'<a class="ext" href="'+esc(l.url)+'" target="_blank" rel="noopener">▶ Watch or read the lecture ↗</a>':'')+'<button id="shr" class="shr" type="button">Share lesson</button></div>';
+ h+='<div class="acts">'+(l.url?'<a class="ext" '+lectureLink(l.url)+'>▶ Watch or read the lecture ↗</a>':'')+'<button id="shr" class="shr" type="button">Share lesson</button></div>';
  var rq=null,ak=null;l.secs.forEach(function(s){var t=s.t.toLowerCase();if(t.indexOf('review')===0)rq=s;if(t.indexOf('answer')===0)ak=s});
  h+='<nav class="chips" aria-label="Jump to section"><a href="#" data-j="sx-big">Big idea</a>';l.secs.forEach(function(s,i){if(s===ak&&rq)return;var t=s===rq&&ak?'Review':s.t.replace(/\s*\(.*\)$/,'');h+='<a href="#" data-j="sx-'+i+'">'+esc(t.length>22?t.slice(0,20)+'…':t)+'</a>'});h+='<a href="#" data-j="sx-nt">My notes</a></nav>';
  h+=hzHtml(l);
