@@ -154,6 +154,7 @@ details[open]>summary{border-bottom:1px solid var(--rule)}
 .streak{display:flex;gap:10px;margin:0 0 14px}.streak div{flex:1;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:12px 14px;box-shadow:var(--sh)}
 .streak b{display:block;font:700 24px/1.1 -apple-system,system-ui,sans-serif;color:var(--ink)}.streak span{font:12.5px -apple-system,system-ui,sans-serif;color:var(--mut)}
 .vr{color:var(--at);text-decoration:underline dotted;text-underline-offset:3px}
+mark.sq{background:color-mix(in srgb,var(--at) 16%,transparent);box-shadow:inset 0 -2px var(--at);border-radius:2px;padding:0}
 mark.hl{background:color-mix(in srgb,#f2c94c 45%,transparent);color:inherit;border-radius:2px;padding:0;cursor:pointer}
 html[data-th=dark] mark.hl{background:color-mix(in srgb,#c9a227 40%,transparent)}
 #hlb{-webkit-user-select:none;user-select:none;touch-action:manipulation;position:fixed;z-index:30;font:600 14px -apple-system,system-ui,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:18px;padding:9px 14px;box-shadow:0 6px 20px rgba(0,0,0,.3);cursor:pointer}
@@ -183,6 +184,8 @@ html[data-th=dark] mark.hl{background:color-mix(in srgb,#c9a227 40%,transparent)
 .res b{display:block;line-height:1.3;margin:2px 0}
 .res span{color:var(--mut);font-size:.88em}
 mark{background:color-mix(in srgb,var(--g) 30%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.sf{display:flex;margin:0 0 8px}.sf select{width:100%;min-width:0}
+.ip{margin:0 0 6px}.ip a{display:block}.ip .prog{margin-top:9px}.ip .pl{display:block;margin-top:5px}
 .empty{color:var(--mut);font-style:italic;padding:16px 2px}
 .note{font-size:.88em;color:var(--mut);margin:18px 2px 0}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:11;display:flex;padding:0 4px env(safe-area-inset-bottom);background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-top:1px solid var(--rule)}
@@ -216,7 +219,7 @@ footer{text-align:center;color:var(--mut);font:13px -apple-system,system-ui,sans
     <a class="mi" href="#/" ><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>All courses</a>
     <a class="mi" href="#/saved"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.4 6.4 20.3l1.1-6.2L3 9.7l6.2-.9z"/></svg>Saved lessons &amp; notes</a>
     <button class="mi" id="hb" type="button" aria-expanded="false" aria-controls="hw"><span class="mic" aria-hidden="true">?</span>How to use this</button>
-    <ul class="hw" id="hw" hidden><li>On the home page, tap <b>Core courses</b> or <b>Elective courses</b>, then pick a course and a lesson.</li><li>Each lesson starts with its <b>Big idea</b>. Tap any heading (Outline, Key terms, Scripture…) to open or close it.</li><li>The link under each lesson title opens the lecture video and transcript on BiblicalTraining.org.</li><li>In <b>Review questions</b>, tap <b>Show answer</b> to check yourself.</li><li>Tap <b>Mark studied</b> at the bottom when you finish a lesson. Your progress is saved on this phone, and the home page shows a <b>Continue</b> button.</li><li>Tap <b>☆</b> next to a lesson title to bookmark it, and open <b>My notes</b> at the end of a lesson to write your own. Find both under <b>Saved</b> in this menu.</li><li>On a lesson, swipe left for the next lesson and right for the previous one. On a course page, swipe left for its glossary.</li><li>On a course page, tap <b>Flashcards</b> to practice its glossary terms. Terms you miss come back first.</li><li>Tap an underlined Bible reference to read it in the ESV on Bible Gateway. Select words and tap <b>Highlight</b> to mark them; tap a highlight to remove it.</li><li>Tap <b>Share lesson</b> to send its big idea and key points by text.</li><li>Use <b>Daily reminder</b> below to add a daily study alert to your Calendar.</li><li>Use the tabs at the bottom for Home, Saved, Flashcards and Settings. On a lesson, tap <b>Lesson X of Y</b> at the top to jump to any lesson, or tap a section name to jump to that part.</li><li>The search box at the top looks through every course: terms, people, Scripture references and your own notes.</li><li>To keep it on your Home Screen: in Safari tap Share, then <b>Add to Home Screen</b>. It works offline once opened.</li></ul>
+    <ul class="hw" id="hw" hidden><li>On the home page, tap <b>Core courses</b> or <b>Elective courses</b>, then pick a course and a lesson.</li><li><b>In progress</b> on the home page lists the courses you have started. Tap one to pick up at its next lesson.</li><li>When you search, tap a result to go straight to the matching words. Tap <b>‹ Search results</b> at the top to return to your list, and use the menu above the results to see one course only.</li><li>Each lesson starts with its <b>Big idea</b>. Tap any heading (Outline, Key terms, Scripture…) to open or close it.</li><li>The link under each lesson title opens the lecture video and transcript on BiblicalTraining.org.</li><li>In <b>Review questions</b>, tap <b>Show answer</b> to check yourself.</li><li>Tap <b>Mark studied</b> at the bottom when you finish a lesson. Your progress is saved on this phone, and the home page shows a <b>Continue</b> button.</li><li>Tap <b>☆</b> next to a lesson title to bookmark it, and open <b>My notes</b> at the end of a lesson to write your own. Find both under <b>Saved</b> in this menu.</li><li>On a lesson, swipe left for the next lesson and right for the previous one. On a course page, swipe left for its glossary.</li><li>On a course page, tap <b>Flashcards</b> to practice its glossary terms. Terms you miss come back first.</li><li>Tap an underlined Bible reference to read it in the ESV on Bible Gateway. Select words and tap <b>Highlight</b> to mark them; tap a highlight to remove it.</li><li>Tap <b>Share lesson</b> to send its big idea and key points by text.</li><li>Use <b>Daily reminder</b> below to add a daily study alert to your Calendar.</li><li>Use the tabs at the bottom for Home, Saved, Flashcards and Settings. On a lesson, tap <b>Lesson X of Y</b> at the top to jump to any lesson, or tap a section name to jump to that part.</li><li>The search box at the top looks through every course: terms, people, Scripture references and your own notes.</li><li>To keep it on your Home Screen: in Safari tap Share, then <b>Add to Home Screen</b>. It works offline once opened.</li></ul>
     <div class="ms"><div class="ml" id="l-rm">Daily reminder</div><div class="mtime"><select id="rmt" aria-labelledby="l-rm"><option value="0500">5:00 AM</option><option value="0530">5:30 AM</option><option value="0600">6:00 AM</option><option value="0630">6:30 AM</option><option value="0700" selected>7:00 AM</option><option value="0730">7:30 AM</option><option value="0800">8:00 AM</option><option value="0830">8:30 AM</option><option value="0900">9:00 AM</option><option value="0930">9:30 AM</option><option value="1000">10:00 AM</option><option value="1030">10:30 AM</option><option value="1100">11:00 AM</option><option value="1130">11:30 AM</option><option value="1200">12:00 PM</option><option value="1230">12:30 PM</option><option value="1300">1:00 PM</option><option value="1330">1:30 PM</option><option value="1400">2:00 PM</option><option value="1430">2:30 PM</option><option value="1500">3:00 PM</option><option value="1530">3:30 PM</option><option value="1600">4:00 PM</option><option value="1630">4:30 PM</option><option value="1700">5:00 PM</option><option value="1730">5:30 PM</option><option value="1800">6:00 PM</option><option value="1830">6:30 PM</option><option value="1900">7:00 PM</option><option value="1930">7:30 PM</option><option value="2000">8:00 PM</option><option value="2030">8:30 PM</option><option value="2100">9:00 PM</option><option value="2130">9:30 PM</option><option value="2200">10:00 PM</option><option value="2230">10:30 PM</option></select><a id="rma" href="reminders/0700.ics">Add to Calendar</a></div><p class="mt">Adds a daily “Study a lesson” event with an alert to your phone’s Calendar. To stop it, delete the event in Calendar.</p></div>
     <div class="ms"><div class="ml" id="l-th">Appearance</div><div class="seg" role="group" aria-labelledby="l-th" data-k="th"><button type="button" data-v="auto" aria-pressed="false">Match phone</button><button type="button" data-v="light" aria-pressed="false">Light</button><button type="button" data-v="dark" aria-pressed="false">Dark</button></div></div>
     <div class="ms"><div class="ml" id="l-fs">Text size</div><div class="sz"><span aria-hidden="true">A</span><input id="fsr" type="range" min="14" max="26" step="1" aria-labelledby="l-fs"><span aria-hidden="true">A</span></div></div>
@@ -237,7 +240,7 @@ footer{text-align:center;color:var(--mut);font:13px -apple-system,system-ui,sans
 (function(){
 var C=window.COURSES||[],M=document.getElementById('main'),B=document.getElementById('bar'),Q=document.getElementById('q'),QX=document.getElementById('qx');
 var st={};try{st=JSON.parse(localStorage.getItem('st')||'{}')}catch(e){}
-st.done=st.done||{};st.bm=st.bm||{};st.notes=st.notes||{};st.hl=st.hl||{};st.days=st.days||{};st.fc=st.fc||{};
+st.done=st.done||{};st.bm=st.bm||{};st.notes=st.notes||{};st.hl=st.hl||{};st.days=st.days||{};st.fc=st.fc||{};st.cl=st.cl||{};
 function save(){try{localStorage.setItem('st',JSON.stringify(st))}catch(e){}}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function catName(c){return (c.cat||'core')==='elective'?'Elective':'Core'}
@@ -252,10 +255,20 @@ function streak(){var n=0,d=new Date();function k(x){return x.getFullYear()+'-'+
 function backBar(){var c=st.last&&course(st.last.c),l=c&&lesson(c,st.last.n);bar(l&&'<a class="btn pri bkl" href="#/c/'+c.id+'/'+l.n+'"><span>‹ Back to Lesson '+l.n+': '+esc(plain(l.title))+'</span></a>')}
 function bar(html){if(html){B.innerHTML=html;B.hidden=false}else{B.hidden=true;B.innerHTML=''}}
 
+// Courses you have started and not finished, newest first. st.cl[course] = {n: lesson last opened, t: when, at: place in it}.
+// A course you only looked into (nothing marked studied) drops off after two weeks. Lessons opened from search are not counted.
+function inProgress(){var ks=Object.keys(st.done),now=Date.now();
+ return C.map(function(c){var d=doneCount(c),o=st.cl[c.id],k=-1;ks.forEach(function(x,i){if(x.indexOf(c.id+':')===0)k=i});
+  if(d>=c.lessons.length||!(d||o&&now-o.t<12096e5))return null;
+  var l=lesson(c,o?o.n:k<0?0:+ks[k].split(':')[1]),i=c.lessons.indexOf(l),n=c.lessons.length;
+  for(var j=0;j<n;j++){var x=c.lessons[(Math.max(i,0)+j)%n];if(!st.done[c.id+':'+x.n]){l=x;break}}
+  return{c:c,l:l,d:d,t:o?o.t:0,k:k}}).filter(Boolean).sort(function(a,b){return b.t-a.t||b.k-a.k})}
+
 function home(){
  var h='<div class="inst"><h2 class="it">Institute</h2><p class="meta im">BiblicalTraining.org Institute courses. Tap Core or Elective to open the list. Your progress is saved on this phone.</p></div>';
  var tot=Object.keys(st.done).length;if(tot){var sk=streak();h+='<div class="streak"><div><b>'+(sk?'🔥 '+sk:'0')+'</b><span>day'+(sk===1?'':'s')+' in a row</span></div><div><b>'+tot+'</b><span>lessons studied</span></div><div><b>'+Object.keys(st.days).length+'</b><span>study days</span></div></div>'}
  if(st.last){var c=course(st.last.c),l=c&&lesson(c,st.last.n);if(l)h+='<a class="btn pri full" href="#/c/'+c.id+'/'+l.n+'">Continue: '+esc(c.title)+', Lesson '+l.n+'</a>'}
+ var ip=inProgress();if(ip.length)h+='<div class="unit">In progress</div><ul class="ls ip">'+ip.map(function(o){return '<li><a href="#/c/'+o.c.id+'/'+o.l.n+'"><b>'+esc(o.c.title)+'</b><span class="o">Lesson '+o.l.n+': '+esc(plain(o.l.title))+'</span><div class="prog"><i style="width:'+Math.round(100*o.d/o.c.lessons.length)+'%"></i></div><span class="pl sans">'+o.d+' of '+o.c.lessons.length+' studied</span></a></li>'}).join('')+'</ul>';
  [['core','Core courses','The 10 required Institute courses, in the recommended order.'],['elective','Elective courses','Optional Institute courses.']].forEach(function(g){
   var cs=C.filter(function(c){return (c.cat||'core')===g[0]});if(!cs.length)return;
   var op=!!(st.grp&&st.grp[g[0]]);
@@ -293,9 +306,10 @@ function lectureLink(u){
 }
 
 function lessonView(c,l){
+ var sb=fromSearch();if(!sb)st.cl[c.id]={n:l.n,t:Date.now(),at:(st.cl[c.id]||{}).n===l.n?st.cl[c.id].at:undefined};
  if(!st.last||st.last.c!==c.id||st.last.n!==l.n)st.last={c:c.id,n:l.n};save();
  var li=c.lessons.indexOf(l);
- var h='<div class="sh"><a class="bk" href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a><label class="jl"><span>Lesson '+l.n+' of '+c.lessons.length+'</span><select id="jls" aria-label="Jump to lesson">'+c.lessons.map(function(x){return '<option value="'+x.n+'"'+(x===l?' selected':'')+'>'+x.n+'. '+esc(plain(x.title)).slice(0,60)+(st.done[c.id+':'+x.n]?' ✓':'')+'</option>'}).join('')+'</select></label></div><div class="th2"><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2><button id="bmk" class="star" type="button" aria-label="Bookmark this lesson" aria-pressed="'+(st.bm[c.id+':'+l.n]?'true':'false')+'">'+(st.bm[c.id+':'+l.n]?'★':'☆')+'</button></div>';
+ var h='<div class="sh"><a class="bk" href="'+(sb?esc(sb):'#/c/'+c.id)+'">‹ '+(sb?'Search results':esc(c.title))+'</a><label class="jl"><span>Lesson '+l.n+' of '+c.lessons.length+'</span><select id="jls" aria-label="Jump to lesson">'+c.lessons.map(function(x){return '<option value="'+x.n+'"'+(x===l?' selected':'')+'>'+x.n+'. '+esc(plain(x.title)).slice(0,60)+(st.done[c.id+':'+x.n]?' ✓':'')+'</option>'}).join('')+'</select></label></div><div class="th2"><h2 class="t">'+l.n+'. '+esc(l.title)+'</h2><button id="bmk" class="star" type="button" aria-label="Bookmark this lesson" aria-pressed="'+(st.bm[c.id+':'+l.n]?'true':'false')+'">'+(st.bm[c.id+':'+l.n]?'★':'☆')+'</button></div>';
  h+='<div class="acts">'+(l.url?'<a class="ext" '+lectureLink(l.url)+'>▶ Watch or read the lecture ↗</a>':'')+'<button id="shr" class="shr" type="button">Share lesson</button></div>';
  var rq=null,ak=null;l.secs.forEach(function(s){var t=s.t.toLowerCase();if(t.indexOf('review')===0)rq=s;if(t.indexOf('answer')===0)ak=s});
  h+='<nav class="chips" aria-label="Jump to section"><a href="#" data-j="sx-big">Big idea</a>';l.secs.forEach(function(s,i){if(s===ak&&rq)return;var t=s===rq&&ak?'Review':s.t.replace(/\s*\(.*\)$/,'');h+='<a href="#" data-j="sx-'+i+'">'+esc(t.length>22?t.slice(0,20)+'…':t)+'</a>'});h+='<a href="#" data-j="sx-nt">My notes</a></nav>';
@@ -444,14 +458,14 @@ function quiz(qh,ah){
 }
 
 function glossView(c){
- var h='<div class="crumb"><a href="#/c/'+c.id+'">‹ '+esc(c.title)+'</a></div><h2 class="t">Glossary</h2><p class="meta">'+c.gloss.length+' terms. Tap a number to open that lesson. Swipe right to go back to the course.</p><div class="gf"><input id="gq" type="search" placeholder="Filter terms…" aria-label="Filter terms" autocomplete="off"></div><div class="letters" id="lt"></div><div id="gl"></div>';
+ var sb=fromSearch(),h='<div class="crumb"><a href="'+(sb?esc(sb):'#/c/'+c.id)+'">‹ '+(sb?'Search results':esc(c.title))+'</a></div><h2 class="t">Glossary</h2><p class="meta">'+c.gloss.length+' terms. Tap a number to open that lesson. Swipe right to go back to the course.</p><div class="gf"><input id="gq" type="search" placeholder="Filter terms…" aria-label="Filter terms" autocomplete="off"></div><div class="letters" id="lt"></div><div id="gl"></div>';
  M.innerHTML=h;bar();document.title='Glossary · '+c.title;
  var gl=document.getElementById('gl'),lt=document.getElementById('lt');
  function letter(t){var s=plain(t).replace(/^(the|a|an)\s+/i,'').replace(/^[^A-Za-z0-9]+/,'');return (s[0]||'#').toUpperCase()}
  function draw(f){f=(f||'').toLowerCase();var out='',seen={},ls='';
   c.gloss.forEach(function(g,i){var tx=plain(g[0]+' '+g[1]).toLowerCase();if(f&&tx.indexOf(f)<0)return;var L=letter(g[0]);
    var id='';if(!seen[L]){seen[L]=1;id=' id="g-'+L+'"';ls+='<a href="#" data-l="'+L+'">'+L+'</a>'}
-   out+='<div class="term"'+id+'><b>'+g[0]+':</b> '+g[1]+'<div class="ln">'+g[2].map(function(n){return '<a href="#/c/'+c.id+'/'+n+'">Lesson '+n+'</a>'}).join('')+'</div></div>'});
+   out+='<div class="term" data-g="'+i+'"'+id+'><b>'+g[0]+':</b> '+g[1]+'<div class="ln">'+g[2].map(function(n){return '<a href="#/c/'+c.id+'/'+n+'">Lesson '+n+'</a>'}).join('')+'</div></div>'});
   gl.innerHTML=out||'<p class="empty">No terms match.</p>';lt.innerHTML=f?'':ls}
  draw('');
  document.getElementById('gq').addEventListener('input',function(){draw(this.value.trim())});
@@ -472,34 +486,71 @@ function savedView(){
  M.querySelectorAll('.hla').forEach(function(b){b.addEventListener('click',function(){if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Tap again to remove them all';return}delete st.hl[b.dataset.k];redo()})});
 }
 
-var IDX=null;
-function buildIdx(){IDX=[];C.forEach(function(c){
- c.lessons.forEach(function(l){IDX.push({c:c,l:l,head:plain(l.title),text:plain(l.big+' '+l.one+' '+l.secs.map(function(s){return s.h}).join(' '))})});
- c.gloss.forEach(function(g){IDX.push({c:c,g:g,head:plain(g[0]),text:plain(g[1])})})});
- Object.keys(st.notes).forEach(function(k){var p=k.split(':'),c=course(p[0]),l=c&&lesson(c,+p[1]);if(l)IDX.push({c:c,l:l,mine:1,head:'My notes: '+plain(l.title),text:st.notes[k]})})}
-function snip(t,w){var i=t.toLowerCase().indexOf(w.toLowerCase());if(i<0)return esc(t.slice(0,140))+(t.length>140?'…':'');var s=Math.max(0,i-60),e=Math.min(t.length,i+w.length+80);
- return (s?'…':'')+esc(t.slice(s,i))+'<mark>'+esc(t.slice(i,i+w.length))+'</mark>'+esc(t.slice(i+w.length,e))+(e<t.length?'…':'')}
-function searchView(q){
- if(!IDX)buildIdx();var words=q.toLowerCase().split(/\s+/).filter(Boolean),hits=[];
- IDX.forEach(function(r){var hd=r.head.toLowerCase(),tx=r.text.toLowerCase(),sc=0;
-  for(var i=0;i<words.length;i++){var w=words[i];if(hd.indexOf(w)<0&&tx.indexOf(w)<0)return;if(hd.indexOf(w)>=0)sc+=5;sc+=1}
-  if(r.g)sc+=1;if(r.mine)sc+=10;hits.push([sc,r])});
+// Search has its own address, #/s/words or #/s/words/course, so going back returns to the results.
+// GOQ: what to find in the page a result opens. FROM: the page opened from a result, and the results to go back to. SB: the page before the search.
+var IDX=null,GOQ=null,FROM=null,SB='#/';
+function fromSearch(){return FROM&&FROM.to===location.hash?FROM.back:''}
+function buildIdx(){IDX=[];function add(r){r.hd=norm(r.head);r.tx=norm(r.text);IDX.push(r)}C.forEach(function(c){
+ c.lessons.forEach(function(l){var ss=l.secs.filter(function(s){return !isKey(s)}).concat(l.secs.filter(isKey));
+  add({c:c,l:l,head:plain(l.title),text:plain(l.big+' '+ss.map(function(s){return s.h}).join(' ')+' '+l.one)})});
+ c.gloss.forEach(function(g,i){add({c:c,g:g,i:i,head:plain(g[0]),text:plain(g[1])})})});
+ Object.keys(st.notes).forEach(function(k){var p=k.split(':'),c=course(p[0]),l=c&&lesson(c,+p[1]);if(l)add({c:c,l:l,mine:1,head:'My notes: '+plain(l.title),text:st.notes[k]})})}
+function isKey(s){return s.t.toLowerCase().indexOf('answer')===0}
+// Same length as the text it is given, so places found in it are places in the original.
+function norm(s){return s.replace(/[A-Z\u00C0-\u00DE]/g,function(c){return c.toLowerCase()}).replace(/[‘’]/g,"'").replace(/[“”]/g,'"')}
+function terms(q){return norm(q).split(/\s+/).filter(Boolean)}
+function rx(ws,sep){return new RegExp(ws.map(function(w){return w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}).join(sep),'g')}
+function all(t,re){var o=[],m;while(m=re.exec(t))o.push([m.index,m.index+m[0].length]);return o}
+// Every match in text t: the whole phrase if it is there, otherwise the separate words where they are closest together (best).
+function matches(t,ws){var L=all(t,rx(ws,'\\s+'));if(L.length||ws.length<2)return{all:L,best:L[0]};
+ var per=ws.map(function(w){return all(t,rx([w],''))}).filter(function(x){return x.length});if(!per.length)return{all:[]};
+ per.sort(function(a,b){return a.length-b.length});var best=per[0][0],top=Infinity;
+ per[0].forEach(function(m){var d=0;per.forEach(function(o){d+=o.reduce(function(n,x){return Math.min(n,Math.abs(x[0]-m[0]))},Infinity)});if(d<top){top=d;best=m}});
+ var big=ws.filter(function(w){return w.length>2});return{all:all(t,rx(big.length?big:ws,'|')).filter(function(x){return Math.abs(x[0]-best[0])<200}),best:best}}
+function snip(r,ws){var t=r.text,m=matches(r.tx,ws).best;if(!m)return esc(t.slice(0,140))+(t.length>140?'…':'');var s=Math.max(0,m[0]-60),e=Math.min(t.length,m[1]+80);
+ return (s?'…':'')+esc(t.slice(s,m[0]))+'<mark>'+esc(t.slice(m[0],m[1]))+'</mark>'+esc(t.slice(m[1],e))+(e<t.length?'…':'')}
+function searchHash(q,id){return '#/s/'+encodeURIComponent(q)+(id?'/'+id:'')}
+function searchView(q,id){
+ if(!IDX)buildIdx();var words=terms(q),hits=[],per={},on=course(id),ph=words.length>1&&new RegExp(rx(words,'\\s+').source);
+ IDX.forEach(function(r){var sc=0;
+  for(var i=0;i<words.length;i++){var w=words[i],h=r.hd.indexOf(w)>=0;if(!h&&r.tx.indexOf(w)<0)return;if(h)sc+=5;sc+=1}
+  if(ph&&(ph.test(r.hd)||ph.test(r.tx)))sc+=8;
+  if(r.g)sc+=1;if(r.mine)sc+=10;per[r.c.id]=(per[r.c.id]||0)+1;hits.push([sc,r])});
+ var tot=hits.length;if(on)hits=hits.filter(function(x){return x[1].c===on});
  hits.sort(function(a,b){return b[0]-a[0]});
- var h='<p class="meta sans">'+hits.length+' result'+(hits.length===1?'':'s')+' for “'+esc(q)+'”</p>';
- hits.slice(0,80).forEach(function(x){var r=x[1],w=words[0];
-  if(r.g)h+='<a class="res" href="#/c/'+r.c.id+'/glossary"><small>'+esc(r.c.title)+' · Glossary</small><b>'+r.g[0]+'</b><span>'+snip(r.text,w)+'</span></a>';
-  else h+='<a class="res" href="#/c/'+r.c.id+'/'+r.l.n+'"><small>'+esc(r.c.title)+' · Lesson '+r.l.n+(r.mine?' · My notes':'')+'</small><b>'+esc(r.head)+'</b><span>'+snip(r.text,w)+'</span></a>'});
- if(!hits.length)h+='<p class="empty">Nothing found. Try a shorter word.</p>';
- M.innerHTML=h;bar();
+ var h='<p class="meta sans">'+hits.length+' result'+(hits.length===1?'':'s')+' for “'+esc(q)+'”'+(on?' in '+esc(on.title):'')+'</p>';
+ if(on||Object.keys(per).length>1)h+='<div class="mtime sf"><select id="sfc" aria-label="Show results from"><option value="">All courses ('+tot+')</option>'+C.filter(function(c){return per[c.id]||c===on}).map(function(c){return '<option value="'+c.id+'"'+(c===on?' selected':'')+'>'+esc(c.title)+' ('+(per[c.id]||0)+')</option>'}).join('')+'</select></div>';
+ var show=on?hits:hits.slice(0,80);
+ show.forEach(function(x,i){var r=x[1],to='#/c/'+r.c.id+'/'+(r.g?'glossary':r.l.n);
+  h+='<a class="res" data-r="'+i+'" href="'+to+'"><small>'+esc(r.c.title)+' · '+(r.g?'Glossary':'Lesson '+r.l.n+(r.mine?' · My notes':''))+'</small><b>'+(r.g?r.g[0]:esc(r.head))+'</b><span>'+snip(r,words)+'</span></a>'});
+ if(show.length<hits.length)h+='<p class="empty">These are the best 80. Choose a course above to see all of its results.</p>';
+ if(!hits.length)h+='<p class="empty">Nothing found'+(on&&tot?' in this course. Choose All courses above to see the rest':'. Try a shorter word')+'.</p>';
+ M.innerHTML=h;bar();document.title='Search';
+ var sf=document.getElementById('sfc');if(sf)sf.addEventListener('change',function(){history.replaceState(null,'',searchHash(q,sf.value));route()});
+ M.querySelectorAll('.res').forEach(function(a){a.addEventListener('click',function(){var r=show[+a.dataset.r][1];GOQ={ws:words,g:r.g?r.i:-1,mine:r.mine};FROM={to:a.getAttribute('href'),back:location.hash}})});
 }
+// Mark the search words in the page a result opened, and go to the best match. Returns false if they are only in the title.
+function goFind(f){var e;
+ if(f.mine)e=document.getElementById('sx-nt');
+ else{var zone=f.g>=0?M.querySelector('.term[data-g="'+f.g+'"]'):null,mp=f.g>=0?{s:'',ns:[]}:hlMap(M);
+  if(zone){var w=document.createTreeWalker(zone,NodeFilter.SHOW_TEXT,null),t;while(t=w.nextNode())if(!t.parentNode.closest('.ln')){mp.ns.push({t:t,a:mp.s.length});mp.s+=t.nodeValue}}
+  var s=norm(mp.s),vis=s;mp.ns.forEach(function(o){if(o.t.parentNode.closest('.ans')){var n=o.t.nodeValue.length;vis=vis.slice(0,o.a)+new Array(n+1).join('\u0000')+vis.slice(o.a+n)}});
+  var m=matches(s,f.ws),v=matches(vis,f.ws),b=v.best&&(rx(f.ws,'\\s+').test(vis)||!rx(f.ws,'\\s+').test(s))?v.best:m.best,L=m.all;
+  var hit=b&&L.filter(function(x){return x[0]<b[1]&&x[1]>b[0]})[0];if(hit)b=hit;else if(b)L=L.concat([b]).sort(function(x,y){return x[0]-y[0]});
+  mp.ns.forEach(function(o){var len=o.t.nodeValue.length;L.filter(function(x){return x[0]<o.a+len&&x[1]>o.a}).reverse().forEach(function(x){
+   var r=document.createRange();r.setStart(o.t,Math.max(0,x[0]-o.a));r.setEnd(o.t,Math.min(len,x[1]-o.a));var k=document.createElement('mark');k.className='sq';r.surroundContents(k);if(x===b)e=k})});
+  if(!e)e=zone;
+  if(e){var an=e.closest('.ans');if(an&&an.hidden)an.previousElementSibling.click();var dt=e.closest('details');if(dt)dt.open=true}}
+ if(!e)return false;scrollTo(0,Math.max(0,scrollY+e.getBoundingClientRect().top-innerHeight/3));return true}
 
 var POS={},CUR='',GOHL=null;
 // Where you are in a lesson: which paragraph is at the top of the screen, and how far down it sits. Works after a text size change too.
-var PLACE={},LRX=/^#\/c\/[^\/]+\/\d+$/;if(st.last&&st.last.at)PLACE['#/c/'+st.last.c+'/'+st.last.n]=st.last.at;
+var PLACE={},LRX=/^#\/c\/[^\/]+\/\d+$/;Object.keys(st.cl).forEach(function(k){var o=st.cl[k];if(o.at)PLACE['#/c/'+k+'/'+o.n]=o.at});if(st.last&&st.last.at)PLACE['#/c/'+st.last.c+'/'+st.last.n]=st.last.at;
 function spots(){return [].filter.call(M.querySelectorAll('.big,summary,.hz li,.hz p,#nta'),function(e){return !e.closest('.ans')})}
 function keepPlace(){if(!LRX.test(CUR)||!document.getElementById('sx-big'))return;var at=null;
  if(scrollY>40)spots().some(function(e,i){var r=e.getBoundingClientRect();if(r.height&&r.top>=150){at=[i,Math.round(r.top)];return true}});
  if(at)PLACE[CUR]=at;else delete PLACE[CUR];
+ var cp=CUR.split('/'),co=st.cl[cp[2]];if(co&&co.n===+cp[3]){co.at=at||undefined;save()}
  if(st.last&&CUR==='#/c/'+st.last.c+'/'+st.last.n){if(at)st.last.at=at;else delete st.last.at;save()}}
 function goPlace(hs){var m=GOHL!==null&&M.querySelector('mark.hl[data-i="'+GOHL+'"]'),at=PLACE[hs],e;GOHL=null;
  if(m){scrollTo(0,scrollY+m.getBoundingClientRect().top-innerHeight/3);return}
@@ -509,12 +560,15 @@ window.addEventListener('pagehide',keepPlace);document.addEventListener('visibil
 function tabs(p){var t=p[0]==='saved'?'saved':(p[0]==='cards'||p[2]==='cards')?'cards':'home';document.querySelectorAll('.tabs [data-t]').forEach(function(a){if(a.dataset.t===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 function route(){
  keepPlace();
- var q=Q.value.trim();if(q){QX.hidden=false;searchView(q);return}QX.hidden=true;
- var hs=location.hash||'#/',p=hs.slice(2).split('/');tabs(p);
+ var hs=location.hash||'#/',p=hs.slice(2).split('/'),q='',gq=GOQ;GOQ=null;tabs(p);
+ if(p[0]==='s')try{q=decodeURIComponent(p[1]||'').trim()}catch(e){}
+ if(Q.value.trim()!==q)Q.value=q;QX.hidden=!q;
+ if(FROM&&hs!==FROM.to&&!/^(s|saved|cards)$/.test(p[0])&&p[2]!=='cards')FROM=null;
  var lessonish=p[0]==='c'&&p[2]&&p[2]!=='glossary';
  // Prev, Next and the course list start a lesson at the top. Coming back from anywhere else returns to your place.
  var fp=CUR.slice(2).split('/'),fresh=CUR!==hs&&fp[0]==='c'&&fp[2]!=='cards';
- function done(){CUR=hs;if(LRX.test(hs)&&(!fresh||GOHL!==null))goPlace(hs);else window.scrollTo(0,!lessonish&&POS[hs]||0);GOHL=null;topBtn()}
+ function done(){CUR=hs;if(gq&&goFind(gq)){}else if(gq)window.scrollTo(0,0);else if(LRX.test(hs)&&(!fresh||GOHL!==null))goPlace(hs);else window.scrollTo(0,!lessonish&&POS[hs]||0);GOHL=null;topBtn()}
+ if(q){searchView(q,p[2]);done();return}
  if(p[0]==='saved'){savedView();done();return}
  if(p[0]==='cards'){cardsHome();done();return}
  if(p[0]==='c'){var c=course(p[1]);if(c){
@@ -550,10 +604,13 @@ document.getElementById('tset').addEventListener('click',function(e){e.stopPropa
    if(dx<0){var n=c.lessons[i+1];go(n?'#/c/'+c.id+'/'+n.n:'#/c/'+c.id,'sl')}else{var pv=c.lessons[i-1];go(pv?'#/c/'+c.id+'/'+pv.n:'#/c/'+c.id,'sr')}}},{passive:true});
  function go(h,cls){location.hash=h;M.classList.remove('sl','sr');void M.offsetWidth;M.classList.add(cls)}
 })();
-window.addEventListener('hashchange',function(){if(Q.value){Q.value=''}route()});
-var tm;Q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(route,180)});
+var tm;window.addEventListener('hashchange',function(){clearTimeout(tm);route()});
+function typed(){var q=Q.value.trim(),h=location.hash||'#/',on=h.indexOf('#/s/')===0;
+ if(q){var to=searchHash(q,on?h.split('/')[3]:'');if(to===h)return;if(on)history.replaceState(null,'',to);else{SB=h;history.pushState(null,'',to)}route()}
+ else if(on){history.replaceState(null,'',SB);route()}}
+Q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(typed,180)});
 Q.addEventListener('keydown',function(e){if(e.key==='Enter'){Q.blur()}});
-QX.addEventListener('click',function(){Q.value='';route();Q.focus()});
+QX.addEventListener('click',function(){clearTimeout(tm);Q.value='';typed();QX.hidden=true;Q.focus()});
 var R=document.documentElement;
 (function(){var mb=document.getElementById('mb'),mn=document.getElementById('mn');
  function set(o){mn.hidden=!o;mb.setAttribute('aria-expanded',o?'true':'false')}
