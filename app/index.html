@@ -65,7 +65,7 @@ html.sc header{padding-top:calc(env(safe-area-inset-top) + 6px);padding-bottom:6
 html.sc .brand small{display:none}
 html.sc .brand h1{font-size:17px;margin-top:0}
 html.sc #mb{width:36px;height:32px;border-radius:10px}
-/* In a lesson and on Home (html.lsn) the header is always the thin one, and search is an icon that opens the box (html.srch). */
+/* Everywhere but the search results (html.lsn) the header is always the thin one, and search is an icon that opens the box (html.srch). */
 html:not(.lsn) #sb{display:none}
 html.lsn header{padding-top:calc(env(safe-area-inset-top) + 6px);padding-bottom:6px}
 html.lsn .brand small{display:none}
@@ -665,7 +665,7 @@ function route(){
  function done(){CUR=hs;if(gq&&goFind(gq)){}else if(gq)window.scrollTo(0,0);else if(LRX.test(hs)&&(!fresh||GOHL!==null))goPlace(hs);else window.scrollTo(0,!lessonish&&POS[hs]||0);GOHL=null;topBtn();
   // A jump to a place in the page is not the reader scrolling down, so keep the buttons showing.
   LY=scrollY;R.classList.toggle('sc',LY>140);showBars()}
- lessonHead(p);
+ thinHead(p);
  if(q){searchView(q,p[2]);done();return}
  if(p[0]==='saved'){savedView();done();return}
  if(p[0]==='cards'){cardsHome();done();return}
@@ -680,9 +680,9 @@ function route(){
 var R=document.documentElement,TB=document.getElementById('top'),HD=document.querySelector('header');
 function hh(){R.style.setProperty('--hh',HD.offsetHeight+'px');if(!R.classList.contains('hd')&&!R.classList.contains('srch'))R.style.setProperty('--hh0',HD.offsetHeight+'px')}
 if(window.ResizeObserver)new ResizeObserver(hh).observe(HD);addEventListener('resize',hh);
-// Lessons and Home use the thin header with a search icon. Set the size at once, so the page can go back to your place without a jump.
+// Every screen but the search results uses the thin header with a search icon. Set the size at once, so the page can go back to your place without a jump.
 var SI=document.getElementById('sb'),ST;
-function lessonHead(p){var c=p[0]==='c'&&course(p[1]),ls=c?/^\d+$/.test(p[2]||'')&&!!lesson(c,+p[2]):!/^(s|saved|cards)$/.test(p[0]);
+function thinHead(p){var ls=p[0]!=='s'||!(p[1]||'').trim();
  openSearch(ls&&document.activeElement===Q);if(ls===R.classList.contains('lsn'))return;
  R.classList.add('noan');R.classList.toggle('lsn',ls);R.classList.remove('sc','hd');hh();requestAnimationFrame(function(){R.classList.remove('noan')})}
 function openSearch(o){clearTimeout(ST);R.classList.toggle('srch',o);SI.setAttribute('aria-expanded',o?'true':'false')}
