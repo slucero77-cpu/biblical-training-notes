@@ -40,7 +40,7 @@
    - A gifted supervisor of northern forced labor
    - Ahijah tears his robe into twelve pieces and gives Jeroboam ten
    - God offers him a lasting dynasty like David’s if he obeys, walks in God’s ways and keeps the covenant
-   - Solomon tries to kill him, as Saul tried to kill David; he flees to Shishak in Egypt
+   - Solomon tries to kill Jeroboam, as Saul tried to kill David; Jeroboam flees to Shishak in Egypt
 8. Lessons
    - Solomon is Israel in miniature: endless possibility if faithful, tragedy if not
    - He seems to have had a sexual and political addiction; most marriages were treaties

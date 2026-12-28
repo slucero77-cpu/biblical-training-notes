@@ -23,8 +23,8 @@
    - The most controversial chapter in Proverbs: Arius used 8:22 (Greek: “he created me”) to argue the Son was created; Athanasius defended Christ’s full deity at Nicaea.
 5. The setting (8:1–10)
    - Wisdom calls at the heights, the crossroads and the city gates, where people make decisions and where the elders judge cases: wisdom belongs in public life, not just in church.
-   - Scenic depiction matters: she stands at the entrance, calling the uncommitted (and fools who can still repent); the adulteress works at twilight in the dark.
-   - Her words are right, true and straight; those with the right heart can discern them. Choose her instruction over silver and gold.
+   - Scenic depiction matters: Wisdom stands at the entrance, calling the uncommitted (and fools who can still repent); the adulteress works at twilight in the dark.
+   - Wisdom’s words are right, true and straight; those with the right heart can discern them. Choose Wisdom’s instruction over silver and gold.
 6. Wisdom’s communicable attributes (8:12–21)
    - Theology distinguishes incommunicable attributes (eternity, omniscience, omnipotence) from communicable ones (grace, love, truth) that we can share; wisdom’s attributes are of the second kind.
    - Civil order (12–16): prudence, knowledge, discretion, hatred of evil, counsel, insight, strength; by her kings reign and rulers make just decrees.

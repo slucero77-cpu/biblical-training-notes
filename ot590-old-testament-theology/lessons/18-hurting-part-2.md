@@ -22,7 +22,7 @@
 3. Lamentations: suffering for sin
    - Written after 587 BC: Jerusalem sits like a widow, weeping in the night (1:1–2).
    - “The Lord is righteous, for I have rebelled” (1:18); her “lovers” (foreign allies and gods) betrayed her (compare Jer 2–6; Ezek 16; 23).
-   - Some sins set in motion consequences far beyond ourselves, like David at Absalom’s death or Zedekiah trading bad for worse.
+   - Some sins set in motion consequences far beyond ourselves. David’s sin led on to the death of his son Absalom. Zedekiah’s refusal to surrender to Babylon only made things worse.
 4. Hope at the bottom
    - Lamentations 3:1–18: “I am the man who has seen affliction”; hope seems gone.
    - 3:21–24: “The Lord’s lovingkindnesses never cease, his compassions never fail; they are new every morning; great is your faithfulness.” Wait quietly for the Lord; he will not reject forever (3:25–33).

@@ -35,7 +35,7 @@
    - Verse 8 speaks of the nations divided by the “sons of God” (a theme Michael Heiser develops).
    - This song is the backbone of the Latter Prophets.
 7. Restoration only through judgment
-   - The pattern of Noah, and of believers who die and rise with Christ.
+   - Noah was not spared the flood but brought safely through it. In the same way, believers pass through judgment with Christ, dying and rising with him.
    - Each major prophet stresses a part of the future: new heavens and earth (Isaiah), new covenant (Jeremiah), new temple (Ezekiel).
 
 ## Key terms

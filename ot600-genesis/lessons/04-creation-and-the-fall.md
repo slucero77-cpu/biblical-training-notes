@@ -31,7 +31,7 @@
    - Scripture rejects dualism; there is one God, and nothing happens outside his providence.
    - The serpent is a creature, not a rival god, though likely linked to the Satan of the New Testament.
    - Pagan origin stories begin with conflict; biblical creation has none.
-   - His tactics: question God’s motives, focus attention on the one prohibition, then tell a half-lie (“You will not surely die”).
+   - The serpent’s tactics: question God’s motives, focus attention on the one prohibition, then tell a half-lie (“You will not surely die”).
 7. The results
    - They didn’t drop dead, but relationships with God, each other, and the world were fatally wounded.
    - Nakedness: innocent unselfconsciousness is replaced by a mirror of self-consciousness.

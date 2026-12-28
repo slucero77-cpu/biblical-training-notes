@@ -69,7 +69,7 @@ Jesus’ love reaches the outcast, the enemy and the person sitting quietly at h
 ## Answer key
 
 1. Colossians lists Luke apart from Paul’s Jewish countrymen, and Luke stresses Gentiles and outcasts. Theophilus is probably a patron, perhaps a seeker or young believer.
-2. Acts ends with Paul under house arrest (about AD 60–62) without reporting his appeal, suggesting Luke-Acts was written in the early 60s.
+2. Acts ends with Paul under house arrest (about AD 60–62) without reporting the outcome of his appeal, suggesting Luke-Acts was written in the early 60s.
 3. Luke 9:51–18:14: Jesus sets his face toward Jerusalem; it is mostly Q and L material with few place names, a theological journey toward the cross.
 4. Luke moves from the Roman world and Galilee through Samaria and Judea to Jerusalem; Acts moves from Jerusalem to Judea, Samaria and the ends of the earth. The resurrection and ascension are at the center.
 5. Matthew ends with worship (“Truly you are the Son of God”); Mark with astonishment and hard hearts. Mark stresses the disciples’ failure; Matthew softens it.

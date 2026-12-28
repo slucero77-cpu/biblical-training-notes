@@ -30,7 +30,7 @@
 6. Paul’s terms
    - The works that can’t save earn boasting and put God in debt (Rom 4:2–4): circumcision, the law’s demands, religious calendars (Rom 4:9–12; Gal 2:16; 4:10; 5:2–4)
    - What counts is “faith working through love” (Gal 5:6), which sounds just like James
-   - They use the same words in different senses, so the conflict is far smaller than it appears
+   - James and Paul use the same words in different senses, so the conflict is far smaller than it appears
 
 ## Key terms
 

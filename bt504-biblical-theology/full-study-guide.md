@@ -478,7 +478,7 @@ God did not give Israel the law so they could earn their rescue; he rescued them
 6. Samuel and the kingship
    - The priesthood is corrupt under Eli’s sons Hophni and Phinehas; the nation needs renewal.
    - Hannah’s song anticipates the whole book: God humbles the proud, exalts the lowly, and will “give strength to his king” (1 Sam 2:10). David’s song (2 Sam 22) answers it.
-   - Israel wanted a king for the wrong reason (to be like the nations), yet God intended a king, much as he used Joseph’s brothers’ sin.
+   - Israel wanted a king for the wrong reason (to be like the nations), yet God intended Israel to have a king. Joseph’s story is similar: his brothers sinned when they sold him, yet God intended it for good.
    - Saul starts well but disobeys like Adam and becomes like the serpent’s offspring trying to kill David. God brings Saul down and raises David, a man after his own heart.
 7. Theological themes
    - Israel needs a righteous king.
@@ -1064,7 +1064,7 @@ Eternal life is not just endless time someday; it is knowing God through Jesus r
 - Cana: the new wine of the age to come begins to flow (Joel 3:18; Amos 9:13), replacing the water jars of purification.
 - Jesus is the true temple (2:19–21); worship is no longer about Gerizim or Jerusalem but spirit and truth (4:20–24).
 - Living water is the Spirit (4:14; 7:37–39; Isa 44:3).
-- He is the true Sabbath rest, the true bread from heaven (6:31–35), the fulfillment of the Feast of Tabernacles’ water and light, the true vine, and the good shepherd.
+- Jesus is the true Sabbath rest, the true bread from heaven (6:31–35), the fulfillment of the Feast of Tabernacles’ water and light, the true vine, and the good shepherd.
 
 ### Key terms
 
@@ -1973,7 +1973,7 @@ James won’t let me settle for a faith that only agrees with the right answers.
    - Peter speaks most to those likely to be mistreated: many verses to slaves (none to masters), six to wives and one to husbands (2:18–3:7).
    - This is not a call to stay in abuse; those who can get out should.
 7. Two difficult passages
-   - Spirits in prison (3:18–22): one view (from Augustine) says Christ preached through Noah to his generation. Schreiner holds that the spirits are the fallen angels of Gen 6. The risen Christ “went” (the same verb as “gone into heaven” in 3:22) and proclaimed his victory over them, not the gospel.
+   - Spirits in prison (3:18–22): one view (from Augustine) says Christ preached through Noah to Noah’s generation. Schreiner holds that the spirits are the fallen angels of Gen 6. The risen Christ “went” (the same verb as “gone into heaven” in 3:22) and proclaimed his victory over them, not the gospel.
    - Gospel to the dead (4:6): the gospel was preached to believers who have since died. Unbelievers mocked that faith made no difference, but God will vindicate them. Neither text teaches a second chance after death (4:5).
 8. The land promise
    - The inheritance starts as a spiritual reality and is fulfilled in the new heavens and new earth. The promise escalates from Canaan to the whole world (Rom 4:13).
@@ -2017,7 +2017,7 @@ Peter reminds me that I am an exile here. When I’m mocked or passed over for f
 3. Chosen race, royal priesthood, holy nation, and God’s own people (2:9). The church of Jews and Gentiles is the restored Israel, defined by faith in Christ.
 4. Peter suffered and died himself; there’s no promise of earthly comfort for every believer; and heaven is a real, eternal blessing that outlasts every earthly joy or sorrow.
 5. Christ bore our sins in his body on the cross, the righteous for the unrighteous, once for all time, to bring us to God: penal substitutionary atonement.
-6. Christ preached through Noah to his generation (Augustine), or the risen Christ proclaimed victory to fallen angels imprisoned since Gen 6. Schreiner holds the second view.
+6. Christ preached through Noah to Noah’s generation (Augustine), or the risen Christ proclaimed victory to fallen angels imprisoned since Gen 6. Schreiner holds the second view.
 
 ## Lesson 25: Revelation (Part One)
 

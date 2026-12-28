@@ -32,7 +32,7 @@
 5. Abijah (Abijam) (15:1–8)
    - “Three years” likely means parts of three years, like Jesus’ three days in the grave
    - His heart was not whole, but for David’s sake God gave him “a lamp” in Jerusalem
-   - David’s legacy outweighs Jeroboam’s pattern
+   - Jeroboam set a pattern of idolatry for the northern kings; David left Judah a better legacy, and for his sake God kept the dynasty going
 6. Asa (15:9–24)
    - “Did what was right as David had done”: expelled shrine prostitutes, removed idols, deposed his grandmother Maacah for her Asherah image
    - He left the high places, probably from ignorance after decades of practice

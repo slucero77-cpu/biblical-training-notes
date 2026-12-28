@@ -1023,7 +1023,7 @@ You are already a new person in Christ, so you can say no to anger, lust or crud
    - Paul appeals to creation order (Adam formed first). Eve’s deception is read by some as a claim about women’s nature; others (more plausibly) as the created order being subverted.
    - Verse 15: “saved” always means salvation, not physical preservation. Options: saved through the Child (Genesis 3:15), or, Dr. Schreiner’s preference, saved while doing the ordinary things that characterize women, against Ephesian teachers who denigrated marriage and childbearing.
 2. **A personal story.** At a seminary in Michigan, Dr. Schreiner was told Paul did not write the Pastorals or Ephesians and Peter did not write his letters. He wrote on 2 Timothy and concluded Paul wrote it. Presuppositions profoundly shape conclusions.
-3. **Four views.** (1) Traditional: Paul wrote them, perhaps with a secretary. (2) Secretary hypothesis: Pauline material shaped by someone else. (3) Fragment hypothesis: an editor (Timothy or Luke) assembled Pauline fragments after his death. (4) Fully pseudonymous, by someone in Paul’s school.
+3. **Four views.** (1) Traditional: Paul wrote them, perhaps with a secretary. (2) Secretary hypothesis: Pauline material shaped by someone else. (3) Fragment hypothesis: an editor (Timothy or Luke) assembled Pauline fragments after Paul’s death. (4) Fully pseudonymous, by someone in Paul’s school.
 4. **Objections.** About 175 words not found elsewhere in Paul; missing key words; too much concern for orthodoxy and church order for the AD 60s; Timothy and Titus addressed as young; the heresy resembles second-century Gnosticism.
 5. **Responses.**
    - New subject matter and situations explain new vocabulary; about 80 of the words appear in the Septuagint or earlier Greek; the corpus (about 2,500 words) is too small, and even Romans has many unique words.
@@ -1498,7 +1498,7 @@ James won’t let me separate what I believe from how I treat people. When trial
    - Schreiner: works are necessary evidence of justification, not its basis (Christ’s righteousness)
    - James rejects mere intellectual assent; even the demons believe and shudder
    - Paul opposes legalism (earning salvation); James opposes antinomianism (claiming faith with no works)
-   - He rejects the Roman Catholic reading (Paul only excludes ceremonial law) and the “boundary markers” reading, and disagrees with Calvin that “justify” in James means “demonstrate”; it means declare righteous
+   - Dr. Schreiner rejects the Roman Catholic reading (Paul only excludes ceremonial law) and the “boundary markers” reading, and disagrees with Calvin that “justify” in James means “demonstrate”; he says it means “declare righteous”
 8. Wisdom
    - James uses “wisdom” where Paul speaks of the Spirit; the fruit of wisdom parallels the fruit of the Spirit
 9. Prayer (5:13–18)

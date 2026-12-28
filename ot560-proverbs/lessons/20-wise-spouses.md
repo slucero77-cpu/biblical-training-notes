@@ -32,7 +32,7 @@
 6. A wise wife fears the LORD
    - Charm deceives and beauty fades, but a woman who fears the LORD is to be praised (31:30). The fear of the LORD doesn’t fade like appearance.
    - The adulteress “eats and wipes her mouth” and says she has done nothing wrong (30:20): sex as mere appetite, without awe of God.
-   - She watches over her household and doesn’t eat the bread of idleness; she is worth more than rubies (31:10–31).
+   - The wise wife, by contrast, watches over her household and doesn’t eat the bread of idleness; she is worth more than rubies (31:10–31).
    - Foreign women who embraced Israel’s faith and were loyal (Tamar, Rahab, Ruth) entered Jesus’ line; Delilah kept her Philistine loyalty.
    - A noble wife is her husband’s crown; a disgraceful one is decay in his bones (12:4).
 7. A wise wife and submission

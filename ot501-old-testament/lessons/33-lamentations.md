@@ -23,7 +23,7 @@
    - “Judah has gone into exile … she finds no resting place” (1:3).
 4. Chapter 2: the LORD is the agent of wrath
    - “The LORD has done what he purposed; he has carried out his word, which he commanded long ago” (2:17; compare Deut 28–31).
-   - The fall was not God’s weakness (he saved with 300 men under Gideon) but his covenant faithfulness and justice, as the cross was not Satan’s victory.
+   - Jerusalem’s fall did not mean God was weak; he had once won a battle with only Gideon’s 300 men. It showed his covenant faithfulness and justice. In the same way, the cross was not Satan’s victory.
 5. Chapter 3: the afflicted man and his community
    - The voice shifts from the city as a woman to “the man who has seen affliction” (3:1); the community speaks in 3:40–47.
    - Peter Lee notes about 13 parallels with Job. He represents the righteous remnant swept up in the nation’s judgment.

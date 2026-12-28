@@ -40,7 +40,7 @@
 - Cana: the new wine of the age to come begins to flow (Joel 3:18; Amos 9:13), replacing the water jars of purification.
 - Jesus is the true temple (2:19–21); worship is no longer about Gerizim or Jerusalem but spirit and truth (4:20–24).
 - Living water is the Spirit (4:14; 7:37–39; Isa 44:3).
-- He is the true Sabbath rest, the true bread from heaven (6:31–35), the fulfillment of the Feast of Tabernacles’ water and light, the true vine, and the good shepherd.
+- Jesus is the true Sabbath rest, the true bread from heaven (6:31–35), the fulfillment of the Feast of Tabernacles’ water and light, the true vine, and the good shepherd.
 
 ## Key terms
 

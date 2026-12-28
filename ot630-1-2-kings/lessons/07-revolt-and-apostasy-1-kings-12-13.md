@@ -28,9 +28,9 @@
    - We too can justify what we want in defiance of God
 4. The man of God from Judah (13:1–10)
    - God keeps sending messengers to the north, often called “men of God” rather than prophets, because their focus is present obedience, not fortune-telling
-   - He predicts that a son of David named Josiah will burn the priests’ bones on the altar (fulfilled in 2 Kgs 23:15–20); a God outside time can name him centuries ahead
+   - This man of God predicts that a son of David named Josiah will burn the priests’ bones on the altar (fulfilled in 2 Kgs 23:15–20); a God outside time can name him centuries ahead
    - The altar splits; Jeroboam’s hand withers and is restored at the prophet’s prayer
-   - He refuses the king’s meal and gift, obeying God’s order not to eat or drink there
+   - The man of God refuses the king’s meal and gift, obeying God’s order not to eat or drink there
 5. The old prophet and the lion (13:11–32)
    - An old prophet of Bethel lies that an angel told him to bring the man home
    - The man of God, tired and hungry, accepts without asking God; an open door is not always opened by God (compare Abram and Hagar)

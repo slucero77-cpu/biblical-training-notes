@@ -1748,7 +1748,7 @@ Solomon knew more Scripture and wisdom than anyone, yet his heart drifted after 
    - Verse 8 speaks of the nations divided by the “sons of God” (a theme Michael Heiser develops).
    - This song is the backbone of the Latter Prophets.
 7. Restoration only through judgment
-   - The pattern of Noah, and of believers who die and rise with Christ.
+   - Noah was not spared the flood but brought safely through it. In the same way, believers pass through judgment with Christ, dying and rising with him.
    - Each major prophet stresses a part of the future: new heavens and earth (Isaiah), new covenant (Jeremiah), new temple (Ezekiel).
 
 ### Key terms
@@ -2933,7 +2933,7 @@ Ecclesiastes asks me what I’m really living for. If my life is only about work
    - “Judah has gone into exile … she finds no resting place” (1:3).
 4. Chapter 2: the LORD is the agent of wrath
    - “The LORD has done what he purposed; he has carried out his word, which he commanded long ago” (2:17; compare Deut 28–31).
-   - The fall was not God’s weakness (he saved with 300 men under Gideon) but his covenant faithfulness and justice, as the cross was not Satan’s victory.
+   - Jerusalem’s fall did not mean God was weak; he had once won a battle with only Gideon’s 300 men. It showed his covenant faithfulness and justice. In the same way, the cross was not Satan’s victory.
 5. Chapter 3: the afflicted man and his community
    - The voice shifts from the city as a woman to “the man who has seen affliction” (3:1); the community speaks in 3:40–47.
    - Peter Lee notes about 13 parallels with Job. He represents the righteous remnant swept up in the nation’s judgment.
@@ -3003,7 +3003,7 @@ Lamentations gives me permission to grieve honestly and tell God how bad things 
 
 [Lesson page](https://www.biblicaltraining.org/learn/institute/ot501-survey-of-the-old-testament/ot501-34-esther)
 
-**Big idea:** Esther shows faithful life in exile when God seems silent. God is never named, yet through the wisdom and courage of Esther and Mordecai he providentially preserves his people and the promised seed from destruction, an ironic reversal remembered at Purim that points to Christ, who did not say “if I perish” but “when.”
+**Big idea:** Esther shows faithful life in exile when God seems silent. God is never named, yet through the wisdom and courage of Esther and Mordecai he providentially preserves his people and the promised seed from destruction, an ironic reversal remembered at Purim that points to Christ. Esther said, “If I perish, I perish”; for Jesus it was not “if” but “when.”
 
 ### Outline
 
@@ -3406,7 +3406,7 @@ Chronicles shows that God never lost track of his promise, even through long lis
 11. Chronicles leaves out most of the negative material (David’s adultery with Bathsheba and the troubles in his family; Solomon’s foreign wives and idolatry), including only David’s census because it led to the temple site. Its purpose is to present them as models of the faithful king and temple builder, the standard by which later kings are measured, for a community waiting for the true son of David.
 12. The Davidic covenant and his preparations for the temple. After each, David worships: after bringing the ark to Jerusalem, a song of praise (1 Chr 16, drawn from Pss 96, 105, 106); after the temple preparations, a prayer of praise (1 Chr 29). The two underlying themes are kingdom and cult (worship/temple), woven together. (The last part is personal reflection.)
 13. Solomon’s request for wisdom (2 Chr 1:10) at the start, and all the kings of the earth seeking his presence to hear his God-given wisdom (9:23) at the end.
-14. “Chosen”: God “has chosen” Solomon (1 Chr 28:6, 10; 29:1), to be his son and to build the temple. After Solomon the temple was built, and the later kings were measured by David and Solomon; the verb is held back after him, perhaps because the next “chosen” son of David is the Messiah. (The last part is your reflection.)
+14. “Chosen”: God “has chosen” Solomon (1 Chr 28:6, 10; 29:1), to be his son and to build the temple. Solomon built the temple, and the later kings were measured by David and Solomon. No king after Solomon is called “chosen,” perhaps because the next “chosen” son of David is the Messiah. (The last part is your reflection.)
 
 ## Glossary
 

@@ -19,7 +19,7 @@
    - “Are not the rivers of Damascus better?” His servants persuade him; seven dips, and his flesh is restored
    - Pride makes us unclean; letting God be God makes us clean
    - “Now I know there is no God in all the earth except in Israel”: the lesson Ahab never learned
-   - He asks for Israelite soil and pardon for bowing in Rimmon’s temple; Elisha says “Go in peace”
+   - Naaman asks for Israelite soil and pardon for bowing in Rimmon’s temple; Elisha says “Go in peace”
    - God lets people begin at the beginning, like the thief on the cross (Luke 23:42–43), then grow along the walk
 3. Gehazi’s greed (5:20–27)
    - He chases Naaman for silver and clothes, then lies to Elisha

@@ -14,7 +14,7 @@
    - Six men come from the upper north gate, each with a “weapon of destruction” (echoing the destroyer of the Passover, Exodus 12:23; compare 2 Samuel 24:16) and a “shattering weapon” (a war club, compare Jeremiah 51:20).
    - Among them, a man in linen with a scribe’s writing kit at his side. Linen marks priests and heavenly beings; these are legitimate temple officers, unlike the intruders of chapter 8.
    - Interpretations: Jewish tradition saw Gabriel; some Christians saw Christ (William Greenhill: king, priest and prophet); a Qumran text (the Damascus Document) already linked the mark to the messianic age.
-   - They stand beside the bronze altar (moved aside by Ahaz, 2 Kings 16:14). The glory moves to the threshold of the temple (9:3).
+   - The seven men stand beside the bronze altar (moved aside by Ahaz, 2 Kings 16:14). The glory moves to the threshold of the temple (9:3).
 3. The scribe’s commission: the mark (9:4)
    - “Mark the foreheads of those who sigh and groan over all the abominations.” These see evil from God’s point of view.
    - The mark is a *tav*, the last Hebrew letter, shaped like an X in the old script.

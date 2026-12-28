@@ -25,7 +25,7 @@
    - Unlike Egypt’s permanent bondage: six years of service, then freedom at no cost.
    - Causes: destitution or inability to repay theft (22:3). “If you hire” regulates a non-ideal case; it isn’t God’s ideal.
    - Safety nets should prevent it: gleaning, fallow fields, interest-free loans, debt release in sabbath and Jubilee years.
-   - He may come married or single. A wife given by the master is under her own contract. If he chooses to stay permanently, his ear is pierced at the doorpost as a public sign.
+   - The servant may come married or single. A wife given by the master is under her own contract. If he chooses to stay permanently, his ear is pierced at the doorpost as a public sign.
    - Goal: protect the weaker party from exploitation.
 6. Female servants (21:7–11)
    - The amah enters the household through marriage, to the master or his son, which is why she doesn’t simply leave after six years.

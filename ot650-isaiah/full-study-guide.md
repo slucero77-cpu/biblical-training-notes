@@ -368,7 +368,7 @@ Ahaz covered unbelief with pious words. I can do the same, calling my self-relia
    - **Wonderful Counselor:** he needs no adviser (compare 40:13–14). **Mighty God.** **Everlasting Father:** not one who begets gods but one who knows and cares for his children. **Prince of Peace:** not Baal with his thunder mace but the Prince of *shalom*.
    - ***Shalom*** is wholeness, putting things together: in Hebrew you “shalom” a debt when you pay it in full. The world gives only a pause in conflict; Christ makes us whole even in the midst of trouble (John 14:27).
    - Isaiah may not have understood all he foretold, but the Spirit did.
-   - He reigns on David’s throne with justice and righteousness forever; “the zeal (passion) of the Lord of hosts will do this.”
+   - The promised child reigns on David’s throne with justice and righteousness forever; “the zeal (passion) of the Lord of hosts will do this.”
    - **Biblical justice (*mishpat*)** is not mere equal shares but God’s right order and design (the temple was built according to its *mishpat*, its pattern). The coming Judge restores that order, so the Psalms rejoice at his coming.
 3. God’s moral law is the real issue (9:8–10:4)
    - A four-stanza poem against the northern kingdom, each stanza ending, “For all this his anger is not turned away; his hand is still upraised.”
@@ -924,7 +924,7 @@ My temptation is not usually to do something wicked but to make plans without as
    - The stakes are higher than for Ahaz: if Hezekiah trusts God and is shamed, he will die a terrible death.
    - 7–12 begins with no trust and ends with the Messiah’s kingdom; 36–39 begins with trust and ends with mortality and failure.
 2. The field commander’s challenge (ch. 36)
-   - He calls him only “Hezekiah,” never king. “On what do you rest this trust of yours?”
+   - The commander calls the king only “Hezekiah,” never king. “On what do you rest this trust of yours?”
    - **Egypt?** A broken reed that pierces the hand of whoever leans on it (36:6).
    - **Yahweh?** Didn’t Hezekiah remove his high places and altars? (In fact Hezekiah had done exactly what God required; paganism blinds the commander.)
    - **Military hardware?** “I will give you 2,000 horses, if you can put riders on them”: an Assyrian boast in the new cavalry.

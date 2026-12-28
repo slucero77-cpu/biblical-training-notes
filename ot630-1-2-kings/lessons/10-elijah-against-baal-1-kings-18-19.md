@@ -11,7 +11,7 @@
 1. Obadiah, a faithful man in high places (18:1–16)
    - The drought is killing even the horses, Israel’s main weapons
    - Ahab’s palace administrator (likely prime minister) Obadiah secretly feeds a hundred of the Lord’s prophets
-   - Like Ruth in the days of the judges, God has his people even where it looks hopeless
+   - Obadiah is a reminder of Ruth, who was faithful in the dark days of the judges: God has his people even where it looks hopeless
    - Elijah sends Obadiah to tell Ahab he will appear
 2. “Troubler of Israel” (18:17–19)
    - Ahab blames Elijah; Elijah answers that Ahab’s house abandoned the Lord for the Baals

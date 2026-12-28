@@ -34,7 +34,7 @@
 5. Fulfillment in Christ
    - Jesus is the Good Shepherd who knows his sheep and gives abundant life (John 10).
    - Beyond Ezekiel: the shepherd lays down his life for the sheep, echoing Isaiah 53.
-   - He is David’s son, declared Son of God by the resurrection (Romans 1:1–5), God’s signet of peace for the world (John 3:16–17).
+   - Jesus is David’s son, declared Son of God by the resurrection (Romans 1:1–5), God’s signet of peace for the world (John 3:16–17).
    - Israel’s restoration previews new heavens and a new earth.
 
 ## Key terms

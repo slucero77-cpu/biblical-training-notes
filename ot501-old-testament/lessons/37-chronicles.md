@@ -104,7 +104,7 @@ Chronicles shows that God never lost track of his promise, even through long lis
 11. Chronicles leaves out most of the negative material (David’s adultery with Bathsheba and the troubles in his family; Solomon’s foreign wives and idolatry), including only David’s census because it led to the temple site. Its purpose is to present them as models of the faithful king and temple builder, the standard by which later kings are measured, for a community waiting for the true son of David.
 12. The Davidic covenant and his preparations for the temple. After each, David worships: after bringing the ark to Jerusalem, a song of praise (1 Chr 16, drawn from Pss 96, 105, 106); after the temple preparations, a prayer of praise (1 Chr 29). The two underlying themes are kingdom and cult (worship/temple), woven together. (The last part is personal reflection.)
 13. Solomon’s request for wisdom (2 Chr 1:10) at the start, and all the kings of the earth seeking his presence to hear his God-given wisdom (9:23) at the end.
-14. “Chosen”: God “has chosen” Solomon (1 Chr 28:6, 10; 29:1), to be his son and to build the temple. After Solomon the temple was built, and the later kings were measured by David and Solomon; the verb is held back after him, perhaps because the next “chosen” son of David is the Messiah. (The last part is your reflection.)
+14. “Chosen”: God “has chosen” Solomon (1 Chr 28:6, 10; 29:1), to be his son and to build the temple. Solomon built the temple, and the later kings were measured by David and Solomon. No king after Solomon is called “chosen,” perhaps because the next “chosen” son of David is the Messiah. (The last part is your reflection.)
 
 ---
 

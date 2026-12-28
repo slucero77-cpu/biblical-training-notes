@@ -32,7 +32,7 @@
 6. Samuel and the kingship
    - The priesthood is corrupt under Eli’s sons Hophni and Phinehas; the nation needs renewal.
    - Hannah’s song anticipates the whole book: God humbles the proud, exalts the lowly, and will “give strength to his king” (1 Sam 2:10). David’s song (2 Sam 22) answers it.
-   - Israel wanted a king for the wrong reason (to be like the nations), yet God intended a king, much as he used Joseph’s brothers’ sin.
+   - Israel wanted a king for the wrong reason (to be like the nations), yet God intended Israel to have a king. Joseph’s story is similar: his brothers sinned when they sold him, yet God intended it for good.
    - Saul starts well but disobeys like Adam and becomes like the serpent’s offspring trying to kill David. God brings Saul down and raises David, a man after his own heart.
 7. Theological themes
    - Israel needs a righteous king.

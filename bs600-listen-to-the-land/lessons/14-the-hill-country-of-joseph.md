@@ -15,7 +15,7 @@
 2. Shiloh
    - The first resting place of the tabernacle and where Joshua divided the land among the tribes; tucked in a bowl of hills off the ridge road.
    - Judges 21:19 gives directions to it: north of Bethel, east of the Bethel–Shechem road, south of Lebonah. Ancient directions followed the roads, not the compass: you turn off south of Lebonah.
-   - Those directions belong to Judges’ darkest ending. After the crime at Gibeah, the tribes nearly wiped out Benjamin; to save it they seized wives from Jabesh-gilead and from the dancing girls at Shiloh’s vintage festival (Judges 19–21). Saul, from Gibeah and descended from this story, is foreshadowed as the king the people want rather than the king they need.
+   - Those directions belong to Judges’ darkest ending. After the crime at Gibeah, the tribes nearly wiped out Benjamin; to save it they seized wives from Jabesh-gilead and from the dancing girls at Shiloh’s vintage festival (Judges 19–21). Saul came from Gibeah and from Benjamin, the town and tribe in this story, so the story foreshadows him as the king the people want rather than the king they need.
 3. Shechem, between Gerizim and Ebal
    - Abraham may have entered by way of Beth-shan or the Jabbok and Wadi Farah; either way Shechem was his first stop and first altar (Genesis 12:6–7). Jacob came the same way after crossing the Jabbok (Genesis 33:18–20).
    - More stories: Dinah (Genesis 34), Joseph seeking his brothers, a city of refuge, Joseph’s bones buried there (Joshua 24:32), Abimelech (Judges 9), and Joshua’s “choose this day” (Joshua 24:15).

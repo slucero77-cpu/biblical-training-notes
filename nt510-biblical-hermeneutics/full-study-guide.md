@@ -1337,7 +1337,7 @@ Jesus doesn’t ask me to feel warm toward my enemies first; he asks me to do th
 4. Test 3: it conflicts with Jesus’ actions
    - On the cross he provides for his mother (John 19:26–27)
    - “Not peace but a sword” (Matt 10:34) versus “Blessed are the peacemakers”
-   - His Gethsemane prayer was overheard
+   - He says to pray in private (Matt 6:6), yet the disciples overheard his own prayer in Gethsemane
    - “Do not swear at all” (Matt 5:33–37), yet he answers under oath at his trial (Matt 26:63–64; Lev 5:1)
    - The point: be people whose word needs no oath; some Mennonites and Brethren refuse oaths and give their word instead
 5. Test 4: it conflicts with the Old Testament
@@ -2086,7 +2086,7 @@ Good Bible study takes patience: looking up how words were really used instead o
 6. Paul’s terms
    - The works that can’t save earn boasting and put God in debt (Rom 4:2–4): circumcision, the law’s demands, religious calendars (Rom 4:9–12; Gal 2:16; 4:10; 5:2–4)
    - What counts is “faith working through love” (Gal 5:6), which sounds just like James
-   - They use the same words in different senses, so the conflict is far smaller than it appears
+   - James and Paul use the same words in different senses, so the conflict is far smaller than it appears
 
 ### Key terms
 
