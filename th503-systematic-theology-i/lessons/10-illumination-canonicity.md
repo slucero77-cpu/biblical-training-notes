@@ -29,7 +29,7 @@
    - Written by a recognized prophet or apostle (Hebrews took longer because its author is unknown).
    - Written by a close associate of an apostle (Luke and Acts).
    - Truthfulness (Deut 18:20–22).
-   - Faithfulness to earlier Scripture (Hebrews shines here; Luther wrongly doubted James, but it is Paul vs. Paul in Rom 2, not Paul vs. James).
+   - Faithfulness to earlier Scripture (Hebrews shines here; Luther wrongly doubted James for seeming to contradict Paul on justification, but Paul himself speaks in a similar way in Romans 2).
    - Confirmation by Christ or an apostle: Jesus affirmed the Law, Prophets and Psalms (Luke 24:25–27, 44); Peter called Paul’s letters Scripture (2 Pet 3:16; 1 Thess 2:13).
    - Church usage and recognition: the “ring of truth” (J. B. Phillips). The 27 New Testament books were formally affirmed at the Synod of Carthage (397); Hebrews, James, 2 Peter, 2–3 John and Jude took longest.
 6. Why the canon is closed

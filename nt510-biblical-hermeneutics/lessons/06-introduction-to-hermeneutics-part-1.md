@@ -29,11 +29,11 @@
    - Common sense assumes this: to understand Galatians we turn to Romans (same author), not Hemingway; for Acts we turn to Luke.
    - Students want their professor’s words understood as he meant them, and we judge Bible translations by whether they convey what the author meant.
    - The same debate appears in law (does a judge interpret the Constitution’s framers or give the text meaning?), art (the Sistine Chapel restoration) and music (a conductor honoring Mahler’s written notes).
-   - Even arguing against author-meaning assumes it, since the arguer wants to be understood. E. D. Hirsch replied to a critic who said he had been misunderstood with a simple “Thank you.”
+   - Even arguing against author-meaning assumes it, since the arguer wants to be understood. One author who denied that authors determine meaning complained that E. D. Hirsch had misunderstood his work. Hirsch simply replied, “Thank you,” because the complaint showed that the man wanted his own intended meaning respected.
 6. Objections to author-centered meaning
    - The “intentional fallacy” (Wimsatt and Beardsley): we cannot relive an author’s inner experiences. True, but we are not seeking his feelings, only what he meant by his words (a “fire” sign in a theater, a cry for help).
    - Authors may express themselves poorly. Possible, but most writers are competent, and inspiration ensured the biblical authors conveyed what they meant.
-   - Radical historicism: ancient people are too different to understand. Difficult, yes, but not impossible; an anthropologist spent an hour explaining a “people we cannot understand.” Our shared humanity in God’s image bridges the gap.
+   - Radical historicism: ancient people are too different to understand. Difficult, yes, but not impossible; one anthropologist said it is impossible to understand how a remote people in New Guinea think, and then spent nearly an hour explaining how they think. Our shared humanity in God’s image bridges the gap.
 
 ## Key terms
 

@@ -10,7 +10,7 @@
 
 1. Epistles or letters?
    - Epistles are formal, assume no prior relationship and explain things carefully.
-   - Letters build on a shared relationship and are harder for outsiders to understand (Stein’s “we had to have fish again” story).
+   - Letters build on a shared relationship and are harder for outsiders to understand (Stein’s daughter once wrote that they “had to have fish again”; only her family understood, because they remembered the restaurant fire that once sent them next door for fish).
    - So some things, like “baptism for the dead” (1 Cor 15:29), were clear to the first readers but not to us.
    - Romans is more epistle-like; Philemon and Philippians are more letter-like; most of Paul’s writings mix the two.
 2. The normal form of a letter

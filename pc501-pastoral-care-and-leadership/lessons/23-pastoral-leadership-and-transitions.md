@@ -13,12 +13,12 @@
    - Success is measured by what you leave behind, not where you go next.
 2. Be realistic about the grass on the other side
    - Every congregation is full of sinners, led by sinners; Moses, Paul and Jeremiah all had difficult people.
-   - Peterson: we all want to flee to Tarshish instead of doing Nineveh’s daily, assigned work; don’t lust after an “airbrushed” church.
+   - Peterson: we all want to flee to Tarshish like Jonah, instead of doing the daily work God assigned us in our own Nineveh; don’t lust after an “airbrushed” church.
 3. Be honest about tough times
    - Criticism and storms aren’t automatically signs to leave; God often uses them for growth.
    - Longevity builds trust; an outside inquiry may be a test, not a call.
 4. Discover emerging leaders
-   - Disciple someone who could succeed you, as Moses did with Joshua (and Joshua failed to do, leading to Judges).
+   - Disciple someone who could succeed you, as Moses did with Joshua (Joshua failed to do this, and the disorder of the book of Judges followed).
    - Fred Smith’s clues to a successor: proven leadership, vision, constructive discontent, practicality, willingness to take responsibility, finishing well, mental toughness, respect from peers, respect from family, and listening.
    - Delegate (staff meetings, preaching) and help the board value developing future leaders, while leaving the final choice to the church.
 5. Release emerging leaders into ministry

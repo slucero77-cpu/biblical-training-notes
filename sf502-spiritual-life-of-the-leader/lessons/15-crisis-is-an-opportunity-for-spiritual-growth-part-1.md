@@ -20,7 +20,7 @@
    - Beneath them lie the deepest questions: Is God good? Can I abandon my life to him, or has he abandoned me?
    - Any deadly sin can lead to an idolatry crisis, where God intervenes with a severe mercy.
 4. Ministry crises
-   - Resource crises (money) and relational crises (“see how they go for each other’s throats”).
+   - Resource crises (money) and relational crises (instead of “see how they love one another,” it becomes “see how they go for each other’s throats”).
    - Seasons when ministry ebbs; faithfulness does not always equal numerical growth (John 6:66–67), so beware simple success equations.
    - Unexpected disasters (a sewer backup that gutted a sanctuary) and the crises of every person in the flock; a pastor may hear several devastating stories in one day, a load only Christ can bear.
    - Profound fatigue is a major red flag: you start wanting to run from people’s problems.

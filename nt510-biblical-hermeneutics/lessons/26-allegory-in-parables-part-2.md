@@ -30,7 +30,7 @@
    - Don’t build a detailed map of the afterlife from storytelling details
 5. The point
    - Those who won’t listen to Moses and the Prophets won’t be persuaded by a resurrection
-   - John’s Lazarus rose, and leaders plotted to kill him again (John 11–12); Jesus rose, and many still didn’t believe
+   - In John’s Gospel a different Lazarus rose from the dead, and the leaders plotted to kill him (John 11–12); Jesus rose, and many still didn’t believe
    - Scripture is enough for a willing heart; miracles won’t convince an unwilling one
 
 ## Key terms

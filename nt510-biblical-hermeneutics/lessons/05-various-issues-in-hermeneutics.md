@@ -24,12 +24,12 @@
 5. Choosing a Bible for its purpose
    - Reading straight through: NIV, Revised English Bible or New Living Translation. Children: New Living Translation. Pew Bible: NIV or similar.
    - Comparing the Gospels word by word: the RSV is unmatched.
-   - NRSV improvements include Luke 7:47 (her love is the sign, not the cause, of forgiveness), 2 Corinthians 11:25 (“received a stoning”) and Zechariah 3:3.
+   - NRSV improvements include Luke 7:47 (the sinful woman’s love is the sign, not the cause, of her forgiveness), 2 Corinthians 11:25 (“received a stoning”) and Zechariah 3:3.
 6. Committees and footnotes
    - Committee translations are more reliable than one person’s; members check each other.
    - Footnotes and study-Bible notes borrow the authority of the text around them, and readers trust them more than they should. Stein, as a new believer, worried about his salvation over a Scofield note he could not accept.
 7. Case study: Galatians 3:23–28 in six versions
-   - “Before faith came” sounds as if no one had faith before Christ (surprising to Abraham); “before *this* faith came” points to the Christian faith.
+   - “Before faith came” sounds as if no one had faith before Christ (which would have surprised Abraham); “before *this* faith came” points to the Christian faith.
    - Was the law a jailer that held us “until” Christ, or a tutor that led us “to” Christ?
    - Is “in Christ Jesus” describing faith, or where our sonship happens?
    - Did believers “clothe themselves” with Christ (active) or were they “clothed” (passive)?

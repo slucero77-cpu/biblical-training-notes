@@ -15,7 +15,7 @@
    - “Much grass”: the late rains had made the hills briefly green.
    - Twelve baskets left over recall the twelve tribes fed with manna in the wilderness; the crowd made that connection, leading to Jesus’s teaching “I am the bread of life.”
 2. Feeding the 4,000 (Mark 8:1–10)
-   - After the demoniac and Jesus’s return to the Decapolis (Mark 5; 7:31), Jesus again fed a hungry crowd in a desolate place.
+   - Jesus had healed a demoniac in the Decapolis (Mark 5). When he returned there (7:31), he again fed a hungry crowd in a desolate place.
    - The setting is Gentile, without Israelite stories underneath, so the symbolism differs.
    - Seven loaves and seven baskets: Jews spoke of the nations as “the seven nations,” after Deuteronomy 7:1.
    - Jesus provided for Gentiles with the same abundance he showed in Jewish Galilee.

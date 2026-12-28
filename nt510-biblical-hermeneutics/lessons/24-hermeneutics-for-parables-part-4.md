@@ -25,7 +25,7 @@
 4. The prodigal son (Luke 15:11–32): the picture
    - A Jew on skid row: working for a Gentile, feeding pigs, longing for their food
    - “I have sinned against heaven and against you”: the two great commandments; “heaven” reverently stands for God
-   - The father runs to his son, ignoring dignity (a missionary story of a village rejecting a pastor who “walked too fast”)
+   - The father runs to his son, ignoring dignity (Stein tells of a village that rejected a good pastor because he “walked too fast,” which people there saw as undignified)
    - The older brother refuses to say “my brother”: “this son of yours” (15:30)
 5. The prodigal son: the point
    - Main characters: the father and the older brother; the story ends with them, in conversation
@@ -35,7 +35,7 @@
 6. Allegory rejected
    - Tertullian: older son = Jews, younger = Christians, ring = baptism, fatted calf = Christ in the Lord’s Supper
    - Jesus’ hearers couldn’t have seen these meanings, so they aren’t his meaning
-   - A closing story: not every earthly father is as gracious as this one
+   - Stein’s closing story: a runaway son went home as the parable suggests, but his father was furious; not every earthly father is as gracious as the father in the parable
 
 ## Key terms
 

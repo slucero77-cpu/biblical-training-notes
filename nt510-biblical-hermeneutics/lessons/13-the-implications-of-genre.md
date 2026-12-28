@@ -24,7 +24,7 @@
    - “Train up a child” (Prov 22:6) is not a guarantee; godly parents (like Eli) can have wayward children
    - Examples: Prov 3:9–10; 10:3–4; 13:21; 15:1; 22:4, 6, 16
    - Jesus’ proverbs: “Where your treasure is” (Matt 6:21); “All who take the sword” (Matt 26:52); faithful in little (Luke 16:10)
-   - Paul: “Bad company ruins good morals” (1 Cor 15:33), illustrated by a teenager and stolen skis
+   - Paul: “Bad company ruins good morals” (1 Cor 15:33), illustrated by a colleague’s teenage son whose friends led him into stealing skis
 5. Biblical and other proverbs
    - Every culture has proverbs from wise observers of life
    - Biblical proverbs come from wise people who saw life through the lens of God’s revelation

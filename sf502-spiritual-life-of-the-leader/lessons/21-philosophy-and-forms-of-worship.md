@@ -14,7 +14,7 @@
    - Leaders must practice personal worship and “eat what they sell.”
 2. Ancient paths of worship (without making worship formulaic)
    - Respect the church’s various streams, but look for foundational movements.
-   - **Kneel** in loving worship, in heart and where possible in body: acknowledging dependence and Jesus as Teacher and Lord (John 13:13); “it’s your church, your ministry.”
+   - **Kneel** in loving worship, in heart and where possible in body: acknowledging dependence and Jesus as Teacher and Lord (John 13:13); telling him, “It’s your church, your ministry.”
    - **Exalt** God by lifting his name in songs, hymns and praise, affirming his character and grounding our lives on his self-revelation (Ps 136:1).
    - **Come forward to receive** his gifts, above all the Lord’s Supper, laying our lives at his feet.
    - **Go out to serve** God’s mission, empowered by the Spirit.

@@ -697,9 +697,9 @@ Our faith does not rest on passing scholars’ tests, but it is good to know the
 2. **Eleven clues that a saying is exaggerated**
    1. *It is literally impossible:* the log in your eye (Matt 7:3–5); don’t let your left hand know (6:3); swallowing a camel (23:24).
    2. *It conflicts with Jesus’ other teaching:* “hate father and mother” (Luke 14:26) versus “love your enemies”; pray in your closet (Matt 6:6) versus “*Our* Father”; “do what the Pharisees say” (23:2–3) in a chapter of woes against them.
-   3. *It conflicts with Jesus’ own actions:* he cared for his mother from the cross; his prayer in Gethsemane was overheard; “not peace but a sword” (10:34) versus “blessed are the peacemakers.”
+   3. *It conflicts with Jesus’ own actions:* “hate father and mother” versus his care for his mother from the cross; pray in your closet versus his prayer in Gethsemane, which the disciples overheard; “not peace but a sword” (10:34) versus “blessed are the peacemakers.”
    4. *It conflicts with the Old Testament:* “hate father and mother” versus “honor your father and mother.” Jesus answered under a lawful oath at his trial (26:63–64), so “do not swear at all” (5:33–37) means a person of character shouldn’t need oaths.
-   5. *It conflicts with the rest of the New Testament:* God swears an oath (Heb 6:16–18); “give to everyone who asks” (Matt 5:42) versus “if anyone will not work, let him not eat” (2 Thess 3:10).
+   5. *It conflicts with the rest of the New Testament:* “do not swear at all” versus God himself swearing an oath (Heb 6:16–18); “give to everyone who asks” (Matt 5:42) versus “if anyone will not work, let him not eat” (2 Thess 3:10).
    6. *Another evangelist interprets it non-literally:* Matthew renders “hate” as “loves more than me” (10:37). Matthew’s exception clause on divorce (19:9) and Paul’s case of desertion (1 Cor 7:15) show the saying allows exceptions.
    7. *It wasn’t literally fulfilled:* “not one stone upon another” (Mark 13:2); some Herodian stones still stand, yet everyone in AD 70 saw it fulfilled.
    8. *Literal obedience wouldn’t reach the goal:* plucking out an eye (Matt 5:29–30) doesn’t stop lust. The point: no sin is worth hell.
@@ -754,7 +754,7 @@ Jesus’ exaggerations are not loopholes but megaphones. “Hate your family” 
 
 ### Outline
 
-1. **Why study forms?** They show Jesus’ intellectual brilliance (he is worthy of worship); naming a form helps us notice it (like learning the name “hosta”); hard sayings honor us as thinkers (“eat your own fruit”); and memorable forms aid memory, so memorize Scripture.
+1. **Why study forms?** They show Jesus’ intellectual brilliance (he is worthy of worship); naming a form helps us notice it (as when a friend told the speaker the name of a common plant, the hosta, and he then began to see it everywhere); hard sayings honor us as thinkers (working one out yourself is like eating your own fruit instead of letting someone else eat it for you); and memorable forms aid memory, so memorize Scripture.
 2. **Puns:** gnat and camel in Aramaic (Matt 23:24); Peter and rock (16:18); wind and Spirit, one word (John 3:8); “let the dead bury their dead” (Luke 9:60); “ears to hear” (Mark 4:9); save and lose (Mark 8:35).
 3. **Proverbs** (popular wise sayings): “where your treasure is” (Matt 6:21); “each day has enough trouble” (6:34); “all who take the sword will perish by the sword” (26:52).
 4. **Riddles** (deliberately puzzling): the kingdom “suffers violence” (Matt 11:12); “destroy this temple” (Mark 14:58; John 2:19–22), understood only after the resurrection; “the third day I finish my course” (Luke 13:32–33).
@@ -796,7 +796,7 @@ Matt 23:23–24 · Matt 16:18 · John 3:5–8 · Luke 9:59–60 · Mark 4:9 · M
 
 ### So what for my faith?
 
-Jesus did not just say true things; he said them brilliantly, in ways that stick and make us think. Take his hard sayings as invitations to wrestle and “eat your own fruit,” and store his words in memory so the Spirit can connect them as you read the rest of Scripture.
+Jesus did not just say true things; he said them brilliantly, in ways that stick and make us think. Take his hard sayings as invitations to wrestle and work out the meaning yourself, and store his words in memory so the Spirit can connect them as you read the rest of Scripture.
 
 ### Answer key
 
@@ -887,7 +887,7 @@ The Good Samaritan is not a quaint moral tale; it shatters our ideas of who is �
    - *When someone was saved through an allegorical sermon:* they were saved by the true gospel read into the text. Better to preach the gospel where it is actually found.
 2. **Hidden treasure and the pearl (Matt 13:44–46).** Don’t press the treasure-finder’s questionable ethics; the pearl merchant has none. The point: the kingdom is worth everything.
 3. **Ten virgins (Matt 25:1–13).** The wise refuse to share oil, but they are the heroes. The point: be ready, for you don’t know the day or hour. Readers of Matthew 1–24 already know what readiness means. (Stein’s story: a preacher urged “don’t be like those who wouldn’t share” and missed the point.)
-4. **Unjust steward (Luke 16:1–9).** He is called dishonest *after* cutting the bills, and is praised for shrewdness, not honesty: he saw judgment coming and prepared. Jesus’ hearers face God’s judgment; are they ready? Use “unrighteous mammon” (worldly money) so that when it fails you are received into eternal dwellings (John D. Rockefeller “left it all”).
+4. **Unjust steward (Luke 16:1–9).** He is called dishonest *after* cutting the bills, and is praised for shrewdness, not honesty: he saw judgment coming and prepared. Jesus’ hearers face God’s judgment; are they ready? Use “unrighteous mammon” (worldly money) so that when it fails you are received into eternal dwellings (when the rich man John D. Rockefeller died, he “left it all”).
 5. **Laborers in the vineyard (Matt 20:1–16).** Irenaeus and Origen read the hiring hours as eras of salvation history. But the 3rd, 6th and 9th-hour workers drop out of the story.
 6. **Four sub-rules for finding the main point**
    1. *Who are the two main characters?* Here, the owner and the first-hour workers.
@@ -1068,7 +1068,7 @@ We live between D-Day and V-Day. The decisive victory is won: the Spirit is ours
 4. **Abba.** Jesus prays “Abba, Father” (Mark 14:36). Greek-speaking Gentile churches still cried “Abba!” (Gal 4:6; Rom 8:15), which only makes sense if Jesus taught it. Joachim Jeremias found no Jewish prayer addressing God as Abba before the Middle Ages (criterion of dissimilarity). On the cross Jesus prays “Eloi, Eloi” (Mark 15:34), quoting Psalm 22.
    - Stein retracted his earlier “Abba = Daddy” claim (after James Barr): adults also used Abba. It is intimate, but best translated “Father.”
 5. **Not universal fatherhood.** 19th-century liberalism taught “the fatherhood of God and the brotherhood of man.” But Jesus spoke of God as Father almost only to his disciples (Bruce Metzger: only one of 165+ instances is addressed to crowds, Matt 23:9). It is the privilege of those who belong to Jesus.
-6. **The Lord’s Prayer (Luke 11:1–4).** Like John’s prayer for his disciples, it identifies Jesus’ followers, so it is not a universal prayer for everyone (Stein’s public-school memory). Structure: “Father,” then three “thy” petitions (name, kingdom, will “on earth as in heaven”) in synonymous parallelism, all looking to the end of history; then “we/us” petitions (bread, forgiveness, temptation). Compare *Maranatha*, “Come, Lord Jesus” (1 Cor 16:22; Rev 22:20). How central is Jesus’ return in our prayers?
+6. **The Lord’s Prayer (Luke 11:1–4).** Like the prayer John the Baptist gave his disciples, it identifies Jesus’ followers, so it is not a universal prayer for everyone. Structure: “Father,” then three “thy” petitions (name, kingdom, will “on earth as in heaven”) in synonymous parallelism, all looking to the end of history; then “we/us” petitions (bread, forgiveness, temptation). Compare *Maranatha*, “Come, Lord Jesus” (1 Cor 16:22; Rev 22:20). How central is Jesus’ return in our prayers?
 7. **Jesus’ unique sonship.** “My Father and your Father, my God and your God” (John 20:17). He never says “our Father” together with the disciples. He is Son by nature; we are sons by adoption.
 8. **Reverence and intimacy together.** Jesus avoided God’s name (“heaven,” the divine passive) yet taught us to say Abba. Don’t average them into something neither reverent nor intimate. Be careful with casual phrases like “Oh my God.”
 9. **Gender language.** Stein writes inclusively about people but will not abandon “Father” for God, because Jesus taught it and the church has prayed it for almost 2,000 years.
@@ -1404,7 +1404,7 @@ The Gospels invite me to approach Jesus with honest openness, not with my conclu
 2. The problem of Quirinius (Luke 2:2)
    - Quirinius is known as governor of Syria in AD 6, about a decade too late.
    - Possible answers: he commanded Roman forces in the region during the Homonadenses revolt (around 6 BC); or Luke’s “first enrollment” implies an earlier census before the famous one in AD 6.
-   - Stein’s approach: admit the difficulty, don’t force it, and wait for more evidence (like his sabbatical that was truly in both “Germany” and “Switzerland”).
+   - Stein’s approach: admit the difficulty, don’t force it, and wait for more evidence (like the village where he spent his sabbatical, which sounds like a contradiction but really was in both Germany and Switzerland).
 3. The massacre of the innocents
    - No outside record, but Bethlehem was small (perhaps about 20 boys), and our sources on Herod are limited.
    - It fits Herod perfectly: he killed his brother-in-law, mother-in-law, wife’s grandfather, two wives and three sons. The Roman quip: better to be Herod’s pig than his son.
@@ -1624,7 +1624,7 @@ Jesus’ temptations mirror my own: to use what I have for myself, to demand tha
    - **Three events:** Jesus is transfigured (*metamorphoō*); Moses and Elijah appear and (Luke) speak of his departure; the voice speaks from the cloud.
    - **For the disciples:** “transfigured before them,” “appeared to them,” “This is my Son” (not “You are”). The Transfiguration was to the disciples what the baptism was to Jesus.
    - **Peter’s error:** three booths put Jesus on a par with Moses and Elijah; the voice corrects him: “This is my beloved Son.”
-   - **Tie to Caesarea Philippi:** “Listen to him” rebukes Peter’s refusal to hear about the cross, and confirms his confession.
+   - **Tie to Caesarea Philippi:** “Listen to him” rebukes Peter’s refusal to hear about the cross, and the Father’s voice confirms Peter’s confession.
    - **What it was:** either Jesus’ pre-existent glory breaking through (John 1:14) or a preview of his future glory at his return. Stein prefers the second, supported by 2 Peter 1:16–18 and Mark 9:1 (some will see the kingdom come with power).
 
 ### Key terms
@@ -1841,7 +1841,7 @@ Just as Israel said “*we* were slaves in Egypt,” the Lord’s Supper lets me
    - A large crowd: chief priests’ representatives, temple police, servants and (John 18:3, 12) a Roman cohort with a tribune, enough force to prevent resistance.
    - At night, among olive trees, they needed someone to identify him; Judas did so with the customary kiss for a teacher.
 5. Jesus the Zealot?
-   - “Let him who has no sword buy one” (Luke 22:36) was used to claim Jesus was a revolutionary (S. G. F. Brandon). But “It is enough” to two swords means “enough of this.” The saying is a parable about readiness for spiritual conflict; it contradicts “blessed are the peacemakers,” turning the other cheek and going the second mile.
+   - “Let him who has no sword buy one” (Luke 22:36) was used to claim Jesus was a revolutionary (S. G. F. Brandon). But “It is enough” to two swords means “enough of this.” The saying is a parable about readiness for spiritual conflict; the revolutionary reading contradicts “blessed are the peacemakers,” turning the other cheek and going the second mile.
 
 ### Key terms
 
@@ -1911,7 +1911,7 @@ Jesus did not pretend to be unafraid, and I don’t have to either. Faith is not
    - The Gospels do place responsibility on certain Jewish leaders. Raymond Brown’s major study said so, and his Jewish scholar friends agreed it was how it happened.
    - But never say “the Jews killed Jesus”: Mary, the disciples and Jesus himself were Jews, and no one bears guilt for ancestors’ sins.
    - Theologically, Jesus could have called legions of angels; he died for us.
-   - Pilate can’t be romanticized: he knowingly condemned an innocent man. (Stein recalls the film *Judgment at Nuremberg*: it “came to that” the first time an innocent man was condemned.)
+   - Pilate can’t be romanticized: he knowingly condemned an innocent man. (Stein recalls the film *Judgment at Nuremberg*, where a judge says he never knew it would come to that and is told it “came to that” the first time he condemned an innocent man.)
 
 ### Key terms
 

@@ -29,7 +29,7 @@
 5. The spies (Num 13–14)
    - The wilderness was a test (Deut 8:2), like Adam in the garden and Jesus after his baptism.
    - Joshua and Caleb trust that “the LORD is with us”; the ten see giants and themselves as grasshoppers.
-   - Israel tested God ten times; one year for each of the 40 days of spying.
+   - Israel tested God ten times. The 40-year sentence was one year for each of the 40 days of spying.
 6. Numbers as the gospel promised beforehand
    - Israel had manna, quail and water and still failed; Jesus fasted 40 days and obeyed.
    - God’s presence now dwells by the Spirit in each believer (1 Cor 6:19). Like Abraham and Israel, we live between promise and fulfillment, as wandering tabernacles in the wilderness of this world.

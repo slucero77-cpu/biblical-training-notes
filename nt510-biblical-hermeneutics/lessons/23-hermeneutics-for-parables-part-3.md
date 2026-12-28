@@ -23,7 +23,7 @@
    - About to be fired, he cuts the debtors’ bills to win friends
    - Interpreters strain to make him honest, but the master commends his shrewdness, not his honesty
    - The point: judgment is coming; be as wise in preparing for it as this scoundrel was (compare Heb 9:27)
-   - Luke’s application: be faithful stewards, for wealth will fail (16:9); “How much did he leave?” “Everything.”
+   - Luke’s application: be faithful stewards, for wealth will fail (16:9); when a rich man dies and someone asks how much he left, the answer is “Everything.”
 5. The lost sheep: Luke 15:3–7 and Matthew 18:12–14
    - Luke: the sheep is “lost”; joy over a sinner who repents. Jesus defends eating with tax collectors and sinners
    - Matthew: the sheep “goes astray”; the Father does not want one of these “little ones” (believers, 18:6, 10) to perish

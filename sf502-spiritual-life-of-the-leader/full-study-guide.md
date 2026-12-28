@@ -615,7 +615,7 @@ My first calling is to follow Jesus, whatever role I hold. I should check each o
    - Gordon MacDonald’s *Ordering Your Private World* and *Rebuilding Your Broken World* show both the danger and the road back.
 2. The spiritual cancer of depreciation
    - On Sandia Peak a tour group, facing a horizon over a hundred miles wide, fixed on one thin pencil line of smoke; complaining narrows God’s goodness to what is wrong until the line fills the whole sky.
-   - Michal is the case study: truly victimized (given to Paltiel, then torn from him while he followed weeping), she faced a forced detachment crisis.
+   - Michal is the case study: truly victimized (her father Saul took her from David and gave her to Paltiel; later David had her taken back while Paltiel followed weeping), she faced a forced detachment crisis.
    - No one can take away the basic freedom to say yes to what God asks you to go through; Adrian van Kaam learned this in the Dutch hunger winter of 1944–45.
    - Michal instead despised David as he danced before the ark; bitterness ate her alive, and she remained barren, a picture of a life without fruit.
    - Martyn admits his own flash of rage at a reckless driver and the need to turn anger into prayer for those he might resent.
@@ -1033,7 +1033,7 @@ I will write down one “I’ll be happy if...” script I’ve been holding, la
    - Beneath them lie the deepest questions: Is God good? Can I abandon my life to him, or has he abandoned me?
    - Any deadly sin can lead to an idolatry crisis, where God intervenes with a severe mercy.
 4. Ministry crises
-   - Resource crises (money) and relational crises (“see how they go for each other’s throats”).
+   - Resource crises (money) and relational crises (instead of “see how they love one another,” it becomes “see how they go for each other’s throats”).
    - Seasons when ministry ebbs; faithfulness does not always equal numerical growth (John 6:66–67), so beware simple success equations.
    - Unexpected disasters (a sewer backup that gutted a sanctuary) and the crises of every person in the flock; a pastor may hear several devastating stories in one day, a load only Christ can bear.
    - Profound fatigue is a major red flag: you start wanting to run from people’s problems.
@@ -1319,7 +1319,7 @@ I will rate my life this week in each sphere (time alone with God, relationships
 1. Who is a leader?
    - Anyone following Jesus may be placed in leadership, which in the kingdom always means service.
    - Martyn and a colleague interviewed pastors worldwide for a discipleship project and found that many could not articulate a biblical “job description” for their leadership.
-   - Without that clarity, a leader’s spiritual life is like the Red River of his youth: a mile wide and two inches deep.
+   - Without that clarity, a leader’s spiritual life is like the Red River of Martyn’s youth: a mile wide and two inches deep.
    - The course now turns from anthropology to ecclesiology: what God wants his church to be about.
 2. The most important thing
    - Jesus said: love the Lord your God with all your heart, soul and mind, and your neighbor as yourself (Matt 22:37–40); loving God and worshiping God converge.
@@ -1395,7 +1395,7 @@ I will spend time in Scripture this week simply to know and love God, not to pre
    - *Proskyneō* (about 59 times) means to kneel or bow before another in honor, as the disciples did before the risen Jesus (Matt 28:9); this worship goes to God alone (Matt 4:10).
    - *Latreuō* means the service we owe God: rescued to serve him without fear in holiness and righteousness all our days (Luke 1:74–75).
    - Leaders who work 60–90 hours a week but spend little time receiving God’s love have lost this service; sitting at Jesus’ feet like Mary is our duty.
-   - Hebrews 12:28 (acceptable worship with reverence and awe) and Romans 12:1 (bodies as living sacrifices) reject Sunday-only dualism; leaders must “eat what they sell.”
+   - Hebrews 12:28 (acceptable worship with reverence and awe) and Romans 12:1 (bodies as living sacrifices) reject Sunday-only dualism; leaders must “eat what they sell,” that is, live out the worship they call others to.
    - N. T. Wright: worship is love on its knees before the beloved.
 2. Worship as a religious commodity
    - Tim Keller (*Center Church*) notes the assumption that religion exists to supply spiritual goods for individual needs; freedom from guilt is a byproduct, but making it the primary goal inverts worship.
@@ -1472,7 +1472,7 @@ Next time I gather for worship I will come as a participant, not a spectator, an
    - Leaders must practice personal worship and “eat what they sell.”
 2. Ancient paths of worship (without making worship formulaic)
    - Respect the church’s various streams, but look for foundational movements.
-   - **Kneel** in loving worship, in heart and where possible in body: acknowledging dependence and Jesus as Teacher and Lord (John 13:13); “it’s your church, your ministry.”
+   - **Kneel** in loving worship, in heart and where possible in body: acknowledging dependence and Jesus as Teacher and Lord (John 13:13); telling him, “It’s your church, your ministry.”
    - **Exalt** God by lifting his name in songs, hymns and praise, affirming his character and grounding our lives on his self-revelation (Ps 136:1).
    - **Come forward to receive** his gifts, above all the Lord’s Supper, laying our lives at his feet.
    - **Go out to serve** God’s mission, empowered by the Spirit.
@@ -1627,7 +1627,7 @@ I will name one “crown” I like to hold onto, an achievement, title or recogn
    - Content plus practice: like teaching a child to ride a bike, you must get people on the bike and stay with them.
 4. Few leaders can articulate the faith
    - Martyn’s surveys found strikingly few leaders who could clearly state core doctrines or who preached and taught from them.
-   - Example: a successful engineer, active for 15 years in an excellent church (Alpha, small groups, Christian practices at work), still could not explain justification, new birth, sanctification, the Trinity or the atonement, or the whole biblical story from Genesis’ wedding to Revelation’s; he should not have needed seminary to learn the basics.
+   - Example: a successful engineer, active for 15 years in an excellent church (Alpha, small groups, Christian practices at work), still could not explain justification, new birth, sanctification, the Trinity or the atonement, or the whole biblical story from Genesis’ wedding to Revelation’s; a believer like that should not need seminary to learn the basics.
    - This is a global problem, even where churches grow rapidly.
    - Leaders’ spiritual lives must rest on classic, consensual orthodox doctrine hammered out by the early councils, and they must equip others in practice.
    - Willard (*The Divine Conspiracy*): non-discipleship is the elephant in the church; moral failures and similarity to non-Christians are only symptoms, and splitting believers into devoted disciples and consumers has been accepted since the church became the state religion.
@@ -1761,7 +1761,7 @@ I will stop thinking of myself as someone who goes to church and start acting as
    - Aim for maturity in Christ and participation in God’s mission; low expectations produce low results (“never call an offering small”).
    - Pastors often object that people are too busy; usually the pastor doesn’t want the high bar. Jesus asks for our whole lives.
    - A. B. Bruce (*The Training of the Twelve*, 1871): the mirrors that reflect Christ must be finely polished, and Jesus gave supreme importance to training the Twelve.
-   - Love the whole, disciple the few: Jesus served crowds but trained a small group (a Japanese student spoke of rejoicing over “one fruit” in a lifetime).
+   - Love the whole, disciple the few: Jesus served crowds but trained a small group (a student from Japan told Martyn that seeing “one fruit,” one person come to Christ in a lifetime, is something to rejoice over there).
    - Don’t stop at public proclamation; follow Jesus in the Sermon on the Mount and in the home, on the road and in small conversations.
    - Wesley preached in fields and squares but put converts in societies and small groups; George Whitefield, the greater preacher, lamented that his converts became “a rope of sand.”
    - High-bar standards: intentionality; set, frequent meetings over a long time (we never graduate from discipleship); daily requirements built on the means of grace (prayer, Scripture, weekly Communion, small group, weekly fasting, works of mercy, a minimum of giving); and loving accountability under a covenant built around devotional living, relational strengthening, vocational serving and temple nurturing.

@@ -26,7 +26,7 @@
    - Psalm 150: praise God with every instrument, including ones the psalmist never knew
    - Jesus applies Isaiah 29:13 to the Pharisees (Mark 7:1–23); the Gospel writers’ lists of vices draw out inspired implications
 5. Limits and cautions
-   - Not everything a reader draws from a text is a valid implication (Stein’s Sabbath example of a misapplied rule)
+   - Not everything a reader draws from a text is a valid implication
    - The calming of the storm teaches that Jesus is Lord over our storms, a fair implication of who he is
    - Acts 1:8 gives the church’s mission; specific personal callings come through the Spirit’s guidance, not by reading oneself into the text
 

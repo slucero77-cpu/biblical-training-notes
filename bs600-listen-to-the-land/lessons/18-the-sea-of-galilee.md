@@ -22,7 +22,7 @@
    - In the first century the shore is crowded: Tiberias, being built by Herod Antipas and named for the emperor; Capernaum; Bethsaida (a fishing village later a Greek city); Hippos (Susita), a Decapolis city on a hill; Magdala; Chorazin; and Kursi, perhaps where the pigs ran into the sea. By then the international road ran around the north shore.
 5. Capernaum
    - Right on the water near the road: fishermen, basalt houses, and large basalt olive crushers and grain mills, probably made for export.
-   - Jesus’s warning about a heavy millstone (literally a donkey-turned millstone) would have pointed at objects they saw daily (Matthew 18:6).
+   - Jesus’s warning about a heavy millstone (literally a donkey-turned millstone) would have pointed at objects his listeners saw daily (Matthew 18:6).
    - The white limestone synagogue (about the 4th century) stands on basalt foundations with first-century coins beneath, likely the synagogue where Jesus taught, which a centurion helped fund (Luke 7:5). A church built on stilts preserves what was likely Peter’s house.
    - Capernaum sat at a border, so tax collectors were there, like Matthew (Matthew 9:9).
 6. Three worlds around one lake

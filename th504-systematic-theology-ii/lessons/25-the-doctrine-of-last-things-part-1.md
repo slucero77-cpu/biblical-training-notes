@@ -20,7 +20,7 @@
 3. Physical death
    - Human death entered through sin (Gen 2:16–17; Rom 5:12); this does not require that no plant or animal life ever ended before the fall.
    - Death is final: “it is appointed for man to die once, and after that comes judgment” (Heb 9:27). No reincarnation and no post-mortem evangelism (a “second chance” view held by Clark Pinnock).
-   - Luke 16:19–31: a great chasm is fixed between the rich man and Lazarus, so no one crosses. This contradicts Lewis’s picture in *The Great Divorce*, which rests on libertarian freedom. The unrighteous are kept under punishment until judgment (2 Pet 2:9).
+   - Luke 16:19–31: a great chasm is fixed between the rich man and Lazarus, so no one crosses. This contradicts C. S. Lewis’s picture in *The Great Divorce*, where people in hell may still choose heaven, which rests on libertarian freedom. The unrighteous are kept under punishment until judgment (2 Pet 2:9).
 4. Death and the afterlife
    - Death separates body and soul; persons continue to exist forever, and all, believers and unbelievers, will be raised bodily.
    - Sheol in the Old Testament is the grave or realm of the dead (Gen 37:35); the righteous will not be abandoned there (Ps 16:10; Ps 49:14–15), a seed of resurrection hope.

@@ -217,7 +217,7 @@ When Jesus says “your sins are forgiven,” he speaks for God himself, because
    - He learned his identity and mission mainly through Scripture, with the Spirit opening his eyes, and also through prayer (as before choosing the Twelve). He was a real baby, not one who “no crying he made.”
    - Jesus had the Spirit, while the disciples received the Spirit at Pentecost (John 7:39).
    - Weakness and frailty: he wept (John 11:35), slept, hungered after fasting (Luke 4), and suffered agony.
-   - He bled and died (John 19:30–34). He became mortal so he could die, since God as God cannot die; Ware sings “that thou my Lord shouldst die for me.”
+   - He bled and died (John 19:30–34). He became mortal so he could die, since God as God cannot die; so in the hymn “And Can It Be,” Ware sings “that thou my Lord shouldst die for me” instead of “my God.”
 4. The permanence of his humanity
    - He will return bodily (Acts 1:11), reign on David’s throne forever (2 Sam 7), and we reign with him (Rev 21–22).
    - So he took on our humanity, and perhaps its limits, forever.
@@ -308,7 +308,7 @@ Jesus did not live his perfect life by leaning on his deity. He lived as a man, 
    - By never giving in, he felt temptation’s full weight. We often yield just to end the pressure; Jesus endured to the end, as in Gethsemane.
 5. The key distinction: why he could not sin vs. why he did not sin
    - He could not sin because he is God. He did not sin because, as a man, he resisted.
-   - The calculator in 1400: getting 100% with the calculator kept in your pocket.
+   - Picture a math student in the year 1400 who has a pocket calculator but never takes it out, and still scores 100%. The calculator is not the reason for the score; in the same way, Christ’s deity is not the reason he did not sin.
    - The long-distance swimmer with a rescue boat behind him: he could not drown because of the boat; he did not drown because he swam.
    - His resources as a man: the Word (he astonished the teachers at twelve and answered Satan with Scripture), the Spirit (Isa 11:2, like the fruit of the Spirit in Gal 5:22–23), and prayer.
    - Luke stresses that Jesus lived by the Spirit; in Acts that same Spirit is given to the church.
@@ -1955,7 +1955,7 @@ My baptism declares that I belong to Christ and am not my own, so I can wake eac
 3. Physical death
    - Human death entered through sin (Gen 2:16–17; Rom 5:12); this does not require that no plant or animal life ever ended before the fall.
    - Death is final: “it is appointed for man to die once, and after that comes judgment” (Heb 9:27). No reincarnation and no post-mortem evangelism (a “second chance” view held by Clark Pinnock).
-   - Luke 16:19–31: a great chasm is fixed between the rich man and Lazarus, so no one crosses. This contradicts Lewis’s picture in *The Great Divorce*, which rests on libertarian freedom. The unrighteous are kept under punishment until judgment (2 Pet 2:9).
+   - Luke 16:19–31: a great chasm is fixed between the rich man and Lazarus, so no one crosses. This contradicts C. S. Lewis’s picture in *The Great Divorce*, where people in hell may still choose heaven, which rests on libertarian freedom. The unrighteous are kept under punishment until judgment (2 Pet 2:9).
 4. Death and the afterlife
    - Death separates body and soul; persons continue to exist forever, and all, believers and unbelievers, will be raised bodily.
    - Sheol in the Old Testament is the grave or realm of the dead (Gen 37:35); the righteous will not be abandoned there (Ps 16:10; Ps 49:14–15), a seed of resurrection hope.
@@ -2046,7 +2046,7 @@ Because my destiny is set at death and everyone I meet is headed for glory or ru
    - Dispensationalists see it as God keeping his Old Testament promises to Israel: the land, the Messiah reigning in Jerusalem, the new covenant (Jer 31; Ezek 36–37; Isa 2; Isa 19), with Gentiles sharing in it. Progressive dispensationalists see these promises partly fulfilled in the church now and fully in the future.
    - Traditional dispensationalism viewed the church age as a “parenthesis” after Israel rejected the kingdom (Matt 21:43).
    - Prophecy often merges first and second comings into one picture (Isa 61:1–2 quoted in Luke 4:18–19; Isa 9:6–7).
-   - Ware’s confidence: about 85% on premillennialism, about 52% on pretribulationism. Don’t make the timing of the rapture a test of fellowship; that happened because it became a proxy for literal interpretation.
+   - Ware’s confidence: about 85% on premillennialism, about 52% on pretribulationism. Don’t make the timing of the rapture a test of fellowship; that happened in the past because the issue became a stand-in for literal interpretation.
 7. Final judgment
    - Everyone, believer and unbeliever, is judged according to works.
    - Unbelievers receive proportionate punishment (Matt 13:39–42; Luke 12:47–48; Matt 11:21–24).

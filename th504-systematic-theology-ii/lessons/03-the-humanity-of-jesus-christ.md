@@ -22,7 +22,7 @@
    - He learned his identity and mission mainly through Scripture, with the Spirit opening his eyes, and also through prayer (as before choosing the Twelve). He was a real baby, not one who “no crying he made.”
    - Jesus had the Spirit, while the disciples received the Spirit at Pentecost (John 7:39).
    - Weakness and frailty: he wept (John 11:35), slept, hungered after fasting (Luke 4), and suffered agony.
-   - He bled and died (John 19:30–34). He became mortal so he could die, since God as God cannot die; Ware sings “that thou my Lord shouldst die for me.”
+   - He bled and died (John 19:30–34). He became mortal so he could die, since God as God cannot die; so in the hymn “And Can It Be,” Ware sings “that thou my Lord shouldst die for me” instead of “my God.”
 4. The permanence of his humanity
    - He will return bodily (Acts 1:11), reign on David’s throne forever (2 Sam 7), and we reign with him (Rev 21–22).
    - So he took on our humanity, and perhaps its limits, forever.

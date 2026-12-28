@@ -32,7 +32,7 @@
    - Enthronement: Yahweh as King (throne, reign).
    - Royal: focus on the king.
    - Zion songs: longing for the place where the King dwells (“How lovely is your dwelling place”).
-   - Songs of trust: extra strength for the trust step of lament.
+   - Songs of trust: the “trust” step of a lament, expanded into a whole psalm.
    - Wisdom (*maskil*): two ways, life and death.
    - Salvation history: Ps 78; 105 (God’s faithfulness); 106 (Israel’s unfaithfulness).
    - Torah psalms: 1, 19, 119.

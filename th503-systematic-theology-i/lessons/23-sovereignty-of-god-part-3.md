@@ -19,7 +19,7 @@
 3. Assyria (Isaiah 10:5–15)
    - Assyria is the “rod of my anger,” sent and commissioned by God to judge Israel, yet it does not intend God’s will; it acts from pride and greed.
    - God judges justly; Assyria sins. Then God punishes Assyria’s arrogant heart.
-   - Arminian answers (God coerces, or God uses foreknowledge plus permission, as in Jack Cottrell’s *God the Ruler*) fall short. Simple foreknowledge gives God no room to act, since his own responses are foreknown too; and permission of uncontrollable libertarian choices can’t guarantee God’s will. Tozer’s ship analogy fails: what if passengers sink the ship?
+   - Arminian answers (God coerces, or God uses foreknowledge plus permission, as in Jack Cottrell’s *God the Ruler*) fall short. Simple foreknowledge gives God no room to act, since his own responses are foreknown too; and permission of uncontrollable libertarian choices can’t guarantee God’s will. A. W. Tozer pictured God’s rule as a ship sure to reach its port while the passengers do as they like on deck. Ware says the picture fails: what if the passengers decide to blow up the ship?
 4. Inspiration and the cross
    - Scripture is fully human and fully divine (2 Tim 3:16; 2 Pet 1:21). Libertarian freedom would make the authors either uncontrollable or puppets; compatibilism lets both be true.
    - Jesus was delivered “by the predetermined plan and foreknowledge of God,” yet nailed to the cross “by the hands of godless men” (Acts 2:23). Herod, Pilate, Gentiles and Israel did “whatever your hand and your purpose predestined to occur” (Acts 4:27–28; Isa 53:10; Matt 26:39).
@@ -28,7 +28,7 @@
    - Determinative will (strong causation): God works directly in people to bring about good, such as regeneration and good works (Eph 2:10). He gets all the credit.
    - Permissive will (weak causation): God is equally in control, but brings about evil indirectly by permitting what he could prevent, for good reasons, such as Joseph’s brothers, Assyria and the cross.
    - This asymmetry is essential: good comes by God’s direct work; evil by his permission.
-   - Compatibilist middle knowledge: since choices flow from desires and circumstances, God knows what people would do in any setting (for example, whether the dreams would provoke the brothers) and arranges circumstances so their free, culpable choices fulfill his plan.
+   - Compatibilist middle knowledge: since choices flow from desires and circumstances, God knows what people would do in any setting (for example, whether Joseph’s dreams would provoke his brothers) and arranges circumstances so their free, culpable choices fulfill his plan.
    - God’s foreknowledge is not “simple”: he foreknows what he has decreed.
 
 ## Key terms

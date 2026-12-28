@@ -12,9 +12,9 @@
 2. **Eleven clues that a saying is exaggerated**
    1. *It is literally impossible:* the log in your eye (Matt 7:3–5); don’t let your left hand know (6:3); swallowing a camel (23:24).
    2. *It conflicts with Jesus’ other teaching:* “hate father and mother” (Luke 14:26) versus “love your enemies”; pray in your closet (Matt 6:6) versus “*Our* Father”; “do what the Pharisees say” (23:2–3) in a chapter of woes against them.
-   3. *It conflicts with Jesus’ own actions:* he cared for his mother from the cross; his prayer in Gethsemane was overheard; “not peace but a sword” (10:34) versus “blessed are the peacemakers.”
+   3. *It conflicts with Jesus’ own actions:* “hate father and mother” versus his care for his mother from the cross; pray in your closet versus his prayer in Gethsemane, which the disciples overheard; “not peace but a sword” (10:34) versus “blessed are the peacemakers.”
    4. *It conflicts with the Old Testament:* “hate father and mother” versus “honor your father and mother.” Jesus answered under a lawful oath at his trial (26:63–64), so “do not swear at all” (5:33–37) means a person of character shouldn’t need oaths.
-   5. *It conflicts with the rest of the New Testament:* God swears an oath (Heb 6:16–18); “give to everyone who asks” (Matt 5:42) versus “if anyone will not work, let him not eat” (2 Thess 3:10).
+   5. *It conflicts with the rest of the New Testament:* “do not swear at all” versus God himself swearing an oath (Heb 6:16–18); “give to everyone who asks” (Matt 5:42) versus “if anyone will not work, let him not eat” (2 Thess 3:10).
    6. *Another evangelist interprets it non-literally:* Matthew renders “hate” as “loves more than me” (10:37). Matthew’s exception clause on divorce (19:9) and Paul’s case of desertion (1 Cor 7:15) show the saying allows exceptions.
    7. *It wasn’t literally fulfilled:* “not one stone upon another” (Mark 13:2); some Herodian stones still stand, yet everyone in AD 70 saw it fulfilled.
    8. *Literal obedience wouldn’t reach the goal:* plucking out an eye (Matt 5:29–30) doesn’t stop lust. The point: no sin is worth hell.

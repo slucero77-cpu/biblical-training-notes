@@ -20,7 +20,7 @@
    - Psalm 122 calls it a city “compactly built”; the higher hills all around shrink the horizon, so people felt suspicious of what came over the hill, and the city tended to be conservative compared with the open coastal plain (see Psalm 121:1; 125:2).
 3. Why David chose Jerusalem
    - Joshua killed Jerusalem’s king but did not take the city; the Jebusites held it into David’s day, and Saul never took it.
-   - It sat on the Benjamin–Judah border, which was a gesture to Saul’s tribe after seven tense years, quietly outdid Saul, and was more central for all the tribes.
+   - It sat on the Benjamin–Judah border and was more central for all the tribes. Choosing it was a gesture to Saul’s tribe after seven tense years, and taking a city that Saul never took quietly outdid him.
 4. Stories that follow the map
    - Fleeing Absalom, David went up the Mount of Olives weeping and barefoot, then down through the wilderness to the Transjordan, and later returned the same way rejoicing (2 Samuel 15:30).
    - In Ezekiel, God’s glory leaves the Holy of Holies, goes to the threshold, then the east gate, then the mountain east of the city (Ezekiel 10–11); later it returns by the east gate (Ezekiel 43).

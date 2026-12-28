@@ -21,7 +21,7 @@
    - The Spirit does not add new meaning to the text
 4. Can an unbeliever understand Scripture?
    - Thought experiment: equally gifted seminary and secular university classes write on Romans 4:1–5; the grades would look the same
-   - The crusade counselor ad: people without faith could learn and explain the Gospel steps (Rom 3:23; John 3:16; John 1:12)
+   - Stein once advertised for counselors for a Billy Graham crusade with the words “Faith not necessary.” His point was that people without faith could still learn and explain the Gospel steps (Rom 3:23; John 3:16; John 1:12)
 5. 1 Corinthians 2:14 examined
    - “Folly” is a value judgment: God makes the world’s wisdom foolish (1 Cor 1:20; 3:19), not because he fails to understand it
    - You can only call something foolish if you grasp it

@@ -62,7 +62,7 @@ Ephesians 5:18 · Matthew 5:21–48 · Mark 9:43–47 · John 2:19–21 · Mark 
 
 ## So what for my faith?
 
-I can’t escape a command by finding a case Scripture didn’t name, like the boy who bought the game at Walmart. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.
+I can’t escape a command by finding a case Scripture didn’t name, like a boy who is told not to buy a game at Target and buys it at Walmart instead. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.
 
 ## Answer key
 

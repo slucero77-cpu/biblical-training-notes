@@ -25,7 +25,7 @@
 4. Indicative and imperative
    - The indicative is who we are in Christ; the imperative is how we must live. Preaching only imperatives buries grace; preaching only indicatives ignores commands.
    - Slogans like “be what you are” each miss something; the tension resists a tidy formula, like sovereignty and responsibility. The indicative is the foundation and guarantee of the imperative without canceling it.
-   - “Work out your salvation … for it is God who works in you, both to will and to work” (Phil 2:12–13): God’s work is no excuse for disobedience (the man waiting for God to make him want to return to his wife). All the wrong we do is our fault; all the good we do, God gets the credit.
+   - “Work out your salvation … for it is God who works in you, both to will and to work” (Phil 2:12–13): God’s work is no excuse for disobedience (for example, a man who says he is waiting for God to make him want to return to his wife). All the wrong we do is our fault; all the good we do, God gets the credit.
    - You died to sin, so don’t let sin reign (Rom 6:11–14); you died and rose with Christ, so put sin to death (Col 2:20–3:5).
 5. Six applications
    - Politics: utopian schemes such as Marxism are over-realized; quietism is under-realized. We can’t build heaven on earth, but we can make real differences.

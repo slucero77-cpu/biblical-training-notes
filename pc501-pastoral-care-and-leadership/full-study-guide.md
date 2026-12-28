@@ -1254,7 +1254,7 @@ Faithfulness includes following through. When I commit to something in my church
    - The results may be uncomfortable to face.
 3. Reasons for metrics
    - The church has a business side: audits, finances and procedures; without standards decline is likely, and decline is not inevitable.
-   - If people pour themselves into “soles” at a shoe company, how much more for “souls”?
+   - If people at a shoe company give their all for the “soles” of shoes, how much more should the church give its all for “souls”?
    - Some things can and must be measured: giving, attendance, baptisms, membership; we measure what we value.
    - Scripture validates it: a book called Numbers, the parable of the talents (Matt 25:14–30), and a coming judgment seat (2 Cor 5:10).
    - Effective ministry needs data: for example, how many visitors return, not just how many come.
@@ -1687,7 +1687,7 @@ What I do with money shows where my heart is. I can review my budget, set aside 
    - Treat the budget as a guideline, not a straitjacket.
    - Guard against embezzlement: prompt deposits, two signatures, term limits, verification and periodic audits; never assume. Small, unnoticed thefts can add up to huge losses.
 4. Confidentiality about giving
-   - Not knowing protects against favoritism (Jas 2:1–4); knowing helps shepherd, since giving reveals the heart.
+   - A pastor who does not know what each person gives is protected against favoritism (Jas 2:1–4); a pastor who does know can shepherd better, since giving reveals the heart.
    - A middle way: have the business manager flag families who may need pastoral attention.
 5. Reporting
    - Report basic income and expenses regularly, with more detail available on request; nothing hidden.
@@ -1732,7 +1732,7 @@ Giving to my church is an act of trust in God and in the leaders he has placed t
 2. A separate “faith-promise” budget asks people to pledge by faith beyond regular giving, usually for missions. It can raise extra funds, but Dr. Johnson warns it can create a spiritual hierarchy of giving; all giving should be faith and promise. (Your view is personal.)
 3. (Personal reflection.) From the lecture: Let mission, vision and strategy drive the budget and set priorities for what gets paid first if income falls short; pastors speak in discussions, then support what the leaders and church decide.
 4. (Personal reflection.) From the lecture: Treat the budget as a guideline, not a straitjacket; report basic income and expenses regularly, with nothing hidden; audit periodically.
-5. (Personal reflection.) From the lecture: Trained people of impeccable character (not preferably the pastor) handle money, with prompt deposits, two signatures, term limits, verification and periodic audits.
+5. (Personal reflection.) From the lecture: Trained people of impeccable character (preferably not the pastor) handle money, with prompt deposits, two signatures, term limits, verification and periodic audits.
 6. Not knowing protects against favoritism (Jas 2:1–4); knowing helps a pastor shepherd, since giving reveals the heart. A middle way: the business manager flags families who may need pastoral attention. (Your position is personal.)
 
 ## Lesson 22: Pastoral Leadership and Innovation
@@ -1822,12 +1822,12 @@ I can be both rooted and fresh. Holding firmly to the faith handed down, I can a
    - Success is measured by what you leave behind, not where you go next.
 2. Be realistic about the grass on the other side
    - Every congregation is full of sinners, led by sinners; Moses, Paul and Jeremiah all had difficult people.
-   - Peterson: we all want to flee to Tarshish instead of doing Nineveh’s daily, assigned work; don’t lust after an “airbrushed” church.
+   - Peterson: we all want to flee to Tarshish like Jonah, instead of doing the daily work God assigned us in our own Nineveh; don’t lust after an “airbrushed” church.
 3. Be honest about tough times
    - Criticism and storms aren’t automatically signs to leave; God often uses them for growth.
    - Longevity builds trust; an outside inquiry may be a test, not a call.
 4. Discover emerging leaders
-   - Disciple someone who could succeed you, as Moses did with Joshua (and Joshua failed to do, leading to Judges).
+   - Disciple someone who could succeed you, as Moses did with Joshua (Joshua failed to do this, and the disorder of the book of Judges followed).
    - Fred Smith’s clues to a successor: proven leadership, vision, constructive discontent, practicality, willingness to take responsibility, finishing well, mental toughness, respect from peers, respect from family, and listening.
    - Delegate (staff meetings, preaching) and help the board value developing future leaders, while leaving the final choice to the church.
 5. Release emerging leaders into ministry

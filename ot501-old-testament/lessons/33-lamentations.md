@@ -26,7 +26,7 @@
    - Jerusalem’s fall did not mean God was weak; he had once won a battle with only Gideon’s 300 men. It showed his covenant faithfulness and justice. In the same way, the cross was not Satan’s victory.
 5. Chapter 3: the afflicted man and his community
    - The voice shifts from the city as a woman to “the man who has seen affliction” (3:1); the community speaks in 3:40–47.
-   - Peter Lee notes about 13 parallels with Job. He represents the righteous remnant swept up in the nation’s judgment.
+   - Peter Lee notes about 13 parallels with Job. The afflicted man represents the righteous remnant swept up in the nation’s judgment.
    - God can rescue the righteous, as he did Noah and Lot (2 Pet 2:5–9).
    - Key verses 3:21–25: “The steadfast love of the LORD never ceases … new every morning; great is your faithfulness.” Verse 22 may be read, “It is the LORD’s steadfast love that we are not cut off,” the remnant principle.
    - Exile is a life of waiting, hoping and seeking God’s faithfulness as strangers. Our unsatisfied longings show we were made for another world.

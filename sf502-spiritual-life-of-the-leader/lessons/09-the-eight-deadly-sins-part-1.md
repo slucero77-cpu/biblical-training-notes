@@ -18,7 +18,7 @@
    - Gordon MacDonald’s *Ordering Your Private World* and *Rebuilding Your Broken World* show both the danger and the road back.
 2. The spiritual cancer of depreciation
    - On Sandia Peak a tour group, facing a horizon over a hundred miles wide, fixed on one thin pencil line of smoke; complaining narrows God’s goodness to what is wrong until the line fills the whole sky.
-   - Michal is the case study: truly victimized (given to Paltiel, then torn from him while he followed weeping), she faced a forced detachment crisis.
+   - Michal is the case study: truly victimized (her father Saul took her from David and gave her to Paltiel; later David had her taken back while Paltiel followed weeping), she faced a forced detachment crisis.
    - No one can take away the basic freedom to say yes to what God asks you to go through; Adrian van Kaam learned this in the Dutch hunger winter of 1944–45.
    - Michal instead despised David as he danced before the ark; bitterness ate her alive, and she remained barren, a picture of a life without fruit.
    - Martyn admits his own flash of rage at a reckless driver and the need to turn anger into prayer for those he might resent.

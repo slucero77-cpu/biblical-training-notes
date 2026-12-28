@@ -24,7 +24,7 @@
    - **Three events:** Jesus is transfigured (*metamorphoō*); Moses and Elijah appear and (Luke) speak of his departure; the voice speaks from the cloud.
    - **For the disciples:** “transfigured before them,” “appeared to them,” “This is my Son” (not “You are”). The Transfiguration was to the disciples what the baptism was to Jesus.
    - **Peter’s error:** three booths put Jesus on a par with Moses and Elijah; the voice corrects him: “This is my beloved Son.”
-   - **Tie to Caesarea Philippi:** “Listen to him” rebukes Peter’s refusal to hear about the cross, and confirms his confession.
+   - **Tie to Caesarea Philippi:** “Listen to him” rebukes Peter’s refusal to hear about the cross, and the Father’s voice confirms Peter’s confession.
    - **What it was:** either Jesus’ pre-existent glory breaking through (John 1:14) or a preview of his future glory at his return. Stein prefers the second, supported by 2 Peter 1:16–18 and Mark 9:1 (some will see the kingdom come with power).
 
 ## Key terms

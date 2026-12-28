@@ -16,11 +16,11 @@
    - Antiochus IV Epiphanes (Dan 7; 8; 11; 1 Maccabees) seized the temple in 167 BC, banned circumcision, killed circumcised infants, offered a pig on the altar, and dedicated the temple to Zeus.
    - The Maccabean (Hasmonean) revolt rededicated the temple in 164 BC, remembered at Hanukkah (the Feast of Dedication, John 10:22). The Hasmoneans ruled as priest-kings, which Pharisees and Essenes opposed; the Dead Sea Scrolls’ “Wicked Priest” is probably Jonathan.
    - Rome arrived in 63 BC: Pompey entered the Most Holy Place and found it empty. The *Psalms of Solomon* celebrate his later death in Egypt as God’s judgment.
-   - Herod the Great, an Edomite and not a “brother” (Deut 17:15), ruled under Rome until 4 BC.
+   - Herod the Great, an Edomite and so not a fellow Israelite (a “brother,” Deut 17:15), ruled under Rome until 4 BC.
 3. Would-be messiahs and revolts (from Josephus)
    - After Herod’s death: Judas, Simon (a former slave of Herod), and Athronges each claimed royal power and were crushed. Varus crucified 2,000 Jews.
    - Judas the Galilean (AD 6) opposed Rome’s census and taxes because God alone was Israel’s master. This helps explain the tax question put to Jesus.
-   - Theudas (about AD 44–46) promised to part the Jordan, a new-exodus claim, and was beheaded. Judas’s sons James and Simon were crucified.
+   - Theudas (about AD 44–46) promised to part the Jordan, a new-exodus claim, and was beheaded. James and Simon, sons of Judas the Galilean, were crucified.
    - About 20,000 died in a Passover riot provoked by a Roman soldier. An Egyptian prophet led followers to the Mount of Olives promising Jerusalem’s walls would fall (Acts 21:38). The Sicarii stabbed people in crowds.
    - The Jewish War (AD 66–70) ended with the temple destroyed, as Jesus predicted; 4 Ezra and 2 Baruch mourn the loss.
    - Bar Kokhba (“son of the star,” recalling Num 24:17), hailed by Rabbi Akiva, led a final revolt against Hadrian (AD 132–135). Jerusalem became the pagan city Aelia Capitolina, and the Jews had no national state again until 1948.
