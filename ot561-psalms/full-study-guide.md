@@ -317,7 +317,7 @@ When the rain doesn’t come and prayers seem unanswered, I am tempted to look f
    - His types: synonymous (Ps 2:5), antithetic (Ps 1:6), and synthetic (Ps 1:2; 2:6).
 6. Parallelism: Kugel and Alter
    - Line B is not mere restatement but an emphatic seconding that carries A further: particularizing, defining, expanding, or contrasting.
-   - “The swan… floats double” (Lowth’s shadow) versus “goose and gander” (related, not identical).
+   - Two pictures of the difference: for Lowth, line B is like a swan’s reflection in a lake, a shadow of line A; for Kugel and Alter, the two lines are like a goose and a gander, related but not identical.
    - John sees distinct garments and tunic in Ps 22:18 (John 19:23–24); Matthew sees donkey and colt in Zech 9:9 (Matt 21:5–7).
    - In Ps 2:5, “rebuke” is what God does and “terrify” is the result. Waltke sides with Kugel.
 7. Accents and continuous dichotomy
@@ -559,7 +559,7 @@ Praise is not a performance but the overflow of a life that loves God. I can joi
    - His love and faithfulness are inexhaustible toward his people, and his compassion extends to the weak, the repentant, and all creation.
    - Hesed means help to the helpless: within a relationship, the strong meet the desperate need of the weak out of love, not self-interest.
    - Joseph asked his brothers to show him hesed by carrying his bones to the Promised Land; he could not bury himself.
-   - Ruth’s loyalty to Naomi and her dead husband’s family was hesed, and Boaz entered the messianic line.
+   - Ruth’s loyalty to Naomi and to her dead husband’s family was hesed. Boaz praised her for it and married her, and his name entered the Messiah’s family line.
    - God’s hesed to Abraham, Isaac, and Jacob guarantees his loyalty to us, even in death.
 4. God is incomparable
    - “Who is like you among the gods?” Some scholars see an evolution from polytheism to henotheism to monotheism.
@@ -1129,7 +1129,7 @@ When many say “God won’t help you,” I can answer with who God is and who I
 4. Lament and confidence (vv. 1–10)
    - He cries day and night with no answer: a normal experience of faith that Christ shared with us, without sin.
    - Yet God is the Holy One, enthroned on Israel’s praises; the fathers trusted and were not put to shame.
-   - “I am a worm and not a man”: scorned and mocked (“Let I AM rescue him!”), the very taunt at the cross (Matt 27:39–43). He was so marred he scarcely looked human (Isa 52:14).
+   - “I am a worm and not a man”: scorned and mocked (“Let I AM rescue him!”), the very taunt at the cross (Matt 27:39–43). On the cross Jesus was so marred he scarcely looked human (Isa 52:14).
    - God brought him from the womb and made him trust at his mother’s breast.
 5. Lament (vv. 12–18)
    - Enemies in animal imagery: bulls of Bashan, roaring lions, dogs.
@@ -1806,7 +1806,7 @@ Jesus is not waiting to become king; he reigns now at the Father’s right hand,
    - Interrogation: a question then answer (Ps 15). Inclusio: repetition framing a unit.
    - Intercalation: an insertion that interrupts the sequence. Judges ends with two corrupt-priest stories (Moses’ grandson’s cult at Dan; the Levite’s concubine and civil war). Ps 24:7–10: the gates, pictured as anxious elders with bowed heads (echoing Ugaritic gods cowering before Prince Sea), are told to lift their heads for the victorious King of glory. Ps 100:3 interrupts the calls to enter: first know that I AM is God.
    - Intertextuality: allusion to other texts (Ps 8 as Gen 1 set to music).
-   - Scenic depiction: as David flees (2 Sam 15–16), loyal Hushai meets him at the summit, mixed Ziba just past it, cursing Shimei further down, placed by closeness to God.
+   - Scenic depiction: as David flees (2 Sam 15–16), loyal Hushai meets him at the summit, Ziba (whose motives are mixed) just past it, and Shimei, who curses him, further down. The nearer each man stands to the summit, the place of worship, the more loyal he is.
    - Naming: Ps 91:1–2 uses four names for God: Most High, Almighty, I AM, and my God.
 
 ### Key terms
@@ -1847,7 +1847,7 @@ Noticing how Scripture is crafted slows me down and helps me hear what God is ac
 1. Form criticism groups texts by what is typical; rhetorical criticism studies how a particular text is uniquely composed.
 2. It divides the psalm into two halves: all die (“will not remain”), but those “without understanding” die forever; the righteous are ransomed.
 3. Miracles and charisma did not save Israel; Hannah’s prayer and Samuel’s faithfulness to God’s word did.
-4. Alternating repeats a sequence (Ps 110); concentric mirrors it (1 Kgs 1–11); chiastic mirrors it around a center pivot (Ps 92).
+4. Alternating repeats a sequence (Ps 110); concentric mirrors it without a pivot (Prov 1:22–33); chiastic mirrors it around a center pivot (Ps 92).
 5. Solomon building his own palace and pausing the temple: he put himself before God, the turning point toward failure.
 6. It interrupts the entry procession to address the gates as anxious elders, telling them to lift their heads because the victorious King of glory is returning.
 
@@ -1865,7 +1865,7 @@ Noticing how Scripture is crafted slows me down and helps me hear what God is ac
 2. Historical roots
    - It begins in Eden (Gen 3:15): God puts enmity between the serpent and the woman; her seed will crush the serpent’s head, through suffering.
    - Genesis traces the seed: Seth, Noah, Shem, Abraham, Isaac, Jacob, and Judah, who will hold the scepter (Gen 49:10).
-   - God covenants with David for an eternal house, throne, and kingdom (2 Sam 7). The serpent nearly wiped out David’s line (2 Kgs 11), and the throne was empty after the exile, but the line remained and culminates in Jesus, now enthroned in heaven.
+   - God covenants with David for an eternal house, throne, and kingdom (2 Sam 7). The serpent nearly wiped out David’s line when Queen Athaliah killed the royal family (2 Kgs 11), and the throne was empty after the exile, but the line remained and culminates in Jesus, now enthroned in heaven.
    - Critics like Mowinckel start with David because they date Genesis late; the biblical story starts in Eden.
 3. The Psalter’s contribution
    - Royal psalms glorify the king in ideal terms, extending the Abrahamic borders to the ends of the earth (Pss 2, 72, 110). Gunkel saw only hyperbole, not a real future king.
@@ -2053,7 +2053,7 @@ If God is my portion, I already have the best inheritance, and no loss can take 
    - You cannot know anything with certainty until you know it comprehensively; partial knowledge leads to disastrous decisions.
    - Only God sees the whole (as the heavens show), so only his law is absolutely reliable and in our best interest.
    - Job 28: wisdom cannot be found or bought; only God, who sees everything under heaven, knows its place: “the fear of the Lord, that is wisdom.”
-   - Agur (Prov 30:1–5): he confesses his ignorance, that no one has gone up to heaven to see the whole, that God alone has, asks the name of God’s son (Israel, Exod 4:22), and concludes, “Every word of God proves true.” Baruch 3:29–37 likewise says God found wisdom and gave it to Israel.
+   - Agur (Prov 30:1–5): he confesses his ignorance: no one has gone up to heaven to see the whole; only God sees it. He then asks the name of God’s son (Waltke: Israel, Exod 4:22) and concludes, “Every word of God proves true.” Baruch 3:29–37 likewise says God found wisdom and gave it to Israel.
 
 ### Key terms
 

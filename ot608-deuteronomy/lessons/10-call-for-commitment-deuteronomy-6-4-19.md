@@ -37,7 +37,7 @@
    - Family and community: repeat God’s words (not just talk about them) to your children; in a covenant community everybody’s kids are everybody’s kids.
    - “When you sit, walk, lie down and rise”: a merism meaning every moment is a teachable moment; all of life is sacred.
    - Public: tied on hands and foreheads, written on doorposts and gates (later phylacteries/tefillin and mezuzot).
-   - Signs on your home must match your life, or you bear the name in vain (Block’s speeding ticket with a “hesed” license plate).
+   - Signs on your home must match your life, or you bear the name in vain (Block was once stopped for speeding in a car whose license plate read “hesed,” covenant love, and felt he had shamed God’s name).
 7. Covenant vs. law-based society
    - Adding laws cannot fix a society; people who embody covenant righteousness need few laws.
 

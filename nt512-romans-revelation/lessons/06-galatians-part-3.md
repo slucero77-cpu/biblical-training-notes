@@ -24,8 +24,8 @@
    - Paul reverses the expected picture: believers, increasingly Gentile, are the children of the free woman and the Jerusalem above; unbelieving Israel is spiritually enslaved.
 5. Applying Galatians: three contrasts
    - Against legalism: some first-century Jews did require deeds to earn salvation, so any scheme that makes rituals or abstentions conditions of salvation must be resisted.
-   - Against a subtle covenantal nomism: doing the same good works to earn God’s blessings or rewards turns faith into rules instead of relationship (the “country club” with a free first year and huge fees after; Swindoll and Eugene Peterson on the dancing, daring Christian life).
-   - Against ethnocentrism: James Dunn’s “badges of national righteousness” (circumcision, food laws, Sabbath, festivals) could feed national pride. Rwanda, with a high percentage of professing Christians, saw horrific violence; missionary Glen Kendall said they never taught that loyalty to Christ and fellow believers runs deeper than tribe.
+   - Against a subtle covenantal nomism: doing the same good works to earn God’s blessings or rewards turns faith into rules instead of relationship. It is like a country club that gives a free first year and then charges huge fees. Swindoll and Eugene Peterson describe instead a free, joyful Christian life.
+   - Against ethnocentrism: James Dunn’s “badges of national righteousness” (circumcision, food laws, Sabbath, festivals) could feed national pride. Rwanda, with a high percentage of professing Christians, saw horrific violence; missionary Glen Kendall said the missionaries there never taught that loyalty to Christ and fellow believers runs deeper than tribe.
 
 ## Key terms
 

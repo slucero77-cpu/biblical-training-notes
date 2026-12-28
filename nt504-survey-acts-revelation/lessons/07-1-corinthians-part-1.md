@@ -10,7 +10,7 @@
 
 1. **Flow of 1 Corinthians 1:26–31 (worked example).**
    - Not many wise, mighty or noble are called; God chose the foolish, weak and “things that are not” to shame them, each an action-purpose construction (Greek *hina*, “so that”).
-   - “Not many,” not “not any”: Lady Huntingdon, a wealthy friend of Whitefield and Wesley (from Arnold Dallimore’s biography of Whitefield), said she was saved by the letter “m.”
+   - “Not many,” not “not any”: Lady Huntingdon, a wealthy friend of Whitefield and Wesley (from Arnold Dallimore’s biography of Whitefield), said she was saved by the letter “m”: Paul wrote “not many” of noble birth, not “not any.”
    - “Calling” means God’s choice. The purpose is negative (no one may boast before God, v. 29) and positive (boast in the Lord, v. 31). Christ is our wisdom: righteousness, (definitive) sanctification and redemption. It is a paragraph of worship.
 2. **Structure of the letter.** Chapters 1–6 address reported problems (divisions, discipline, lawsuits, sexual sin); chapters 7–16 answer their questions (marriage and singleness, idol food, worship, spiritual gifts, the resurrection, the collection).
 3. **Divisions (1:10–17).** Chloe’s people reported factions: “I am of Paul,” “of Apollos” (the eloquent Alexandrian, Acts 18–19), “of Cephas,” “of Christ.” Paul asks, “Is Christ divided? Was Paul crucified for you?” He cannot even remember all he baptized (Crispus, Gaius, Stephanas’s household).

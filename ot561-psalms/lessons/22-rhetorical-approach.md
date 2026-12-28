@@ -40,7 +40,7 @@
    - Interrogation: a question then answer (Ps 15). Inclusio: repetition framing a unit.
    - Intercalation: an insertion that interrupts the sequence. Judges ends with two corrupt-priest stories (Moses’ grandson’s cult at Dan; the Levite’s concubine and civil war). Ps 24:7–10: the gates, pictured as anxious elders with bowed heads (echoing Ugaritic gods cowering before Prince Sea), are told to lift their heads for the victorious King of glory. Ps 100:3 interrupts the calls to enter: first know that I AM is God.
    - Intertextuality: allusion to other texts (Ps 8 as Gen 1 set to music).
-   - Scenic depiction: as David flees (2 Sam 15–16), loyal Hushai meets him at the summit, mixed Ziba just past it, cursing Shimei further down, placed by closeness to God.
+   - Scenic depiction: as David flees (2 Sam 15–16), loyal Hushai meets him at the summit, Ziba (whose motives are mixed) just past it, and Shimei, who curses him, further down. The nearer each man stands to the summit, the place of worship, the more loyal he is.
    - Naming: Ps 91:1–2 uses four names for God: Most High, Almighty, I AM, and my God.
 
 ## Key terms
@@ -81,7 +81,7 @@ Noticing how Scripture is crafted slows me down and helps me hear what God is ac
 1. Form criticism groups texts by what is typical; rhetorical criticism studies how a particular text is uniquely composed.
 2. It divides the psalm into two halves: all die (“will not remain”), but those “without understanding” die forever; the righteous are ransomed.
 3. Miracles and charisma did not save Israel; Hannah’s prayer and Samuel’s faithfulness to God’s word did.
-4. Alternating repeats a sequence (Ps 110); concentric mirrors it (1 Kgs 1–11); chiastic mirrors it around a center pivot (Ps 92).
+4. Alternating repeats a sequence (Ps 110); concentric mirrors it without a pivot (Prov 1:22–33); chiastic mirrors it around a center pivot (Ps 92).
 5. Solomon building his own palace and pausing the temple: he put himself before God, the turning point toward failure.
 6. It interrupts the entry procession to address the gates as anxious elders, telling them to lift their heads because the victorious King of glory is returning.
 

@@ -12,7 +12,7 @@
 2. **2 Thessalonians 2:1–12: the day of the Lord.**
    - Some thought the day had come. It cannot come until the *apostasia* (a rebellion or departure from the faith, not the rapture) comes. Many defections have happened in history, so prophecy keeps us alert.
    - The man of lawlessness (the antichrist; “the beast” in Revelation) will exalt himself and sit in God’s temple claiming to be God. This need not require a rebuilt temple; it may be symbolic. There are many antichrists (1 John).
-   - The argument from silence: if Paul held a pre-tribulation rapture, he would simply have said “you are still here.” Dr. Schreiner concludes the rapture and second coming happen together.
+   - The argument from silence: if Paul held a pre-tribulation rapture, he could have calmed the Thessalonians simply by saying, “You are still here, so the day has not come.” Dr. Schreiner concludes the rapture and second coming happen together.
    - The restrainer (a thing in v. 6, a person in v. 7) was known to the Thessalonians but not to us. Proposals include the Holy Spirit, government (Romans 13), the missionary movement and Satan; in any case God is restraining evil until the appointed time.
    - Jesus will destroy the lawless one by the breath of his mouth (compare Revelation 19). The lawless one’s signs will be real (Matthew 24; Deuteronomy 13), and God sends a strong delusion on those who refuse to love the truth. Never stop praying for such people.
 3. **Thanks and prayer (2:13–17).** God chose them as firstfruits for salvation through the Spirit’s sanctification and belief in the truth. Salvation is not a life raft some grab; God’s call creates life, as when Jesus called Lazarus.

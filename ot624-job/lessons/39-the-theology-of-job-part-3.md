@@ -36,7 +36,7 @@
    - Docetism, the first Christian heresy, said Jesus only appeared human; the Bible teaches he is truly God and truly man.
 7. The Son of Man
    - Jesus usually called himself the Son of Man, not Son of God or Son of David: “The Son of Man came not to be served but to serve, and to give his life as a ransom for many.”
-   - Unlike Job’s former life, no vines sprang up at Jesus’ feet; though he truly healed, he embraced human suffering. “The Son of Man has no place to lay his head.”
+   - In myth, grapevines sprang up wherever the god Dionysus walked, and Job’s former life had that kind of abundance. Jesus’ life did not: though he truly healed, he embraced human suffering. “The Son of Man has no place to lay his head.”
 8. Application for servants of God
    - We may wish to be god-like servants with instant healing and endless wisdom.
    - We are most redemptive in our suffering and weakness, relying on God; this is the way of Christ and the experience of Job.

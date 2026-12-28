@@ -15,7 +15,7 @@
    - Israel is at Sinai from Exodus 19 to Numbers 10, about a year in narrative time. Wilderness journeys come on either side.
    - Numbers 33 lists 42 campsites, but the narratives select only some stories, like a photo album versus a full itinerary.
 3. Mirrored stories around Sinai
-   - Ten notices of camping, six on each side.
+   - The narrative mentions camping or breaking camp only ten times, and it names six campsites on each side of Sinai.
    - On both sides: no water (twice), water from a rock, manna and quail, battles with Amalek, longing for Egypt, leadership struggles, help from a Midianite relative, complaints and rebellion.
    - Inspired by Michael Morales’s chiastic reading of Leviticus (Who Shall Ascend the Mountain of the Lord?), Imes traces a giant chiasm: showdowns with Pharaoh and Balak; the angel protecting Israel; victory songs over Pharaoh and over Sihon (Num 21); springs of water; complaints, Sabbath, opposition, water from rock; Joshua; Moses’ family; Moses’ burden; a Midianite relative (Jethro, Hobab); arrival and departure; Sinai.
    - Numbers makes sense as the second half of this structure, with Leviticus and the Day of Atonement at the center.

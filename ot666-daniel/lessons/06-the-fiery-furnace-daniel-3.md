@@ -21,7 +21,7 @@
    - It may be an image of Nebuchadnezzar or of Marduk; either way it is a loyalty test, and either way bowing is idolatry, breaking the first and second commandments. Babylonian kings saw themselves as agents of the gods, not gods.
    - The repeated lists of officials and instruments stress that everyone important is there and everyone conforms; they may also poke fun at the ceremony. Danna Fewell: repetition creates a scene where conformity is normal and disobedience unthinkable.
 4. The accusation (3:8–12)
-   - Some astrologers denounce “the Jews you have set over the province,” using their Babylonian names. Jealousy, not loyalty, drives them.
+   - Some astrologers denounce the three friends, “the Jews you have set over the province,” by their Babylonian names. Jealousy, not loyalty, drives the astrologers.
 5. The confrontation (3:13–18)
    - Nebuchadnezzar’s challenge, “What god will be able to rescue you from my hand?” is another setup line, like the kings of the earth defying the Lord in Psalm 2.
    - Their answer: God is able to deliver us, “but even if he does not,” we will not serve your gods.

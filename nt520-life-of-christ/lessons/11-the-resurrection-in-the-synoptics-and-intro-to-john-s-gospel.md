@@ -11,7 +11,7 @@
 1. Why the resurrection was not invented
    - Women as first witnesses, though women were not usually counted as worthy witnesses.
    - A resurrection on the third day, a “mutation” of the Jewish hope of a resurrection of all at the end, which would have been easier to claim.
-   - The burial fits the culture: immediate burial before sundown (compare Bhutto’s death and burial reported together), no family tomb for a criminal, Joseph of Arimathea’s tomb, women coming after the Sabbath with spices.
+   - The burial fits the culture: immediate burial before sundown (in the same way, Benazir Bhutto’s death and burial were reported together), no family tomb for a criminal, Joseph of Arimathea’s tomb, women coming after the Sabbath with spices.
    - The disciples’ slowness to believe the women is another case of the criterion of embarrassment (like Jesus’ baptism by John).
    - No detailed appearance story to Peter or James, though they became leaders: an anomaly no inventor would leave.
 2. The Gospel endings

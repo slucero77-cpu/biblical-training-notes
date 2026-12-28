@@ -35,7 +35,7 @@
    - Salvation begins in God’s gracious, self-giving love, “while we were still sinners.”
 6. Genesis ends in blessing
    - Jacob blesses Ephraim before Manasseh: the second son again.
-   - Joseph’s tribe splits in two, preserving twelve tribes when Levi is set apart as mediators and teachers of the covenant (a window, not a stained-glass window).
+   - Joseph’s tribe splits in two, preserving twelve tribes when Levi is set apart as mediators and teachers of the covenant (they are to be like a clear window through which people see God, not a stained-glass window that draws attention to itself).
    - Jacob rehearses God’s promises and blesses all his sons (chs. 48–49).
    - The book ends in death, yet the way back from curse to blessing has been made clear: the problem began with a couple and spread to the world; the solution begins with a couple and will spread to the world.
 

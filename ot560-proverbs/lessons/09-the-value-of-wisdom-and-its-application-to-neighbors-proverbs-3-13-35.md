@@ -47,7 +47,7 @@
    - From the window the father sees a senseless youth heading toward her corner at dusk (7:6–9).
    - She meets him dressed like a prostitute, brazen and restless; she claims she has paid her vows and has meat from her offering, has perfumed her bed with imported myrrh, aloes and cinnamon, and says her husband won’t be back until the full moon (7:10–20).
    - He follows like an ox to the slaughter, a deer into a noose, a bird into a snare (7:21–23).
-   - Her house is a highway to the grave (7:24–27). “He won’t come home” echoes Satan’s lie “you will not die”: the lie that there is no judgment.
+   - Her house is a highway to the grave (7:24–27). She promises that her husband won’t come home and catch them, which echoes Satan’s lie “you will not die”: the lie that there is no judgment.
 
 ## Key terms
 

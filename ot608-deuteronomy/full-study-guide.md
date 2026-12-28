@@ -692,7 +692,7 @@ The Ten Words are not a ladder to God but the shape of life for those he has alr
 2. The preamble (5:1–5)
    - “Hear, learn, and put them into practice”: the goal is changed behavior, not a lecture.
    - Like John’s Gospel, Moses gives theological meaning rather than retelling Exodus.
-   - “Not with our fathers ... but with us”: literally untrue, but rhetorically he transports this generation to Horeb (words, intended meaning and effect differ, as in “Have you got a pen?”).
+   - “Not with our fathers ... but with us”: literally untrue, but rhetorically he transports this generation to Horeb (words, intended meaning and effect differ, as when “Have you got a pen?” really means “May I borrow one?”).
    - Striking: the circumcised exodus generation is set aside, while this uncircumcised desert-born generation is treated as the true covenant people.
    - Worship is an audience in which God speaks to us.
    - Moses stood between God and the people: his public installation as mediator.
@@ -793,7 +793,7 @@ God’s covenant is not just history for someone else; it addresses me today. Wh
    - Family and community: repeat God’s words (not just talk about them) to your children; in a covenant community everybody’s kids are everybody’s kids.
    - “When you sit, walk, lie down and rise”: a merism meaning every moment is a teachable moment; all of life is sacred.
    - Public: tied on hands and foreheads, written on doorposts and gates (later phylacteries/tefillin and mezuzot).
-   - Signs on your home must match your life, or you bear the name in vain (Block’s speeding ticket with a “hesed” license plate).
+   - Signs on your home must match your life, or you bear the name in vain (Block was once stopped for speeding in a car whose license plate read “hesed,” covenant love, and felt he had shamed God’s name).
 7. Covenant vs. law-based society
    - Adding laws cannot fix a society; people who embody covenant righteousness need few laws.
 
@@ -1171,7 +1171,7 @@ I tend to lean on God in lean times and drift when life is comfortable. This les
    - The key is Yahweh, a “consuming fire” who goes ahead to destroy and subdue the enemy.
    - Israel must still drive them out; it is shared work.
 4. The false explanation and Moses’ answer (9:4–6)
-   - “Because of my righteousness” is the Jack Horner theology.
+   - “Because of my righteousness” is what Block calls “Jack Horner theology,” after the nursery rhyme: “What a good boy am I!”
    - The real reasons: the Canaanites’ wickedness, and God keeping his oath to Abraham, Isaac and Jacob.
    - Israel is not righteous (living up to the covenant standard) but stiff-necked, like an ox that resists the yoke.
 5. The evidence: rebellion at Horeb (9:7–21)
@@ -2318,7 +2318,7 @@ God’s warnings are expressions of his love, not his spite. He shows me the way
 1. The fourth address as a drama
    - Past grace, present celebration (“today you have become the people of Yahweh”), future spurning and eclipse of grace, future outpouring of grace, and the call to choose today.
    - English 29:2–30:20 (Hebrew 29:1–30:20).
-2. The depths of “Mordor” (29:22–28)
+2. The land ruined like “Mordor,” the wasteland in The Lord of the Rings (29:22–28)
    - Future generations and foreigners will see the land as burning sulfur and salt, like Sodom and Gomorrah.
    - The nations ask why God did this, and they answer correctly: Israel abandoned his covenant and served other gods, so he uprooted them.
    - The covenant triangle collapses: people torn from the land, the land devastated.

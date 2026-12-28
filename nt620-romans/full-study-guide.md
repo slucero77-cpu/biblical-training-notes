@@ -504,7 +504,7 @@ When God “gives people over,” he lets them have what they chose. That sobers
    - We are “the aroma of Christ,” to some life and to some death (2 Corinthians 2:15–16); the Spirit softens hearts.
 7. Homosexuality and idolatry
    - Picking up typical Jewish teaching, Paul treats homosexual activity not as the ultimate idolatry but as an obvious result of the exchange: twisting creation from how it was meant to work.
-   - Romans 1, 1 Corinthians 6 and 1 Timothy 1 are the New Testament texts that clearly call it sinful; Moo commends books by Robert Gagnon and Richard Hays, especially Gagnon’s, which he once recommended to a publisher.
+   - Romans 1, 1 Corinthians 6 and 1 Timothy 1 are the New Testament texts that clearly call it sinful; Moo commends books by Robert Gagnon and Richard Hays, especially Gagnon’s, which Moo once recommended to a publisher.
 
 ### Key terms
 
@@ -1461,7 +1461,7 @@ I don’t have to grip the wheel as if my final salvation depends on my perfect 
 4. God “passed over” sins (3:25)
    - It doesn’t mean God ignored sin (people died and were condemned) but that he didn’t punish it with the eternal death it deserved, because of Christ.
 5. Infants
-   - Moo finds John Piper’s view (God saves the elect, yet all infants who die are saved) hard to square with his theology.
+   - Moo finds John Piper’s view (God saves the elect, yet all infants who die are saved) hard to square with the rest of Piper’s own theology.
 6. Spiritual death is universal
    - Enoch and Elijah didn’t die physically, nor will believers alive at Christ’s return. But they were spiritually dead until faith rescued them; spiritual death is the universal experience Paul means.
 
@@ -1810,7 +1810,7 @@ I don’t relate to God through the law of Moses but through Christ, and his law
    - Still under law: Christ’s law republishes nine of the commandments but goes further: love for God and neighbor, and imitating Jesus’ humility and self-giving love. More a reorientation of thinking and values than a list of commands (compare Romans 12:1–2).
    - Moo admits this isn’t the majority evangelical view, though it’s widely held.
 2. The Sabbath question
-   - Arguments from Jesus’ practice carry little weight: before the cross he lived as an Old Covenant believer under the law (Sabbath, temple sacrifices). Moo sees no New Testament link to “resting in the tomb.” Hebrews 4:9 (“a Sabbath rest”) must be interpreted.
+   - Arguments from Jesus’ practice carry little weight: before the cross he lived as an Old Covenant believer under the law (Sabbath, temple sacrifices). Some also say Jesus kept the Sabbath by resting in the tomb; Moo gives that little weight too. Hebrews 4:9 (“a Sabbath rest”) must be interpreted.
    - Moo affirms Christ’s active obedience to the law, just not as the point of Matthew 5:17.
    - If the Decalogue is eternal moral law, consistency requires Saturday rest and worship. The New Testament shows a change to the Lord’s Day (1 Corinthians 16:2; Revelation 1:10), which implies the commandments are not eternal moral law as given.
 3. What difference does it make?
@@ -1824,7 +1824,7 @@ I don’t relate to God through the law of Moses but through Christ, and his law
 5. Inhabiting the story
    - Like Tolkien’s and C. S. Lewis’s alternative worlds, Scripture read and reread becomes a story we inhabit, an alternative reality to the world. Moo agrees with Stanley Hauerwas on this point.
    - This is God writing the law on our hearts (Jeremiah’s prophecy), by the Spirit; the story keeps revealing new areas to deal with.
-   - Legalism is also disastrous, partly because many imposed rules are human-made (with a quip about denominational splitting).
+   - Legalism is also disastrous, partly because many imposed rules are human-made.
    - Christ’s law is revealed to the church, not privately to the individual, to avoid relativism (“God hasn’t told me it’s wrong”). Moo is unsure about applying “binding and loosing” here; he sees it as the apostles’ teaching authority.
 
 ### Key terms
@@ -2446,7 +2446,7 @@ God’s word hasn’t failed, and it won’t. My place in his family rests on hi
 5. The man born blind (John 9)
    - The leaders’ theology couldn’t accommodate a Sabbath-breaking healer; the healed man knew only that he was blind and now he sees.
 6. Guarding against blinding presuppositions
-   - Study and prayer together; read Scripture to learn, not to confirm what you believe (with a joke that then everyone would be Calvinists).
+   - Study and prayer together; read Scripture to learn, not to confirm what you believe (Moo jokes that then everyone would be a Calvinist).
    - Debate with thoughtful people who differ; Moo learned most about Calvinism and Arminianism debating friends as a student. Mixed-denomination classes help (“you’re not as bad as I thought”).
    - Read outside your tradition: a commentary from another tradition, even atheist critics such as Bart Ehrman, and writers like Brian McLaren whom your people are reading, firsthand, to be fair.
    - Moo reread Charles Cranfield’s commentary on Romans 9, which he associates with the corporate view, until he understood it fairly. Keep your convictions, but know what others say.
@@ -2555,7 +2555,7 @@ I can be zealous and still wrong. The question is whether I’m building on Chri
 
 1. Righteousness by the law (10:5)
    - Leviticus 18:5, a slogan echoed in Ezekiel, Nehemiah and Judaism: the law is a matter of doing; in context, life in the land.
-   - Implicitly: who can do it? (With an aside about translation footnotes few people read.)
+   - Implicitly: who can do it?
 2. Righteousness by faith (10:6–8)
    - Paul draws on Deuteronomy 30. Always check the Old Testament context of a New Testament quotation.
    - Deuteronomy 30 is the end of Moses’ sermon, a kind of altar call: choose life or death (30:15); the command is not too hard or far away (30:11–14).
@@ -3181,7 +3181,7 @@ Belonging to Christ doesn’t make me above the law of the land. I can respect a
    - The scenario: a Jewish-Christian church kept these practices; when Jews were expelled, Gentiles took over; returning Jewish believers found their piety scorned, and each side judged the other.
 5. Adiaphora
    - These are “things indifferent.” Romans 14–15 isn’t a basis for accepting all disagreements: on gospel issues (Galatians) Paul pronounces anathema.
-   - Where to draw the line varies widely: one community frowns on smoking but ignores the Sabbath, another the reverse (with a humorous story of clashing taboos). Christ’s law requires applying principles (porneia, love) beyond specific commands.
+   - Where to draw the line varies widely: one community frowns on smoking but ignores the Sabbath, another does the reverse. Christ’s law requires applying principles (porneia, love) beyond specific commands.
    - Respecting local taboos for the sake of evangelism is a different issue from saying faith forbids something everywhere.
    - Apply this to matters your church agrees aren’t gospel issues: welcome one another fully, recognizing difference without division.
 6. Liberty and love

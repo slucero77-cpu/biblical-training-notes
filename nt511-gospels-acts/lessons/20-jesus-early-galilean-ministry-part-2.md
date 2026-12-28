@@ -9,7 +9,7 @@
 ## Outline
 
 1. Setting
-   - John and Jesus announced the restoration of God’s people without ethnic limits, led by one who needed no repentance himself.
+   - John and Jesus announced the restoration of God’s people without ethnic limits, led by Jesus, who needed no repentance himself.
    - The Synoptics go straight to the great Galilean ministry; John adds an earlier period in John 2–4.
 2. The Cana unit (John 2–4)
    - Bounded by the only two references to Cana: water into wine (2:1–11) and the nobleman’s son (4:46–54), the first and second signs.

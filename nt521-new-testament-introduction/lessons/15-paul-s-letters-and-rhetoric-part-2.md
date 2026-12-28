@@ -24,9 +24,9 @@
    - Transition formulas into the body: an appeal (1 Corinthians 1:10), a disclosure (“I want you to know,” Romans 1:13; 2 Corinthians 1:8), joy, astonishment (Galatians 1:6), or “I have heard.”
    - Galatians alone has no thanksgiving or blessing prayer after the prescript; Paul goes straight to rebuke, which shows how strained the relationship was.
 4. Why “letter” is not the best category
-   - Paul’s letters are far longer than ordinary ancient letters, which were short and practical (he reads a brief first-century note about sending a servant to collect vineyard stakes).
+   - Paul’s letters are far longer than ordinary ancient letters, which were short and practical (Witherington reads one as an example, a brief first-century note about sending a servant to collect vineyard stakes).
    - They are addresses meant to be read aloud by a coworker who knew the text (Timothy, Titus, Phoebe, Priscilla and Aquila), since they were written without word breaks.
-   - Thanksgiving prayers and benedictions are, in his view, Christian worship elements rather than standard letter forms.
+   - Thanksgiving prayers and benedictions are, in Witherington’s view, Christian worship elements rather than standard letter forms.
    - No private letters: even Philemon is addressed to the church in his house. The pastorals come closest; 2 and 3 John are the most letter-like documents in the New Testament.
 5. Worship elements in Paul’s letters
    - Creedal formulas, fragments of Christological hymns, doxologies (addressed to God) and benedictions (addressed to God’s people).
@@ -35,7 +35,7 @@
    - 1 John has no epistolary features; it is a sermon (epideictic rhetoric) that opens by proclaiming (1 John 1:1–3) and repeats key themes. James is also a sermon.
    - Repetition is deliberate: in an oral culture it aids learning and memory.
    - Hebrews opens like no letter (Hebrews 1:1–2) and has greetings only in chapter 13: a long sermon sent from a distance.
-   - Much is lost when a sermon becomes text; his experience teaching John Wesley’s sermons at Duke Divinity School.
+   - Much is lost when a sermon becomes text. Witherington’s students at Duke Divinity School found John Wesley’s sermons dry on the page until he performed them aloud.
    - Hebrews 1:1 is full of alliteration on “p” sounds; eloquence signaled “this is important, listen closely” (substance in good form, not style over substance).
 7. Discourses with an epistolary framework
    - Like Revelation, which contains letters (chapters 2–3) and closing letter elements (chapter 22) but is mostly apocalyptic visions.

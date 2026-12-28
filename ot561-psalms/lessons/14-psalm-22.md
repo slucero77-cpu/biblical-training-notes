@@ -23,7 +23,7 @@
 4. Lament and confidence (vv. 1–10)
    - He cries day and night with no answer: a normal experience of faith that Christ shared with us, without sin.
    - Yet God is the Holy One, enthroned on Israel’s praises; the fathers trusted and were not put to shame.
-   - “I am a worm and not a man”: scorned and mocked (“Let I AM rescue him!”), the very taunt at the cross (Matt 27:39–43). He was so marred he scarcely looked human (Isa 52:14).
+   - “I am a worm and not a man”: scorned and mocked (“Let I AM rescue him!”), the very taunt at the cross (Matt 27:39–43). On the cross Jesus was so marred he scarcely looked human (Isa 52:14).
    - God brought him from the womb and made him trust at his mother’s breast.
 5. Lament (vv. 12–18)
    - Enemies in animal imagery: bulls of Bashan, roaring lions, dogs.

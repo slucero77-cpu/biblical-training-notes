@@ -31,7 +31,7 @@
    - A barley cake baked over human dung pictures defiled food in exile. Ezekiel protests as a priest who has never eaten anything unclean (4:14); God allows cow dung, but the defilement remains.
 6. Act 4: the hair (5:1–4)
    - He shaves with a sword as a barber’s razor (compare Isaiah 7:20), weighs the hair and divides it in thirds: burned in the city, struck with the sword around it, scattered to the wind and pursued.
-   - A few hairs tucked into his hem represent the exiles: Babylon is a safe while the house burns. Yet some of these are burned too, so the exiles have no ticket to a blessed future.
+   - A few hairs tucked into his hem represent the exiles: Babylon is like a fireproof safe that protects them while the house burns. Yet some of these are burned too, so the exiles have no ticket to a blessed future.
 7. Response
    - No one seems to have taken Ezekiel seriously. Will we, or will we read him only for entertainment?
 

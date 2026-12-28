@@ -25,7 +25,7 @@
    - The Lord sent him to the Gentiles rather than to the Jews (22:17–21).
    - Paul did not feel guilty about Stephen at the time; he thought he was serving God (Philippians 3). Meeting Jesus on the Damascus road was a shock he needed time to process.
    - The accounts fit: only Paul saw Jesus and understood the words; the others saw light and heard a sound.
-   - It was election both to salvation and to service, not just to service, as many Arminians say.
+   - God chose Paul both for salvation and for service, not just to service, as many Arminians say.
 
 ## Key terms
 

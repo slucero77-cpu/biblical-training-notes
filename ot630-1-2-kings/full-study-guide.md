@@ -1094,7 +1094,7 @@ When trouble comes, I can assume God is against me like Joram, or ask what God i
    - Miracles come in seasons, at critical turning points (C. S. Lewis); this was one, since if Baal won here he would win everywhere
 5. The blinded army (6:8–23)
    - Elisha keeps revealing Syria’s plans; the king sends an army to capture him: sin makes people foolish
-   - “LORD, open his eyes”: Gehazi’s servant sees horses and chariots of fire
+   - “LORD, open his eyes”: Elisha’s servant sees horses and chariots of fire
    - Unlike Plato’s cave, this world is real, but it is part of a greater reality that gives it meaning
    - The blinded army is led to Samaria and, at Elisha’s word, fed and sent home
 6. The siege of Samaria (6:24–7:20)
@@ -1128,7 +1128,7 @@ When trouble comes, I can assume God is against me like Joram, or ask what God i
 2. Why did Naaman have to be humbled to be healed?
 3. Why did Elisha say “Go in peace” to Naaman’s requests?
 4. What does the floating axe head teach about God?
-5. What did Gehazi’s servant see when his eyes were opened, and what does it mean?
+5. What did Elisha’s servant see when his eyes were opened, and what does it mean?
 6. How does the siege story show scarcity turned to abundance?
 
 ### So what for my faith?
@@ -1234,7 +1234,7 @@ Jehu did what God commanded, but not in God’s spirit, and he kept the idols th
 
 1. Athaliah tries to wipe out David’s line (2 Kgs 11:1–3)
    - After her son Ahaziah dies, Athaliah, Ahab and Jezebel’s daughter, kills the royal family and takes the throne.
-   - Jehosheba (“God has sworn”), daughter of King Joram, hides the infant Joash and his nurse in the temple for six years.
+   - Jehosheba (“God has sworn”), daughter of King Joram of Judah, hides the infant Joash and his nurse in the temple for six years.
    - God saves the world through persons, not programs: one woman’s courage keeps the promise to David alive.
 2. Jehoiada’s coup (11:4–16)
    - The high priest plans carefully with the royal guard and the Levites.

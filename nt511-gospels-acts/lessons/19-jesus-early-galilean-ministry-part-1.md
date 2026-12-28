@@ -15,7 +15,7 @@
    - The Synoptics summarize his message as repentance for forgiveness of sins because the kingdom is near (Mark 1:4); Josephus agrees that baptism symbolized repentance rather than causing forgiveness.
    - The fourth Gospel presents John only as a witness. It never narrates Jesus’ baptism or the Lord’s Supper, perhaps to counter people who overly ritualized the ordinances.
 3. Jesus and John
-   - Their ministries overlap in John 1 and 3; John says Jesus must increase and he must decrease.
+   - Their ministries overlap in John 1 and 3; John says that Jesus must increase and that he himself must decrease.
    - Jesus’ baptism is among the most secure historical facts: the church would not invent its sinless Lord receiving a baptism of repentance, and no ordinary Jew would invent a call for the whole nation to repent and be baptized.
 4. Jesus without John
    - The heavenly voice combines Psalm 2:7 and Isaiah 42:1 (Messiah and servant), yet the Spirit leads Jesus into the wilderness to be tested (Matthew 4:1; Luke 4:1). God is sovereign; the devil, not God, is the immediate tempter.

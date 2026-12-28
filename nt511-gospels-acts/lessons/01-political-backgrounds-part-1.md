@@ -19,7 +19,7 @@
    - The synagogue (from a word for “assembly”): weekly Sabbath worship with Torah readings, hymns and prayers, born in exile when the temple was out of reach. Prayer, repentance and good works came to stand in for sacrifice (“God desires mercy rather than sacrifice”), a pattern that mattered again after AD 70.
    - Aramaic: the language of commerce in the Persian era, a cognate of Hebrew (like Spanish and Portuguese); parts of Ezra and Daniel are in Aramaic, and it was Jesus’ first language.
 3. Alexander and Hellenism
-   - Alexander the Great, son of Philip of Macedon, spread Greek culture and resettled Greeks across his empire: “the vein and blessings of Hellenism.” Better transport, trade and communication came with religious temptation to compromise.
+   - Alexander the Great, son of Philip of Macedon, spread Greek culture and resettled Greeks across his empire, bringing “the bane and blessings of Hellenism.” Better transport, trade and communication came with religious temptation to compromise.
    - He died before age 33 with no living heir; his generals Ptolemy (Egypt and North Africa) and Seleucus (Syria and the east) divided the empire. Israel, on the Fertile Crescent, lay in the path of both.
    - Ptolemaic rule (323–198 BC) was fairly benign; Seleucid rule from 198 BC grew turbulent under a series of kings named Antiochus.
 4. Antiochus IV Epiphanes
@@ -49,7 +49,7 @@ Malachi · Ezra · Nehemiah · Hosea 6:6 · 1 Maccabees 1:41–64
 2. Why did Jewish leaders become so concerned with obeying the Law?
 3. How did the synagogue differ from the temple, and why did it arise?
 4. Why does Aramaic matter for reading the Gospels?
-5. What were “the vein and blessings of Hellenism”?
+5. What were “the bane and blessings of Hellenism”?
 6. Why was Israel so often caught between powers?
 7. What did Antiochus IV do to the Jewish faith?
 

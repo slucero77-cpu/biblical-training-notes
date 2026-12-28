@@ -39,7 +39,7 @@
    - Why hope for Egypt? The other neighbors gloated over Judah (28:24); Egypt, whatever her motives, tried to help. Compare Isaiah 19:18–25, where Egypt and Assyria join God’s people.
 8. Lessons
    - God is Lord of history, timing the rise and fall of nations.
-   - Those who stand in the way of God’s plans make themselves his enemies (Necho and Josiah, 2 Chronicles 35:20–27).
+   - Those who stand in the way of God’s plans make themselves his enemies, as King Josiah did when he opposed Pharaoh Necho (2 Chronicles 35:20–27).
    - Defending those who claim to be God’s people does not guarantee God’s favor; what matters is circumcision of the heart (Romans 4).
    - Trust God, not political powers.
 

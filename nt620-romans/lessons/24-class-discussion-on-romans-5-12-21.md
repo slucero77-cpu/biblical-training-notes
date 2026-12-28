@@ -20,7 +20,7 @@
 4. God “passed over” sins (3:25)
    - It doesn’t mean God ignored sin (people died and were condemned) but that he didn’t punish it with the eternal death it deserved, because of Christ.
 5. Infants
-   - Moo finds John Piper’s view (God saves the elect, yet all infants who die are saved) hard to square with his theology.
+   - Moo finds John Piper’s view (God saves the elect, yet all infants who die are saved) hard to square with the rest of Piper’s own theology.
 6. Spiritual death is universal
    - Enoch and Elijah didn’t die physically, nor will believers alive at Christ’s return. But they were spiritually dead until faith rescued them; spiritual death is the universal experience Paul means.
 

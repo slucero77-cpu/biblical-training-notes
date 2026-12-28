@@ -11,7 +11,7 @@
 1. The course and the danger of anachronism
    - Topics: the history and social world of the New Testament, scholarly methods (source, form, redaction, genre and rhetorical criticism), questions of introduction (authorship, date, audience, structure, purpose), and exegesis and hermeneutics.
    - “The past is like a foreign country; they do things differently there.” The Bible is God’s word for all generations, but it was given at specific times to specific people in specific cultures.
-   - The carpenter who feared breeding his hunting dogs was against the Bible: the verse was about Israelites marrying foreign women. Context includes the literary, historical, religious, archaeological, rhetorical and social settings.
+   - A carpenter once asked Witherington whether the Bible forbids breeding hunting dogs. The verse behind the question was really about Israelites marrying foreign women. Context includes the literary, historical, religious, archaeological, rhetorical and social settings.
 2. The oral context
    - In 1 Thessalonians 2:13, “the word of God that you heard from us” means the oral proclamation, not a book or Jesus himself.
    - Only about 10–15% of people were literate. Papyrus, ink and secretaries were very expensive, and documents couldn’t be erased.

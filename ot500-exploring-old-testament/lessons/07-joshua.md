@@ -11,7 +11,7 @@
 1. Redemptive history in six stages (a simplified scheme)
    - Creation and prehistory; the patriarchs; the creation of Israel at the exodus and Sinai.
    - Israel under blessing (from Joshua on); Israel under curse (the exile); Israel under blessing again (restoration and new creation).
-   - Since Christ’s resurrection we live in the last stage, the “last days”; any concept can be taught at any age in some form (Jerome Bruner).
+   - Since Christ’s resurrection we live in the last stage, the “last days.” (House keeps the scheme simple on purpose, following Jerome Bruner’s idea that any concept can be taught at any age in some form.)
 2. Structure of Joshua: bifid
    - Conquest (chapters 1–11): entry and central campaign (1–8; Jericho, Ai, Shechem), southern campaign (9–10), northern campaign against coalitions (11).
    - Allotment (12–21): boundary lists are dull reading but precious, like a deed; large areas remained unconquered.

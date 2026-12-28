@@ -561,7 +561,7 @@ I’m tempted to think the world would be fixed if we just got rid of the bad pe
    - Taking Hagar was culturally acceptable but not of faith: Abram and Sarai tried to solve God’s problem for him.
    - Abram is a fallible man who makes good choices at key moments.
    - Blessing overflows even to Hagar, whom God meets in the wilderness.
-   - Faith is not just mental agreement; it means sitting in the chair.
+   - Faith is not just mental agreement. It is like trusting a chair: you show you believe it will hold you by sitting in it.
 
 ### Key terms
 
@@ -957,7 +957,7 @@ God didn’t choose Abraham just to save him but to make him a partner in blessi
    - Though wronged over a well, Abraham gives seven ewe lambs as a witness: trust makes us generous, not grasping.
    - Beersheba, “well of the oath.”
 5. The final test (ch. 22)
-   - Does Abraham want the gift or the Giver? (The boy who circled “Saturday.”)
+   - Does Abraham want the gift or the Giver? In the lecturer’s story, a father away on business missed his son’s birthday and left a note: he would be home Saturday, and the boy should circle the gift he wanted. The boy circled “Saturday.” He wanted his father more than any gift.
    - God’s presence is literally his “face” (Numbers 6:24–26).
    - “Take your son, your only son, whom you love”: God knows exactly what he asks.
    - Abraham rises early and obeys without hesitation; Hebrews says he reasoned God could raise the dead.
@@ -1192,8 +1192,8 @@ God often lets us run out of schemes before he changes us. Jacob had to be left 
 2. Results of transformation (ch. 33)
    - Courage: Jacob steps in front of his family to meet Esau.
    - Humility: he bows seven times; knowing who you are in God frees you from posing.
-   - Spiritual sensitivity: “To see your face is like seeing the face of God.” He now sees his rival as a brother (compare Jesus seeing through the eyes of the woman in John 8).
-   - Generosity and gratitude: “God has been gracious to me, and I have all I need” (contrast J. C. Penney’s never-enough).
+   - Spiritual sensitivity: “To see your face is like seeing the face of God.” He now sees his rival as a brother (compare John 8, where Jesus sees the accused woman’s situation through her own eyes).
+   - Generosity and gratitude: “God has been gracious to me, and I have all I need” (contrast the businessman J. C. Penney, who said that no number of millions was ever enough).
    - Later he is troubled by his sons’ treachery (34:30), the very trait that marked his own past.
 3. Transformation imperiled
    - He’s still called Jacob in chapters 33–34: a potential must be walked out (Paul: “You have died; now put to death…”).
@@ -1613,7 +1613,7 @@ Joseph could forgive because he knew he had never been in his brothers’ hands.
    - Salvation begins in God’s gracious, self-giving love, “while we were still sinners.”
 6. Genesis ends in blessing
    - Jacob blesses Ephraim before Manasseh: the second son again.
-   - Joseph’s tribe splits in two, preserving twelve tribes when Levi is set apart as mediators and teachers of the covenant (a window, not a stained-glass window).
+   - Joseph’s tribe splits in two, preserving twelve tribes when Levi is set apart as mediators and teachers of the covenant (they are to be like a clear window through which people see God, not a stained-glass window that draws attention to itself).
    - Jacob rehearses God’s promises and blesses all his sons (chs. 48–49).
    - The book ends in death, yet the way back from curse to blessing has been made clear: the problem began with a couple and spread to the world; the solution begins with a couple and will spread to the world.
 

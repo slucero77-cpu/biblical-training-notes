@@ -24,7 +24,7 @@
 4. John and the Synoptics
    - Traditional view: John knew the Synoptics and supplemented them. P. Gardner-Smith argued for independence (few verbal parallels).
    - Richard Bauckham (“John for Readers of Mark,” in *The Gospels for All Christians*): John knew the outline of the story and assumed readers knew Mark.
-   - Interlocking (Leon Morris): John assumes Synoptic facts, such as John’s imprisonment (3:24), Mary’s anointing (11:2, before it is told in chapter 12; compare Mark 14:9) and the trial before Caiaphas (18:24, 28).
+   - Interlocking (Leon Morris): John assumes Synoptic facts, such as John the Baptist’s imprisonment (3:24), Mary’s anointing (11:2, before it is told in chapter 12; compare Mark 14:9) and the trial before Caiaphas (18:24, 28).
    - John explains Synoptic puzzles: earlier visits to Jerusalem (Mark 14:49; Matthew 23:37); the garbled temple charge (Mark 14:58–59; John 2:19); why the Sanhedrin handed Jesus to Pilate (John 18:31; Stephen’s stoning in Acts 7 was mob action); why fishermen left their nets (Mark 1:16–20; John 1:35–42).
 5. Applications today
    - Mark: a theology of suffering and discipleship (2 Timothy 3:12).

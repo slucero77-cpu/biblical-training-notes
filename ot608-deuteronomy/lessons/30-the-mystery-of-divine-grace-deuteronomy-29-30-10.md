@@ -11,7 +11,7 @@
 1. The fourth address as a drama
    - Past grace, present celebration (“today you have become the people of Yahweh”), future spurning and eclipse of grace, future outpouring of grace, and the call to choose today.
    - English 29:2–30:20 (Hebrew 29:1–30:20).
-2. The depths of “Mordor” (29:22–28)
+2. The land ruined like “Mordor,” the wasteland in The Lord of the Rings (29:22–28)
    - Future generations and foreigners will see the land as burning sulfur and salt, like Sodom and Gomorrah.
    - The nations ask why God did this, and they answer correctly: Israel abandoned his covenant and served other gods, so he uprooted them.
    - The covenant triangle collapses: people torn from the land, the land devastated.

@@ -938,7 +938,7 @@ The shepherd can’t break down the wall; he can only call. God often works that
    - Both senses apply: until this time is over (the long shadows of evening vanish), and until her storm in the harem has blown past.
    - Compare Gen 3:8, often rendered “the cool of the day”; Van Pelt reads *ruach hayyom* as “the wind of the storm,” Yahweh coming in a storm theophany to judge.
 5. The outcome
-   - She sends him away so she can get herself out; in 8:5 she comes up from the wilderness with her beloved leaning on her, arm in arm in victory.
+   - She sends him away so she can get herself out; in 8:5 she comes up from the wilderness leaning on her beloved, arm in arm in victory.
    - Hebrew poetry is terse but full: often not “either/or” but “both/and.”
 
 ### Key terms

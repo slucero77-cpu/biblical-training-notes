@@ -411,8 +411,8 @@ I can’t add anything to what Christ has done to make me right with God. Good w
    - Paul reverses the expected picture: believers, increasingly Gentile, are the children of the free woman and the Jerusalem above; unbelieving Israel is spiritually enslaved.
 5. Applying Galatians: three contrasts
    - Against legalism: some first-century Jews did require deeds to earn salvation, so any scheme that makes rituals or abstentions conditions of salvation must be resisted.
-   - Against a subtle covenantal nomism: doing the same good works to earn God’s blessings or rewards turns faith into rules instead of relationship (the “country club” with a free first year and huge fees after; Swindoll and Eugene Peterson on the dancing, daring Christian life).
-   - Against ethnocentrism: James Dunn’s “badges of national righteousness” (circumcision, food laws, Sabbath, festivals) could feed national pride. Rwanda, with a high percentage of professing Christians, saw horrific violence; missionary Glen Kendall said they never taught that loyalty to Christ and fellow believers runs deeper than tribe.
+   - Against a subtle covenantal nomism: doing the same good works to earn God’s blessings or rewards turns faith into rules instead of relationship. It is like a country club that gives a free first year and then charges huge fees. Swindoll and Eugene Peterson describe instead a free, joyful Christian life.
+   - Against ethnocentrism: James Dunn’s “badges of national righteousness” (circumcision, food laws, Sabbath, festivals) could feed national pride. Rwanda, with a high percentage of professing Christians, saw horrific violence; missionary Glen Kendall said the missionaries there never taught that loyalty to Christ and fellow believers runs deeper than tribe.
 
 ### Key terms
 
@@ -597,7 +597,7 @@ The point of teaching about Christ’s return is hope and encouragement, not arg
    - Twice as long as Galatians or 1 and 2 Thessalonians, and reads like a potpourri of problems, so it is full of practical teaching (sex, marriage, tongues, gender roles, the Lord’s Supper).
    - Paul founded the church on his second journey; he writes from Ephesus, staying until Pentecost (16:8), so during the three-year stay of the third journey, probably near its end, about AD 55.
 2. Archaeology of Corinth
-   - The Acrocorinth, the agora and shops, a temple of Apollo-era columns and a temple to Augustus; a healing shrine with clay offerings shaped as body parts.
+   - The Acrocorinth, the agora and shops, an ancient Greek temple with a few columns still standing, and the remains of a temple to Augustus; a healing shrine with clay offerings shaped as body parts.
    - The judgment seat where Gallio dismissed the case against Paul (Acts 18), perhaps behind Paul’s image of Christ’s judgment seat (2 Corinthians 5:1–10).
    - An inscription “\[syna\]gogue of the Hebr\[ews\]” and a carved menorah confirm a synagogue (Acts 18).
    - A Latin inscription naming Erastus as aedile (public works official) may be the Erastus of Corinth mentioned in Romans; not proven, but intriguing.
@@ -739,7 +739,7 @@ Having the Spirit doesn’t make me better than other believers; quarreling show
    - 8:4–6: one God, the Father, and one Lord, Jesus Christ, an early “binitarian” confession Paul assumes his readers share.
    - Chapter 9 applies the same principle: workers deserve support (Luke 10:7; Matthew 10:10), but Paul gave up his right in Corinth, likely because of patronage; he becomes all things to all people to save some (9:19–23).
    - Chapter 10: Israel’s feasting at the golden calf warns that eating at idol feasts is wrong (10:1–12); God always provides a way out of temptation (10:13). Market meat and meals in unbelievers’ homes are fine.
-   - If one must err, Blomberg would err toward freedom (recalling the Peterson and Swindoll quotes from the Galatians lecture), so the world doesn’t think the faith is about dos and don’ts; restraint applies when harm to another is clear.
+   - If one must err, Blomberg would err toward freedom, so the world doesn’t think the faith is about dos and don’ts; restraint applies when harm to another is clear.
 2. The Lord’s Supper (chapter 11)
    - Head coverings are left for the gender roles lectures.
    - The issue was not later sacramental debates but neglect of the poor; “discerning the body” (11:29) means recognizing the church, Christ’s body.
@@ -887,7 +887,7 @@ Paul’s ministry was messy, full of changed plans, hurt and repair, yet the cen
 
 1. Changed plans and the offender (1:12–2:11)
    - Paul echoes Jesus’ “let your yes be yes”; like a parent withholding a harmful promised toy, changing plans can serve the original purpose.
-   - Is this the man of 1 Corinthians 5? If “destruction of the flesh” (5:5) meant death, no; if *sarx* means the sinful nature, possibly. A painful intervening visit (2:1; “my third visit,” 13:1) could explain a personal offense. Either way, discipline is remedial.
+   - Is the offender Paul tells them to forgive here the man of 1 Corinthians 5? If “destruction of the flesh” (5:5) meant death, no; if *sarx* means the sinful nature, possibly. A painful intervening visit (2:1; “my third visit,” 13:1) could explain a personal offense. Either way, discipline is remedial.
 2. Linked contrasts (2:14–4:6)
    - A Jewish style of linking topics by key words: letters of recommendation; the Corinthians as Paul’s living letter; the letter versus the Spirit; the fading glory of the Mosaic covenant versus the greater new covenant glory; Moses’ veil and the veil over readers who don’t see Christ.
 3. Suffering and hope (4:7–5:10)
@@ -2337,7 +2337,7 @@ When I doubt whether I belong to Christ, I can look for the marks John names: fa
    - 3:17–18, saving faith produces good works, with possessions as “exhibit A”: true as a key diagnostic, perhaps not the prime example for everyone.
    - 3:19–24, reassuring an accusing conscience by the good works faith produces: true; this restates the intertwined tests.
    - 4:1–4, belief in Christ’s full deity is the key test: true, but not the only one; here the stress is on his humanity.
-   - 4:7–12, wherever there is love, there is God: no. “God is love” (4:8) is not reversible to “love is God” (the childhood joke about Ray Charles; “all cows eat grass”). Some “love” may be human or even demonic deception.
+   - 4:7–12, wherever there is love, there is God: no. “God is love” (4:8) does not also mean “love is God,” just as “all cows eat grass” does not mean that everything that eats grass is a cow. Some “love” may be human or even demonic deception.
    - 5:16–17, mortal and venial sins, one unforgivable sin, and losing salvation: the terms aren’t provable from this text. There is an unforgivable sin (Mark 3, Judas, Hebrews 6), but whether a Christian can lose salvation depends on one’s Calvinist or Arminian stance.
    - 2 John 10–11, never let a cult member in your door: no. It means don’t give false teachers a platform in a house church; welcoming a silent visitor, at church or at home, can be good.
 2. The Johannine community
@@ -2607,8 +2607,8 @@ I’m not promised escape from hardship, but I am sealed and kept by God through
 3. Harvest and bowls (chs. 14–16)
    - The harvest and the winepress (14): Bauckham and Osborne see both salvation and judgment of the nations, like the kingdom’s surprising growth in Jesus’ parables: good and evil grow together.
    - The bowls: no limits now, but only those with the mark of the beast are struck (16:2).
-   - Armageddon (16:16): from Hebrew “Mount of Megiddo,” a hill about seventy feet above the Jezreel Valley, site of many Old Testament battles; a proverbial battle place like “Waterloo,” not necessarily a literal site. (On tape, his daughter Rachel corrects his Waterloo history: Russia’s winter weakened Napoleon, but allied forces defeated him at Waterloo.)
-   - Like the Lion and the Lamb, John pauses before the battle.
+   - Armageddon (16:16): from Hebrew “Mount of Megiddo,” a hill about seventy feet above the Jezreel Valley, site of many Old Testament battles; a proverbial battle place like “Waterloo,” not necessarily a literal site. (In the lecture, Blomberg’s daughter Rachel corrects his history: Russia’s winter weakened Napoleon, but allied forces defeated him at Waterloo.)
+   - Everyone is ready for battle, but John pauses instead of describing it. As when the Lion turned out to be a Lamb (chapter 5), what comes next is not what readers expect.
 4. The final interlude: Babylon (chs. 17–18)
    - Ch. 17: the prostitute, religious and political, described as Babylon and as the city on seven hills (Rome): an empire’s nature, not a map location. Idolatry, setting humans and empires in God’s place, drunk with the blood of the saints (17:6).
    - Merging religion and political power shows why separation of powers matters: all leaders are fallen.

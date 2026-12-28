@@ -406,7 +406,7 @@ I don’t need to decode every empire in the statue to get its message: no human
    - It may be an image of Nebuchadnezzar or of Marduk; either way it is a loyalty test, and either way bowing is idolatry, breaking the first and second commandments. Babylonian kings saw themselves as agents of the gods, not gods.
    - The repeated lists of officials and instruments stress that everyone important is there and everyone conforms; they may also poke fun at the ceremony. Danna Fewell: repetition creates a scene where conformity is normal and disobedience unthinkable.
 4. The accusation (3:8–12)
-   - Some astrologers denounce “the Jews you have set over the province,” using their Babylonian names. Jealousy, not loyalty, drives them.
+   - Some astrologers denounce the three friends, “the Jews you have set over the province,” by their Babylonian names. Jealousy, not loyalty, drives the astrologers.
 5. The confrontation (3:13–18)
    - Nebuchadnezzar’s challenge, “What god will be able to rescue you from my hand?” is another setup line, like the kings of the earth defying the Lord in Psalm 2.
    - Their answer: God is able to deliver us, “but even if he does not,” we will not serve your gods.
@@ -703,7 +703,7 @@ Belshazzar knew what God had done to Nebuchadnezzar and still lifted himself up 
    - Executing families: horrific to us but normal then; the decision was the king’s, it reflects a more communal outlook, and it served as a deterrent.
    - Why can’t the king reverse his decree? Only Daniel and Esther mention this; reversing might undercut the king’s near-infallible word (Longman compares a pope speaking ex cathedra). In Esther, Xerxes issues a second decree instead.
    - Darius, unlike the proud kings, readily speaks of God’s rescue.
-   - Empires treated subject peoples differently: Assyria deported and resettled; Babylon deported elites but imported no one, preserving Judah’s religious (not ethnic) identity. Persia allowed some self-rule: the Cyrus Cylinder records letting peoples return and rebuild shrines; Artaxerxes sent Ezra to restore God’s law, and Darius sent an Egyptian priest to restore Egyptian law. The Greeks were harsher: Antiochus Epiphanes set up the abomination of desolation and banned circumcision.
+   - Empires treated subject peoples differently: Assyria deported and resettled; Babylon deported elites but imported no one, preserving Judah’s religious (not ethnic) identity. Persia allowed some self-rule: the Cyrus Cylinder records letting peoples return and rebuild shrines; Artaxerxes sent Ezra to restore God’s law, and Darius I (the later king, not Darius the Mede) sent an Egyptian priest to restore Egyptian law. The Greeks were harsher: Antiochus Epiphanes set up the abomination of desolation and banned circumcision.
 
 ### Key terms
 
@@ -734,9 +734,9 @@ Daniel’s faithfulness under pressure was not a sudden act of courage; it grew 
 ### Answer key
 
 1. Cyrus’s throne name in Babylon (6:28 read as “even the reign of Cyrus”), or a separate figure ruling Babylon on Cyrus’s behalf.
-2. He was trustworthy, neither corrupt nor negligent; they persuaded the king to forbid prayer to anyone but him for 30 days.
+2. He was trustworthy, neither corrupt nor negligent; they persuaded the king to forbid prayer to anyone but the king himself for 30 days.
 3. Solomon’s prayer anticipated prayer toward the temple, and the land was still sacred; it shows he was not staging a protest but continuing his normal devotion.
-4. Darius is distressed, tries to save Daniel and hopes his God will rescue him, rather than raging.
+4. Darius is distressed, tries to save Daniel and hopes that Daniel’s God will rescue him; Nebuchadnezzar raged.
 5. A test where survival shows innocence; Daniel says he was spared because he was found innocent.
 6. Persia allowed a measure of self-government and return to homelands, while Assyria deported and resettled peoples and the Greeks under Antiochus coerced Jewish practice.
 
@@ -1418,14 +1418,14 @@ Daniel prayed for three weeks and heard nothing, yet his words were heard on the
 3. First rounds: North vs South (11:5–13)
    - South = the Ptolemies at Alexandria; North = the Seleucids at Antioch. Palestine sits between them, which is why these two matter.
    - Ptolemy I and his commander Seleucus I, allies against Antigonus; Seleucus founds his capital at Antioch. Jerusalem goes to Ptolemy, which the Seleucids never accept.
-   - The daughter of the king of the South (11:6): Berenice, daughter of Ptolemy II, married to Seleucus’ grandson to seal an alliance. His divorced wife Laodice later killed him, Berenice and her son.
+   - The daughter of the king of the South (11:6): Berenice, daughter of Ptolemy II, married to Seleucus’ grandson to seal an alliance. Laodice, the wife he had divorced, later killed him, Berenice, and Berenice’s son.
    - One from her family line (11:7–9): her brother Ptolemy III (from 246 BC) defeats Seleucus II and carries off his gods.
    - The sons of the North (11:10): Seleucus III (227–223) and Antiochus III (223–187) sweep south as far as “the fortress,” perhaps Gaza.
    - Ptolemy IV wins the Battle of Raphia in 217 BC (11:11–12), but the North comes back.
 4. Antiochus III (11:14–20)
    - Native Egyptians rebel against their Greek rulers (11:14).
-   - Antiochus III gains power and takes “the beautiful land.” He gives his daughter Cleopatra to Ptolemy V, but she sides with the South (11:17). She dies in 182 BC; her son Ptolemy VI rules later.
-   - Antiochus III stumbles and falls (11:19). His successor Seleucus IV sends out a tax collector, Heliodorus, and dies around the time Antiochus IV is freed as a hostage in Rome, which is suspicious.
+   - Antiochus III gains power and takes “the beautiful land.” He gives his daughter Cleopatra (an earlier Cleopatra, not the famous one) to Ptolemy V, but she sides with the South (11:17). She dies in 182 BC; her son Ptolemy VI rules later.
+   - Antiochus III stumbles and falls (11:19). His successor Seleucus IV sends out a tax collector, Heliodorus, and dies around the time Antiochus IV is freed as a hostage in Rome; the timing makes Antiochus IV a suspect in the death.
 5. Antiochus IV Epiphanes (11:21–35)
    - “A contemptible person” not given royal honor: he takes the throne by intrigue while Seleucus IV’s son replaces him as hostage in Rome.
    - “A prince of the covenant”: probably the high priest Onias III, later replaced by the pro-Greek Menelaus.
@@ -1509,7 +1509,7 @@ Kings plotted, married off daughters, poisoned rivals and lied to each other at 
    - “Many will go here and there to increase knowledge” may be negative, like the serpent’s offer in Genesis 3: seeking knowledge of the end that Scripture does not give.
 4. How long? (12:5–13)
    - Two figures on the riverbanks (unnamed angels) and the man in linen above the waters (God).
-   - He raises both hands and swears by him who lives forever (God swears by himself; compare Deuteronomy 32:40): “a time, times and half a time.” Evil gains momentum, slows and is stopped; God knows when.
+   - The man in linen raises both hands and swears by him who lives forever (God swears by himself; compare Deuteronomy 32:40): “a time, times and half a time.” Evil gains momentum, slows and is stopped; God knows when.
    - Daniel does not understand. “Go your way, Daniel”: do not concern yourself with it. Longman cites the saying attributed to Martin Luther, possibly legendary: if Christ were coming tomorrow, he would plant an apple tree today.
    - 1,290 days and 1,335 days: both roughly three and a half years, not calendar markers.
    - “You will rest, and at the end of the days you will rise to receive your allotted inheritance.” That is all Daniel, and the reader, needs to know.

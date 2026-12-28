@@ -10,7 +10,7 @@
 
 1. Jeremiah’s long career
    - Ministered about 627–585 BC, from Assyrian dominance to Judah’s destruction, starting five years before Josiah’s revival.
-   - After the governor Gedaliah was assassinated, he followed the fleeing refugees to Egypt and warned them, but they chose idolatry again.
+   - After the governor Gedaliah was assassinated, Jeremiah followed the fleeing refugees to Egypt and warned them, but they chose idolatry again.
 2. Main emphases
    - A prophet to the nations (1:4–10): called before birth; his protest “I am only a child” is a formal statement of unworthiness, answered by God’s reassurance and touch.
    - God is causing the Babylonian invasion, so do not resist it. This got Jeremiah branded a traitor.

@@ -39,7 +39,7 @@
    - You cannot know anything with certainty until you know it comprehensively; partial knowledge leads to disastrous decisions.
    - Only God sees the whole (as the heavens show), so only his law is absolutely reliable and in our best interest.
    - Job 28: wisdom cannot be found or bought; only God, who sees everything under heaven, knows its place: “the fear of the Lord, that is wisdom.”
-   - Agur (Prov 30:1–5): he confesses his ignorance, that no one has gone up to heaven to see the whole, that God alone has, asks the name of God’s son (Israel, Exod 4:22), and concludes, “Every word of God proves true.” Baruch 3:29–37 likewise says God found wisdom and gave it to Israel.
+   - Agur (Prov 30:1–5): he confesses his ignorance: no one has gone up to heaven to see the whole; only God sees it. He then asks the name of God’s son (Waltke: Israel, Exod 4:22) and concludes, “Every word of God proves true.” Baruch 3:29–37 likewise says God found wisdom and gave it to Israel.
 
 ## Key terms
 

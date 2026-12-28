@@ -23,7 +23,7 @@
    - Though wronged over a well, Abraham gives seven ewe lambs as a witness: trust makes us generous, not grasping.
    - Beersheba, “well of the oath.”
 5. The final test (ch. 22)
-   - Does Abraham want the gift or the Giver? (The boy who circled “Saturday.”)
+   - Does Abraham want the gift or the Giver? In the lecturer’s story, a father away on business missed his son’s birthday and left a note: he would be home Saturday, and the boy should circle the gift he wanted. The boy circled “Saturday.” He wanted his father more than any gift.
    - God’s presence is literally his “face” (Numbers 6:24–26).
    - “Take your son, your only son, whom you love”: God knows exactly what he asks.
    - Abraham rises early and obeys without hesitation; Hebrews says he reasoned God could raise the dead.

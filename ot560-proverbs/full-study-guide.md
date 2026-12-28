@@ -47,7 +47,7 @@ Each lesson has a big idea, outline, key terms, Scripture references, review que
 ### Outline
 
 1. Waltke and Proverbs
-   - He was asked to write a Proverbs commentary in 1973 and helped translate Proverbs for the NIV; a later study persuaded him that Proverbs is a thoughtfully arranged collection, so he reworked his commentary holistically.
+   - Waltke was asked to write a Proverbs commentary in 1973 and helped translate Proverbs for the NIV; a later study persuaded him that Proverbs is a thoughtfully arranged collection, so he reworked his commentary holistically.
 2. The challenge of translation
    - Word-for-word can mislead: “stand in the way of sinners” is an idiom, not “oppose sinners”; adding words (“the way that sinners take”) can communicate more accurately.
    - Translation always involves exegesis and style, aimed at both the original author’s meaning and a target audience. Every major translation is faithful and adequate; none is perfect.
@@ -326,7 +326,7 @@ Wisdom isn’t just knowing things; it’s skill for living that only comes from
 5. Chiasm in Solomon’s story (1 Kgs 1–11)
    - 1 Kgs 1–2: Adonijah’s plots and David’s charge revolve around David’s death as the pivot.
    - Prophets frame his reign: Nathan secures Solomon’s throne; Ahijah gives ten tribes to Jeroboam (1 Kgs 11; the recording says Shemaiah here).
-   - Wisdom in the case of the two mothers is matched by wisdom later used for his own wealth.
+   - Wisdom in the case of the two mothers is matched by wisdom that Solomon later used for his own wealth.
    - The pivot: Solomon spent thirteen years on his own palace (1 Kgs 7:1) after seven on the temple; putting his house before God’s marks the turn. Put God’s house first.
 6. The chiasm of the preamble (1:2–7)
    - A: to know wisdom and instruction (1:2a) / A’: fools despise wisdom and instruction (1:7), with the same Hebrew words (da’at, chokmah, musar).
@@ -587,7 +587,7 @@ Growing in wisdom isn’t passive. I need to accept God’s word, memorize it, r
    - Walk in the way of the good; the upright will live in the land, but the wicked will be cut off.
    - The land symbolizes life; for the righteous the final word is life, for the wicked, death.
 6. Lecture 3 (3:1–12): do the Proverbs promise too much?
-   - Promises of long life, health and wealth are not guarantees; teaching health-and-wealth as a promise is false doctrine and can wreck faith. Proverbs state probabilities, balanced by Job and Ecclesiastes.
+   - Promises of long life, health and wealth are not guarantees; teaching health-and-wealth as a promise is false doctrine and can wreck faith. Here Waltke calls the proverbs probabilities, balanced by Job and Ecclesiastes; in the next lesson he looks at that answer again and finds it is not enough.
    - Structure: odd verses give human obligations (admonitions); even verses give divine promises (motivation).
 7. Keep my teaching; keep hesed and faithfulness (vv. 1–4)
    - Torah (teaching) and mitsvah (commands). The promise: long life and shalom, harmony with God, people and creation, which includes peace and prosperity.
@@ -623,7 +623,7 @@ Prov 2:5–22 · Prov 4:18–19 · Rom 1:18, 32 · Prov 3:1–12 · Ruth 1:8 · 
 1. How do verses 7–8 and 11 of Prov 2 describe a “double protection”?
 2. Why does Waltke say the word of God is its message, not its sounds?
 3. What do the wicked man and the adulterous woman have in common?
-4. Why are the promises of Prov 3:1–12 probabilities rather than guarantees?
+4. In this lesson, why does Waltke call the promises of Prov 3:1–12 probabilities rather than guarantees? (He looks at this again in the next lesson.)
 5. Define hesed and explain why it is paired with emet.
 6. What does it mean to “honor the LORD with your wealth”?
 
@@ -772,7 +772,7 @@ God’s promises are sure, but they are measured by the end, not by how this wee
    - From the window the father sees a senseless youth heading toward her corner at dusk (7:6–9).
    - She meets him dressed like a prostitute, brazen and restless; she claims she has paid her vows and has meat from her offering, has perfumed her bed with imported myrrh, aloes and cinnamon, and says her husband won’t be back until the full moon (7:10–20).
    - He follows like an ox to the slaughter, a deer into a noose, a bird into a snare (7:21–23).
-   - Her house is a highway to the grave (7:24–27). “He won’t come home” echoes Satan’s lie “you will not die”: the lie that there is no judgment.
+   - Her house is a highway to the grave (7:24–27). She promises that her husband won’t come home and catch them, which echoes Satan’s lie “you will not die”: the lie that there is no judgment.
 
 ### Key terms
 

@@ -14,7 +14,7 @@
 2. Historical roots
    - It begins in Eden (Gen 3:15): God puts enmity between the serpent and the woman; her seed will crush the serpent’s head, through suffering.
    - Genesis traces the seed: Seth, Noah, Shem, Abraham, Isaac, Jacob, and Judah, who will hold the scepter (Gen 49:10).
-   - God covenants with David for an eternal house, throne, and kingdom (2 Sam 7). The serpent nearly wiped out David’s line (2 Kgs 11), and the throne was empty after the exile, but the line remained and culminates in Jesus, now enthroned in heaven.
+   - God covenants with David for an eternal house, throne, and kingdom (2 Sam 7). The serpent nearly wiped out David’s line when Queen Athaliah killed the royal family (2 Kgs 11), and the throne was empty after the exile, but the line remained and culminates in Jesus, now enthroned in heaven.
    - Critics like Mowinckel start with David because they date Genesis late; the biblical story starts in Eden.
 3. The Psalter’s contribution
    - Royal psalms glorify the king in ideal terms, extending the Abrahamic borders to the ends of the earth (Pss 2, 72, 110). Gunkel saw only hyperbole, not a real future king.

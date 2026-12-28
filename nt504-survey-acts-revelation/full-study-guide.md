@@ -252,7 +252,7 @@ Many people around us now know as little about the Bible as the Athenians did. P
    - The Lord sent him to the Gentiles rather than to the Jews (22:17–21).
    - Paul did not feel guilty about Stephen at the time; he thought he was serving God (Philippians 3). Meeting Jesus on the Damascus road was a shock he needed time to process.
    - The accounts fit: only Paul saw Jesus and understood the words; the others saw light and heard a sound.
-   - It was election both to salvation and to service, not just to service, as many Arminians say.
+   - God chose Paul both for salvation and for service, not just to service, as many Arminians say.
 
 ### Key terms
 
@@ -366,7 +366,7 @@ Peter had to unlearn a lifetime of thinking some people were unclean. Is there a
 2. **2 Thessalonians 2:1–12: the day of the Lord.**
    - Some thought the day had come. It cannot come until the *apostasia* (a rebellion or departure from the faith, not the rapture) comes. Many defections have happened in history, so prophecy keeps us alert.
    - The man of lawlessness (the antichrist; “the beast” in Revelation) will exalt himself and sit in God’s temple claiming to be God. This need not require a rebuilt temple; it may be symbolic. There are many antichrists (1 John).
-   - The argument from silence: if Paul held a pre-tribulation rapture, he would simply have said “you are still here.” Dr. Schreiner concludes the rapture and second coming happen together.
+   - The argument from silence: if Paul held a pre-tribulation rapture, he could have calmed the Thessalonians simply by saying, “You are still here, so the day has not come.” Dr. Schreiner concludes the rapture and second coming happen together.
    - The restrainer (a thing in v. 6, a person in v. 7) was known to the Thessalonians but not to us. Proposals include the Holy Spirit, government (Romans 13), the missionary movement and Satan; in any case God is restraining evil until the appointed time.
    - Jesus will destroy the lawless one by the breath of his mouth (compare Revelation 19). The lawless one’s signs will be real (Matthew 24; Deuteronomy 13), and God sends a strong delusion on those who refuse to love the truth. Never stop praying for such people.
 3. **Thanks and prayer (2:13–17).** God chose them as firstfruits for salvation through the Spirit’s sanctification and belief in the truth. Salvation is not a life raft some grab; God’s call creates life, as when Jesus called Lazarus.
@@ -420,7 +420,7 @@ God chose you and called you to life, so there is no room to boast, only to than
 
 1. **Flow of 1 Corinthians 1:26–31 (worked example).**
    - Not many wise, mighty or noble are called; God chose the foolish, weak and “things that are not” to shame them, each an action-purpose construction (Greek *hina*, “so that”).
-   - “Not many,” not “not any”: Lady Huntingdon, a wealthy friend of Whitefield and Wesley (from Arnold Dallimore’s biography of Whitefield), said she was saved by the letter “m.”
+   - “Not many,” not “not any”: Lady Huntingdon, a wealthy friend of Whitefield and Wesley (from Arnold Dallimore’s biography of Whitefield), said she was saved by the letter “m”: Paul wrote “not many” of noble birth, not “not any.”
    - “Calling” means God’s choice. The purpose is negative (no one may boast before God, v. 29) and positive (boast in the Lord, v. 31). Christ is our wisdom: righteousness, (definitive) sanctification and redemption. It is a paragraph of worship.
 2. **Structure of the letter.** Chapters 1–6 address reported problems (divisions, discipline, lawsuits, sexual sin); chapters 7–16 answer their questions (marriage and singleness, idol food, worship, spiritual gifts, the resurrection, the collection).
 3. **Divisions (1:10–17).** Chloe’s people reported factions: “I am of Paul,” “of Apollos” (the eloquent Alexandrian, Acts 18–19), “of Cephas,” “of Christ.” Paul asks, “Is Christ divided? Was Paul crucified for you?” He cannot even remember all he baptized (Crispus, Gaius, Stephanas’s household).
@@ -741,7 +741,7 @@ Your gift is not for display but for building up others. Whatever God has given 
    - Propitiation (the “mercy seat”): Christ satisfies God’s wrath. Against C. H. Dodd’s “expiation,” Leon Morris (*The Apostolic Preaching of the Cross*) showed propitiation cannot be removed. God in love satisfies his own wrath.
    - Paul asks how God could pass over sins; we ask how God could punish them. God is just and the justifier, so the cross is the only way.
 6. **By faith for Jews and Gentiles (3:27–31).** Justified by faith apart from works of the law (Luther: by faith alone); one God justifies Jew and Gentile the same way.
-7. **Abraham (chapter 4).** If justified by works he could boast; but “Abraham believed God, and it was counted to him as righteousness.” Wages are owed; righteousness is given to the one who does not work but trusts him who justifies the ungodly. David agrees (Psalm 32). Dan Fuller’s illustration: trusting the doctor honors him. Abraham believed before he was circumcised.
+7. **Abraham (chapter 4).** If justified by works he could boast; but “Abraham believed God, and it was counted to him as righteousness.” Wages are owed; righteousness is given to the one who does not work but trusts him who justifies the ungodly. David agrees (Psalm 32). Dan Fuller’s illustration: a patient who trusts the doctor honors the doctor, and in the same way faith honors God. Abraham believed before he was circumcised.
 
 ### Key terms
 
@@ -969,7 +969,7 @@ Unity in a church does not come from trying to be united but from living togethe
    - Christ ascended, leading captives (victory over demons), and gave gifts. “Descended into the lower parts of the earth” means the earth itself (Calvin), not a descent into hell.
    - Apostles, prophets, evangelists, and pastors and teachers (the only New Testament use of “pastor” for church leaders) equip the saints for ministry. Maturity means doctrinal stability, not being blown about by every wind of teaching; speak the truth of the gospel in love.
 5. **Children of light (4:17–5:20).** Don’t live like the Gentiles, darkened and callous. Put off the old self and put on the new (4:22–24): you are new (indicative), so say no to sin (imperative). Be angry without sinning; prolonged anger gives the devil an opportunity. Walk in love; replace crude joking with thanksgiving. The sexually immoral and greedy have no inheritance; avoid company that drags you into darkness. Being filled with the Spirit goes with being filled with the Word (Colossians 3:16).
-6. **The household (5:21–6:9).** Wives submit to husbands as the church to Christ; “head” means authority, and the argument transcends culture. Submission has exceptions (a husband banning church). Husbands must love sacrificially and communicate, not be passive. Children obey parents. Slavery is regulated but not endorsed; marriage is grounded in Christ and the church.
+6. **The household (5:21–6:9).** Wives submit to husbands as the church to Christ; “head” means authority, and the argument transcends culture. Submission has exceptions (for example, when a husband forbids his wife to attend church). Husbands must love sacrificially and communicate, not be passive. Children obey parents. Slavery is regulated but not endorsed; marriage is grounded in Christ and the church.
 7. **Spiritual warfare (6:10–20).** Demons are real, but the victory is won. Stand in the Lord’s strength through truth, righteousness, readiness with the gospel and prayer, without superstition.
 
 ### Key terms

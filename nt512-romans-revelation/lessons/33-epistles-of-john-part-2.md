@@ -18,7 +18,7 @@
    - 3:17–18, saving faith produces good works, with possessions as “exhibit A”: true as a key diagnostic, perhaps not the prime example for everyone.
    - 3:19–24, reassuring an accusing conscience by the good works faith produces: true; this restates the intertwined tests.
    - 4:1–4, belief in Christ’s full deity is the key test: true, but not the only one; here the stress is on his humanity.
-   - 4:7–12, wherever there is love, there is God: no. “God is love” (4:8) is not reversible to “love is God” (the childhood joke about Ray Charles; “all cows eat grass”). Some “love” may be human or even demonic deception.
+   - 4:7–12, wherever there is love, there is God: no. “God is love” (4:8) does not also mean “love is God,” just as “all cows eat grass” does not mean that everything that eats grass is a cow. Some “love” may be human or even demonic deception.
    - 5:16–17, mortal and venial sins, one unforgivable sin, and losing salvation: the terms aren’t provable from this text. There is an unforgivable sin (Mark 3, Judas, Hebrews 6), but whether a Christian can lose salvation depends on one’s Calvinist or Arminian stance.
    - 2 John 10–11, never let a cult member in your door: no. It means don’t give false teachers a platform in a house church; welcoming a silent visitor, at church or at home, can be good.
 2. The Johannine community

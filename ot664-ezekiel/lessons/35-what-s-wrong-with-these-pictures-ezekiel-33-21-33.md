@@ -11,7 +11,7 @@
 1. Image one: “The city has fallen” (33:21–22)
    - A survivor (palit), probably among the first deportees after the city burned, reaches Ezekiel in the 12th year, 10th month, 5th day (about January 585 BC), roughly six months after the fall (compare Ezra 7:9).
    - The evening before, God’s hand came upon Ezekiel and opened his mouth; the speechlessness imposed at his call (3:24–27) ends, as foretold in 24:25–27.
-   - Two Hebrew words vindicate both the prophet and Yahweh, who announced events before they happened.
+   - The report “The city has fallen,” only two words in Hebrew, vindicates both the prophet and Yahweh, who announced events before they happened.
    - Ezekiel can now intercede and speak of hope; yet the one he would most like to talk with, his wife, is gone.
 2. Image two: Staking their claims (33:23–29)
    - The survivors’ argument: “Abraham was only one man and possessed the land; we are many, so the land is ours.”
@@ -23,7 +23,7 @@
    - The exiles talk about Ezekiel by the walls and doorways and come in crowds to hear “the word from Yahweh.”
    - But they do not act on it: lust is on their lips and their hearts chase gain.
    - To them he is like a singer of love songs with a beautiful voice: artistry has eclipsed the message.
-   - God’s pastoral word to his prophet: when it comes, they will know a prophet has been among them.
+   - God’s pastoral word to his prophet: when Ezekiel’s words come true, the people will know a prophet has been among them.
 4. Lessons
    - God is still present and judging even after leaving his temple; survivors who rebuild the old ways remain his enemies.
    - Survival is grace, not merit; true heirs of Abraham walk by faith (Romans 4; Genesis 18:19).
