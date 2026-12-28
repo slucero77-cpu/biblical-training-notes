@@ -41,7 +41,7 @@
    - Search for it like silver or hidden treasure: careful study, like the merchant’s pearl of great price. Study without relationship can lead away from God.
 9. The consequences (vv. 5–11)
    - You will understand the fear of the LORD and know God, because the LORD gives wisdom from his mouth (v. 6): the parent speaks as God’s mouthpiece.
-   - He shields the blameless and guards the faithful (vv. 7–8).
+   - The LORD shields the blameless and guards the faithful (vv. 7–8).
    - Then you will understand what is right, just and fair; wisdom enters your heart and becomes pleasant (vv. 9–11).
    - We trust the God who gave Scripture, not the book as an object of worship.
 

@@ -32,7 +32,7 @@
    - Peter speaks most to those likely to be mistreated: many verses to slaves (none to masters), six to wives and one to husbands (2:18–3:7).
    - This is not a call to stay in abuse; those who can get out should.
 7. Two difficult passages
-   - Spirits in prison (3:18–22): one view (from Augustine) says Christ preached through Noah to his generation. Schreiner holds that the spirits are the fallen angels of Gen 6. The risen Christ “went” (the same verb as “gone into heaven” in 3:22) and proclaimed his victory over them, not the gospel.
+   - Spirits in prison (3:18–22): one view (from Augustine) says Christ preached through Noah to Noah’s generation. Schreiner holds that the spirits are the fallen angels of Gen 6. The risen Christ “went” (the same verb as “gone into heaven” in 3:22) and proclaimed his victory over them, not the gospel.
    - Gospel to the dead (4:6): the gospel was preached to believers who have since died. Unbelievers mocked that faith made no difference, but God will vindicate them. Neither text teaches a second chance after death (4:5).
 8. The land promise
    - The inheritance starts as a spiritual reality and is fulfilled in the new heavens and new earth. The promise escalates from Canaan to the whole world (Rom 4:13).
@@ -76,7 +76,7 @@ Peter reminds me that I am an exile here. When I’m mocked or passed over for f
 3. Chosen race, royal priesthood, holy nation, and God’s own people (2:9). The church of Jews and Gentiles is the restored Israel, defined by faith in Christ.
 4. Peter suffered and died himself; there’s no promise of earthly comfort for every believer; and heaven is a real, eternal blessing that outlasts every earthly joy or sorrow.
 5. Christ bore our sins in his body on the cross, the righteous for the unrighteous, once for all time, to bring us to God: penal substitutionary atonement.
-6. Christ preached through Noah to his generation (Augustine), or the risen Christ proclaimed victory to fallen angels imprisoned since Gen 6. Schreiner holds the second view.
+6. Christ preached through Noah to Noah’s generation (Augustine), or the risen Christ proclaimed victory to fallen angels imprisoned since Gen 6. Schreiner holds the second view.
 
 ---
 

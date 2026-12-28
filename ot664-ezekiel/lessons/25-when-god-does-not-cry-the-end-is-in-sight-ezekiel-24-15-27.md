@@ -27,7 +27,7 @@
    - Words normally used of children are applied to the temple; the people’s passion has shifted from their children to the building.
    - The four pillars of false security: covenant, land, Davidic king and temple; the temple was the kingpin.
    - God desecrates his sanctuary simply by leaving (chapters 8–11); without his glory it is just a box.
-   - Their sons and daughters will fall, and they will rot away in their iniquity and groan to one another (Leviticus 26:39), stunned like Ezekiel.
+   - The exiles’ sons and daughters will fall, and the exiles will rot away in their iniquity and groan to one another (Leviticus 26:39), stunned like Ezekiel.
 6. Ezekiel as an omen of God (24:25–27)
    - On that day a fugitive will bring the news, and Ezekiel’s mouth will be opened; his muteness ends (fulfilled in 33:21–22).
    - Ezekiel represents God, and his wife represents the temple. God will not weep publicly.
@@ -36,7 +36,7 @@
    - God never judges glibly or capriciously (Stephen N. Williams).
    - The temple mattered: designed by God, a replica of heaven with Eden motifs, the link between heaven’s resources and earth’s needs, and a witness to the nations (1 Kings 8:59–60; 10:8–9; Isaiah 2:2–5; Deuteronomy 26:19).
    - Israel squandered its calling (Romans 9:4–5); after centuries of rebellion God keeps covenant by bringing its curses.
-   - He does not cry because the time for sentiment is past, but beyond judgment lies rebuilding.
+   - God does not cry because the time for sentiment is past, but beyond judgment lies rebuilding.
 8. Lessons
    - Legitimate religious symbols can become idols (the bronze serpent, 2 Kings 18:4).
    - Nothing, not even the temple, is more sacred to God than a sanctified people.

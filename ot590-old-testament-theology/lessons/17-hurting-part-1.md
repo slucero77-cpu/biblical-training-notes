@@ -39,9 +39,9 @@
    - His laments (chs. 11–20): hometown plots, stocks and prison, mockery; God’s word is a fire in his bones he cannot hold in (20:8–9). God’s presence is real, and badly needed.
 7. Jeremiah’s faithful end
    - After the governor is murdered (ch. 41), the survivors ask for God’s word, ignore it and drag Jeremiah to Egypt (chs. 42–44).
-   - He had bought land in Judah as a sign of hope (ch. 32).
+   - Jeremiah had bought land in Judah as a sign of hope (ch. 32).
    - Few responded: Ebed-melech, who rescued him from the cistern, and Baruch, told not to seek great things but to accept his life as a prize (ch. 45).
-   - His suffering was redemptive for Baruch, Ebed-melech and us, but brought condemnation to those who refused God’s word.
+   - Jeremiah’s suffering was redemptive for Baruch, Ebed-melech and us, but brought condemnation to those who refused God’s word.
    - Hosea also suffered as a living picture of God’s grace.
 
 ## Key terms

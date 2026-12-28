@@ -23,7 +23,7 @@
    - Jeremiah writes the exiles to settle in for a long stay; Ezekiel tells them Jerusalem will fall and that hope lies with them.
 4. Zedekiah and the fall of Jerusalem (586 BC)
    - Babylon installs a third son of Josiah, Zedekiah, who “rules by poll,” torn between factions and afraid to be seen listening to Jeremiah.
-   - He rebels; Babylon besieges the city. The people thought Jerusalem could not fall because God lived there, but God cares about the temple without needing it.
+   - Zedekiah rebels; Babylon besieges the city. The people thought Jerusalem could not fall because God lived there, but God cares about the temple without needing it.
    - The temple’s bronze, gold and silver are carried off, an eerie echo of 1 Kings 7. God wants to live in human hearts; when they are filthy, the building is a worthless symbol.
    - Zedekiah flees, is captured, sees his sons killed at Riblah, then is blinded. It did not have to happen; he did not believe the prophet.
 5. Gedaliah’s murder and flight to Egypt (25:22–26)

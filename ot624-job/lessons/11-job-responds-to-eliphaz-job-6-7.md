@@ -11,7 +11,7 @@
 1. Pain and frustration (6:1–7)
    - His anguish outweighs the sand of the seas; the arrows of the Almighty are in him. Of course his words are rash.
    - A donkey does not bray when it has grass: he complains because he suffers.
-   - Their answers are like food without salt or the tasteless white of an egg; they make him sick.
+   - His friends’ answers are like food without salt or the tasteless white of an egg; they make him sick.
 2. Job wishes God would kill him (6:8–13)
    - If God would crush him now, he would still have one consolation: he had not denied the words of the Holy One. He wants to die having passed the test.
    - Job still holds the retribution framework; it is not wholly false, but it is inadequate and does not fit his case. He cannot reconcile who he is with what is happening.

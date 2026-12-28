@@ -24,7 +24,7 @@
 4. Test 3: it conflicts with Jesus’ actions
    - On the cross he provides for his mother (John 19:26–27)
    - “Not peace but a sword” (Matt 10:34) versus “Blessed are the peacemakers”
-   - His Gethsemane prayer was overheard
+   - He says to pray in private (Matt 6:6), yet the disciples overheard his own prayer in Gethsemane
    - “Do not swear at all” (Matt 5:33–37), yet he answers under oath at his trial (Matt 26:63–64; Lev 5:1)
    - The point: be people whose word needs no oath; some Mennonites and Brethren refuse oaths and give their word instead
 5. Test 4: it conflicts with the Old Testament

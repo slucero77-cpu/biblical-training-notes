@@ -21,7 +21,7 @@
    - The “ends of the earth” reached beyond Rome (Spain, Parthia, India, China, Nubia); the Ethiopian official (8:27) and the nations at Pentecost foreshadow them. Acts is open-ended; the mission continues.
    - The ascension (1:9–11) echoes Elijah’s (2 Kings 2), who left Elisha a double portion of his spirit; Jesus’ followers carry on his mission with his Spirit.
 4. The preparation (1:12–26)
-   - Restoring the Twelve in faith, like David storing materials for the temple Solomon would build.
+   - The apostles restore the number of the Twelve in faith, before the promise comes. In a similar way, David stored up materials for the temple that Solomon would build.
    - Men and women praying together (1:14). Prayer often precedes the Spirit’s outpouring (Luke 3; Acts 4; 8; 9; 10), though not always (Cornelius surprised Peter). Keener’s chief lesson from Acts: ask God for his Spirit (Luke 11:13) and for laborers.
 5. The proofs (2:1–4)
    - Wind evokes theophany and the breath that revives the dry bones (Ezekiel 37); fire evokes God’s presence and end-time judgment (Isaiah 66:15–16). These two are not repeated later in Acts (though reported in some modern revivals, in West Timor and in India early in the 20th century).

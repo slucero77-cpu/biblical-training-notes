@@ -557,7 +557,7 @@ The question is not who counts as my neighbor but whether I will be one, even to
 1. The Beelzebul controversy and the sign of Jonah (Luke 11)
    - Key verse: “if I cast out demons by the finger of God, then the kingdom of God has already overtaken you” (11:20).
    - Don’t leave a cleaned house empty: the spirit returns with seven worse ones.
-   - In Luke the sign of Jonah is his preaching and call to repentance (Matthew stresses three days and nights); something greater than Solomon and Jonah is here.
+   - In Luke the sign of Jonah is Jesus’ preaching and call to repentance, like Jonah’s to Nineveh (Matthew stresses three days and nights); something greater than Solomon and Jonah is here.
    - The lamp and the eye: another call to respond.
 2. Woes on the Pharisees and experts in the law
    - Clean outside, greedy inside; tithing herbs but neglecting justice and the love of God; loving the best seats.

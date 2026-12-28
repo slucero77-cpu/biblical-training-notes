@@ -23,7 +23,7 @@
    - Verse 13 (Adam formed first) appeals to creation, which makes it timeless, as with marriage elsewhere.
    - Verse 14 (Eve deceived) appeals to the fall, not creation. Blomberg, in a minority even among complementarians, doesn’t see it as a normative reason, but as a lead-in to verse 15.
    - Verse 15: salvation and redemption for women, through their unique role as childbearers, for those who continue in faith, love and holiness.
-   - He admits problems with his view and says he could be wrong.
+   - Blomberg admits problems with his view and says he could be wrong.
 5. Kinds of rationale elsewhere
    - 1 Corinthians 11: creation (8–9), the angels watching worship (10), redemption softening but not removing headship (11–12), and hair as a custom (13–16).
    - 1 Corinthians 14: “as the law says,” the Old Testament’s general principle of submission.

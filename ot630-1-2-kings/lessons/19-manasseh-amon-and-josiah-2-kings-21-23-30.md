@@ -25,7 +25,7 @@
    - During temple repairs (about 622), Hilkiah finds the book of the Torah.
    - Critics have long claimed Deuteronomy was written then and passed off as Moses, and built much Old Testament dating on that. But after decades of neglect under Manasseh, the law could easily be lost; Jeremiah’s frequent use of Deuteronomy suggests this was the book.
    - Josiah, who had begun seeking the LORD as a young man, tears his clothes, unlike his son Jehoiakim, who later cut up and burned Jeremiah’s scroll.
-   - He seeks confirmation from Huldah the prophetess, wife of the keeper of the wardrobe; an unlikely choice no one would invent. She confirms the judgment but says it will not come in Josiah’s day.
+   - Josiah seeks confirmation from Huldah the prophetess, wife of the keeper of the wardrobe; an unlikely choice no one would invent. She confirms the judgment but says it will not come in Josiah’s day.
 5. Covenant renewal and reform (23:1–25)
    - Josiah reads the book to all the people and renews the covenant by the pillar.
    - The Hebrew says the people “stood in” the covenant, not that they pledged themselves; they went along.

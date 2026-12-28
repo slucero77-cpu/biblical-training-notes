@@ -33,7 +33,7 @@
    - Schreiner: works are necessary evidence of justification, not its basis (Christ’s righteousness)
    - James rejects mere intellectual assent; even the demons believe and shudder
    - Paul opposes legalism (earning salvation); James opposes antinomianism (claiming faith with no works)
-   - He rejects the Roman Catholic reading (Paul only excludes ceremonial law) and the “boundary markers” reading, and disagrees with Calvin that “justify” in James means “demonstrate”; it means declare righteous
+   - Dr. Schreiner rejects the Roman Catholic reading (Paul only excludes ceremonial law) and the “boundary markers” reading, and disagrees with Calvin that “justify” in James means “demonstrate”; he says it means “declare righteous”
 8. Wisdom
    - James uses “wisdom” where Paul speaks of the Spirit; the fruit of wisdom parallels the fruit of the Spirit
 9. Prayer (5:13–18)

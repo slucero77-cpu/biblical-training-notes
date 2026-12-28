@@ -28,7 +28,7 @@
    - The pot’s *chel’ah*, usually “rust,” is better “corruption” or “disease” (compare 2 Chronicles 16:12): putrid meat inside the pot, not a flaw in the metal.
    - “No lot has fallen on it”: God never chose them (compare Proverbs 16:33; Leviticus 16).
    - The blood is still in the meat, violating Leviticus 17:10–16.
-   - She poured blood on bare rock rather than covering it with dust (Leviticus 17:13); God leaves it exposed as a witness crying out for vengeance (Genesis 4:10; Job 16:18).
+   - Jerusalem poured blood on bare rock rather than covering it with dust (Leviticus 17:13); God leaves it exposed as a witness crying out for vengeance (Genesis 4:10; Job 16:18).
 6. The counter-thesis: God takes over the kitchen (24:9–13)
    - “I myself will make the pyre great” (compare the pyre of Topheth, Isaiah 30:33).
    - Pile on logs, cook the meat to nothing, pour out the broth, char the bones (a form used of human bones).

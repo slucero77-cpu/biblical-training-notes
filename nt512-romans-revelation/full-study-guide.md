@@ -1705,7 +1705,7 @@ On debated texts I should hold my views humbly and disagree lovingly. Whatever m
    - Verse 13 (Adam formed first) appeals to creation, which makes it timeless, as with marriage elsewhere.
    - Verse 14 (Eve deceived) appeals to the fall, not creation. Blomberg, in a minority even among complementarians, doesn’t see it as a normative reason, but as a lead-in to verse 15.
    - Verse 15: salvation and redemption for women, through their unique role as childbearers, for those who continue in faith, love and holiness.
-   - He admits problems with his view and says he could be wrong.
+   - Blomberg admits problems with his view and says he could be wrong.
 5. Kinds of rationale elsewhere
    - 1 Corinthians 11: creation (8–9), the angels watching worship (10), redemption softening but not removing headship (11–12), and hair as a custom (13–16).
    - 1 Corinthians 14: “as the law says,” the Old Testament’s general principle of submission.
@@ -2036,7 +2036,7 @@ Christ’s one sacrifice fully cleanses my conscience, so I come to God directly
 
 1. Two Calvinist views (never truly believed), loss of rewards, Arminian loss of salvation, hypothetical, and corporate; the evidence is ambiguous, so never divide fellowship over it.
 2. Any several: one versus many priests; eternal versus finite; sinless; once for all; heavenly sanctuary; direct access; his own blood; inward cleansing; a clean conscience.
-3. Abraham tithed to Melchizedek, so he’s greater than Levi; Jesus is a priest of his order (Psalm 110:4), so he’s greater still. Melchizedek is “made like” the Son, so probably not Christ himself.
+3. Abraham, Levi’s ancestor, tithed to Melchizedek, so Melchizedek is greater than Levi; Jesus is a priest of Melchizedek’s order (Psalm 110:4), so Jesus is greater still. Melchizedek is “made like” the Son, so probably not Christ himself.
 4. Not moral dualism; some echoes of Plato’s shadows (10:1); mainly the overlap of this age and the age to come.
 5. People die once and then face judgment, so there’s no second chance for salvation after death.
 6. Believing God’s promises for the future despite appearances; he delayed so others, including us, could be born and come to faith.

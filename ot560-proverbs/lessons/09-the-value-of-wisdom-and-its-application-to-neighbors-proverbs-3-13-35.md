@@ -17,7 +17,7 @@
    - Escalating verbs: find, gain, take hold, hold fast, keep in sight, guard.
    - Long life in her right hand, riches and honor in her left: an image like Egypt’s goddess Ma’at, who held the ankh (life) and a scepter (stability).
    - Honor (kabod) means “weight”: social esteem in the community.
-   - She is a tree of life: what was lost in Eden can be grasped again. Christ is wisdom’s fullest expression.
+   - Wisdom is a tree of life: what was lost in Eden can be grasped again. Christ is wisdom’s fullest expression.
 3. “Blessed” (‘ashre)
    - Not “happy,” which is too trivial. Better: “how rewarding,” future reward rooted in a present relationship with God (Job 5:17; the Beatitudes).
    - Different from barak (to bless): to fill with power for life, fertility and victory, physically in the Old Testament (offspring for Abraham) and spiritually in the New.

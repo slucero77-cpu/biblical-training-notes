@@ -462,7 +462,7 @@ God can’t be contained in a building, but he bends down to hear anyone who tur
    - A gifted supervisor of northern forced labor
    - Ahijah tears his robe into twelve pieces and gives Jeroboam ten
    - God offers him a lasting dynasty like David’s if he obeys, walks in God’s ways and keeps the covenant
-   - Solomon tries to kill him, as Saul tried to kill David; he flees to Shishak in Egypt
+   - Solomon tries to kill Jeroboam, as Saul tried to kill David; Jeroboam flees to Shishak in Egypt
 8. Lessons
    - Solomon is Israel in miniature: endless possibility if faithful, tragedy if not
    - He seems to have had a sexual and political addiction; most marriages were treaties
@@ -533,9 +533,9 @@ Solomon didn’t fall in a day; his heart drifted through many small compromises
    - We too can justify what we want in defiance of God
 4. The man of God from Judah (13:1–10)
    - God keeps sending messengers to the north, often called “men of God” rather than prophets, because their focus is present obedience, not fortune-telling
-   - He predicts that a son of David named Josiah will burn the priests’ bones on the altar (fulfilled in 2 Kgs 23:15–20); a God outside time can name him centuries ahead
+   - This man of God predicts that a son of David named Josiah will burn the priests’ bones on the altar (fulfilled in 2 Kgs 23:15–20); a God outside time can name him centuries ahead
    - The altar splits; Jeroboam’s hand withers and is restored at the prophet’s prayer
-   - He refuses the king’s meal and gift, obeying God’s order not to eat or drink there
+   - The man of God refuses the king’s meal and gift, obeying God’s order not to eat or drink there
 5. The old prophet and the lion (13:11–32)
    - An old prophet of Bethel lies that an angel told him to bring the man home
    - The man of God, tired and hungry, accepts without asking God; an open door is not always opened by God (compare Abram and Hagar)
@@ -614,7 +614,7 @@ Jeroboam’s problem was not ignorance but fear and a lack of trust in God’s p
 5. Abijah (Abijam) (15:1–8)
    - “Three years” likely means parts of three years, like Jesus’ three days in the grave
    - His heart was not whole, but for David’s sake God gave him “a lamp” in Jerusalem
-   - David’s legacy outweighs Jeroboam’s pattern
+   - Jeroboam set a pattern of idolatry for the northern kings; David left Judah a better legacy, and for his sake God kept the dynasty going
 6. Asa (15:9–24)
    - “Did what was right as David had done”: expelled shrine prostitutes, removed idols, deposed his grandmother Maacah for her Asherah image
    - He left the high places, probably from ignorance after decades of practice
@@ -754,7 +754,7 @@ Omri built a capital the world remembered, but God measured him by faithfulness,
 1. Obadiah, a faithful man in high places (18:1–16)
    - The drought is killing even the horses, Israel’s main weapons
    - Ahab’s palace administrator (likely prime minister) Obadiah secretly feeds a hundred of the Lord’s prophets
-   - Like Ruth in the days of the judges, God has his people even where it looks hopeless
+   - Obadiah is a reminder of Ruth, who was faithful in the dark days of the judges: God has his people even where it looks hopeless
    - Elijah sends Obadiah to tell Ahab he will appear
 2. “Troubler of Israel” (18:17–19)
    - Ahab blames Elijah; Elijah answers that Ahab’s house abandoned the Lord for the Baals
@@ -925,7 +925,7 @@ God kept showing Ahab grace, but Ahab kept ignoring the One who gave it. My real
 2. Ahaziah of Israel (1 Kgs 22:51–2 Kgs 1)
    - The split between 1 and 2 Kings is purely mechanical, cutting a long scroll in two
    - Royal names are shared between the kingdoms (Jehoram/Joram, Ahaziah), a sign of their close ties
-   - He followed Ahab, Jezebel and Jeroboam and worshiped Baal
+   - Ahaziah followed Ahab, Jezebel and Jeroboam and worshiped Baal
    - Injured in a fall, he sends to Baal-zebub of Ekron (“lord of flies,” perhaps a god of death, or a mocking name)
    - Elijah intercepts: “Is there no God in Israel?” You will die
    - Two companies of fifty are consumed by fire; the third captain pleads for mercy, and Elijah goes and repeats the verdict
@@ -1081,7 +1081,7 @@ When trouble comes, I can assume God is against me like Joram, or ask what God i
    - “Are not the rivers of Damascus better?” His servants persuade him; seven dips, and his flesh is restored
    - Pride makes us unclean; letting God be God makes us clean
    - “Now I know there is no God in all the earth except in Israel”: the lesson Ahab never learned
-   - He asks for Israelite soil and pardon for bowing in Rimmon’s temple; Elisha says “Go in peace”
+   - Naaman asks for Israelite soil and pardon for bowing in Rimmon’s temple; Elisha says “Go in peace”
    - God lets people begin at the beginning, like the thief on the cross (Luke 23:42–43), then grow along the walk
 3. Gehazi’s greed (5:20–27)
    - He chases Naaman for silver and clothes, then lies to Elisha
@@ -1311,12 +1311,12 @@ God kept a world-sized promise alive through one baby hidden in a back room. Whe
    - He did right, “but not like David his father”; Chronicles adds “not with a whole heart.” He is the opposite of Asa: outwardly good, inwardly divided.
    - A victory over Edom gives him false confidence; he challenges Jehoash of Israel.
    - Jehoash’s parable of the thistle and the cedar; Israel defeats Judah, breaks down part of Jerusalem’s wall and captures Amaziah (about 791).
-   - His son Uzziah (Azariah), age 16, apparently begins a long coregency; Amaziah is later killed at Lachish.
+   - Amaziah’s son Uzziah (Azariah), age 16, apparently begins a long coregency; Amaziah is later killed at Lachish.
 2. The long reigns of Jeroboam II and Uzziah
    - Jeroboam II (coregent from about 791, sole ruler 781–752) restores Israel’s borders from the north down to the Dead Sea region, yet gets only seven verses because he kept Jeroboam I’s sins.
    - Uzziah (“Azariah” in Kings) reigns about 52 years; he did right “as Amaziah his father had done,” not as David.
    - Kings adds only that the LORD struck him with leprosy and he lived in a separate house while his son Jotham governed. Chronicles explains why: he tried to burn incense in the temple, a priest’s role.
-   - Their success came because Assyria was quiet from about 800 to 745, possibly in part because of Jonah’s ministry to Nineveh. “Only what’s done for God will last.”
+   - The success of Jeroboam II and Uzziah came because Assyria was quiet from about 800 to 745, possibly in part because of Jonah’s ministry to Nineveh. “Only what’s done for God will last.”
 3. Israel comes apart (2 Kgs 15:8–31)
    - Zechariah, son of Jeroboam II, reigns six months and is killed by Shallum; Shallum lasts one month before Menahem of Tirzah kills him.
    - Menahem is brutal (he sacked Tiphsah). From about 750 to 722 only one king of Israel succeeds his father; the rest take the throne by murder.
@@ -1483,7 +1483,7 @@ Israel’s fall came down to one thing: they did not trust God. When I face some
    - During temple repairs (about 622), Hilkiah finds the book of the Torah.
    - Critics have long claimed Deuteronomy was written then and passed off as Moses, and built much Old Testament dating on that. But after decades of neglect under Manasseh, the law could easily be lost; Jeremiah’s frequent use of Deuteronomy suggests this was the book.
    - Josiah, who had begun seeking the LORD as a young man, tears his clothes, unlike his son Jehoiakim, who later cut up and burned Jeremiah’s scroll.
-   - He seeks confirmation from Huldah the prophetess, wife of the keeper of the wardrobe; an unlikely choice no one would invent. She confirms the judgment but says it will not come in Josiah’s day.
+   - Josiah seeks confirmation from Huldah the prophetess, wife of the keeper of the wardrobe; an unlikely choice no one would invent. She confirms the judgment but says it will not come in Josiah’s day.
 5. Covenant renewal and reform (23:1–25)
    - Josiah reads the book to all the people and renews the covenant by the pillar.
    - The Hebrew says the people “stood in” the covenant, not that they pledged themselves; they went along.
@@ -1556,7 +1556,7 @@ Josiah heard God’s word and tore his clothes; Jehoiakim heard it and cut it up
    - Jeremiah writes the exiles to settle in for a long stay; Ezekiel tells them Jerusalem will fall and that hope lies with them.
 4. Zedekiah and the fall of Jerusalem (586 BC)
    - Babylon installs a third son of Josiah, Zedekiah, who “rules by poll,” torn between factions and afraid to be seen listening to Jeremiah.
-   - He rebels; Babylon besieges the city. The people thought Jerusalem could not fall because God lived there, but God cares about the temple without needing it.
+   - Zedekiah rebels; Babylon besieges the city. The people thought Jerusalem could not fall because God lived there, but God cares about the temple without needing it.
    - The temple’s bronze, gold and silver are carried off, an eerie echo of 1 Kings 7. God wants to live in human hearts; when they are filthy, the building is a worthless symbol.
    - Zedekiah flees, is captured, sees his sons killed at Riblah, then is blinded. It did not have to happen; he did not believe the prophet.
 5. Gedaliah’s murder and flight to Egypt (25:22–26)

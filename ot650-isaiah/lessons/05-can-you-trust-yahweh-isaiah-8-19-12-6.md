@@ -20,7 +20,7 @@
    - **Wonderful Counselor:** he needs no adviser (compare 40:13–14). **Mighty God.** **Everlasting Father:** not one who begets gods but one who knows and cares for his children. **Prince of Peace:** not Baal with his thunder mace but the Prince of *shalom*.
    - ***Shalom*** is wholeness, putting things together: in Hebrew you “shalom” a debt when you pay it in full. The world gives only a pause in conflict; Christ makes us whole even in the midst of trouble (John 14:27).
    - Isaiah may not have understood all he foretold, but the Spirit did.
-   - He reigns on David’s throne with justice and righteousness forever; “the zeal (passion) of the Lord of hosts will do this.”
+   - The promised child reigns on David’s throne with justice and righteousness forever; “the zeal (passion) of the Lord of hosts will do this.”
    - **Biblical justice (*mishpat*)** is not mere equal shares but God’s right order and design (the temple was built according to its *mishpat*, its pattern). The coming Judge restores that order, so the Psalms rejoice at his coming.
 3. God’s moral law is the real issue (9:8–10:4)
    - A four-stanza poem against the northern kingdom, each stanza ending, “For all this his anger is not turned away; his hand is still upraised.”

@@ -1048,7 +1048,7 @@ God is not a tame mascot who fights for whatever side carries his name. When Isr
    - In hindsight Daniel 7 anticipates both comings of Christ.
 6. Q&A: Is this a dispensational chart?
    - No, it only organizes the material, and the phases overlap. Longman calls himself a covenant theologian.
-   - Both camps range in continuity and discontinuity: from theonomy (Rushdoony) to Meredith Kline among covenant theologians, and from classic to progressive dispensationalism. He mentions a recent book by Merkle that sorts ten schools of thought.
+   - Both camps range in continuity and discontinuity: from theonomy (Rushdoony) to Meredith Kline among covenant theologians, and from classic to progressive dispensationalism. Longman mentions a recent book by Merkle that sorts ten schools of thought.
 
 ### Key terms
 

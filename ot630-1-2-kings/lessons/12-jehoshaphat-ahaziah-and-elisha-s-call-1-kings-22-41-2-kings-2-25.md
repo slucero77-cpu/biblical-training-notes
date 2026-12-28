@@ -18,7 +18,7 @@
 2. Ahaziah of Israel (1 Kgs 22:51–2 Kgs 1)
    - The split between 1 and 2 Kings is purely mechanical, cutting a long scroll in two
    - Royal names are shared between the kingdoms (Jehoram/Joram, Ahaziah), a sign of their close ties
-   - He followed Ahab, Jezebel and Jeroboam and worshiped Baal
+   - Ahaziah followed Ahab, Jezebel and Jeroboam and worshiped Baal
    - Injured in a fall, he sends to Baal-zebub of Ekron (“lord of flies,” perhaps a god of death, or a mocking name)
    - Elijah intercepts: “Is there no God in Israel?” You will die
    - Two companies of fifty are consumed by fire; the third captain pleads for mercy, and Elijah goes and repeats the verdict

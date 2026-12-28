@@ -14,7 +14,7 @@
    - The stakes are higher than for Ahaz: if Hezekiah trusts God and is shamed, he will die a terrible death.
    - 7–12 begins with no trust and ends with the Messiah’s kingdom; 36–39 begins with trust and ends with mortality and failure.
 2. The field commander’s challenge (ch. 36)
-   - He calls him only “Hezekiah,” never king. “On what do you rest this trust of yours?”
+   - The commander calls the king only “Hezekiah,” never king. “On what do you rest this trust of yours?”
    - **Egypt?** A broken reed that pierces the hand of whoever leans on it (36:6).
    - **Yahweh?** Didn’t Hezekiah remove his high places and altars? (In fact Hezekiah had done exactly what God required; paganism blinds the commander.)
    - **Military hardware?** “I will give you 2,000 horses, if you can put riders on them”: an Assyrian boast in the new cavalry.

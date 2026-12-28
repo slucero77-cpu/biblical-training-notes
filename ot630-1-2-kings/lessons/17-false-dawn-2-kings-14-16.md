@@ -12,12 +12,12 @@
    - He did right, “but not like David his father”; Chronicles adds “not with a whole heart.” He is the opposite of Asa: outwardly good, inwardly divided.
    - A victory over Edom gives him false confidence; he challenges Jehoash of Israel.
    - Jehoash’s parable of the thistle and the cedar; Israel defeats Judah, breaks down part of Jerusalem’s wall and captures Amaziah (about 791).
-   - His son Uzziah (Azariah), age 16, apparently begins a long coregency; Amaziah is later killed at Lachish.
+   - Amaziah’s son Uzziah (Azariah), age 16, apparently begins a long coregency; Amaziah is later killed at Lachish.
 2. The long reigns of Jeroboam II and Uzziah
    - Jeroboam II (coregent from about 791, sole ruler 781–752) restores Israel’s borders from the north down to the Dead Sea region, yet gets only seven verses because he kept Jeroboam I’s sins.
    - Uzziah (“Azariah” in Kings) reigns about 52 years; he did right “as Amaziah his father had done,” not as David.
    - Kings adds only that the LORD struck him with leprosy and he lived in a separate house while his son Jotham governed. Chronicles explains why: he tried to burn incense in the temple, a priest’s role.
-   - Their success came because Assyria was quiet from about 800 to 745, possibly in part because of Jonah’s ministry to Nineveh. “Only what’s done for God will last.”
+   - The success of Jeroboam II and Uzziah came because Assyria was quiet from about 800 to 745, possibly in part because of Jonah’s ministry to Nineveh. “Only what’s done for God will last.”
 3. Israel comes apart (2 Kgs 15:8–31)
    - Zechariah, son of Jeroboam II, reigns six months and is killed by Shallum; Shallum lasts one month before Menahem of Tirzah kills him.
    - Menahem is brutal (he sacked Tiphsah). From about 750 to 722 only one king of Israel succeeds his father; the rest take the throne by murder.

@@ -1283,9 +1283,9 @@ The psalmist asked, “Where is your faithfulness to David?” and God answered 
    - His laments (chs. 11–20): hometown plots, stocks and prison, mockery; God’s word is a fire in his bones he cannot hold in (20:8–9). God’s presence is real, and badly needed.
 7. Jeremiah’s faithful end
    - After the governor is murdered (ch. 41), the survivors ask for God’s word, ignore it and drag Jeremiah to Egypt (chs. 42–44).
-   - He had bought land in Judah as a sign of hope (ch. 32).
+   - Jeremiah had bought land in Judah as a sign of hope (ch. 32).
    - Few responded: Ebed-melech, who rescued him from the cistern, and Baruch, told not to seek great things but to accept his life as a prize (ch. 45).
-   - His suffering was redemptive for Baruch, Ebed-melech and us, but brought condemnation to those who refused God’s word.
+   - Jeremiah’s suffering was redemptive for Baruch, Ebed-melech and us, but brought condemnation to those who refused God’s word.
    - Hosea also suffered as a living picture of God’s grace.
 
 ### Key terms
@@ -1345,7 +1345,7 @@ I may never know exactly why I’m hurting, but I can ask honest questions, chec
 3. Lamentations: suffering for sin
    - Written after 587 BC: Jerusalem sits like a widow, weeping in the night (1:1–2).
    - “The Lord is righteous, for I have rebelled” (1:18); her “lovers” (foreign allies and gods) betrayed her (compare Jer 2–6; Ezek 16; 23).
-   - Some sins set in motion consequences far beyond ourselves, like David at Absalom’s death or Zedekiah trading bad for worse.
+   - Some sins set in motion consequences far beyond ourselves. David’s sin led on to the death of his son Absalom. Zedekiah’s refusal to surrender to Babylon only made things worse.
 4. Hope at the bottom
    - Lamentations 3:1–18: “I am the man who has seen affliction”; hope seems gone.
    - 3:21–24: “The Lord’s lovingkindnesses never cease, his compassions never fail; they are new every morning; great is your faithfulness.” Wait quietly for the Lord; he will not reject forever (3:25–33).

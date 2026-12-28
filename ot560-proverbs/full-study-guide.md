@@ -517,7 +517,7 @@ The choices I make now matter for eternity; there is no rehearsal. I want God’
    - Search for it like silver or hidden treasure: careful study, like the merchant’s pearl of great price. Study without relationship can lead away from God.
 9. The consequences (vv. 5–11)
    - You will understand the fear of the LORD and know God, because the LORD gives wisdom from his mouth (v. 6): the parent speaks as God’s mouthpiece.
-   - He shields the blameless and guards the faithful (vv. 7–8).
+   - The LORD shields the blameless and guards the faithful (vv. 7–8).
    - Then you will understand what is right, just and fair; wisdom enters your heart and becomes pleasant (vv. 9–11).
    - We trust the God who gave Scripture, not the book as an object of worship.
 
@@ -742,7 +742,7 @@ God’s promises are sure, but they are measured by the end, not by how this wee
    - Escalating verbs: find, gain, take hold, hold fast, keep in sight, guard.
    - Long life in her right hand, riches and honor in her left: an image like Egypt’s goddess Ma’at, who held the ankh (life) and a scepter (stability).
    - Honor (kabod) means “weight”: social esteem in the community.
-   - She is a tree of life: what was lost in Eden can be grasped again. Christ is wisdom’s fullest expression.
+   - Wisdom is a tree of life: what was lost in Eden can be grasped again. Christ is wisdom’s fullest expression.
 3. “Blessed” (‘ashre)
    - Not “happy,” which is too trivial. Better: “how rewarding,” future reward rooted in a present relationship with God (Job 5:17; the Beatitudes).
    - Different from barak (to bless): to fill with power for life, fertility and victory, physically in the Old Testament (offspring for Abraham) and spiritually in the New.
@@ -1154,8 +1154,8 @@ Sexual sin promises pleasure but costs everything. The practical defense is simp
    - The most controversial chapter in Proverbs: Arius used 8:22 (Greek: “he created me”) to argue the Son was created; Athanasius defended Christ’s full deity at Nicaea.
 5. The setting (8:1–10)
    - Wisdom calls at the heights, the crossroads and the city gates, where people make decisions and where the elders judge cases: wisdom belongs in public life, not just in church.
-   - Scenic depiction matters: she stands at the entrance, calling the uncommitted (and fools who can still repent); the adulteress works at twilight in the dark.
-   - Her words are right, true and straight; those with the right heart can discern them. Choose her instruction over silver and gold.
+   - Scenic depiction matters: Wisdom stands at the entrance, calling the uncommitted (and fools who can still repent); the adulteress works at twilight in the dark.
+   - Wisdom’s words are right, true and straight; those with the right heart can discern them. Choose Wisdom’s instruction over silver and gold.
 6. Wisdom’s communicable attributes (8:12–21)
    - Theology distinguishes incommunicable attributes (eternity, omniscience, omnipotence) from communicable ones (grace, love, truth) that we can share; wisdom’s attributes are of the second kind.
    - Civil order (12–16): prudence, knowledge, discretion, hatred of evil, counsel, insight, strength; by her kings reign and rulers make just decrees.
@@ -1671,7 +1671,7 @@ My words can heal or wound, and I usually feel the effects myself too. I want to
 6. A wise wife fears the LORD
    - Charm deceives and beauty fades, but a woman who fears the LORD is to be praised (31:30). The fear of the LORD doesn’t fade like appearance.
    - The adulteress “eats and wipes her mouth” and says she has done nothing wrong (30:20): sex as mere appetite, without awe of God.
-   - She watches over her household and doesn’t eat the bread of idleness; she is worth more than rubies (31:10–31).
+   - The wise wife, by contrast, watches over her household and doesn’t eat the bread of idleness; she is worth more than rubies (31:10–31).
    - Foreign women who embraced Israel’s faith and were loyal (Tamar, Rahab, Ruth) entered Jesus’ line; Delilah kept her Philistine loyalty.
    - A noble wife is her husband’s crown; a disgraceful one is decay in his bones (12:4).
 7. A wise wife and submission

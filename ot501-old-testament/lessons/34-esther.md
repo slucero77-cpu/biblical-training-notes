@@ -4,7 +4,7 @@
 
 [Lesson page](https://www.biblicaltraining.org/learn/institute/ot501-survey-of-the-old-testament/ot501-34-esther)
 
-**Big idea:** Esther shows faithful life in exile when God seems silent. God is never named, yet through the wisdom and courage of Esther and Mordecai he providentially preserves his people and the promised seed from destruction, an ironic reversal remembered at Purim that points to Christ, who did not say “if I perish” but “when.”
+**Big idea:** Esther shows faithful life in exile when God seems silent. God is never named, yet through the wisdom and courage of Esther and Mordecai he providentially preserves his people and the promised seed from destruction, an ironic reversal remembered at Purim that points to Christ. Esther said, “If I perish, I perish”; for Jesus it was not “if” but “when.”
 
 ## Outline
 
