@@ -882,7 +882,7 @@ My marriage, or my longing for one, is meant to point beyond itself to Christ an
 7. The Joseph narrative (Gen 37–50)
    - Joseph’s robe signals inheritance; sold into slavery, twice wrongly imprisoned, then raised to second in Egypt (a pattern later seen in Daniel and Esther).
    - Ephraim and Manasseh give Joseph a double portion.
-   - Theme of Genesis and the Bible: “You meant evil against me, but God meant it for good” (Gen 50:20). The fall is “plan A”; God turns catastrophe into “eucatastrophe,” as the brothers handing Jesus over to death became the means of salvation.
+   - Theme of Genesis and the Bible: “You meant evil against me, but God meant it for good” (Gen 50:20). The fall is “plan A”; God turns catastrophe into “eucatastrophe.” Joseph’s brothers meant him harm, but God used it to save many lives. In the same way, Jesus was handed over to death by his own people, and God made it the means of salvation.
 
 ### Key terms
 
