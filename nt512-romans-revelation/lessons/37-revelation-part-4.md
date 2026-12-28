@@ -22,8 +22,8 @@
 3. Harvest and bowls (chs. 14–16)
    - The harvest and the winepress (14): Bauckham and Osborne see both salvation and judgment of the nations, like the kingdom’s surprising growth in Jesus’ parables: good and evil grow together.
    - The bowls: no limits now, but only those with the mark of the beast are struck (16:2).
-   - Armageddon (16:16): from Hebrew “Mount of Megiddo,” a hill about seventy feet above the Jezreel Valley, site of many Old Testament battles; a proverbial battle place like “Waterloo,” not necessarily a literal site. (On tape, his daughter Rachel corrects his Waterloo history: Russia’s winter weakened Napoleon, but allied forces defeated him at Waterloo.)
-   - Like the Lion and the Lamb, John pauses before the battle.
+   - Armageddon (16:16): from Hebrew “Mount of Megiddo,” a hill about seventy feet above the Jezreel Valley, site of many Old Testament battles; a proverbial battle place like “Waterloo,” not necessarily a literal site. (In the lecture, Blomberg’s daughter Rachel corrects his history: Russia’s winter weakened Napoleon, but allied forces defeated him at Waterloo.)
+   - Everyone is ready for battle, but John pauses instead of describing it. As when the Lion turned out to be a Lamb (chapter 5), what comes next is not what readers expect.
 4. The final interlude: Babylon (chs. 17–18)
    - Ch. 17: the prostitute, religious and political, described as Babylon and as the city on seven hills (Rome): an empire’s nature, not a map location. Idolatry, setting humans and empires in God’s place, drunk with the blood of the saints (17:6).
    - Merging religion and political power shows why separation of powers matters: all leaders are fallen.

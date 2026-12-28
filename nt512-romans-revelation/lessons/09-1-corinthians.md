@@ -12,7 +12,7 @@
    - Twice as long as Galatians or 1 and 2 Thessalonians, and reads like a potpourri of problems, so it is full of practical teaching (sex, marriage, tongues, gender roles, the Lord’s Supper).
    - Paul founded the church on his second journey; he writes from Ephesus, staying until Pentecost (16:8), so during the three-year stay of the third journey, probably near its end, about AD 55.
 2. Archaeology of Corinth
-   - The Acrocorinth, the agora and shops, a temple of Apollo-era columns and a temple to Augustus; a healing shrine with clay offerings shaped as body parts.
+   - The Acrocorinth, the agora and shops, an ancient Greek temple with a few columns still standing, and the remains of a temple to Augustus; a healing shrine with clay offerings shaped as body parts.
    - The judgment seat where Gallio dismissed the case against Paul (Acts 18), perhaps behind Paul’s image of Christ’s judgment seat (2 Corinthians 5:1–10).
    - An inscription “\[syna\]gogue of the Hebr\[ews\]” and a carved menorah confirm a synagogue (Acts 18).
    - A Latin inscription naming Erastus as aedile (public works official) may be the Erastus of Corinth mentioned in Romans; not proven, but intriguing.

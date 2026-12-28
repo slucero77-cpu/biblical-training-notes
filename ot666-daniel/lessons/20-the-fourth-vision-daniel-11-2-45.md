@@ -19,14 +19,14 @@
 3. First rounds: North vs South (11:5–13)
    - South = the Ptolemies at Alexandria; North = the Seleucids at Antioch. Palestine sits between them, which is why these two matter.
    - Ptolemy I and his commander Seleucus I, allies against Antigonus; Seleucus founds his capital at Antioch. Jerusalem goes to Ptolemy, which the Seleucids never accept.
-   - The daughter of the king of the South (11:6): Berenice, daughter of Ptolemy II, married to Seleucus’ grandson to seal an alliance. His divorced wife Laodice later killed him, Berenice and her son.
+   - The daughter of the king of the South (11:6): Berenice, daughter of Ptolemy II, married to Seleucus’ grandson to seal an alliance. Laodice, the wife he had divorced, later killed him, Berenice, and Berenice’s son.
    - One from her family line (11:7–9): her brother Ptolemy III (from 246 BC) defeats Seleucus II and carries off his gods.
    - The sons of the North (11:10): Seleucus III (227–223) and Antiochus III (223–187) sweep south as far as “the fortress,” perhaps Gaza.
    - Ptolemy IV wins the Battle of Raphia in 217 BC (11:11–12), but the North comes back.
 4. Antiochus III (11:14–20)
    - Native Egyptians rebel against their Greek rulers (11:14).
-   - Antiochus III gains power and takes “the beautiful land.” He gives his daughter Cleopatra to Ptolemy V, but she sides with the South (11:17). She dies in 182 BC; her son Ptolemy VI rules later.
-   - Antiochus III stumbles and falls (11:19). His successor Seleucus IV sends out a tax collector, Heliodorus, and dies around the time Antiochus IV is freed as a hostage in Rome, which is suspicious.
+   - Antiochus III gains power and takes “the beautiful land.” He gives his daughter Cleopatra (an earlier Cleopatra, not the famous one) to Ptolemy V, but she sides with the South (11:17). She dies in 182 BC; her son Ptolemy VI rules later.
+   - Antiochus III stumbles and falls (11:19). His successor Seleucus IV sends out a tax collector, Heliodorus, and dies around the time Antiochus IV is freed as a hostage in Rome; the timing makes Antiochus IV a suspect in the death.
 5. Antiochus IV Epiphanes (11:21–35)
    - “A contemptible person” not given royal honor: he takes the throne by intrigue while Seleucus IV’s son replaces him as hostage in Rome.
    - “A prince of the covenant”: probably the high priest Onias III, later replaced by the pro-Greek Menelaus.

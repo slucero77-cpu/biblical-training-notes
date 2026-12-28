@@ -71,7 +71,7 @@ Each lesson has a big idea, an outline, key terms, Scripture references, review 
    - The synagogue (from a word for “assembly”): weekly Sabbath worship with Torah readings, hymns and prayers, born in exile when the temple was out of reach. Prayer, repentance and good works came to stand in for sacrifice (“God desires mercy rather than sacrifice”), a pattern that mattered again after AD 70.
    - Aramaic: the language of commerce in the Persian era, a cognate of Hebrew (like Spanish and Portuguese); parts of Ezra and Daniel are in Aramaic, and it was Jesus’ first language.
 3. Alexander and Hellenism
-   - Alexander the Great, son of Philip of Macedon, spread Greek culture and resettled Greeks across his empire: “the vein and blessings of Hellenism.” Better transport, trade and communication came with religious temptation to compromise.
+   - Alexander the Great, son of Philip of Macedon, spread Greek culture and resettled Greeks across his empire, bringing “the bane and blessings of Hellenism.” Better transport, trade and communication came with religious temptation to compromise.
    - He died before age 33 with no living heir; his generals Ptolemy (Egypt and North Africa) and Seleucus (Syria and the east) divided the empire. Israel, on the Fertile Crescent, lay in the path of both.
    - Ptolemaic rule (323–198 BC) was fairly benign; Seleucid rule from 198 BC grew turbulent under a series of kings named Antiochus.
 4. Antiochus IV Epiphanes
@@ -101,7 +101,7 @@ Malachi · Ezra · Nehemiah · Hosea 6:6 · 1 Maccabees 1:41–64
 2. Why did Jewish leaders become so concerned with obeying the Law?
 3. How did the synagogue differ from the temple, and why did it arise?
 4. Why does Aramaic matter for reading the Gospels?
-5. What were “the vein and blessings of Hellenism”?
+5. What were “the bane and blessings of Hellenism”?
 6. Why was Israel so often caught between powers?
 7. What did Antiochus IV do to the Jewish faith?
 
@@ -1026,7 +1026,7 @@ Jesus’ love reaches the outcast, the enemy and the person sitting quietly at h
 4. John and the Synoptics
    - Traditional view: John knew the Synoptics and supplemented them. P. Gardner-Smith argued for independence (few verbal parallels).
    - Richard Bauckham (“John for Readers of Mark,” in *The Gospels for All Christians*): John knew the outline of the story and assumed readers knew Mark.
-   - Interlocking (Leon Morris): John assumes Synoptic facts, such as John’s imprisonment (3:24), Mary’s anointing (11:2, before it is told in chapter 12; compare Mark 14:9) and the trial before Caiaphas (18:24, 28).
+   - Interlocking (Leon Morris): John assumes Synoptic facts, such as John the Baptist’s imprisonment (3:24), Mary’s anointing (11:2, before it is told in chapter 12; compare Mark 14:9) and the trial before Caiaphas (18:24, 28).
    - John explains Synoptic puzzles: earlier visits to Jerusalem (Mark 14:49; Matthew 23:37); the garbled temple charge (Mark 14:58–59; John 2:19); why the Sanhedrin handed Jesus to Pilate (John 18:31; Stephen’s stoning in Acts 7 was mob action); why fishermen left their nets (Mark 1:16–20; John 1:35–42).
 5. Applications today
    - Mark: a theology of suffering and discipleship (2 Timothy 3:12).
@@ -1270,7 +1270,7 @@ The Son of God was laid in a stone feeding trough. Seeing the real places strips
    - The Synoptics summarize his message as repentance for forgiveness of sins because the kingdom is near (Mark 1:4); Josephus agrees that baptism symbolized repentance rather than causing forgiveness.
    - The fourth Gospel presents John only as a witness. It never narrates Jesus’ baptism or the Lord’s Supper, perhaps to counter people who overly ritualized the ordinances.
 3. Jesus and John
-   - Their ministries overlap in John 1 and 3; John says Jesus must increase and he must decrease.
+   - Their ministries overlap in John 1 and 3; John says that Jesus must increase and that he himself must decrease.
    - Jesus’ baptism is among the most secure historical facts: the church would not invent its sinless Lord receiving a baptism of repentance, and no ordinary Jew would invent a call for the whole nation to repent and be baptized.
 4. Jesus without John
    - The heavenly voice combines Psalm 2:7 and Isaiah 42:1 (Messiah and servant), yet the Spirit leads Jesus into the wilderness to be tested (Matthew 4:1; Luke 4:1). God is sovereign; the devil, not God, is the immediate tempter.
@@ -1322,7 +1322,7 @@ If Jesus was tested right after his baptism, I should not be shocked when follow
 ### Outline
 
 1. Setting
-   - John and Jesus announced the restoration of God’s people without ethnic limits, led by one who needed no repentance himself.
+   - John and Jesus announced the restoration of God’s people without ethnic limits, led by Jesus, who needed no repentance himself.
    - The Synoptics go straight to the great Galilean ministry; John adds an earlier period in John 2–4.
 2. The Cana unit (John 2–4)
    - Bounded by the only two references to Cana: water into wine (2:1–11) and the nobleman’s son (4:46–54), the first and second signs.
@@ -1827,7 +1827,7 @@ Peter could confess Jesus gloriously and then speak for Satan minutes later. Tha
    - Jesus: “If anyone is thirsty, let him come to me and drink” (7:37; compare the living water of chapter 4) and “I am the light of the world” (8:12; 9:5), enacted by healing the man born blind.
    - “Before Abraham was, I am” (8:58) uses *ego eimi*, the divine name of Exodus 3:14.
 5. Dedication (John 10)
-   - The gate for the sheep and the good shepherd (10:7–11): one shepherd sleeping in the doorway of a stone pen.
+   - The gate for the sheep and the good shepherd (10:7–11): a shepherd often slept in the doorway of a stone pen, so he himself was the gate.
    - At Hanukkah (10:22), which celebrated the Maccabees’ liberation after Antiochus Epiphanes, Jesus is the true liberator. The background is less Psalm 23 than Ezekiel 34: the Messiah-shepherd replacing Israel’s corrupt leaders.
 6. Lazarus (John 11)
    - “I am the resurrection and the life.”

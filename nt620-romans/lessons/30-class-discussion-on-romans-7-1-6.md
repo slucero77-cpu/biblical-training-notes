@@ -12,7 +12,7 @@
    - Still under law: Christ’s law republishes nine of the commandments but goes further: love for God and neighbor, and imitating Jesus’ humility and self-giving love. More a reorientation of thinking and values than a list of commands (compare Romans 12:1–2).
    - Moo admits this isn’t the majority evangelical view, though it’s widely held.
 2. The Sabbath question
-   - Arguments from Jesus’ practice carry little weight: before the cross he lived as an Old Covenant believer under the law (Sabbath, temple sacrifices). Moo sees no New Testament link to “resting in the tomb.” Hebrews 4:9 (“a Sabbath rest”) must be interpreted.
+   - Arguments from Jesus’ practice carry little weight: before the cross he lived as an Old Covenant believer under the law (Sabbath, temple sacrifices). Some also say Jesus kept the Sabbath by resting in the tomb; Moo gives that little weight too. Hebrews 4:9 (“a Sabbath rest”) must be interpreted.
    - Moo affirms Christ’s active obedience to the law, just not as the point of Matthew 5:17.
    - If the Decalogue is eternal moral law, consistency requires Saturday rest and worship. The New Testament shows a change to the Lord’s Day (1 Corinthians 16:2; Revelation 1:10), which implies the commandments are not eternal moral law as given.
 3. What difference does it make?
@@ -26,7 +26,7 @@
 5. Inhabiting the story
    - Like Tolkien’s and C. S. Lewis’s alternative worlds, Scripture read and reread becomes a story we inhabit, an alternative reality to the world. Moo agrees with Stanley Hauerwas on this point.
    - This is God writing the law on our hearts (Jeremiah’s prophecy), by the Spirit; the story keeps revealing new areas to deal with.
-   - Legalism is also disastrous, partly because many imposed rules are human-made (with a quip about denominational splitting).
+   - Legalism is also disastrous, partly because many imposed rules are human-made.
    - Christ’s law is revealed to the church, not privately to the individual, to avoid relativism (“God hasn’t told me it’s wrong”). Moo is unsure about applying “binding and loosing” here; he sees it as the apostles’ teaching authority.
 
 ## Key terms

@@ -442,7 +442,7 @@ God’s warning about the “third and fourth generation” turns out to be a pr
 1. Redemptive history in six stages (a simplified scheme)
    - Creation and prehistory; the patriarchs; the creation of Israel at the exodus and Sinai.
    - Israel under blessing (from Joshua on); Israel under curse (the exile); Israel under blessing again (restoration and new creation).
-   - Since Christ’s resurrection we live in the last stage, the “last days”; any concept can be taught at any age in some form (Jerome Bruner).
+   - Since Christ’s resurrection we live in the last stage, the “last days.” (House keeps the scheme simple on purpose, following Jerome Bruner’s idea that any concept can be taught at any age in some form.)
 2. Structure of Joshua: bifid
    - Conquest (chapters 1–11): entry and central campaign (1–8; Jericho, Ai, Shechem), southern campaign (9–10), northern campaign against coalitions (11).
    - Allotment (12–21): boundary lists are dull reading but precious, like a deed; large areas remained unconquered.
@@ -1461,7 +1461,7 @@ Josiah’s heart was changed by hearing God’s word at length. I can give Scrip
 
 1. Jeremiah’s long career
    - Ministered about 627–585 BC, from Assyrian dominance to Judah’s destruction, starting five years before Josiah’s revival.
-   - After the governor Gedaliah was assassinated, he followed the fleeing refugees to Egypt and warned them, but they chose idolatry again.
+   - After the governor Gedaliah was assassinated, Jeremiah followed the fleeing refugees to Egypt and warned them, but they chose idolatry again.
 2. Main emphases
    - A prophet to the nations (1:4–10): called before birth; his protest “I am only a child” is a formal statement of unworthiness, answered by God’s reassurance and touch.
    - God is causing the Babylonian invasion, so do not resist it. This got Jeremiah branded a traitor.

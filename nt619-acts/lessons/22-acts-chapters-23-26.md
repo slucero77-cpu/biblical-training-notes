@@ -54,7 +54,7 @@ Acts 22:30–23:35 · John 18:22–23 · Ezekiel 13:10–15 · Galatians 4:13–
 2. Why did Paul declare himself a Pharisee on trial about the resurrection, and what did it achieve?
 3. How did Lysias protect Paul from the plot without insulting the Sanhedrin?
 4. What were the main points of Paul’s defense before Felix?
-5. Why did Felix keep Paul in custody, and why did Paul become afraid of no one?
+5. Why did Felix keep Paul in custody, and what did Paul say that frightened Felix?
 6. How did Festus and Agrippa respond to Paul’s speech, and what did they conclude?
 
 ## So what for my faith?
@@ -67,7 +67,7 @@ Paul used every legal and rhetorical skill he had, yet his real aim was that his
 2. To identify with the Pharisees and frame the case as a religious dispute about resurrection; the council split, the Pharisees defended him, and Lysias saw it was religious.
 3. He didn’t refuse their request but sent Paul secretly by night with a large escort to Felix, with a letter that didn’t accuse the council.
 4. He’d been in Jerusalem only twelve days to worship, caused no riot, they couldn’t prove their charges, he worshiped according to the Way and believed in the resurrection, came with alms, and his real accusers were absent.
-5. Felix hoped for a bribe and wanted to do the Jews a favor; (Paul, not afraid, spoke to him of righteousness, self-control and judgment, which frightened Felix).
+5. Felix hoped for a bribe and wanted to do the Jews a favor. Paul frightened him by speaking of righteousness, self-control and judgment.
 6. Festus thought him mad from learning; Agrippa deflected Paul’s appeal; both concluded he’d done nothing deserving death and could have been freed if he hadn’t appealed to Caesar.
 
 ---

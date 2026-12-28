@@ -15,7 +15,7 @@
    - The poem ends the same way: “I will divide him a portion with the many, and he shall divide the spoil with the strong” (53:12).
    - Christ could lay aside his glory and descend to the cross (Philippians 2:5–11) because he knew how the story ends; so can we, for in losing everything we lose nothing.
 3. The results of servanthood: astonishment and rejection (52:14–53:3)
-   - “As many were astonished at you” (perhaps Isaiah, who went stripped and barefoot in ch. 20), “his appearance was so marred, beyond human semblance.”
+   - “As many were astonished at you” (“you” may be Isaiah, who went stripped and barefoot in ch. 20), so the servant’s “appearance was so marred, beyond human semblance.”
    - “So shall he sprinkle many nations” (52:15): elsewhere this verb always takes an indirect object; an Arabic cognate means “startle,” and the Septuagint reads “astonish.” Most scholars translate: “he shall startle many nations; kings shall shut their mouths.”
    - “Who has believed what they heard? To whom has the arm of the Lord been revealed?” (53:1). Not a mighty bicep but a frail shoot from dry ground, with no beauty to attract us; “despised and rejected… a man of sorrows… we esteemed him not”: we paid him no attention. God’s weakness is stronger than the world’s strength (compare the child in chs. 7–12).
    - Jesus’ appearance is never described, so we cannot say “he must look like this”: he looks like us in our brokenness. Everyone wants the crown of servanthood, but no one can stand its marred face.
@@ -25,7 +25,7 @@
    - “He who knew no sin became sin” (2 Corinthians 5:21). Christlike servanthood means getting under others’ burdens, not just sending money.
 5. The issue of servanthood: unjust death (53:7–9)
    - “Like a lamb led to the slaughter… he opened not his mouth”: our sheepishness is self-serving wandering; his is defenseless meekness.
-   - “By oppression and judgment” (oppressive, unjust judgment) he was taken away, cut off without offspring (as Satan may have tempted him to marry and raise a family), and “they made his grave with the wicked and with a rich man” (compare Joseph of Arimathea’s tomb, Matthew 27:57–60), though he had done no violence.
+   - “By oppression and judgment” (oppressive, unjust judgment) he was taken away, cut off without offspring (Satan may have tempted Jesus to marry and raise a family instead), and “they made his grave with the wicked and with a rich man” (compare Joseph of Arimathea’s tomb, Matthew 27:57–60), though he had done no violence.
    - He could bear it because he trusted God to vindicate him. We too should not expect honor in this life, leaving the outcome to God.
 6. The purpose of servanthood: redemption (53:10–12)
    - “It was the will (literally, pleasure) of the Lord to crush him.” Only a greater good could make that a gladness: like the bridge tender who let the bridge come down on his own son to save a trainload of people.

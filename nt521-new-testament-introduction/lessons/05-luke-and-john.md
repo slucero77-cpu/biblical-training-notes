@@ -35,7 +35,7 @@
    - *Anothen* means both “again” and “from above”. *Pneuma*/*ruach* means breath, wind or spirit: the Spirit is invisible like the wind, but its effects are seen.
    - “Born of water and spirit”: two births, physical birth (water) and spiritual rebirth; it isn’t about baptism. Being a good Jew or a teacher isn’t enough, an offensive message then and now.
    - John 3:16 is probably the evangelist’s commentary. “World” means fallen humanity, not just the elect; Jesus died for all (1 Timothy 2:3–6), a Wesleyan emphasis. We aren’t to love the world’s ways (1 John 2:15–16).
-   - “My kingdom is not of this world” (John 18:36): not worldly in kind, but present on earth in believers. A Muslim healed by Dr. Fred Douglas Shepard: “Jesus lives in him.”
+   - “My kingdom is not of this world” (John 18:36): not worldly in kind, but present on earth in believers. A Muslim man nursed back to health by the missionary doctor Fred Douglas Shepard said of him, “Jesus lives in him.”
 6. Signs in John
    - The Synoptics call miracles *dunameis* (mighty works of the kingdom); John calls them *sēmeia* (signs of the king).
    - They build to a climax, from Cana to the raising of Lazarus, which foreshadows Jesus’ resurrection. Giving sight to a man born blind had never happened in the Old Testament (promised in Isaiah 35:5); Jews saw it as a sign the Messiah had come, and as proof of sin (John 9:2–3). Lazarus was four days dead, past all Jewish hope.

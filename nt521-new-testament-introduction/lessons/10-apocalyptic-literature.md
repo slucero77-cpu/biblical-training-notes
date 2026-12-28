@@ -33,8 +33,8 @@
 6. True worship (Revelation 4)
    - Revelation 4 worships the Creator; Revelation 5 the Redeemer, who alone holds the scroll, since redemption needs special revelation.
    - Isaiah 6: meeting God both narrows and widens the gap (“Woe is me”). Worship happens when the creature recognizes it isn’t the Creator and bows down. It is theocentric, not fellowship among equals; “worship” means ascribing worth. Unconditional devotion to anyone else is idolatry.
-   - Ezekiel by the Kebar canal learned that God isn’t confined to holy places; John too was “in the Spirit” on a rock pile. C. S. Lewis: “the most dejected and reluctant convert in all England.”
-   - Don’t come as a consumer but as a producer of worship: an elderly, nearly deaf and blind woman came prepared to give. Music isn’t for setting the mood but for engaging the whole person in response to God. The sermon is God’s word to people prepared to hear.
+   - Ezekiel by the Kebar canal learned that God isn’t confined to holy places; John too was “in the Spirit” on the rocky island of Patmos. God came to C. S. Lewis too, in his rooms at Oxford; Lewis called himself “the most dejected and reluctant convert in all England.”
+   - Don’t come as a consumer but as a producer of worship: an elderly, nearly deaf and blind woman in Witherington’s home church came every Sunday, not for what she could get but for what she could give. Music isn’t for setting the mood but for engaging the whole person in response to God. The sermon is God’s word to people prepared to hear.
    - The chief end of humanity is to glorify and enjoy God (Westminster Shorter Catechism). Salvation is the means; worship is the end. God also comes to give.
 
 ## Key terms

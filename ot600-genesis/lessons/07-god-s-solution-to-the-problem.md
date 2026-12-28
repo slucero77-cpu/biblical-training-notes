@@ -38,7 +38,7 @@
    - Taking Hagar was culturally acceptable but not of faith: Abram and Sarai tried to solve God’s problem for him.
    - Abram is a fallible man who makes good choices at key moments.
    - Blessing overflows even to Hagar, whom God meets in the wilderness.
-   - Faith is not just mental agreement; it means sitting in the chair.
+   - Faith is not just mental agreement. It is like trusting a chair: you show you believe it will hold you by sitting in it.
 
 ## Key terms
 

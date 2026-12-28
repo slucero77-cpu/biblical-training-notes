@@ -26,7 +26,7 @@
    - Sword, famine and plague reach those near and far (6:11–12), echoing the hair sign act.
 6. The outcome: a remnant
    - “I will leave a remnant” among the nations (6:8; compare the hairs in the hem, 5:3).
-   - They will remember God: how he was brokenhearted over their adulterous hearts and eyes. They will loathe themselves for their evil, no “Little Jack Horner” theology.
+   - They will remember God: how he was brokenhearted over their adulterous hearts and eyes. They will loathe themselves for their evil. This is the opposite of what Block calls “Little Jack Horner” theology (“What a good boy am I!”).
    - “I did not threaten in vain” (6:10): God kept his covenant word.
 7. Clap, stamp and say “Alas!” (6:11)
    - Gestures of anger and horror, not glee; Ezekiel acts out God’s grief and fury to wake up his audience.

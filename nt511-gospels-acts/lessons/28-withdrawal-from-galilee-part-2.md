@@ -20,7 +20,7 @@
    - Jesus: “If anyone is thirsty, let him come to me and drink” (7:37; compare the living water of chapter 4) and “I am the light of the world” (8:12; 9:5), enacted by healing the man born blind.
    - “Before Abraham was, I am” (8:58) uses *ego eimi*, the divine name of Exodus 3:14.
 5. Dedication (John 10)
-   - The gate for the sheep and the good shepherd (10:7–11): one shepherd sleeping in the doorway of a stone pen.
+   - The gate for the sheep and the good shepherd (10:7–11): a shepherd often slept in the doorway of a stone pen, so he himself was the gate.
    - At Hanukkah (10:22), which celebrated the Maccabees’ liberation after Antiochus Epiphanes, Jesus is the true liberator. The background is less Psalm 23 than Ezekiel 34: the Messiah-shepherd replacing Israel’s corrupt leaders.
 6. Lazarus (John 11)
    - “I am the resurrection and the life.”

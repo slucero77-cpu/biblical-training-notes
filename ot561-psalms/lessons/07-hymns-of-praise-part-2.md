@@ -18,7 +18,7 @@
    - His love and faithfulness are inexhaustible toward his people, and his compassion extends to the weak, the repentant, and all creation.
    - Hesed means help to the helpless: within a relationship, the strong meet the desperate need of the weak out of love, not self-interest.
    - Joseph asked his brothers to show him hesed by carrying his bones to the Promised Land; he could not bury himself.
-   - Ruth’s loyalty to Naomi and her dead husband’s family was hesed, and Boaz entered the messianic line.
+   - Ruth’s loyalty to Naomi and to her dead husband’s family was hesed. Boaz praised her for it and married her, and his name entered the Messiah’s family line.
    - God’s hesed to Abraham, Isaac, and Jacob guarantees his loyalty to us, even in death.
 4. God is incomparable
    - “Who is like you among the gods?” Some scholars see an evolution from polytheism to henotheism to monotheism.

@@ -15,8 +15,8 @@
 2. Results of transformation (ch. 33)
    - Courage: Jacob steps in front of his family to meet Esau.
    - Humility: he bows seven times; knowing who you are in God frees you from posing.
-   - Spiritual sensitivity: “To see your face is like seeing the face of God.” He now sees his rival as a brother (compare Jesus seeing through the eyes of the woman in John 8).
-   - Generosity and gratitude: “God has been gracious to me, and I have all I need” (contrast J. C. Penney’s never-enough).
+   - Spiritual sensitivity: “To see your face is like seeing the face of God.” He now sees his rival as a brother (compare John 8, where Jesus sees the accused woman’s situation through her own eyes).
+   - Generosity and gratitude: “God has been gracious to me, and I have all I need” (contrast the businessman J. C. Penney, who said that no number of millions was ever enough).
    - Later he is troubled by his sons’ treachery (34:30), the very trait that marked his own past.
 3. Transformation imperiled
    - He’s still called Jacob in chapters 33–34: a potential must be walked out (Paul: “You have died; now put to death…”).

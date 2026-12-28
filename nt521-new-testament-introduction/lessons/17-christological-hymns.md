@@ -51,7 +51,7 @@
    - Paul’s letters were already collected and treated alongside “the other Scriptures.”
 10. Closing exhortations
     - We rarely know our impact; sow the seed and leave results to God, playing to an audience of One (“Well done, good and faithful servant”).
-    - Jim Elliot, killed by the Auca, and his wife Elisabeth (Witherington’s teacher at Gordon-Conwell), who stayed among them: “He is no fool who gives up what he cannot keep to gain what he cannot lose.” Tertullian: the blood of the martyrs is seed for the church.
+    - Jim Elliot, a missionary killed by the Auca, had said, “He is no fool who gives up what he cannot keep to gain what he cannot lose.” His wife Elisabeth, later Witherington’s teacher at Gordon-Conwell, stayed among the Auca. Tertullian: the blood of the martyrs is seed for the church.
     - Christianity does not deny death but proclaims resurrection power deeper still.
     - The faith is historical, not just faith: if Christ is not raised our faith is in vain (1 Corinthians 15:17–19); Paul saw the risen Lord “as one untimely born” (15:8).
     - We have no harder task than the first Christians; “blessed are those who have not seen and yet believe” (John 20:29). Christ is the same yesterday, today and forever.

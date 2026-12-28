@@ -29,7 +29,7 @@
    - Ephesians 6:10–17 (epideictic): a call to stand firm in the armor of God, not to advance or attack, so not a warrant for going on the offensive in deliverance ministry.
    - Philippians 4:8–9 (deliberative): gentle, appealing to their core values.
 6. Romans as a rhetorical discourse
-   - Long prescript (1:1–7, with a creedal fragment in 1:3–4) and prayer (1:8–10), because he is addressing a church he has never visited; then the narratio and the proposition (1:16–17).
+   - Long prescript (1:1–7, with a creedal fragment in 1:3–4) and prayer (1:8–10), because Paul is addressing a church he has never visited; then the narratio and the proposition (1:16–17).
    - Arguments: God’s wrath on pagan wickedness (1:18–32); judgmental Gentiles (2:1–16); a diatribe with a Jewish teacher; all have sinned (3:23). The audience is largely Gentile (11:13), and Jewish Christians had recently returned after Claudius’s expulsion, so Paul levels the playing field.
    - Expanded proposition: Romans 3:21–31.
    - Abraham (Romans 4; Genesis 15:6): faith was credited as righteousness, in ledger (accounting) language rather than courtroom language. In Witherington’s view this is not about the imputed righteousness of Christ.

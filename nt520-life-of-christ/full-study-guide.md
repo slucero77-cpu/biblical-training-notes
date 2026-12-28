@@ -748,7 +748,7 @@ I don’t need more faith before I act; I need to use the faith I have. Like the
    - Bock sees these as tests more than traps; Jesus’ answers fit the prophets and rabbinic schools.
 6. Jesus’ question: David’s son and Lord (Psalm 110:1)
    - In an ancestral culture the ancestor has more honor, yet David calls his descendant “Lord.”
-   - Not “not David’s son” but “not so much David’s son as Lord”: the Messiah outranks David and sits at God’s right hand.
+   - Jesus is not denying that the Messiah is David’s son. He means “not so much David’s son as Lord”: the Messiah outranks David and sits at God’s right hand.
 7. Woes on the scribes and Pharisees (Matthew 23)
    - Do what they teach, not what they model; humility; they block access to heaven; Abel to Zechariah.
    - Not anti-Semitic but prophetic: one Jew calling fellow Jews to faithfulness.
@@ -910,7 +910,7 @@ Jesus claimed to sit beside God in heaven and then went willingly to the cross, 
 1. Why the resurrection was not invented
    - Women as first witnesses, though women were not usually counted as worthy witnesses.
    - A resurrection on the third day, a “mutation” of the Jewish hope of a resurrection of all at the end, which would have been easier to claim.
-   - The burial fits the culture: immediate burial before sundown (compare Bhutto’s death and burial reported together), no family tomb for a criminal, Joseph of Arimathea’s tomb, women coming after the Sabbath with spices.
+   - The burial fits the culture: immediate burial before sundown (in the same way, Benazir Bhutto’s death and burial were reported together), no family tomb for a criminal, Joseph of Arimathea’s tomb, women coming after the Sabbath with spices.
    - The disciples’ slowness to believe the women is another case of the criterion of embarrassment (like Jesus’ baptism by John).
    - No detailed appearance story to Peter or James, though they became leaders: an anomaly no inventor would leave.
 2. The Gospel endings

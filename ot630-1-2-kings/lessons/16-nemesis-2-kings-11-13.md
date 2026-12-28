@@ -10,7 +10,7 @@
 
 1. Athaliah tries to wipe out David’s line (2 Kgs 11:1–3)
    - After her son Ahaziah dies, Athaliah, Ahab and Jezebel’s daughter, kills the royal family and takes the throne.
-   - Jehosheba (“God has sworn”), daughter of King Joram, hides the infant Joash and his nurse in the temple for six years.
+   - Jehosheba (“God has sworn”), daughter of King Joram of Judah, hides the infant Joash and his nurse in the temple for six years.
    - God saves the world through persons, not programs: one woman’s courage keeps the promise to David alive.
 2. Jehoiada’s coup (11:4–16)
    - The high priest plans carefully with the royal guard and the Levites.

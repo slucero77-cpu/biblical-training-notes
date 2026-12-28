@@ -22,7 +22,7 @@
    - Propitiation (the “mercy seat”): Christ satisfies God’s wrath. Against C. H. Dodd’s “expiation,” Leon Morris (*The Apostolic Preaching of the Cross*) showed propitiation cannot be removed. God in love satisfies his own wrath.
    - Paul asks how God could pass over sins; we ask how God could punish them. God is just and the justifier, so the cross is the only way.
 6. **By faith for Jews and Gentiles (3:27–31).** Justified by faith apart from works of the law (Luther: by faith alone); one God justifies Jew and Gentile the same way.
-7. **Abraham (chapter 4).** If justified by works he could boast; but “Abraham believed God, and it was counted to him as righteousness.” Wages are owed; righteousness is given to the one who does not work but trusts him who justifies the ungodly. David agrees (Psalm 32). Dan Fuller’s illustration: trusting the doctor honors him. Abraham believed before he was circumcised.
+7. **Abraham (chapter 4).** If justified by works he could boast; but “Abraham believed God, and it was counted to him as righteousness.” Wages are owed; righteousness is given to the one who does not work but trusts him who justifies the ungodly. David agrees (Psalm 32). Dan Fuller’s illustration: a patient who trusts the doctor honors the doctor, and in the same way faith honors God. Abraham believed before he was circumcised.
 
 ## Key terms
 

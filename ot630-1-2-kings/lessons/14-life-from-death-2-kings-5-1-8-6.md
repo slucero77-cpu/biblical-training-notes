@@ -32,7 +32,7 @@
    - Miracles come in seasons, at critical turning points (C. S. Lewis); this was one, since if Baal won here he would win everywhere
 5. The blinded army (6:8–23)
    - Elisha keeps revealing Syria’s plans; the king sends an army to capture him: sin makes people foolish
-   - “LORD, open his eyes”: Gehazi’s servant sees horses and chariots of fire
+   - “LORD, open his eyes”: Elisha’s servant sees horses and chariots of fire
    - Unlike Plato’s cave, this world is real, but it is part of a greater reality that gives it meaning
    - The blinded army is led to Samaria and, at Elisha’s word, fed and sent home
 6. The siege of Samaria (6:24–7:20)
@@ -66,7 +66,7 @@
 2. Why did Naaman have to be humbled to be healed?
 3. Why did Elisha say “Go in peace” to Naaman’s requests?
 4. What does the floating axe head teach about God?
-5. What did Gehazi’s servant see when his eyes were opened, and what does it mean?
+5. What did Elisha’s servant see when his eyes were opened, and what does it mean?
 6. How does the siege story show scarcity turned to abundance?
 
 ## So what for my faith?

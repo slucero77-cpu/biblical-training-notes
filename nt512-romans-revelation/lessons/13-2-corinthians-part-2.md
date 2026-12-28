@@ -10,7 +10,7 @@
 
 1. Changed plans and the offender (1:12–2:11)
    - Paul echoes Jesus’ “let your yes be yes”; like a parent withholding a harmful promised toy, changing plans can serve the original purpose.
-   - Is this the man of 1 Corinthians 5? If “destruction of the flesh” (5:5) meant death, no; if *sarx* means the sinful nature, possibly. A painful intervening visit (2:1; “my third visit,” 13:1) could explain a personal offense. Either way, discipline is remedial.
+   - Is the offender Paul tells them to forgive here the man of 1 Corinthians 5? If “destruction of the flesh” (5:5) meant death, no; if *sarx* means the sinful nature, possibly. A painful intervening visit (2:1; “my third visit,” 13:1) could explain a personal offense. Either way, discipline is remedial.
 2. Linked contrasts (2:14–4:6)
    - A Jewish style of linking topics by key words: letters of recommendation; the Corinthians as Paul’s living letter; the letter versus the Spirit; the fading glory of the Mosaic covenant versus the greater new covenant glory; Moses’ veil and the veil over readers who don’t see Christ.
 3. Suffering and hope (4:7–5:10)

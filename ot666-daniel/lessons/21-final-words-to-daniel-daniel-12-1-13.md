@@ -22,7 +22,7 @@
    - “Many will go here and there to increase knowledge” may be negative, like the serpent’s offer in Genesis 3: seeking knowledge of the end that Scripture does not give.
 4. How long? (12:5–13)
    - Two figures on the riverbanks (unnamed angels) and the man in linen above the waters (God).
-   - He raises both hands and swears by him who lives forever (God swears by himself; compare Deuteronomy 32:40): “a time, times and half a time.” Evil gains momentum, slows and is stopped; God knows when.
+   - The man in linen raises both hands and swears by him who lives forever (God swears by himself; compare Deuteronomy 32:40): “a time, times and half a time.” Evil gains momentum, slows and is stopped; God knows when.
    - Daniel does not understand. “Go your way, Daniel”: do not concern yourself with it. Longman cites the saying attributed to Martin Luther, possibly legendary: if Christ were coming tomorrow, he would plant an apple tree today.
    - 1,290 days and 1,335 days: both roughly three and a half years, not calendar markers.
    - “You will rest, and at the end of the days you will rise to receive your allotted inheritance.” That is all Daniel, and the reader, needs to know.

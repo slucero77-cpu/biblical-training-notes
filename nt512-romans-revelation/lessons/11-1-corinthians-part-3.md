@@ -13,7 +13,7 @@
    - 8:4–6: one God, the Father, and one Lord, Jesus Christ, an early “binitarian” confession Paul assumes his readers share.
    - Chapter 9 applies the same principle: workers deserve support (Luke 10:7; Matthew 10:10), but Paul gave up his right in Corinth, likely because of patronage; he becomes all things to all people to save some (9:19–23).
    - Chapter 10: Israel’s feasting at the golden calf warns that eating at idol feasts is wrong (10:1–12); God always provides a way out of temptation (10:13). Market meat and meals in unbelievers’ homes are fine.
-   - If one must err, Blomberg would err toward freedom (recalling the Peterson and Swindoll quotes from the Galatians lecture), so the world doesn’t think the faith is about dos and don’ts; restraint applies when harm to another is clear.
+   - If one must err, Blomberg would err toward freedom, so the world doesn’t think the faith is about dos and don’ts; restraint applies when harm to another is clear.
 2. The Lord’s Supper (chapter 11)
    - Head coverings are left for the gender roles lectures.
    - The issue was not later sacramental debates but neglect of the poor; “discerning the body” (11:29) means recognizing the church, Christ’s body.

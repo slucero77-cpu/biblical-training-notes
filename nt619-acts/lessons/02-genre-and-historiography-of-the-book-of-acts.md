@@ -40,7 +40,7 @@
    - Historians varied (Tacitus and Polybius more accurate than Herodotus). Josephus is unreliable on population and distance but remarkably precise on architecture; he omits the golden calf yet keeps the substance of the biblical stories.
    - They had latitude on details but had to get the substance right; they preferred early sources and eyewitnesses, compared sources, and could be critical (Thucydides doubting Mycenae’s greatness from its ruins).
    - Chronology was often unavailable for oral sources; sources were named especially when they disagreed (Arrian, writing centuries after Alexander, weighs conflicting early accounts). Historians sometimes filled out private scenes, but the substance had to be correct.
-   - Two dangers: judging ancient history by modern rules, or treating it as no different from fiction. Lucian said only bad historians invent; Pliny the Younger said history’s goal is truth, and asked Tacitus to include a case he prosecuted and gave him an account of his uncle’s death at Vesuvius; Aristotle said history deals with what happened.
+   - Two dangers: judging ancient history by modern rules, or treating it as no different from fiction. Lucian said only bad historians invent; Pliny the Younger said history’s goal is truth, and asked Tacitus to include a case that Pliny had prosecuted, and gave Tacitus an account of the death of Pliny’s uncle at Vesuvius; Aristotle said history deals with what happened.
 9. Luke’s own method (Luke 1:1–4)
    - An orderly account of things fulfilled among us, based on written and oral sources going back to eyewitnesses and his own careful investigation, written to confirm what Theophilus already knew. His use of Mark shows he was careful with sources.
 

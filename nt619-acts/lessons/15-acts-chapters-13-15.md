@@ -16,7 +16,7 @@
 2. Response (13:42–52)
    - God-fearers welcomed him; Gentiles still attended synagogues in the fourth century (John Chrysostom complained). “Almost the whole city” (13:44) is hyperbole, but famous speakers drew crowds; Paul’s message dealt with the ethical and cosmic questions philosophers addressed, whereas religion was mostly ritual.
    - Isaiah 49:6, “a light for the Gentiles” (13:47; compare 1:8): the servant is Israel (49:3), which failed its mission (42:18–19), so one within Israel fulfills it, and his followers share it.
-   - Many believed thought Jews were predestined by descent from Abraham; now Gentiles are “appointed to eternal life” (13:48). Jewish opponents stirred up prominent God-fearing women and the city’s leading men, whose authority was local only.
+   - Many people thought Jews were predestined by descent from Abraham; now Gentiles are “appointed to eternal life” (13:48). Jewish opponents stirred up prominent God-fearing women and the city’s leading men, whose authority was local only.
    - Paul told these stories (he mentions Barnabas in Galatians 2 and 1 Corinthians 9:6), so Luke could hear them. Shaking off dust (13:51; Luke 9:5; 10:10–12): what Jews did returning to the Holy Land; treat the town as profane.
 3. Iconium and Lystra (14:1–20)
    - Iconium, about 85 miles (135 km) east, four days’ walk; locals spoke Phrygian but understood Greek. Worship of the emperor and the Phrygian mother goddess. Magistrates could expel troublemakers; a stoning would be mob action. They fled (Matthew 10:23).

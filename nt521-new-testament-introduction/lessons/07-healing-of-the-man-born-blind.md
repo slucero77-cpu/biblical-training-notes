@@ -11,7 +11,7 @@
 1. Textual criticism and John 7:53–8:11
    - The earliest and best manuscripts lack the story of the woman caught in adultery. We have no originals, only copies of copies: over 5,000 partial or whole Greek manuscripts, sifted to recover the original text “plus nothing.”
    - Key rules: the earliest reading, the reading in the earliest and best witnesses, the more difficult reading, and the shorter reading are more likely original. Scribes tended to clarify and expand. Editions grade variant readings from A (certain) to D (doubtful).
-   - Majority doesn’t rule: a fast, careless scribe can produce many more copies than a careful one (Publius and Julius). So the “majority text” argument for the King James fails; the 1611 translators had only late manuscripts, and we now have earlier and better ones.
+   - Majority doesn’t rule: a fast, careless scribe can produce many more copies than a careful one. So the “majority text” argument for the King James fails; the 1611 translators had only late manuscripts, and we now have earlier and better ones.
    - The story is “a text looking for a home,” appearing in different places in John and once in Luke. Witherington believes it’s true and uses it as a supplement, but won’t preach it as Scripture.
    - Some scribes had agendas. The Western text of Acts, about 20% longer, names only Aquila (not Priscilla) as teaching Apollos (Acts 18:24–26), an anti-woman change.
 2. Structure of John

@@ -13,7 +13,7 @@
 2. The preamble (5:1–5)
    - “Hear, learn, and put them into practice”: the goal is changed behavior, not a lecture.
    - Like John’s Gospel, Moses gives theological meaning rather than retelling Exodus.
-   - “Not with our fathers ... but with us”: literally untrue, but rhetorically he transports this generation to Horeb (words, intended meaning and effect differ, as in “Have you got a pen?”).
+   - “Not with our fathers ... but with us”: literally untrue, but rhetorically he transports this generation to Horeb (words, intended meaning and effect differ, as when “Have you got a pen?” really means “May I borrow one?”).
    - Striking: the circumcised exodus generation is set aside, while this uncircumcised desert-born generation is treated as the true covenant people.
    - Worship is an audience in which God speaks to us.
    - Moses stood between God and the people: his public installation as mediator.

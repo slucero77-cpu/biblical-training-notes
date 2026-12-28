@@ -20,7 +20,7 @@
    - The key is Yahweh, a “consuming fire” who goes ahead to destroy and subdue the enemy.
    - Israel must still drive them out; it is shared work.
 4. The false explanation and Moses’ answer (9:4–6)
-   - “Because of my righteousness” is the Jack Horner theology.
+   - “Because of my righteousness” is what Block calls “Jack Horner theology,” after the nursery rhyme: “What a good boy am I!”
    - The real reasons: the Canaanites’ wickedness, and God keeping his oath to Abraham, Isaac and Jacob.
    - Israel is not righteous (living up to the covenant standard) but stiff-necked, like an ox that resists the yoke.
 5. The evidence: rebellion at Horeb (9:7–21)

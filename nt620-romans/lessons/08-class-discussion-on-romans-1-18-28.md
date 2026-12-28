@@ -24,7 +24,7 @@
    - We are “the aroma of Christ,” to some life and to some death (2 Corinthians 2:15–16); the Spirit softens hearts.
 7. Homosexuality and idolatry
    - Picking up typical Jewish teaching, Paul treats homosexual activity not as the ultimate idolatry but as an obvious result of the exchange: twisting creation from how it was meant to work.
-   - Romans 1, 1 Corinthians 6 and 1 Timothy 1 are the New Testament texts that clearly call it sinful; Moo commends books by Robert Gagnon and Richard Hays, especially Gagnon’s, which he once recommended to a publisher.
+   - Romans 1, 1 Corinthians 6 and 1 Timothy 1 are the New Testament texts that clearly call it sinful; Moo commends books by Robert Gagnon and Richard Hays, especially Gagnon’s, which Moo once recommended to a publisher.
 
 ## Key terms
 

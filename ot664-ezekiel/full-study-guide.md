@@ -379,7 +379,7 @@ God does not ask me to make people respond, only to speak his truth faithfully a
    - A barley cake baked over human dung pictures defiled food in exile. Ezekiel protests as a priest who has never eaten anything unclean (4:14); God allows cow dung, but the defilement remains.
 6. Act 4: the hair (5:1–4)
    - He shaves with a sword as a barber’s razor (compare Isaiah 7:20), weighs the hair and divides it in thirds: burned in the city, struck with the sword around it, scattered to the wind and pursued.
-   - A few hairs tucked into his hem represent the exiles: Babylon is a safe while the house burns. Yet some of these are burned too, so the exiles have no ticket to a blessed future.
+   - A few hairs tucked into his hem represent the exiles: Babylon is like a fireproof safe that protects them while the house burns. Yet some of these are burned too, so the exiles have no ticket to a blessed future.
 7. Response
    - No one seems to have taken Ezekiel seriously. Will we, or will we read him only for entertainment?
 
@@ -515,7 +515,7 @@ God’s anger at sin is the other side of his fierce love. When I am tempted to 
    - Sword, famine and plague reach those near and far (6:11–12), echoing the hair sign act.
 6. The outcome: a remnant
    - “I will leave a remnant” among the nations (6:8; compare the hairs in the hem, 5:3).
-   - They will remember God: how he was brokenhearted over their adulterous hearts and eyes. They will loathe themselves for their evil, no “Little Jack Horner” theology.
+   - They will remember God: how he was brokenhearted over their adulterous hearts and eyes. They will loathe themselves for their evil. This is the opposite of what Block calls “Little Jack Horner” theology (“What a good boy am I!”).
    - “I did not threaten in vain” (6:10): God kept his covenant word.
 7. Clap, stamp and say “Alas!” (6:11)
    - Gestures of anger and horror, not glee; Ezekiel acts out God’s grief and fury to wake up his audience.
@@ -1969,7 +1969,7 @@ Ezekiel paid a terrible price to be God’s messenger, and he obeyed. I am unlik
 5. The message against Sidon (28:22b–23)
    - “I am against you, O Sidon; I will display my glory in your midst.”
    - Sidon joined the anti-Babylonian alliance (Jeremiah 27:3); Genesis 10:15 calls Sidon Canaan’s firstborn.
-   - God sends pestilence, bloodshed and the sword as his own agents, not demons of Mot; Babylonian records list the king of Sidon among Nebuchadnezzar’s captives.
+   - God sends pestilence, bloodshed and the sword as his own agents, not as demons serving Mot, the Canaanite god of death; Babylonian records list the king of Sidon among Nebuchadnezzar’s captives.
    - God displays his glory (*kabod*, weight of majesty) as at the Red Sea (Exodus 14:4, 17–18) and his holiness by purging evil and vindicating his name (36:16–32).
    - Goal: “They will know that I am Yahweh.”
 6. The message for Israel (28:24–26)
@@ -2128,7 +2128,7 @@ It is easy to enjoy someone else’s downfall, especially a rival’s. God takes
 6. God sends Tyre to the pit (26:19–21)
    - God brings up “the deep” (*tehom*) over her, a tool in his hand as in the flood.
    - She goes down to the pit (*bor*), to the “people of old,” in the land of the depths, cut off from “the land of the living.”
-   - The three-tiered universe: heavens, earth, netherworld (Sheol); Yahweh, not Mot or Nergal, holds its keys (Psalm 139:8).
+   - The three-tiered universe: heavens, earth, netherworld (Sheol); Yahweh, not a pagan god of death such as Mot or Nergal, holds the keys of Sheol (Psalm 139:8).
    - “You will be sought, but never found again.”
 7. Lessons
    - God rejects schadenfreude, especially from the powerful toward the fallen.
@@ -2366,7 +2366,7 @@ Like the king of Tyre and like Adam, I was made to represent God, not replace hi
    - Why hope for Egypt? The other neighbors gloated over Judah (28:24); Egypt, whatever her motives, tried to help. Compare Isaiah 19:18–25, where Egypt and Assyria join God’s people.
 8. Lessons
    - God is Lord of history, timing the rise and fall of nations.
-   - Those who stand in the way of God’s plans make themselves his enemies (Necho and Josiah, 2 Chronicles 35:20–27).
+   - Those who stand in the way of God’s plans make themselves his enemies, as King Josiah did when he opposed Pharaoh Necho (2 Chronicles 35:20–27).
    - Defending those who claim to be God’s people does not guarantee God’s favor; what matters is circumcision of the heart (Romans 4).
    - Trust God, not political powers.
 
@@ -2623,7 +2623,7 @@ God does not want anyone to die; he pleads, “Turn and live.” That means no o
 1. Image one: “The city has fallen” (33:21–22)
    - A survivor (palit), probably among the first deportees after the city burned, reaches Ezekiel in the 12th year, 10th month, 5th day (about January 585 BC), roughly six months after the fall (compare Ezra 7:9).
    - The evening before, God’s hand came upon Ezekiel and opened his mouth; the speechlessness imposed at his call (3:24–27) ends, as foretold in 24:25–27.
-   - Two Hebrew words vindicate both the prophet and Yahweh, who announced events before they happened.
+   - The report “The city has fallen,” only two words in Hebrew, vindicates both the prophet and Yahweh, who announced events before they happened.
    - Ezekiel can now intercede and speak of hope; yet the one he would most like to talk with, his wife, is gone.
 2. Image two: Staking their claims (33:23–29)
    - The survivors’ argument: “Abraham was only one man and possessed the land; we are many, so the land is ours.”
@@ -2635,7 +2635,7 @@ God does not want anyone to die; he pleads, “Turn and live.” That means no o
    - The exiles talk about Ezekiel by the walls and doorways and come in crowds to hear “the word from Yahweh.”
    - But they do not act on it: lust is on their lips and their hearts chase gain.
    - To them he is like a singer of love songs with a beautiful voice: artistry has eclipsed the message.
-   - God’s pastoral word to his prophet: when it comes, they will know a prophet has been among them.
+   - God’s pastoral word to his prophet: when Ezekiel’s words come true, the people will know a prophet has been among them.
 4. Lessons
    - God is still present and judging even after leaving his temple; survivors who rebuild the old ways remain his enemies.
    - Survival is grace, not merit; true heirs of Abraham walk by faith (Romans 4; Genesis 18:19).

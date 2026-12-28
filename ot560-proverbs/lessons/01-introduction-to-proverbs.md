@@ -9,7 +9,7 @@
 ## Outline
 
 1. Waltke and Proverbs
-   - He was asked to write a Proverbs commentary in 1973 and helped translate Proverbs for the NIV; a later study persuaded him that Proverbs is a thoughtfully arranged collection, so he reworked his commentary holistically.
+   - Waltke was asked to write a Proverbs commentary in 1973 and helped translate Proverbs for the NIV; a later study persuaded him that Proverbs is a thoughtfully arranged collection, so he reworked his commentary holistically.
 2. The challenge of translation
    - Word-for-word can mislead: “stand in the way of sinners” is an idiom, not “oppose sinners”; adding words (“the way that sinners take”) can communicate more accurately.
    - Translation always involves exegesis and style, aimed at both the original author’s meaning and a target audience. Every major translation is faithful and adequate; none is perfect.

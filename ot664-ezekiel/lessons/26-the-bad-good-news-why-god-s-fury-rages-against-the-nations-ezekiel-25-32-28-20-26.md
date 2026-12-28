@@ -24,7 +24,7 @@
 5. The message against Sidon (28:22b–23)
    - “I am against you, O Sidon; I will display my glory in your midst.”
    - Sidon joined the anti-Babylonian alliance (Jeremiah 27:3); Genesis 10:15 calls Sidon Canaan’s firstborn.
-   - God sends pestilence, bloodshed and the sword as his own agents, not demons of Mot; Babylonian records list the king of Sidon among Nebuchadnezzar’s captives.
+   - God sends pestilence, bloodshed and the sword as his own agents, not as demons serving Mot, the Canaanite god of death; Babylonian records list the king of Sidon among Nebuchadnezzar’s captives.
    - God displays his glory (*kabod*, weight of majesty) as at the Red Sea (Exodus 14:4, 17–18) and his holiness by purging evil and vindicating his name (36:16–32).
    - Goal: “They will know that I am Yahweh.”
 6. The message for Israel (28:24–26)

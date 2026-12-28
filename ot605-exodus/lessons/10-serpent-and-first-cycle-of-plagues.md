@@ -22,7 +22,7 @@
 3. Frogs (8:1–15)
    - Harmless but miserable: frogs in beds (an elite luxury), kneading bowls and ovens, contaminating tomorrow’s bread starter.
    - Frogs were sacred in Egypt, so Egyptians couldn’t kill them; later Israel considered them unclean (Lev 11), so Egypt is made ritually unclean.
-   - Pharaoh asks for prayer and promises release. Moses lets him set the time: “Tomorrow.” After he breaks his word, “tomorrow” always brings judgment, and God sets the time.
+   - Pharaoh asks for prayer and promises release. Moses lets him set the time: “Tomorrow.” After Pharaoh breaks his word, “tomorrow” always brings judgment, and God sets the time.
    - Frogs die in heaps and stink; Nile frogs survive, showing God’s care for creation.
 4. Lice (8:16–19)
    - Kinim, likely crawling insects since the next sign is flying ones. They come from dust, the stuff humans were made from.

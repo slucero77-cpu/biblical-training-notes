@@ -29,7 +29,7 @@
    - His types: synonymous (Ps 2:5), antithetic (Ps 1:6), and synthetic (Ps 1:2; 2:6).
 6. Parallelism: Kugel and Alter
    - Line B is not mere restatement but an emphatic seconding that carries A further: particularizing, defining, expanding, or contrasting.
-   - “The swan… floats double” (Lowth’s shadow) versus “goose and gander” (related, not identical).
+   - Two pictures of the difference: for Lowth, line B is like a swan’s reflection in a lake, a shadow of line A; for Kugel and Alter, the two lines are like a goose and a gander, related but not identical.
    - John sees distinct garments and tunic in Ps 22:18 (John 19:23–24); Matthew sees donkey and colt in Zech 9:9 (Matt 21:5–7).
    - In Ps 2:5, “rebuke” is what God does and “terrify” is the result. Waltke sides with Kugel.
 7. Accents and continuous dichotomy

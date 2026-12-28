@@ -29,7 +29,7 @@
 4. Spiritual and social together (questions)
    - Real conversion has social implications: it changes relationships and worldview. Witherington faults a privatized, “gnostic” spirituality without ethics or mission.
    - Activists without spirituality burn out; keep drinking from the well yourself. Judge Christianity at its best, not its worst.
-   - All of life should be doxological, but it supplements corporate worship rather than replacing it. Vertical and horizontal go together (“forgive us our debts as we forgive,” Matthew 6:12). Faith is personal but never private. Ruth Graham’s gravestone: construction completed.
+   - All of life should be doxological, but it supplements corporate worship rather than replacing it. Vertical and horizontal go together (“forgive us our debts as we forgive,” Matthew 6:12). Faith is personal but never private. Ruth Graham’s gravestone thanks people for their patience and says “Construction completed,” because she knew God was still working on her all her life.
 
 ## Key terms
 

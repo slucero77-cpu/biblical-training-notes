@@ -39,7 +39,7 @@ Each lesson has a big idea, an outline, key terms, Scripture references, review 
 1. The course and the danger of anachronism
    - Topics: the history and social world of the New Testament, scholarly methods (source, form, redaction, genre and rhetorical criticism), questions of introduction (authorship, date, audience, structure, purpose), and exegesis and hermeneutics.
    - “The past is like a foreign country; they do things differently there.” The Bible is God’s word for all generations, but it was given at specific times to specific people in specific cultures.
-   - The carpenter who feared breeding his hunting dogs was against the Bible: the verse was about Israelites marrying foreign women. Context includes the literary, historical, religious, archaeological, rhetorical and social settings.
+   - A carpenter once asked Witherington whether the Bible forbids breeding hunting dogs. The verse behind the question was really about Israelites marrying foreign women. Context includes the literary, historical, religious, archaeological, rhetorical and social settings.
 2. The oral context
    - In 1 Thessalonians 2:13, “the word of God that you heard from us” means the oral proclamation, not a book or Jesus himself.
    - Only about 10–15% of people were literate. Papyrus, ink and secretaries were very expensive, and documents couldn’t be erased.
@@ -374,7 +374,7 @@ God’s reign isn’t just a future place; it’s his saving power at work in me
    - *Anothen* means both “again” and “from above”. *Pneuma*/*ruach* means breath, wind or spirit: the Spirit is invisible like the wind, but its effects are seen.
    - “Born of water and spirit”: two births, physical birth (water) and spiritual rebirth; it isn’t about baptism. Being a good Jew or a teacher isn’t enough, an offensive message then and now.
    - John 3:16 is probably the evangelist’s commentary. “World” means fallen humanity, not just the elect; Jesus died for all (1 Timothy 2:3–6), a Wesleyan emphasis. We aren’t to love the world’s ways (1 John 2:15–16).
-   - “My kingdom is not of this world” (John 18:36): not worldly in kind, but present on earth in believers. A Muslim healed by Dr. Fred Douglas Shepard: “Jesus lives in him.”
+   - “My kingdom is not of this world” (John 18:36): not worldly in kind, but present on earth in believers. A Muslim man nursed back to health by the missionary doctor Fred Douglas Shepard said of him, “Jesus lives in him.”
 6. Signs in John
    - The Synoptics call miracles *dunameis* (mighty works of the kingdom); John calls them *sēmeia* (signs of the king).
    - They build to a climax, from Cana to the raising of Lazarus, which foreshadows Jesus’ resurrection. Giving sight to a man born blind had never happened in the Old Testament (promised in Isaiah 35:5); Jews saw it as a sign the Messiah had come, and as proof of sin (John 9:2–3). Lazarus was four days dead, past all Jewish hope.
@@ -451,7 +451,7 @@ Nicodemus had religion but needed rebirth. My credentials don’t bring me into 
 4. Spiritual and social together (questions)
    - Real conversion has social implications: it changes relationships and worldview. Witherington faults a privatized, “gnostic” spirituality without ethics or mission.
    - Activists without spirituality burn out; keep drinking from the well yourself. Judge Christianity at its best, not its worst.
-   - All of life should be doxological, but it supplements corporate worship rather than replacing it. Vertical and horizontal go together (“forgive us our debts as we forgive,” Matthew 6:12). Faith is personal but never private. Ruth Graham’s gravestone: construction completed.
+   - All of life should be doxological, but it supplements corporate worship rather than replacing it. Vertical and horizontal go together (“forgive us our debts as we forgive,” Matthew 6:12). Faith is personal but never private. Ruth Graham’s gravestone thanks people for their patience and says “Construction completed,” because she knew God was still working on her all her life.
 
 ### Key terms
 
@@ -502,7 +502,7 @@ Jesus deliberately crossed lines of race, gender and morality to bring life. I c
 1. Textual criticism and John 7:53–8:11
    - The earliest and best manuscripts lack the story of the woman caught in adultery. We have no originals, only copies of copies: over 5,000 partial or whole Greek manuscripts, sifted to recover the original text “plus nothing.”
    - Key rules: the earliest reading, the reading in the earliest and best witnesses, the more difficult reading, and the shorter reading are more likely original. Scribes tended to clarify and expand. Editions grade variant readings from A (certain) to D (doubtful).
-   - Majority doesn’t rule: a fast, careless scribe can produce many more copies than a careful one (Publius and Julius). So the “majority text” argument for the King James fails; the 1611 translators had only late manuscripts, and we now have earlier and better ones.
+   - Majority doesn’t rule: a fast, careless scribe can produce many more copies than a careful one. So the “majority text” argument for the King James fails; the 1611 translators had only late manuscripts, and we now have earlier and better ones.
    - The story is “a text looking for a home,” appearing in different places in John and once in Luke. Witherington believes it’s true and uses it as a supplement, but won’t preach it as Scripture.
    - Some scribes had agendas. The Western text of Acts, about 20% longer, names only Aquila (not Priscilla) as teaching Apollos (Acts 18:24–26), an anti-woman change.
 2. Structure of John
@@ -754,8 +754,8 @@ I don’t need an escape hatch from suffering. My hope is that the King is comin
 6. True worship (Revelation 4)
    - Revelation 4 worships the Creator; Revelation 5 the Redeemer, who alone holds the scroll, since redemption needs special revelation.
    - Isaiah 6: meeting God both narrows and widens the gap (“Woe is me”). Worship happens when the creature recognizes it isn’t the Creator and bows down. It is theocentric, not fellowship among equals; “worship” means ascribing worth. Unconditional devotion to anyone else is idolatry.
-   - Ezekiel by the Kebar canal learned that God isn’t confined to holy places; John too was “in the Spirit” on a rock pile. C. S. Lewis: “the most dejected and reluctant convert in all England.”
-   - Don’t come as a consumer but as a producer of worship: an elderly, nearly deaf and blind woman came prepared to give. Music isn’t for setting the mood but for engaging the whole person in response to God. The sermon is God’s word to people prepared to hear.
+   - Ezekiel by the Kebar canal learned that God isn’t confined to holy places; John too was “in the Spirit” on the rocky island of Patmos. God came to C. S. Lewis too, in his rooms at Oxford; Lewis called himself “the most dejected and reluctant convert in all England.”
+   - Don’t come as a consumer but as a producer of worship: an elderly, nearly deaf and blind woman in Witherington’s home church came every Sunday, not for what she could get but for what she could give. Music isn’t for setting the mood but for engaging the whole person in response to God. The sermon is God’s word to people prepared to hear.
    - The chief end of humanity is to glorify and enjoy God (Westminster Shorter Catechism). Salvation is the means; worship is the end. God also comes to give.
 
 ### Key terms
@@ -1018,7 +1018,7 @@ God runs toward me at the first sign of turning, and he also trusts me with gift
    - Icons show Paul with a high forehead (wisdom), a blue inner robe (inner purity) and a scroll (literacy). He was teacher, Pharisee, prophet, apostle, persecutor, missionary.
    - After his conversion Jerusalem sent him home to Tarsus; Barnabas brought him to Antioch, the sending church.
    - Barnabas: really Joseph, a Levite from Cyprus, “son of encouragement”; sold land for the poor (Acts 4:36–37); by tradition stoned at Salamis.
-   - John Mark: Jewish name John, Roman name Mark; his mother’s house hosted the Jerusalem church (Acts 12:12); cousin of Barnabas; Peter calls him “my son” (1 Peter 5:13); probably the young man who fled naked (Mark 14:51–52), a Hitchcock-style cameo. He wrote his Gospel from Peter’s testimony and was later reconciled with Paul (Colossians 4:10; 2 Timothy 4:11; Philemon 24). Tradition says most of the apostles died in the 60s.
+   - John Mark: Jewish name John, Roman name Mark; his mother’s house hosted the Jerusalem church (Acts 12:12); cousin of Barnabas; Peter calls him “my son” (1 Peter 5:13); probably the young man who fled naked (Mark 14:51–52), a brief appearance in his own story, as the director Alfred Hitchcock made in his films. He wrote his Gospel from Peter’s testimony and was later reconciled with Paul (Colossians 4:10; 2 Timothy 4:11; Philemon 24). Tradition says most of the apostles died in the 60s.
 2. The first missionary journey (Acts 13–14)
    - Prophets and teachers at Antioch (Barnabas, Simeon called Niger, Lucius of Cyrene, Manaen, Saul) are told by the Spirit to set apart Barnabas and Saul (13:1–3). Syrian Antioch on the Orontes, a city of 300,000–400,000 with a large Jewish community.
    - They sail in a small boat from Seleucia to Cyprus, preach in Salamis’s synagogue, walk about 115 miles to Paphos, and meet the sorcerer Bar-Jesus (Elymas) and the proconsul Sergius Paulus, who believes (13:4–12).
@@ -1104,9 +1104,9 @@ Paul boasted in weakness and gave the gospel freely, refusing anything that woul
    - Transition formulas into the body: an appeal (1 Corinthians 1:10), a disclosure (“I want you to know,” Romans 1:13; 2 Corinthians 1:8), joy, astonishment (Galatians 1:6), or “I have heard.”
    - Galatians alone has no thanksgiving or blessing prayer after the prescript; Paul goes straight to rebuke, which shows how strained the relationship was.
 4. Why “letter” is not the best category
-   - Paul’s letters are far longer than ordinary ancient letters, which were short and practical (he reads a brief first-century note about sending a servant to collect vineyard stakes).
+   - Paul’s letters are far longer than ordinary ancient letters, which were short and practical (Witherington reads one as an example, a brief first-century note about sending a servant to collect vineyard stakes).
    - They are addresses meant to be read aloud by a coworker who knew the text (Timothy, Titus, Phoebe, Priscilla and Aquila), since they were written without word breaks.
-   - Thanksgiving prayers and benedictions are, in his view, Christian worship elements rather than standard letter forms.
+   - Thanksgiving prayers and benedictions are, in Witherington’s view, Christian worship elements rather than standard letter forms.
    - No private letters: even Philemon is addressed to the church in his house. The pastorals come closest; 2 and 3 John are the most letter-like documents in the New Testament.
 5. Worship elements in Paul’s letters
    - Creedal formulas, fragments of Christological hymns, doxologies (addressed to God) and benedictions (addressed to God’s people).
@@ -1115,7 +1115,7 @@ Paul boasted in weakness and gave the gospel freely, refusing anything that woul
    - 1 John has no epistolary features; it is a sermon (epideictic rhetoric) that opens by proclaiming (1 John 1:1–3) and repeats key themes. James is also a sermon.
    - Repetition is deliberate: in an oral culture it aids learning and memory.
    - Hebrews opens like no letter (Hebrews 1:1–2) and has greetings only in chapter 13: a long sermon sent from a distance.
-   - Much is lost when a sermon becomes text; his experience teaching John Wesley’s sermons at Duke Divinity School.
+   - Much is lost when a sermon becomes text. Witherington’s students at Duke Divinity School found John Wesley’s sermons dry on the page until he performed them aloud.
    - Hebrews 1:1 is full of alliteration on “p” sounds; eloquence signaled “this is important, listen closely” (substance in good form, not style over substance).
 7. Discourses with an epistolary framework
    - Like Revelation, which contains letters (chapters 2–3) and closing letter elements (chapter 22) but is mostly apocalyptic visions.
@@ -1206,7 +1206,7 @@ The love at the center of Paul’s teaching is the love of Hosea 11: a love that
    - Ephesians 6:10–17 (epideictic): a call to stand firm in the armor of God, not to advance or attack, so not a warrant for going on the offensive in deliverance ministry.
    - Philippians 4:8–9 (deliberative): gentle, appealing to their core values.
 6. Romans as a rhetorical discourse
-   - Long prescript (1:1–7, with a creedal fragment in 1:3–4) and prayer (1:8–10), because he is addressing a church he has never visited; then the narratio and the proposition (1:16–17).
+   - Long prescript (1:1–7, with a creedal fragment in 1:3–4) and prayer (1:8–10), because Paul is addressing a church he has never visited; then the narratio and the proposition (1:16–17).
    - Arguments: God’s wrath on pagan wickedness (1:18–32); judgmental Gentiles (2:1–16); a diatribe with a Jewish teacher; all have sinned (3:23). The audience is largely Gentile (11:13), and Jewish Christians had recently returned after Claudius’s expulsion, so Paul levels the playing field.
    - Expanded proposition: Romans 3:21–31.
    - Abraham (Romans 4; Genesis 15:6): faith was credited as righteousness, in ledger (accounting) language rather than courtroom language. In Witherington’s view this is not about the imputed righteousness of Christ.
@@ -1323,7 +1323,7 @@ The heart of the gospel is what Christ has done, not how well I believe. My fait
    - Paul’s letters were already collected and treated alongside “the other Scriptures.”
 10. Closing exhortations
     - We rarely know our impact; sow the seed and leave results to God, playing to an audience of One (“Well done, good and faithful servant”).
-    - Jim Elliot, killed by the Auca, and his wife Elisabeth (Witherington’s teacher at Gordon-Conwell), who stayed among them: “He is no fool who gives up what he cannot keep to gain what he cannot lose.” Tertullian: the blood of the martyrs is seed for the church.
+    - Jim Elliot, a missionary killed by the Auca, had said, “He is no fool who gives up what he cannot keep to gain what he cannot lose.” His wife Elisabeth, later Witherington’s teacher at Gordon-Conwell, stayed among the Auca. Tertullian: the blood of the martyrs is seed for the church.
     - Christianity does not deny death but proclaims resurrection power deeper still.
     - The faith is historical, not just faith: if Christ is not raised our faith is in vain (1 Corinthians 15:17–19); Paul saw the risen Lord “as one untimely born” (15:8).
     - We have no harder task than the first Christians; “blessed are those who have not seen and yet believe” (John 20:29). Christ is the same yesterday, today and forever.

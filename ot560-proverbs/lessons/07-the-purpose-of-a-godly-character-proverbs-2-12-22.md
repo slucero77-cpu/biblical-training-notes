@@ -26,7 +26,7 @@
    - Walk in the way of the good; the upright will live in the land, but the wicked will be cut off.
    - The land symbolizes life; for the righteous the final word is life, for the wicked, death.
 6. Lecture 3 (3:1–12): do the Proverbs promise too much?
-   - Promises of long life, health and wealth are not guarantees; teaching health-and-wealth as a promise is false doctrine and can wreck faith. Proverbs state probabilities, balanced by Job and Ecclesiastes.
+   - Promises of long life, health and wealth are not guarantees; teaching health-and-wealth as a promise is false doctrine and can wreck faith. Here Waltke calls the proverbs probabilities, balanced by Job and Ecclesiastes; in the next lesson he looks at that answer again and finds it is not enough.
    - Structure: odd verses give human obligations (admonitions); even verses give divine promises (motivation).
 7. Keep my teaching; keep hesed and faithfulness (vv. 1–4)
    - Torah (teaching) and mitsvah (commands). The promise: long life and shalom, harmony with God, people and creation, which includes peace and prosperity.
@@ -62,7 +62,7 @@ Prov 2:5–22 · Prov 4:18–19 · Rom 1:18, 32 · Prov 3:1–12 · Ruth 1:8 · 
 1. How do verses 7–8 and 11 of Prov 2 describe a “double protection”?
 2. Why does Waltke say the word of God is its message, not its sounds?
 3. What do the wicked man and the adulterous woman have in common?
-4. Why are the promises of Prov 3:1–12 probabilities rather than guarantees?
+4. In this lesson, why does Waltke call the promises of Prov 3:1–12 probabilities rather than guarantees? (He looks at this again in the next lesson.)
 5. Define hesed and explain why it is paired with emet.
 6. What does it mean to “honor the LORD with your wealth”?
 

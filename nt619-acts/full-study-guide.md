@@ -153,7 +153,7 @@ Acts is not a timeless myth but history written by someone who was there, about 
    - Historians varied (Tacitus and Polybius more accurate than Herodotus). Josephus is unreliable on population and distance but remarkably precise on architecture; he omits the golden calf yet keeps the substance of the biblical stories.
    - They had latitude on details but had to get the substance right; they preferred early sources and eyewitnesses, compared sources, and could be critical (Thucydides doubting Mycenae’s greatness from its ruins).
    - Chronology was often unavailable for oral sources; sources were named especially when they disagreed (Arrian, writing centuries after Alexander, weighs conflicting early accounts). Historians sometimes filled out private scenes, but the substance had to be correct.
-   - Two dangers: judging ancient history by modern rules, or treating it as no different from fiction. Lucian said only bad historians invent; Pliny the Younger said history’s goal is truth, and asked Tacitus to include a case he prosecuted and gave him an account of his uncle’s death at Vesuvius; Aristotle said history deals with what happened.
+   - Two dangers: judging ancient history by modern rules, or treating it as no different from fiction. Lucian said only bad historians invent; Pliny the Younger said history’s goal is truth, and asked Tacitus to include a case that Pliny had prosecuted, and gave Tacitus an account of the death of Pliny’s uncle at Vesuvius; Aristotle said history deals with what happened.
 9. Luke’s own method (Luke 1:1–4)
    - An orderly account of things fulfilled among us, based on written and oral sources going back to eyewitnesses and his own careful investigation, written to confirm what Theophilus already knew. His use of Mark shows he was careful with sources.
 
@@ -444,7 +444,7 @@ God’s power and the gospel go together, and both are meant for people who have
    - After 3,000 believed (2:41), the community’s shared worship, meals, prayer and possessions led the Lord to add to their number daily (2:42–47). Love as Jesus loved (John 13:34–35; compare Leviticus 19:18) and unity (John 17:23) are themselves witness. Unity comes from loving, working and serving together, not identical churches.
 5. Where to go
    - First, where God leads, sometimes at a moment’s notice (Acts 8:29; 10:19–20). Sometimes the Spirit says no (Asia and Bithynia, 16:6–7), then guides by a night vision at Troas (16:9–10), which led into suffering in Macedonia. Sometimes the guidance is open (and closed) doors.
-   - Guidance can lead into suffering: the warnings about Jerusalem (21:10–14, “The Lord’s will be done”). His hardship strengthened converts and led to preaching in the temple and in Rome, even to the Praetorian Guard (Philippians 1:13).
+   - Guidance can lead into suffering: the warnings about Jerusalem (21:10–14, “The Lord’s will be done”). Paul’s hardship strengthened converts and led to preaching in the temple and in Rome, even to the Praetorian Guard (Philippians 1:13).
    - Without specific direction, the commission remains (Acts 1:8; 13:2). Start with the connections God provides: bicultural Diaspora believers from Cyprus and Cyrene first reached Greeks in Antioch (11:19–20); Barnabas was from Cyprus; Paul knew Syria and Cilicia (9:30; Galatians 1:21).
    - Why Pisidian Antioch? Archaeology shows Sergius Paulus’s family had estates in that region, so the team may have had connections there.
    - Go where you’re distinctively equipped and where the gospel won’t go unless you go. Paul, educated and a Roman citizen (16:37), suited Roman colonies and cities; multicultural hubs like Antioch and Ephesus spread the word (19:10); Rome was the goal, and he already knew people there (Romans 16). Today, international students and the internet; speak informed and in love.
@@ -680,7 +680,7 @@ The apostles didn’t pray for their persecutors to be punished; they prayed for
    - The Sanhedrin (traditionally 70 members) wanted to kill them. Gamaliel, a Pharisee of Hillel’s school, a Jerusalem aristocrat whose son Simon was a prominent leader (Josephus) and grandson Gamaliel II a key early rabbi, was probably the most influential Pharisee. The Pharisees had held power under Salome Alexandra but now were a minority beside the Sadducees, though more lenient and more popular.
    - An illegal killing was risky: Rome withheld capital power, and the governor came at festivals with troops in the Fortress Antonia. Pharisees cared whether people kept Torah, so they got along better with Jewish Christians (15:5); when the high priest executed James in the early 60s, those strict about the law protested and he was deposed (Josephus).
    - Gamaliel classes Jesus with revolutionaries (unlike Josephus, Antiquities 18). Theudas, by Josephus’ dating, rose about AD 44 under the governor Fadus, a decade after this speech. Options: Josephus is wrong, Luke is wrong, or another Theudas (but the name wasn’t common). Keener: as an ancient speech writer Luke could name the best-known examples to convey Gamaliel’s point; Paul, Gamaliel’s student, was a likely source. Josephus calls Theudas a magician who promised to part the Jordan; Fadus beheaded him.
-   - Judas the Galilean led the tax revolt of AD 6, with Zadok, a Pharisee, preaching that God alone was Israel’s ruler; his sons were later crucified. The revolt brought the destruction of Sepphoris near Nazareth, whose rebuilding would have employed carpenters. The aristocracy had a vested interest in Roman stability.
+   - Judas the Galilean led the tax revolt of AD 6, with Zadok, a Pharisee, preaching that God alone was Israel’s ruler; Judas’s sons were later crucified. The revolt brought the destruction of Sepphoris near Nazareth, whose rebuilding would have employed carpenters. The aristocracy had a vested interest in Roman stability.
    - “You may even be found fighting against God” (5:39) echoes Euripides’ Pentheus, as does “kicking against the goads” (26:14), later said to Gamaliel’s student Paul.
    - They were flogged (up to 39 lashes under Jewish law) and left rejoicing to be counted worthy to suffer for the Name (5:41; Luke 6:22–23). Sometimes one flees (Matthew 10:23), but they knew their call was to Jerusalem; they kept teaching (instruction) and proclaiming (the saving gospel), overlapping terms, with parrhēsia.
 4. The widows and the Seven (6:1–7)
@@ -818,7 +818,7 @@ Stephen reminds me that God isn’t confined to one sacred place or one people�
    - Power encounter: Pharaoh’s magicians copied some signs (Exodus 7:11, 22; 8:7) but finally admitted “the finger of God” (8:18–19; compare Luke 11:20). Today too, sorcerers in Indonesia, Africa and elsewhere convert when they see God’s power is greater.
 2. The apostles ratify the Samaritans’ conversion (8:14–25)
    - Theologically the Spirit’s work is one package (2:38–39), but Acts’ order varies; God is sovereign. Most commentators hold the Samaritans were truly converted but hadn’t yet experienced this aspect of the Spirit (Calvin: the outward signs). The key point: Jerusalem’s leaders recognized Samaritans as partners in mission.
-   - A big change for Galileans: Samaritans mocked pilgrims (a story of a donkey driver who rebutted a Samaritan’s boast that Gerizim stood above the flood). James and John once wanted fire on a Samaritan village (Luke 9:52–55); Jesus praised the Samaritan leper (Luke 17:11–19) and ministered in Samaria (John 4).
+   - A big change for Galileans: Samaritans mocked Jewish pilgrims. One Jewish story tells of a donkey driver who answered a Samaritan’s boast that Mount Gerizim had stood above Noah’s flood. James and John once wanted fire on a Samaritan village (Luke 9:52–55); Jesus praised the Samaritan leper (Luke 17:11–19) and ministered in Samaria (John 4).
    - Laying on of hands for prayer: power and knowledge are to be multiplied, not hoarded; the harvest is great.
    - Simon saw something showing they’d received the Spirit; many think tongues, though Keener is inclined to think not, since Luke would likely have said so. Sorcerers bought formulas, but no one can buy God’s gift: “May your money perish with you” (8:20). Simon asks for prayer; later tradition says he didn’t repent.
 3. Philip and the African official (8:26–40)
@@ -1113,7 +1113,7 @@ The believers prayed for Peter and were astonished when God answered. God gracio
 2. Response (13:42–52)
    - God-fearers welcomed him; Gentiles still attended synagogues in the fourth century (John Chrysostom complained). “Almost the whole city” (13:44) is hyperbole, but famous speakers drew crowds; Paul’s message dealt with the ethical and cosmic questions philosophers addressed, whereas religion was mostly ritual.
    - Isaiah 49:6, “a light for the Gentiles” (13:47; compare 1:8): the servant is Israel (49:3), which failed its mission (42:18–19), so one within Israel fulfills it, and his followers share it.
-   - Many believed thought Jews were predestined by descent from Abraham; now Gentiles are “appointed to eternal life” (13:48). Jewish opponents stirred up prominent God-fearing women and the city’s leading men, whose authority was local only.
+   - Many people thought Jews were predestined by descent from Abraham; now Gentiles are “appointed to eternal life” (13:48). Jewish opponents stirred up prominent God-fearing women and the city’s leading men, whose authority was local only.
    - Paul told these stories (he mentions Barnabas in Galatians 2 and 1 Corinthians 9:6), so Luke could hear them. Shaking off dust (13:51; Luke 9:5; 10:10–12): what Jews did returning to the Holy Land; treat the town as profane.
 3. Iconium and Lystra (14:1–20)
    - Iconium, about 85 miles (135 km) east, four days’ walk; locals spoke Phrygian but understood Greek. Worship of the emperor and the Phrygian mother goddess. Magistrates could expel troublemakers; a stoning would be mob action. They fled (Matthew 10:23).
@@ -1259,7 +1259,7 @@ Paul was guided by closed doors as well as an open one. When God says “not her
    - The inner prison: dark, filthy, cold, without toilets, feet in stocks; wounds could become infected. Stocks were for low-status non-citizens.
    - Praising God in suffering (16:25) was admired by Jews and by philosophers who valued contentment; midnight praise recalls Psalm 119:62. Other prisoners listened.
    - An earthquake loosened the bonds (16:26; compare the shaking in 4:31; a Jewish story in Biblical Antiquities has Abraham delivered by an earthquake). Earthquakes were seen as divine acts (Poseidon “the earth-shaker”); Philippi was quake-prone, but the timing and the unfastened bonds were God’s doing, as God used a strong east wind at the sea (Exodus 14:21). Earthquakes have freed prisoners in modern times too.
-   - Unlike Peter (12:6–19), Paul stays, and it works out better. The jailer, assuming escape, prepared to kill himself, which Romans thought a noble alternative to execution (Tacitus scorns Messalina’s reluctance). Christian and Jewish theology have rejected suicide; God may still have a better plan.
+   - Unlike Peter (12:6–19), Paul stays, and it works out better. The jailer, assuming escape, prepared to kill himself, which Romans thought a noble alternative to execution (Tacitus scorns the empress Messalina for hesitating to take her own life). Christian and Jewish theology have rejected suicide; God may still have a better plan.
    - “Sirs (kyrioi), what must I do to be saved?” (16:30; compare Luke 18:18; Acts 2:37), perhaps echoing the slave girl’s “way of salvation.” Paul points to the true Lord (16:31). Households were expected to follow the head’s religion.
    - The jailer washed Paul and Silas’s wounds and was baptized at once with his household (perhaps in a fountain or courtyard pool), and fed them at home, risky for him (Josephus’ story of a centurion who dined with the imprisoned Agrippa I) and boundary-crossing for them (non-kosher food). Believing means depending on Jesus, who saves from sin and transforms us; receiving his agents is receiving him (Luke 10:16).
 3. Citizens! (16:35–40)
@@ -1343,7 +1343,7 @@ Paul and Silas sang in the dark with bleeding backs, and their worship opened a 
    - So God isn’t like images of gold or stone (17:29); philosophers often saw statues as memory aids, which Jews and Christians rejected.
 5. The call to repent (17:30–31)
    - God overlooked the times of ignorance; ignorance reduces culpability (3:17; Luke 12:47–48), but now he commands repentance, which for Greeks meant abandoning their gods.
-   - A fixed day of judgment by an appointed man, a linear view of history foreign to Greeks; and the proof: he raised him from the dead. Not a theoretical or passionless God but the God of Scripture acting in history.
+   - A fixed day of judgment by an appointed man, a linear view of history foreign to Greeks; and the proof: God raised that man, Jesus, from the dead. Not a theoretical or passionless God but the God of Scripture acting in history.
    - To Greeks resurrection meant a corpse returning, unappealing to those who saw the body as a tomb. But Jewish hope (Daniel 12:2) affirms bodily life and a renewed creation (1 Corinthians 15; 2 Corinthians 5), so the world, the hungry and the sick matter. Paul saved this for last because they stopped listening, but he couldn’t leave it out.
 6. Results (17:32–34)
    - Some mocked, some wanted to hear more, some believed. Paul’s later “weakness and fear” in Corinth (1 Corinthians 2:1–5) wasn’t a reaction to failure in Athens: lowering expectations was a rhetorical device (Dio Chrysostom used it), and Paul’s letters show great rhetorical skill. Some judged his delivery weak (2 Corinthians 10:10; 11:6), perhaps for appearance or accent, though his Greek surprised the tribune (21:37–38). He stressed the cross because Corinthians prized status.
@@ -1553,7 +1553,7 @@ Jesus’ name isn’t a magic word but the authority he gives those who belong t
    - They dragged Paul out and shut the gates so as not to defile the temple with blood. Rome allowed execution of anyone who violated the temple’s sanctity. Ironically, Roman soldiers rushed down the wide stairs from the Fortress Antonia and rescued him; the crowd, as in Acts 19, was confused.
 5. Paul’s defense (21:37–22:21)
    - The tribune (chiliarch) was surprised Paul spoke Greek, having taken him for the Egyptian who led 4,000 Sicarii into the wilderness (21:38). Sicarii (from the sica, a short dagger) stabbed Rome’s allies in crowds. Wilderness movements expected a new exodus (Isaiah 40:3; Hosea 2:14–15; Luke 3:4). Paul’s polished Greek impressed Claudius Lysias, himself Greek.
-   - “A citizen of no ordinary city” (21:39), Tarsus, a university city, though Paul studied in Jerusalem “at the feet of Gamaliel” (22:3), the disciple’s posture (compare Mary, Luke 10:39). He hadn’t learned Gamaliel’s lesson about fighting God. His family may have moved to Jerusalem (his nephew, 23:16).
+   - “A citizen of no ordinary city” (21:39), Tarsus, a university city, though Paul studied in Jerusalem “at the feet of Gamaliel” (22:3), the disciple’s posture (compare Mary, Luke 10:39). Paul hadn’t learned Gamaliel’s lesson about fighting God. Paul’s family may have moved to Jerusalem (his nephew, 23:16).
    - “Zealous for God” (22:3), the language later of the Zealots, whose model, via the Maccabees, was Phinehas (Numbers 25; Psalm 106:30–31); Paul had persecuted with the high priest’s backing.
    - Speaking Aramaic, a sort of Pentecost sermon (he’d hoped to arrive by Pentecost), he told his story and his call to the Gentiles (22:21), which reignited the crowd. In a polarized time on the eve of war, Paul insisted that loving Jesus means loving across ethnic lines.
 6. The citizen in chains (22:22–30)
@@ -1651,7 +1651,7 @@ Acts 22:30–23:35 · John 18:22–23 · Ezekiel 13:10–15 · Galatians 4:13–
 2. Why did Paul declare himself a Pharisee on trial about the resurrection, and what did it achieve?
 3. How did Lysias protect Paul from the plot without insulting the Sanhedrin?
 4. What were the main points of Paul’s defense before Felix?
-5. Why did Felix keep Paul in custody, and why did Paul become afraid of no one?
+5. Why did Felix keep Paul in custody, and what did Paul say that frightened Felix?
 6. How did Festus and Agrippa respond to Paul’s speech, and what did they conclude?
 
 ### So what for my faith?
@@ -1664,7 +1664,7 @@ Paul used every legal and rhetorical skill he had, yet his real aim was that his
 2. To identify with the Pharisees and frame the case as a religious dispute about resurrection; the council split, the Pharisees defended him, and Lysias saw it was religious.
 3. He didn’t refuse their request but sent Paul secretly by night with a large escort to Felix, with a letter that didn’t accuse the council.
 4. He’d been in Jerusalem only twelve days to worship, caused no riot, they couldn’t prove their charges, he worshiped according to the Way and believed in the resurrection, came with alms, and his real accusers were absent.
-5. Felix hoped for a bribe and wanted to do the Jews a favor; (Paul, not afraid, spoke to him of righteousness, self-control and judgment, which frightened Felix).
+5. Felix hoped for a bribe and wanted to do the Jews a favor. Paul frightened him by speaking of righteousness, self-control and judgment.
 6. Festus thought him mad from learning; Agrippa deflected Paul’s appeal; both concluded he’d done nothing deserving death and could have been freed if he hadn’t appealed to Caesar.
 
 ## Lesson 23: Acts Chapters 27 and 28

@@ -32,7 +32,7 @@
    - Bock sees these as tests more than traps; Jesus’ answers fit the prophets and rabbinic schools.
 6. Jesus’ question: David’s son and Lord (Psalm 110:1)
    - In an ancestral culture the ancestor has more honor, yet David calls his descendant “Lord.”
-   - Not “not David’s son” but “not so much David’s son as Lord”: the Messiah outranks David and sits at God’s right hand.
+   - Jesus is not denying that the Messiah is David’s son. He means “not so much David’s son as Lord”: the Messiah outranks David and sits at God’s right hand.
 7. Woes on the scribes and Pharisees (Matthew 23)
    - Do what they teach, not what they model; humility; they block access to heaven; Abel to Zechariah.
    - Not anti-Semitic but prophetic: one Jew calling fellow Jews to faithfulness.

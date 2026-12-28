@@ -34,7 +34,7 @@
 6. God sends Tyre to the pit (26:19–21)
    - God brings up “the deep” (*tehom*) over her, a tool in his hand as in the flood.
    - She goes down to the pit (*bor*), to the “people of old,” in the land of the depths, cut off from “the land of the living.”
-   - The three-tiered universe: heavens, earth, netherworld (Sheol); Yahweh, not Mot or Nergal, holds its keys (Psalm 139:8).
+   - The three-tiered universe: heavens, earth, netherworld (Sheol); Yahweh, not a pagan god of death such as Mot or Nergal, holds the keys of Sheol (Psalm 139:8).
    - “You will be sought, but never found again.”
 7. Lessons
    - God rejects schadenfreude, especially from the powerful toward the fallen.

@@ -31,7 +31,7 @@
    - Executing families: horrific to us but normal then; the decision was the king’s, it reflects a more communal outlook, and it served as a deterrent.
    - Why can’t the king reverse his decree? Only Daniel and Esther mention this; reversing might undercut the king’s near-infallible word (Longman compares a pope speaking ex cathedra). In Esther, Xerxes issues a second decree instead.
    - Darius, unlike the proud kings, readily speaks of God’s rescue.
-   - Empires treated subject peoples differently: Assyria deported and resettled; Babylon deported elites but imported no one, preserving Judah’s religious (not ethnic) identity. Persia allowed some self-rule: the Cyrus Cylinder records letting peoples return and rebuild shrines; Artaxerxes sent Ezra to restore God’s law, and Darius sent an Egyptian priest to restore Egyptian law. The Greeks were harsher: Antiochus Epiphanes set up the abomination of desolation and banned circumcision.
+   - Empires treated subject peoples differently: Assyria deported and resettled; Babylon deported elites but imported no one, preserving Judah’s religious (not ethnic) identity. Persia allowed some self-rule: the Cyrus Cylinder records letting peoples return and rebuild shrines; Artaxerxes sent Ezra to restore God’s law, and Darius I (the later king, not Darius the Mede) sent an Egyptian priest to restore Egyptian law. The Greeks were harsher: Antiochus Epiphanes set up the abomination of desolation and banned circumcision.
 
 ## Key terms
 
@@ -62,9 +62,9 @@ Daniel’s faithfulness under pressure was not a sudden act of courage; it grew 
 ## Answer key
 
 1. Cyrus’s throne name in Babylon (6:28 read as “even the reign of Cyrus”), or a separate figure ruling Babylon on Cyrus’s behalf.
-2. He was trustworthy, neither corrupt nor negligent; they persuaded the king to forbid prayer to anyone but him for 30 days.
+2. He was trustworthy, neither corrupt nor negligent; they persuaded the king to forbid prayer to anyone but the king himself for 30 days.
 3. Solomon’s prayer anticipated prayer toward the temple, and the land was still sacred; it shows he was not staging a protest but continuing his normal devotion.
-4. Darius is distressed, tries to save Daniel and hopes his God will rescue him, rather than raging.
+4. Darius is distressed, tries to save Daniel and hopes that Daniel’s God will rescue him; Nebuchadnezzar raged.
 5. A test where survival shows innocence; Daniel says he was spared because he was found innocent.
 6. Persia allowed a measure of self-government and return to homelands, while Assyria deported and resettled peoples and the Greeks under Antiochus coerced Jewish practice.
 
