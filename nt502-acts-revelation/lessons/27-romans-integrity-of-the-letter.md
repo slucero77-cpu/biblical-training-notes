@@ -51,7 +51,7 @@ Paul’s long list of names reminds me the church is made of real people, each k
 
 *Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
 
-1. (Personal reflection; no set answer. Paul greets about 26 people by name in a church he had never visited, showing personal care and building relationships with the church he hoped would support him.)
+1. (Personal reflection; no set answer. Paul greets 28 people, most of them by name, in a church he had never visited, showing personal care and building relationships with the church he hoped would support him.)
 2. (Personal reflection; no set answer. Many named in Romans 16, such as Priscilla and Aquila, were probably expelled from Rome under Claudius and returned after his death; God used their displacement to spread the gospel.)
 
 ---

@@ -347,12 +347,12 @@ I should choose Bibles for accuracy and clarity, not because they support what I
 5. Choosing a Bible for its purpose
    - Reading straight through: NIV, Revised English Bible or New Living Translation. Children: New Living Translation. Pew Bible: NIV or similar.
    - Comparing the Gospels word by word: the RSV is unmatched.
-   - NRSV improvements include Luke 7:47 (her love is the sign, not the cause, of forgiveness), 2 Corinthians 11:25 (“received a stoning”) and Zechariah 3:3.
+   - NRSV improvements include Luke 7:47 (the sinful woman’s love is the sign, not the cause, of her forgiveness), 2 Corinthians 11:25 (“received a stoning”) and Zechariah 3:3.
 6. Committees and footnotes
    - Committee translations are more reliable than one person’s; members check each other.
    - Footnotes and study-Bible notes borrow the authority of the text around them, and readers trust them more than they should. Stein, as a new believer, worried about his salvation over a Scofield note he could not accept.
 7. Case study: Galatians 3:23–28 in six versions
-   - “Before faith came” sounds as if no one had faith before Christ (surprising to Abraham); “before *this* faith came” points to the Christian faith.
+   - “Before faith came” sounds as if no one had faith before Christ (which would have surprised Abraham); “before *this* faith came” points to the Christian faith.
    - Was the law a jailer that held us “until” Christ, or a tutor that led us “to” Christ?
    - Is “in Christ Jesus” describing faith, or where our sonship happens?
    - Did believers “clothe themselves” with Christ (active) or were they “clothed” (passive)?
@@ -422,11 +422,11 @@ My confidence rests on what God said through the biblical authors, not on one En
    - Common sense assumes this: to understand Galatians we turn to Romans (same author), not Hemingway; for Acts we turn to Luke.
    - Students want their professor’s words understood as he meant them, and we judge Bible translations by whether they convey what the author meant.
    - The same debate appears in law (does a judge interpret the Constitution’s framers or give the text meaning?), art (the Sistine Chapel restoration) and music (a conductor honoring Mahler’s written notes).
-   - Even arguing against author-meaning assumes it, since the arguer wants to be understood. E. D. Hirsch replied to a critic who said he had been misunderstood with a simple “Thank you.”
+   - Even arguing against author-meaning assumes it, since the arguer wants to be understood. One author who denied that authors determine meaning complained that E. D. Hirsch had misunderstood his work. Hirsch simply replied, “Thank you,” because the complaint showed that the man wanted his own intended meaning respected.
 6. Objections to author-centered meaning
    - The “intentional fallacy” (Wimsatt and Beardsley): we cannot relive an author’s inner experiences. True, but we are not seeking his feelings, only what he meant by his words (a “fire” sign in a theater, a cry for help).
    - Authors may express themselves poorly. Possible, but most writers are competent, and inspiration ensured the biblical authors conveyed what they meant.
-   - Radical historicism: ancient people are too different to understand. Difficult, yes, but not impossible; an anthropologist spent an hour explaining a “people we cannot understand.” Our shared humanity in God’s image bridges the gap.
+   - Radical historicism: ancient people are too different to understand. Difficult, yes, but not impossible; one anthropologist said it is impossible to understand how a remote people in New Guinea think, and then spent nearly an hour explaining how they think. Our shared humanity in God’s image bridges the gap.
 
 ### Key terms
 
@@ -527,7 +527,7 @@ Ephesians 5:18 · Matthew 5:21–48 · Mark 9:43–47 · John 2:19–21 · Mark 
 
 ### So what for my faith?
 
-I can’t escape a command by finding a case Scripture didn’t name, like the boy who bought the game at Walmart. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.
+I can’t escape a command by finding a case Scripture didn’t name, like a boy who is told not to buy a game at Target and buys it at Walmart instead. I should look for the principle behind God’s commands, accept all that fits it, and then say yes to it with my life.
 
 ### Answer key
 
@@ -563,7 +563,7 @@ I can’t escape a command by finding a case Scripture didn’t name, like the b
    - Psalm 150: praise God with every instrument, including ones the psalmist never knew
    - Jesus applies Isaiah 29:13 to the Pharisees (Mark 7:1–23); the Gospel writers’ lists of vices draw out inspired implications
 5. Limits and cautions
-   - Not everything a reader draws from a text is a valid implication (Stein’s Sabbath example of a misapplied rule)
+   - Not everything a reader draws from a text is a valid implication
    - The calming of the storm teaches that Jesus is Lord over our storms, a fair implication of who he is
    - Acts 1:8 gives the church’s mission; specific personal callings come through the Spirit’s guidance, not by reading oneself into the text
 
@@ -704,7 +704,7 @@ I can know what God’s word says and still say no to it. Significance is my par
    - The Spirit does not add new meaning to the text
 4. Can an unbeliever understand Scripture?
    - Thought experiment: equally gifted seminary and secular university classes write on Romans 4:1–5; the grades would look the same
-   - The crusade counselor ad: people without faith could learn and explain the Gospel steps (Rom 3:23; John 3:16; John 1:12)
+   - Stein once advertised for counselors for a Billy Graham crusade with the words “Faith not necessary.” His point was that people without faith could still learn and explain the Gospel steps (Rom 3:23; John 3:16; John 1:12)
 5. 1 Corinthians 2:14 examined
    - “Folly” is a value judgment: God makes the world’s wisdom foolish (1 Cor 1:20; 3:19), not because he fails to understand it
    - You can only call something foolish if you grasp it
@@ -856,7 +856,7 @@ When I open my Bible, I can use good tools to learn what it means, and I should.
    - Rightly: interpret by grammar and the meaning of words in their day
    - Decisively: history is a closed continuum, so there are no miracles; the conclusion is fixed before reading
    - He mocks Paul’s use of “do not muzzle the ox” (1 Cor 9:9), missing that it is a valid implication
-   - The Stuhlmacher and Käsemann story: openness to the text versus a closed system
+   - When Peter Stuhlmacher succeeded his teacher Ernst Käsemann, a leading follower of Bultmann, he called in his opening address for openness to what the text says, instead of a closed system that rules out miracles in advance
 
 ### Key terms
 
@@ -917,7 +917,7 @@ I bring beliefs to every page I read. Believing that God is living and active do
    - “Train up a child” (Prov 22:6) is not a guarantee; godly parents (like Eli) can have wayward children
    - Examples: Prov 3:9–10; 10:3–4; 13:21; 15:1; 22:4, 6, 16
    - Jesus’ proverbs: “Where your treasure is” (Matt 6:21); “All who take the sword” (Matt 26:52); faithful in little (Luke 16:10)
-   - Paul: “Bad company ruins good morals” (1 Cor 15:33), illustrated by a teenager and stolen skis
+   - Paul: “Bad company ruins good morals” (1 Cor 15:33), illustrated by a colleague’s teenage son whose friends led him into stealing skis
 5. Biblical and other proverbs
    - Every culture has proverbs from wise observers of life
    - Biblical proverbs come from wise people who saw life through the lens of God’s revelation
@@ -1396,7 +1396,7 @@ Jesus’ bold sayings are meant to stop me in my tracks. I’m quick to see my n
    - “Not peace but a sword” (Matt 10:34–37): the context shows division within families, not violence
 2. Test 7: it was not literally fulfilled
    - “Not one stone left on another” (Mark 13:2): some Herodian stones still stand at the Western Wall, but in AD 70 no one doubted Jesus’ words; rubble filled a valley
-   - “Ask and it will be given” (Matt 7:7–8): not every prayer is granted (Stein’s joke about a mission to the rich in Monaco); James 4:3 notes wrong motives
+   - “Ask and it will be given” (Matt 7:7–8): not every prayer is granted (Stein jokes about his unanswered prayers for money to be a missionary to the rich in Monaco); James 4:3 notes wrong motives
    - Listing exceptions would shift attention to them; Stein’s promise to his kids that they could order “anything” (at McDonald’s)
 3. Test 8: literal obedience wouldn’t achieve the goal
    - Plucking out the right eye (Matt 5:29–30) wouldn’t stop lust; the point is that no sin is worth hell
@@ -1613,7 +1613,7 @@ The question isn’t “Who deserves my love?” but “Will I be a neighbor to 
    - About to be fired, he cuts the debtors’ bills to win friends
    - Interpreters strain to make him honest, but the master commends his shrewdness, not his honesty
    - The point: judgment is coming; be as wise in preparing for it as this scoundrel was (compare Heb 9:27)
-   - Luke’s application: be faithful stewards, for wealth will fail (16:9); “How much did he leave?” “Everything.”
+   - Luke’s application: be faithful stewards, for wealth will fail (16:9); when a rich man dies and someone asks how much he left, the answer is “Everything.”
 5. The lost sheep: Luke 15:3–7 and Matthew 18:12–14
    - Luke: the sheep is “lost”; joy over a sinner who repents. Jesus defends eating with tax collectors and sinners
    - Matthew: the sheep “goes astray”; the Father does not want one of these “little ones” (believers, 18:6, 10) to perish
@@ -1680,7 +1680,7 @@ Is God’s kingdom my greatest treasure? Am I ready to meet the Lord, and am I p
 4. The prodigal son (Luke 15:11–32): the picture
    - A Jew on skid row: working for a Gentile, feeding pigs, longing for their food
    - “I have sinned against heaven and against you”: the two great commandments; “heaven” reverently stands for God
-   - The father runs to his son, ignoring dignity (a missionary story of a village rejecting a pastor who “walked too fast”)
+   - The father runs to his son, ignoring dignity (Stein tells of a village that rejected a good pastor because he “walked too fast,” which people there saw as undignified)
    - The older brother refuses to say “my brother”: “this son of yours” (15:30)
 5. The prodigal son: the point
    - Main characters: the father and the older brother; the story ends with them, in conversation
@@ -1690,7 +1690,7 @@ Is God’s kingdom my greatest treasure? Am I ready to meet the Lord, and am I p
 6. Allegory rejected
    - Tertullian: older son = Jews, younger = Christians, ring = baptism, fatted calf = Christ in the Lord’s Supper
    - Jesus’ hearers couldn’t have seen these meanings, so they aren’t his meaning
-   - A closing story: not every earthly father is as gracious as this one
+   - Stein’s closing story: a runaway son went home as the parable suggests, but his father was furious; not every earthly father is as gracious as the father in the parable
 
 ### Key terms
 
@@ -1819,7 +1819,7 @@ God has been patient with his people for generations, sending messenger after me
    - Don’t build a detailed map of the afterlife from storytelling details
 5. The point
    - Those who won’t listen to Moses and the Prophets won’t be persuaded by a resurrection
-   - John’s Lazarus rose, and leaders plotted to kill him again (John 11–12); Jesus rose, and many still didn’t believe
+   - In John’s Gospel a different Lazarus rose from the dead, and the leaders plotted to kill him (John 11–12); Jesus rose, and many still didn’t believe
    - Scripture is enough for a willing heart; miracles won’t convince an unwilling one
 
 ### Key terms

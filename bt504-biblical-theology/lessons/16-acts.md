@@ -24,7 +24,7 @@
 4. Conclusions about the Spirit
    - The Spirit poured on all flesh fulfills the new covenant (Ezek 36:26–27) and signals that the last days have come: new exodus, new David, new creation.
    - The Spirit is the gift of the exalted Jesus and always glorifies him.
-   - The initiation verbs mark key events: Pentecost inaugurates the church (and reverses Babel); Samaria reunites “Israel” (Ezek 37) under the apostles; Cornelius brings in Gentiles without circumcision (10:44–48; 11:15–18; 15:8); the twelve Ephesian disciples of John the Baptist show Jesus’ superiority (19:1–7; John 1:6–8; 3:30).
+   - The initiation verbs mark key events: Pentecost inaugurates the church (and reverses Babel); Samaria reunites “Israel” (Ezek 37) under the apostles; Cornelius brings in Gentiles without circumcision (10:44–48; 11:15–18; 15:8); the twelve Ephesian disciples of John the Baptist show that Jesus is superior to John (19:1–7; John 1:6–8; 3:30).
    - The Samaritans’ delay was a unique event: God withheld the Spirit until Peter and John came so a rival Samaritan church would not form (Michael Green agrees). It does not mean believers today may lack the Spirit.
    - Tongues are not required for Spirit baptism; they testified at these unique turning points.
    - Baptism, receiving, pouring, giving, coming, and falling all happen at conversion; filling is repeated.

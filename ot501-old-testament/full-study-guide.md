@@ -786,7 +786,7 @@ God made the world to be ruled by his image bearers and to end in his rest. Adam
    - Gen 2:4 is the first *toledot* and the first use of the divine name, Yahweh Elohim.
    - The “crisis of shrubbery” (Mark Futato): no plants because no rain and no man to cultivate; God sends mist (2:6) and man (2:7), then a garden and rivers.
    - God “rested” (*nuach*) the man in the garden as royal vice-regent; “work and keep” are priestly terms.
-   - “Not good” that man is alone: he needs a helper corresponding to him (*ezer kenegdo*). The animals are named (Adam names like his King), but no fit is found.
+   - “Not good” that man is alone: he needs a helper corresponding to him (*ezer kenegdo*). The animals are named (in naming them, Adam does what God his King did at creation), but no fit is found.
 2. The creation of the woman
    - A deep sleep (as with Abraham in Gen 15 and Jonah); God “built” the rib into a woman and brought her to the man.
    - Adam’s poem (2:23): *ish* / *ishshah*, man / woman.
@@ -807,7 +807,7 @@ God made the world to be ruled by his image bearers and to end in his rest. Adam
    - God clothes them with skins; garments symbolize inheritance (Gordon Hugenberger).
    - Expulsion from the garden keeps them from living forever in sin.
 6. Marriage and judgment in Scripture
-   - Corrupted marriage precedes judgment: Gen 6 (sons of God and Nephilim), Ham and Noah (Gen 9; Lev 18 “nakedness” idiom; Canaan cursed), Sodom (Gen 19); cited by 2 Peter and Jude.
+   - Corrupted marriage precedes judgment: Gen 6 (sons of God and Nephilim), Ham and Noah (Gen 9; Leviticus 18 uses the same “nakedness” idiom for sexual sin, and Ham’s son Canaan is cursed), and Sodom (Gen 19). 2 Peter and Jude recall the judgments of Genesis 6 and Sodom.
    - Marriage pictures God and his people (Ezek 16; Mal 2; Rev 19, 21).
    - No human marriage can carry the weight of the ultimate marriage; it points to the one to come.
 
@@ -848,7 +848,7 @@ My marriage, or my longing for one, is meant to point beyond itself to Christ an
 1. That the man was alone. He brought the animals to Adam to name, but no suitable helper was found. God put Adam into a deep sleep, built the woman from his rib and brought her to him, and the two became one flesh in marriage.
 2. God creates by dividing: light from dark, waters above from below, sea from land, even the woman from the man. Marriage is the first thing that comes back together, “one flesh,” picturing the final reuniting of heaven and earth (Rev 21–22). (The last part is personal reflection.)
 3. To be fruitful, multiply, fill the earth and rule it (Gen 1:28). It takes a husband and wife to fill the earth, so marriage is the means of fulfilling the mandate. Because it was instituted before the fall, it belongs to God’s good design, and corrupting marriage corrupts the creation mandate.
-4. God made man, then woman, then animals, with humans ruling the animals; the serpent (an animal) led the woman, who gave to the man. God reversed that in judgment, addressing the serpent, then the woman, then the man (3:14–19).
+4. In God’s created order the man came first, then the woman, then the animals, with humans ruling the animals; the serpent (an animal) led the woman, who gave to the man. God reversed that in judgment, addressing the serpent, then the woman, then the man (3:14–19).
 5. “Mother of all living.” Naming her this after the curse of death was Adam’s first response of faith in the promise that the woman’s seed would come (3:15).
 6. “In the wind of the storm,” a storm theophany, playing on yom. God comes in judgment, not for an evening walk, so the sentencing of the serpent, the woman and the man takes place in a fearful storm.
 
@@ -1126,7 +1126,7 @@ I can draw near to God with confidence because my great High Priest has entered 
 5. The spies (Num 13–14)
    - The wilderness was a test (Deut 8:2), like Adam in the garden and Jesus after his baptism.
    - Joshua and Caleb trust that “the LORD is with us”; the ten see giants and themselves as grasshoppers.
-   - Israel tested God ten times; one year for each of the 40 days of spying.
+   - Israel tested God ten times. The 40-year sentence was one year for each of the 40 days of spying.
 6. Numbers as the gospel promised beforehand
    - Israel had manna, quail and water and still failed; Jesus fasted 40 days and obeyed.
    - God’s presence now dwells by the Spirit in each believer (1 Cor 6:19). Like Abraham and Israel, we live between promise and fulfillment, as wandering tabernacles in the wilderness of this world.
@@ -1450,7 +1450,7 @@ God kept a promise after 700 years, so I can trust him when his promises seem sl
    - **Deborah and Barak:** a second-exodus victory (chariots, water, a song); Jael crushes Sisera’s head.
    - **Gideon:** a second Moses; the LORD “clothed himself” with Gideon; 300 men; refuses kingship: “the LORD will rule over you.” The fleece is not a method for finding God’s will.
    - **Jephthah:** a rejected son who delivers Israel; his vow was made under the Spirit. Van Pelt argues his daughter was devoted to lifelong virginity in service, not killed: the text stresses virginity four times and never mentions death.
-   - **Samson:** a birth narrative like John the Baptist’s (both lifelong Nazirites, forerunners of David and Jesus). His Gaza visit was reconnaissance (taking the city gates, Gen 22:17; 24:60), and his greatest victory came in his death. Barry Webb sees in him “the shape of things to come.”
+   - **Samson:** a birth narrative like John the Baptist’s (both were lifelong Nazirites; Samson was a forerunner of David, and John was the forerunner of Jesus). His Gaza visit was reconnaissance (taking the city gates, Gen 22:17; 24:60), and his greatest victory came in his death. Barry Webb sees in him “the shape of things to come.”
    - Seven birth narratives (Isaac, Jacob/Esau, the patriarchs, Samson, Samuel, John, Jesus); only Jesus is both promised seed and savior.
 6. Judges as the gospel promised beforehand
    - The judges are part of the cloud of witnesses pointing to Jesus: Samson wins most in death; Jephthah gives up his only child; Gideon loses all 70 sons.
@@ -1520,7 +1520,7 @@ The judges remind me that God saves through people who are weak and afraid but w
 12. It is a second exodus: enemy chariots, God’s victory through water, and a victory song, as at the Red Sea.
 13. Like Moses, he was called while in hiding, protested, asked for signs and was promised God’s presence; he was “clothed” by the Spirit, led a small band to victory, and refused kingship: “the LORD will rule over you.”
 14. He made the vow under the Spirit’s influence, so it was not rash. The text stresses his daughter’s virginity four times and never mentions her death, so she was devoted to lifelong virgin service.
-15. John the Baptist. Both births were announced by an angel to a barren mother, both were lifelong Nazirites, and both were forerunners (of David and of Jesus). Samson’s Gaza visit was reconnaissance and his taking of the gates claimed the enemy’s city (Gen 22:17); his greatest victory came in his death.
+15. John the Baptist. Both births were announced by an angel to a barren mother, both were lifelong Nazirites, and both were forerunners (Samson of David, John of Jesus). Samson’s Gaza visit was reconnaissance and his taking of the gates claimed the enemy’s city (Gen 22:17); his greatest victory came in his death.
 16. Seven: Isaac, Jacob and Esau, the patriarchs, Samson, Samuel, John and Jesus. They are births by God’s intervention that bring a promised deliverer; only Jesus is both the promised seed and the Savior.
 17. Samson won his greatest victory in his death; Jephthah gave up his only child; Gideon lost all 70 sons. Each points ahead to Jesus.
 
@@ -1545,7 +1545,7 @@ The judges remind me that God saves through people who are weak and afraid but w
    - Typology: the man of war (David) precedes the man of peace (Solomon); in Christ the order is reversed: suffering servant first, conquering King at his return.
 3. The life of David
    - Anointed by Samuel; the Spirit leaves Saul (1 Sam 16). Goliath vs. Saul, Israel’s “giant” who won’t fight; David proves he is the true king (1 Sam 17). Jonathan gives David his royal robes (1 Sam 18).
-   - Hebrew narrative tells the outcome and then backs up to explain (16 and 17).
+   - Hebrew narrative tells the outcome and then backs up to explain, as 1 Samuel 16 and 17 do.
    - Kingship in crisis (Saul pursues David; David won’t touch the LORD’s anointed), established (the Davidic covenant), in crisis again (family turmoil), and established again (his last words; Solomon anointed).
 4. A theology of kingship
    - Promised to the patriarchs: “kings shall come from you” (Gen 17:6, 16; 35:11); the scepter belongs to Judah (Gen 49:10); Balaam’s oracle (Num 24:7).
@@ -1556,7 +1556,7 @@ The judges remind me that God saves through people who are weak and afraid but w
    - From David’s worst failures came Solomon (Bathsheba) and the temple site (the census).
 5. The Davidic covenant (2 Sam 7)
    - David wants to build God a house; God promises to build David a “house” (dynasty). Palace and temple are the same Hebrew word.
-   - Historical prologue (from shepherd to king), then a unilateral grant: a great name, a place for Israel, rest, an eternal throne and kingdom, and sonship (“I will be his father”). Discipline for sin, but steadfast love never removed as from Saul.
+   - Historical prologue (from shepherd to king), then a unilateral grant: a great name, a place for Israel, rest, an eternal throne and kingdom, and sonship (“I will be his father”). God will discipline David’s sons for sin, but he will never take his steadfast love from them, as he took it from Saul.
    - The falls of 722 and 586 BC show that the earthly kingdom points beyond itself.
    - Solomon is the first-stage fulfillment: he builds the temple but turns to idolatry through foreign wives (1 Kings 11); one tribe remains “for the sake of David.”
    - Acts 2:29–35 and Acts 13:36–38: David died and saw corruption, but God raised Jesus, who sits at his right hand (Ps 110).
@@ -1648,7 +1648,7 @@ David kept his throne not because he was better than Saul but because God chose 
    - First half: he asks for wisdom; judges between two mothers; administers wisely; builds two houses (palace and temple); dedication with prayer and feast (1 Kings 8).
    - Second half: God warns him (1 Kings 9:4–9), anticipating 2 Kings 17; the Queen of Sheba; Solomon as collector of wisdom; then the decline (1 Kings 11).
    - He breaks all three restrictions of Deut 17: horses from Egypt (1 Kings 10:26–29), vast wealth (10:23) and 700 wives and 300 concubines who turned his heart to idols. Knowing the content isn’t the same as being changed by it.
-   - Born of David’s sin with Bathsheba and building on the census site: God turns catastrophe into blessing.
+   - God turns catastrophe into blessing: Solomon is the son of David and Bathsheba, whose marriage began in sin, and he builds the temple on the site David bought after his sinful census.
 6. Jeroboam and the divided kingdom
    - Ahijah tears his new garment into twelve pieces: ten tribes for Jeroboam, one kept “for the sake of David” (1 Kings 11:29–39). Solomon seeks to kill Jeroboam, who flees to Egypt, as David fled from Saul.
    - Offered a sure house like David’s, Jeroboam sets up two golden calves (Bethel and Dan).
@@ -2149,7 +2149,7 @@ The worst thing that can happen is for God’s presence to leave, and Ezekiel wa
    - Nineveh, capital of Assyria, would destroy the northern kingdom. Its repentance shows God’s sovereignty over the nations, sparing Nineveh until its time.
    - An indictment of Israel, which failed to be a light to the nations.
 7. Micah: Assyria and Babylon as God’s agents
-   - From Moresheth-gath near Philistia; contemporary with Isaiah under Jotham, Ahaz and Hezekiah; shares some oracles with him (Isa 2:2–4; Mic 4:1–3).
+   - From Moresheth-gath near Philistia; contemporary with Isaiah under Jotham, Ahaz and Hezekiah; shares some oracles with Isaiah (Isa 2:2–4; Mic 4:1–3).
    - Key verse: “Do justice, love kindness, walk humbly with your God” (Mic 6:8).
 8. Nahum: Nineveh’s fall
    - An oracle against Nineveh, God’s instrument now judged.
@@ -2325,7 +2325,7 @@ The Writings show that faith is lived out in worship, suffering, daily wisdom, m
    - Enthronement: Yahweh as King (throne, reign).
    - Royal: focus on the king.
    - Zion songs: longing for the place where the King dwells (“How lovely is your dwelling place”).
-   - Songs of trust: extra strength for the trust step of lament.
+   - Songs of trust: the “trust” step of a lament, expanded into a whole psalm.
    - Wisdom (*maskil*): two ways, life and death.
    - Salvation history: Ps 78; 105 (God’s faithfulness); 106 (Israel’s unfaithfulness).
    - Torah psalms: 1, 19, 119.
@@ -2936,7 +2936,7 @@ Ecclesiastes asks me what I’m really living for. If my life is only about work
    - Jerusalem’s fall did not mean God was weak; he had once won a battle with only Gideon’s 300 men. It showed his covenant faithfulness and justice. In the same way, the cross was not Satan’s victory.
 5. Chapter 3: the afflicted man and his community
    - The voice shifts from the city as a woman to “the man who has seen affliction” (3:1); the community speaks in 3:40–47.
-   - Peter Lee notes about 13 parallels with Job. He represents the righteous remnant swept up in the nation’s judgment.
+   - Peter Lee notes about 13 parallels with Job. The afflicted man represents the righteous remnant swept up in the nation’s judgment.
    - God can rescue the righteous, as he did Noah and Lot (2 Pet 2:5–9).
    - Key verses 3:21–25: “The steadfast love of the LORD never ceases … new every morning; great is your faithfulness.” Verse 22 may be read, “It is the LORD’s steadfast love that we are not cut off,” the remnant principle.
    - Exile is a life of waiting, hoping and seeking God’s faithfulness as strangers. Our unsatisfied longings show we were made for another world.
@@ -3245,7 +3245,7 @@ Daniel shows that I can serve faithfully in a culture that doesn’t share my fa
    - He measures and counts daily, obsessed with walls, gates and foundations.
    - Reform 1 (Neh 5): end debt abuse, usury and land seizures; honest government.
    - Reform 2 (Neh 10): a covenant pledge to avoid mixed marriages, keep the Sabbath and the seventh-year release (their neglect lay behind the 70 years, 2 Chr 36:21), pay the temple tax, bring wood offerings and tithes, and “not neglect the house of our God.”
-   - Reform 3 (Neh 13): Eliashib the priest had given Tobiah a temple storeroom (Nehemiah throws his goods out); Levites and singers had gone to the fields unpaid; Sabbath trading is stopped by shutting the gates; mixed marriages, even in the priestly line, are confronted.
+   - Reform 3 (Neh 13): Eliashib the priest had given Tobiah a temple storeroom (Nehemiah throws Tobiah’s goods out); Levites and singers had gone to the fields unpaid; Sabbath trading is stopped by shutting the gates; mixed marriages, even in the priestly line, are confronted.
 8. Redemptive-historical meaning
    - Unusual concentration of “gate,” “wall,” “foundation” and “city” in Ezra–Nehemiah, matched only in Revelation 21–22.
    - The book is not mainly a leadership manual. It shows that humans cannot rebuild heaven on earth: Eden, Babel, the theocracy and the return all fall short; the temple falls again in AD 70.
@@ -3298,7 +3298,7 @@ Ezra’s pattern of study, do and teach is a good one for my own Bible reading. 
 5. He was cupbearer to the Persian king (Artaxerxes), a highly trusted position close to the king, giving him access and influence. He was sent with a civil (not religious) commission, as governor, to rebuild the walls of Jerusalem, with letters and timber from the king.
 6. His first reform (Neh 5) ended debt abuse: wealthy Jews were charging interest, seizing their poorer brothers’ fields and enslaving their children during famine and taxation. He required them to stop taking interest, return the land, and he modeled honest government by not taking the governor’s food allowance. (The rest is personal reflection.)
 7. A covenant pledge (Neh 10) after the reading of the law and confession: the people signed a written commitment not to intermarry with the peoples of the land, to keep the Sabbath and the seventh-year release of land and debts (neglect of which lay behind the 70 years of exile, 2 Chr 36:21), to pay the temple tax, bring wood offerings, firstfruits and tithes, and “not neglect the house of our God.”
-8. Further reforms (Neh 13) when Nehemiah returned: he threw Tobiah’s goods out of the temple storeroom that Eliashib the priest had given him and restored it; restored the Levites’ and singers’ portions so they could return from the fields; stopped Sabbath trading by shutting the city gates and warning the merchants; and confronted mixed marriages, even in the high priest’s family.
+8. Further reforms (Neh 13) when Nehemiah returned: he emptied the temple storeroom that Eliashib the priest had given to Tobiah, throwing out Tobiah’s goods, and restored it to its proper use; restored the Levites’ and singers’ portions so they could return from the fields; stopped Sabbath trading by shutting the city gates and warning the merchants; and confronted mixed marriages, even in the high priest’s family.
 9. Gate, wall, foundation and city.
 10. The returned exiles rebuilt the temple, walls and city and reformed their lives, yet no Davidic king returned, God’s glory never filled the temple, and the people kept falling back into sin; the temple fell again in AD 70. Earlier failed attempts: Eden lost, the tower of Babel, and Israel’s theocracy under the kings ending in exile. Only God’s city, the new Jerusalem whose builder is God (Heb 11:10; Rev 21–22), will last. (The last part is personal reflection.)
 
@@ -3327,7 +3327,7 @@ Ezra’s pattern of study, do and teach is a good one for my own Bible reading. 
    - Selective, not exhaustive, illustrating God’s faithfulness.
    - Judah (101 verses) and Levi (81 verses) take almost half of 407 verses: kingship and priesthood. Ephraim gets nine, Naphtali one; Dan and Zebulun are missing.
    - Concentric structure like the tabernacle: Adam to Israel (1:1–2:2); the nations (following Gen 10); the tribes with Judah, Benjamin and Levi central; Jerusalem; the temple personnel at the center. Israel is central because the Messiah comes through it, to bless all nations.
-   - Saul’s family is linked to Gibeon (8:29; 9:35), the Canaanite city that tricked Joshua, a subtle hint that he was a king “like the nations.”
+   - Saul’s family is linked to Gibeon (8:29; 9:35), the Canaanite city that tricked Joshua, a subtle hint that Saul was a king “like the nations.”
    - 1 Chr 9 is the only place Chronicles mentions the return; then the story jumps back to about 1000 BC (recursive narrative, as in Gen 1–2).
    - Like Judges, Chronicles ends with a verb, leaving hope open (Stephen Dempster, *Dominion and Dynasty*).
 5. David (1 Chr 10–29)

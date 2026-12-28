@@ -42,7 +42,7 @@
    - Let people state their pain and take it to God, even anger; Jesus prayed Psalm 22:1 on the cross.
    - Don’t lie: tell children what you know (“you didn’t cause this”) and tell adults gently when their choices played a part, “but this is not the end.”
    - Find out what is really bothering the person. Look for how God is bringing help: friends, circumstances, his presence.
-   - God’s love is not proved by a rescue; he would have loved the one who was not spared. For a Christian, death is not the worst thing.
+   - God’s love is not proved by a rescue: when a child is saved from drowning, God would have loved that child just as much had the child drowned. For a Christian, death is not the worst thing.
 
 ## Key terms
 

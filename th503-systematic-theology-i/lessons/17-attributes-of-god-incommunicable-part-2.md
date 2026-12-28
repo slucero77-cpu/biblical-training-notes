@@ -11,7 +11,7 @@
 1. Immutability defined
    - Ontological immutability: God cannot change in his essence or attributes. He is holy and cannot become unholy. This is first-order and absolute.
    - Ethical immutability: once God makes a promise, his character binds him to keep it. This is second-order and contingent, because he freely chose to promise.
-   - Abraham could offer Isaac because God had promised blessing through Isaac and cannot break his word; he reasoned God could raise him from the dead (Gen 22; Heb 11:17–19).
+   - Abraham could offer Isaac because God had promised blessing through Isaac and cannot break his word; Abraham reasoned that God could raise Isaac from the dead (Gen 22; Heb 11:17–19).
    - God’s word is as good as his character; ours should be too (Ps 15:4).
 2. Scriptural support
    - Ps 102:25–27 (quoted of Christ in Heb 1:10–12): even earth and sky wear out like clothing, but “you are the same.” Mainly ontological.
@@ -29,7 +29,7 @@
    - The Old Testament says God “relents” (*nacham*) 28 times and denies it 7 times.
    - 1 Samuel 15: God regretted making Saul king (vv. 11, 35), yet “the Glory of Israel will not lie or change his mind, for he is not a man” (v. 29; compare Num 23:19).
    - Against open theism (Boyd, Sanders, Pinnock): “lie” and “change his mind” are parallel, and God never lies; and humans sometimes change their minds, so for God to be unlike man he must never do so.
-   - So verses 11 and 35 are anthropomorphic: God grieves Saul’s rebellion but did not learn something new. He anticipated it and raised up David. Likewise God expected Nineveh’s repentance; Jonah did. There is no Plan B.
+   - So verses 11 and 35 are anthropomorphic: God grieves Saul’s rebellion but did not learn something new. He anticipated it and raised up David. Likewise God expected Nineveh to repent, as even Jonah did (Jonah 4:2). There is no Plan B.
 
 ## Key terms
 

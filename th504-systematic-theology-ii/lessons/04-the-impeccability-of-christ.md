@@ -31,7 +31,7 @@
    - By never giving in, he felt temptation’s full weight. We often yield just to end the pressure; Jesus endured to the end, as in Gethsemane.
 5. The key distinction: why he could not sin vs. why he did not sin
    - He could not sin because he is God. He did not sin because, as a man, he resisted.
-   - The calculator in 1400: getting 100% with the calculator kept in your pocket.
+   - Picture a math student in the year 1400 who has a pocket calculator but never takes it out, and still scores 100%. The calculator is not the reason for the score; in the same way, Christ’s deity is not the reason he did not sin.
    - The long-distance swimmer with a rescue boat behind him: he could not drown because of the boat; he did not drown because he swam.
    - His resources as a man: the Word (he astonished the teachers at twelve and answered Satan with Scripture), the Spirit (Isa 11:2, like the fruit of the Spirit in Gal 5:22–23), and prayer.
    - Luke stresses that Jesus lived by the Spirit; in Acts that same Spirit is given to the church.

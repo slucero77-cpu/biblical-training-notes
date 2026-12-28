@@ -33,7 +33,7 @@
    - Dispensationalists see it as God keeping his Old Testament promises to Israel: the land, the Messiah reigning in Jerusalem, the new covenant (Jer 31; Ezek 36–37; Isa 2; Isa 19), with Gentiles sharing in it. Progressive dispensationalists see these promises partly fulfilled in the church now and fully in the future.
    - Traditional dispensationalism viewed the church age as a “parenthesis” after Israel rejected the kingdom (Matt 21:43).
    - Prophecy often merges first and second comings into one picture (Isa 61:1–2 quoted in Luke 4:18–19; Isa 9:6–7).
-   - Ware’s confidence: about 85% on premillennialism, about 52% on pretribulationism. Don’t make the timing of the rapture a test of fellowship; that happened because it became a proxy for literal interpretation.
+   - Ware’s confidence: about 85% on premillennialism, about 52% on pretribulationism. Don’t make the timing of the rapture a test of fellowship; that happened in the past because the issue became a stand-in for literal interpretation.
 7. Final judgment
    - Everyone, believer and unbeliever, is judged according to works.
    - Unbelievers receive proportionate punishment (Matt 13:39–42; Luke 12:47–48; Matt 11:21–24).

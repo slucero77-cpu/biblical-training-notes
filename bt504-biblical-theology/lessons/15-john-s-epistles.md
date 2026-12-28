@@ -19,7 +19,7 @@
    - Walking in the light is not perfection: Jesus’ blood keeps cleansing those who walk in it (1:7).
    - Claiming to have no sin (1:8, 10) shows the truth is not in someone. Believers confess (acknowledge) their sins and are forgiven (1:9). This is not a demand to list every sin; it is refusing to deny sin.
    - Jesus is our advocate (parakletos) and the propitiation for our sins (2:1–2).
-   - “No one born of God sins” (3:6, 9) does not refer to elite Christians, and it includes but means more than not committing the sin unto death (apostasy; 5:16–17). It describes the settled pattern and direction of a believer’s life.
+   - “No one born of God sins” (3:6, 9) is not about a few elite Christians. It includes not committing the sin unto death (apostasy; 5:16–17), but it means more than that. It describes the settled pattern and direction of a believer’s life.
 4. Marks of true faith
    - Confessing sin.
    - Keeping his commands: “By this we know that we have come to know him” (2:3–6). Mere profession is not enough evidence.

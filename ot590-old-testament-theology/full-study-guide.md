@@ -188,7 +188,7 @@ Everyone reads the Bible with presuppositions, and some of them quietly decide t
    - G. Ernest Wright: The Old Testament Against Its Environment (1950) and God Who Acts (1952): one God, history moving in a line toward a goal, a God who acts for those he loves
    - The movement recaptured the Bible for the church and treated it as speaking to us, but its weaker view of Scripture’s truthfulness was its weak point
 2. What the historical-critical approach led to
-   - Wellhausen saw Jesus as freeing people from Old Testament law itself; when his teaching damaged students’ faith, he stopped training ministers
+   - Wellhausen saw Jesus as freeing people from Old Testament law itself; when Wellhausen’s own teaching damaged his students’ faith, he stopped training ministers
    - Adolf von Harnack (around 1910) said the Old Testament was not Christian Scripture; many churches practically act as if that were true
 3. Traditions and single themes continued
    - Von Rad held on to traditions that are preached again and again, such as the exodus and the one God
@@ -367,7 +367,7 @@ The God who made the stars and calls each by name has not lost track of me. When
    - Every knee will bow (45:23); God will make new heavens and earth (65:17)
    - Pastors should lay this foundation in teaching before tragedy strikes
 5. Questions raised by openness theology
-   - Does knowing mean causing? Some Calvinists say yes; Wesleyans say God sees all from eternity without causing it; openness theologians agree with the first view and so deny full foreknowledge
+   - Does knowing mean causing? Some Calvinists say yes; Wesleyans say God sees all from eternity without causing it; openness theologians agree that knowing means causing, and so deny full foreknowledge
    - Does prayer change things? Most biblical prayers are praise and lament, trusting the God who has acted before
    - Passages where God “relents” use the Hebrew nacham, not the usual word for human repentance, and are few against many others
    - Pastoral concern: “God could not do anything” is no more comforting than a glib “It was God’s will”
@@ -1365,7 +1365,7 @@ I may never know exactly why I’m hurting, but I can ask honest questions, chec
    - Let people state their pain and take it to God, even anger; Jesus prayed Psalm 22:1 on the cross.
    - Don’t lie: tell children what you know (“you didn’t cause this”) and tell adults gently when their choices played a part, “but this is not the end.”
    - Find out what is really bothering the person. Look for how God is bringing help: friends, circumstances, his presence.
-   - God’s love is not proved by a rescue; he would have loved the one who was not spared. For a Christian, death is not the worst thing.
+   - God’s love is not proved by a rescue: when a child is saved from drowning, God would have loved that child just as much had the child drowned. For a Christian, death is not the worst thing.
 
 ### Key terms
 

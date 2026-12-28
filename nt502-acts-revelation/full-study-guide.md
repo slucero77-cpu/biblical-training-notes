@@ -973,7 +973,7 @@ Nothing can be added to faith in Christ as a condition of belonging to God. Yet 
    - Paul and Barnabas split sharply over John Mark; Barnabas and Mark go to Cyprus, Paul and Silas overland.
    - The rift healed later: Mark is with Paul in Rome and “useful” to him (Col 4:10; 2 Tim 4:11).
 2. Timothy circumcised (16:1–3)
-   - Not under pressure (Paul resisted that with Titus), but for the mission: since circumcision is irrelevant to salvation, removing it as a distraction in synagogues kept the focus on the gospel.
+   - Not under pressure (Paul resisted that with Titus), but for the mission: circumcision has nothing to do with salvation, but an uncircumcised coworker would have been a distraction in the synagogues. Circumcising Timothy kept the focus on the gospel.
 3. The call to Macedonia
    - The Spirit blocked Asia and Bithynia; at Troas, a vision of a man of Macedonia. The first “we” section begins (16:10).
 4. Philippi
@@ -1041,7 +1041,7 @@ Paul sang in prison and used every open door, a riverside prayer meeting, a jail
 
 1. Epistles or letters?
    - Epistles are formal, assume no prior relationship and explain things carefully.
-   - Letters build on a shared relationship and are harder for outsiders to understand (Stein’s “we had to have fish again” story).
+   - Letters build on a shared relationship and are harder for outsiders to understand (Stein’s daughter once wrote that they “had to have fish again”; only her family understood, because they remembered the restaurant fire that once sent them next door for fish).
    - So some things, like “baptism for the dead” (1 Cor 15:29), were clear to the first readers but not to us.
    - Romans is more epistle-like; Philemon and Philippians are more letter-like; most of Paul’s writings mix the two.
 2. The normal form of a letter
@@ -1688,7 +1688,7 @@ Paul’s long list of names reminds me the church is made of real people, each k
 
 *Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
 
-1. (Personal reflection; no set answer. Paul greets about 26 people by name in a church he had never visited, showing personal care and building relationships with the church he hoped would support him.)
+1. (Personal reflection; no set answer. Paul greets 28 people, most of them by name, in a church he had never visited, showing personal care and building relationships with the church he hoped would support him.)
 2. (Personal reflection; no set answer. Many named in Romans 16, such as Priscilla and Aquila, were probably expelled from Rome under Claudius and returned after his death; God used their displacement to spread the gospel.)
 
 ## Lesson 28: Romans – Occasion
@@ -1955,7 +1955,7 @@ I am not just forgiven; I am made new. Because I died with Christ, I can say no 
 
 1. End of the third journey (Acts 20–21)
    - A delegation from the churches accompanies Paul, fitting the transport of the collection (20:4).
-   - At Miletus he bids the Ephesian elders farewell, warned by the Spirit of chains ahead (20:22–23); two prophetesses (Philip’s daughters) urge him not to go; Paul goes, fulfilling his call to testify before kings (9:15).
+   - At Miletus he bids the Ephesian elders farewell, warned by the Spirit of chains ahead (20:22–23); at Caesarea he is again warned not to go (the lecture credits Philip’s prophesying daughters; in Acts 21:8–12 the prophet Agabus gives the warning at Philip’s house); Paul goes, fulfilling his call to testify before kings (9:15).
 2. Paul takes a vow (21:17–26)
    - Rumor: Paul teaches Jews to abandon Moses (21:21). Remedy: join four men in a vow and pay their expenses.
    - Being truly free, Paul can keep Jewish customs (1 Cor 9:19–23).
@@ -2402,8 +2402,8 @@ Being filled with the Spirit is not about twisting God’s arm; he is eager to f
    - Thanksgiving for Philemon’s love that has “refreshed the hearts of the saints” (4–7).
    - Paul could command, but appeals for love’s sake (8–9), building up to the request in verse 17.
    - A pun: Onesimus (“useful”) was once useless but is now truly useful (11).
-   - “I am sending you my very heart”; perhaps he was parted for a while so you might have him back forever, no longer as a slave but as a beloved brother (12–16).
-   - The request: receive him as you would receive me; charge any debt to my account (17–19). Philemon owes Paul his very self.
+   - “I am sending you my very heart”; perhaps Onesimus was parted from Philemon for a while so that Philemon might have him back forever, no longer as a slave but as a beloved brother (12–16).
+   - The request: receive Onesimus as you would receive Paul himself, and charge any debt he owes to Paul’s account (17–19). Philemon owes Paul his very self.
    - “Refresh my heart in Christ”; Paul is confident Philemon will do even more than asked, and asks for a guest room (20–22).
    - Greetings and benediction (23–25).
 4. Why didn’t Paul condemn slavery?

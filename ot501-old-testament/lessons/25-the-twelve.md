@@ -36,7 +36,7 @@
    - Nineveh, capital of Assyria, would destroy the northern kingdom. Its repentance shows God’s sovereignty over the nations, sparing Nineveh until its time.
    - An indictment of Israel, which failed to be a light to the nations.
 7. Micah: Assyria and Babylon as God’s agents
-   - From Moresheth-gath near Philistia; contemporary with Isaiah under Jotham, Ahaz and Hezekiah; shares some oracles with him (Isa 2:2–4; Mic 4:1–3).
+   - From Moresheth-gath near Philistia; contemporary with Isaiah under Jotham, Ahaz and Hezekiah; shares some oracles with Isaiah (Isa 2:2–4; Mic 4:1–3).
    - Key verse: “Do justice, love kindness, walk humbly with your God” (Mic 6:8).
 8. Nahum: Nineveh’s fall
    - An oracle against Nineveh, God’s instrument now judged.

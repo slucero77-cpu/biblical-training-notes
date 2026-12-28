@@ -24,7 +24,7 @@
    - The Gospels do place responsibility on certain Jewish leaders. Raymond Brown’s major study said so, and his Jewish scholar friends agreed it was how it happened.
    - But never say “the Jews killed Jesus”: Mary, the disciples and Jesus himself were Jews, and no one bears guilt for ancestors’ sins.
    - Theologically, Jesus could have called legions of angels; he died for us.
-   - Pilate can’t be romanticized: he knowingly condemned an innocent man. (Stein recalls the film *Judgment at Nuremberg*: it “came to that” the first time an innocent man was condemned.)
+   - Pilate can’t be romanticized: he knowingly condemned an innocent man. (Stein recalls the film *Judgment at Nuremberg*, where a judge says he never knew it would come to that and is told it “came to that” the first time he condemned an innocent man.)
 
 ## Key terms
 

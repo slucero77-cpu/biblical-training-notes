@@ -23,7 +23,7 @@
    - Treat the budget as a guideline, not a straitjacket.
    - Guard against embezzlement: prompt deposits, two signatures, term limits, verification and periodic audits; never assume. Small, unnoticed thefts can add up to huge losses.
 4. Confidentiality about giving
-   - Not knowing protects against favoritism (Jas 2:1–4); knowing helps shepherd, since giving reveals the heart.
+   - A pastor who does not know what each person gives is protected against favoritism (Jas 2:1–4); a pastor who does know can shepherd better, since giving reveals the heart.
    - A middle way: have the business manager flag families who may need pastoral attention.
 5. Reporting
    - Report basic income and expenses regularly, with more detail available on request; nothing hidden.
@@ -68,7 +68,7 @@ Giving to my church is an act of trust in God and in the leaders he has placed t
 2. A separate “faith-promise” budget asks people to pledge by faith beyond regular giving, usually for missions. It can raise extra funds, but Dr. Johnson warns it can create a spiritual hierarchy of giving; all giving should be faith and promise. (Your view is personal.)
 3. (Personal reflection.) From the lecture: Let mission, vision and strategy drive the budget and set priorities for what gets paid first if income falls short; pastors speak in discussions, then support what the leaders and church decide.
 4. (Personal reflection.) From the lecture: Treat the budget as a guideline, not a straitjacket; report basic income and expenses regularly, with nothing hidden; audit periodically.
-5. (Personal reflection.) From the lecture: Trained people of impeccable character (not preferably the pastor) handle money, with prompt deposits, two signatures, term limits, verification and periodic audits.
+5. (Personal reflection.) From the lecture: Trained people of impeccable character (preferably not the pastor) handle money, with prompt deposits, two signatures, term limits, verification and periodic audits.
 6. Not knowing protects against favoritism (Jas 2:1–4); knowing helps a pastor shepherd, since giving reveals the heart. A middle way: the business manager flags families who may need pastoral attention. (Your position is personal.)
 
 ---

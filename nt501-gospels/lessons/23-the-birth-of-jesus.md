@@ -16,7 +16,7 @@
 2. The problem of Quirinius (Luke 2:2)
    - Quirinius is known as governor of Syria in AD 6, about a decade too late.
    - Possible answers: he commanded Roman forces in the region during the Homonadenses revolt (around 6 BC); or Luke’s “first enrollment” implies an earlier census before the famous one in AD 6.
-   - Stein’s approach: admit the difficulty, don’t force it, and wait for more evidence (like his sabbatical that was truly in both “Germany” and “Switzerland”).
+   - Stein’s approach: admit the difficulty, don’t force it, and wait for more evidence (like the village where he spent his sabbatical, which sounds like a contradiction but really was in both Germany and Switzerland).
 3. The massacre of the innocents
    - No outside record, but Bethlehem was small (perhaps about 20 boys), and our sources on Herod are limited.
    - It fits Herod perfectly: he killed his brother-in-law, mother-in-law, wife’s grandfather, two wives and three sons. The Roman quip: better to be Herod’s pig than his son.

@@ -13,7 +13,7 @@
    - *Proskyneō* (about 59 times) means to kneel or bow before another in honor, as the disciples did before the risen Jesus (Matt 28:9); this worship goes to God alone (Matt 4:10).
    - *Latreuō* means the service we owe God: rescued to serve him without fear in holiness and righteousness all our days (Luke 1:74–75).
    - Leaders who work 60–90 hours a week but spend little time receiving God’s love have lost this service; sitting at Jesus’ feet like Mary is our duty.
-   - Hebrews 12:28 (acceptable worship with reverence and awe) and Romans 12:1 (bodies as living sacrifices) reject Sunday-only dualism; leaders must “eat what they sell.”
+   - Hebrews 12:28 (acceptable worship with reverence and awe) and Romans 12:1 (bodies as living sacrifices) reject Sunday-only dualism; leaders must “eat what they sell,” that is, live out the worship they call others to.
    - N. T. Wright: worship is love on its knees before the beloved.
 2. Worship as a religious commodity
    - Tim Keller (*Center Church*) notes the assumption that religion exists to supply spiritual goods for individual needs; freedom from guilt is a byproduct, but making it the primary goal inverts worship.

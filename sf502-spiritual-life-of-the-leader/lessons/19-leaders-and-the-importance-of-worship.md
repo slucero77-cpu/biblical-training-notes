@@ -11,7 +11,7 @@
 1. Who is a leader?
    - Anyone following Jesus may be placed in leadership, which in the kingdom always means service.
    - Martyn and a colleague interviewed pastors worldwide for a discipleship project and found that many could not articulate a biblical “job description” for their leadership.
-   - Without that clarity, a leader’s spiritual life is like the Red River of his youth: a mile wide and two inches deep.
+   - Without that clarity, a leader’s spiritual life is like the Red River of Martyn’s youth: a mile wide and two inches deep.
    - The course now turns from anthropology to ecclesiology: what God wants his church to be about.
 2. The most important thing
    - Jesus said: love the Lord your God with all your heart, soul and mind, and your neighbor as yourself (Matt 22:37–40); loving God and worshiping God converge.

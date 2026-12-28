@@ -25,7 +25,7 @@
    - Selective, not exhaustive, illustrating God’s faithfulness.
    - Judah (101 verses) and Levi (81 verses) take almost half of 407 verses: kingship and priesthood. Ephraim gets nine, Naphtali one; Dan and Zebulun are missing.
    - Concentric structure like the tabernacle: Adam to Israel (1:1–2:2); the nations (following Gen 10); the tribes with Judah, Benjamin and Levi central; Jerusalem; the temple personnel at the center. Israel is central because the Messiah comes through it, to bless all nations.
-   - Saul’s family is linked to Gibeon (8:29; 9:35), the Canaanite city that tricked Joshua, a subtle hint that he was a king “like the nations.”
+   - Saul’s family is linked to Gibeon (8:29; 9:35), the Canaanite city that tricked Joshua, a subtle hint that Saul was a king “like the nations.”
    - 1 Chr 9 is the only place Chronicles mentions the return; then the story jumps back to about 1000 BC (recursive narrative, as in Gen 1–2).
    - Like Judges, Chronicles ends with a verb, leaving hope open (Stephen Dempster, *Dominion and Dynasty*).
 5. David (1 Chr 10–29)

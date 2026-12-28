@@ -28,7 +28,7 @@
    - Strictly, the text is inspired, not the writers; even Balaam spoke God’s word. In a secondary sense the writers were “carried along by the Holy Spirit” (2 Pet 1:21).
 5. 2 Timothy 3:16–17
    - “All Scripture,” not “every God-breathed Scripture” (NEB), which drops the *kai*: Scripture is both God-breathed and profitable.
-   - Ontology precedes function: what Scripture is (God-breathed) grounds what it does (teaches, reproves, corrects, trains), equipping for every good work. A 1969 Rambler can’t run the Indy 500.
+   - Ontology precedes function: what Scripture is (God-breathed) grounds what it does (teaches, reproves, corrects, trains), equipping for every good work. In the same way, a 1969 Rambler can’t run the Indy 500, because of the kind of car it is.
    - Undermine what Scripture is and you undermine what it can do. Paul Jewett, for example, judged some of Paul’s teaching on women as Paul being out of tune with God, which makes the reader the judge.
    - A love letter: we should treasure God’s words, not dismiss them. Pastors should spend more time in Scripture than in the latest church-growth book.
 

@@ -12,7 +12,7 @@
    - Gen 2:4 is the first *toledot* and the first use of the divine name, Yahweh Elohim.
    - The “crisis of shrubbery” (Mark Futato): no plants because no rain and no man to cultivate; God sends mist (2:6) and man (2:7), then a garden and rivers.
    - God “rested” (*nuach*) the man in the garden as royal vice-regent; “work and keep” are priestly terms.
-   - “Not good” that man is alone: he needs a helper corresponding to him (*ezer kenegdo*). The animals are named (Adam names like his King), but no fit is found.
+   - “Not good” that man is alone: he needs a helper corresponding to him (*ezer kenegdo*). The animals are named (in naming them, Adam does what God his King did at creation), but no fit is found.
 2. The creation of the woman
    - A deep sleep (as with Abraham in Gen 15 and Jonah); God “built” the rib into a woman and brought her to the man.
    - Adam’s poem (2:23): *ish* / *ishshah*, man / woman.
@@ -33,7 +33,7 @@
    - God clothes them with skins; garments symbolize inheritance (Gordon Hugenberger).
    - Expulsion from the garden keeps them from living forever in sin.
 6. Marriage and judgment in Scripture
-   - Corrupted marriage precedes judgment: Gen 6 (sons of God and Nephilim), Ham and Noah (Gen 9; Lev 18 “nakedness” idiom; Canaan cursed), Sodom (Gen 19); cited by 2 Peter and Jude.
+   - Corrupted marriage precedes judgment: Gen 6 (sons of God and Nephilim), Ham and Noah (Gen 9; Leviticus 18 uses the same “nakedness” idiom for sexual sin, and Ham’s son Canaan is cursed), and Sodom (Gen 19). 2 Peter and Jude recall the judgments of Genesis 6 and Sodom.
    - Marriage pictures God and his people (Ezek 16; Mal 2; Rev 19, 21).
    - No human marriage can carry the weight of the ultimate marriage; it points to the one to come.
 
@@ -74,7 +74,7 @@ My marriage, or my longing for one, is meant to point beyond itself to Christ an
 1. That the man was alone. He brought the animals to Adam to name, but no suitable helper was found. God put Adam into a deep sleep, built the woman from his rib and brought her to him, and the two became one flesh in marriage.
 2. God creates by dividing: light from dark, waters above from below, sea from land, even the woman from the man. Marriage is the first thing that comes back together, “one flesh,” picturing the final reuniting of heaven and earth (Rev 21–22). (The last part is personal reflection.)
 3. To be fruitful, multiply, fill the earth and rule it (Gen 1:28). It takes a husband and wife to fill the earth, so marriage is the means of fulfilling the mandate. Because it was instituted before the fall, it belongs to God’s good design, and corrupting marriage corrupts the creation mandate.
-4. God made man, then woman, then animals, with humans ruling the animals; the serpent (an animal) led the woman, who gave to the man. God reversed that in judgment, addressing the serpent, then the woman, then the man (3:14–19).
+4. In God’s created order the man came first, then the woman, then the animals, with humans ruling the animals; the serpent (an animal) led the woman, who gave to the man. God reversed that in judgment, addressing the serpent, then the woman, then the man (3:14–19).
 5. “Mother of all living.” Naming her this after the curse of death was Adam’s first response of faith in the promise that the woman’s seed would come (3:15).
 6. “In the wind of the storm,” a storm theophany, playing on yom. God comes in judgment, not for an evening walk, so the sentencing of the serpent, the woman and the man takes place in a fearful storm.
 

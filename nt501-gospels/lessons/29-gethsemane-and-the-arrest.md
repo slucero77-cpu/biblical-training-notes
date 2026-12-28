@@ -24,7 +24,7 @@
    - A large crowd: chief priests’ representatives, temple police, servants and (John 18:3, 12) a Roman cohort with a tribune, enough force to prevent resistance.
    - At night, among olive trees, they needed someone to identify him; Judas did so with the customary kiss for a teacher.
 5. Jesus the Zealot?
-   - “Let him who has no sword buy one” (Luke 22:36) was used to claim Jesus was a revolutionary (S. G. F. Brandon). But “It is enough” to two swords means “enough of this.” The saying is a parable about readiness for spiritual conflict; it contradicts “blessed are the peacemakers,” turning the other cheek and going the second mile.
+   - “Let him who has no sword buy one” (Luke 22:36) was used to claim Jesus was a revolutionary (S. G. F. Brandon). But “It is enough” to two swords means “enough of this.” The saying is a parable about readiness for spiritual conflict; the revolutionary reading contradicts “blessed are the peacemakers,” turning the other cheek and going the second mile.
 
 ## Key terms
 

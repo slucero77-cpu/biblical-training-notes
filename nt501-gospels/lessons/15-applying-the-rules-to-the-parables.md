@@ -16,7 +16,7 @@
    - *When someone was saved through an allegorical sermon:* they were saved by the true gospel read into the text. Better to preach the gospel where it is actually found.
 2. **Hidden treasure and the pearl (Matt 13:44–46).** Don’t press the treasure-finder’s questionable ethics; the pearl merchant has none. The point: the kingdom is worth everything.
 3. **Ten virgins (Matt 25:1–13).** The wise refuse to share oil, but they are the heroes. The point: be ready, for you don’t know the day or hour. Readers of Matthew 1–24 already know what readiness means. (Stein’s story: a preacher urged “don’t be like those who wouldn’t share” and missed the point.)
-4. **Unjust steward (Luke 16:1–9).** He is called dishonest *after* cutting the bills, and is praised for shrewdness, not honesty: he saw judgment coming and prepared. Jesus’ hearers face God’s judgment; are they ready? Use “unrighteous mammon” (worldly money) so that when it fails you are received into eternal dwellings (John D. Rockefeller “left it all”).
+4. **Unjust steward (Luke 16:1–9).** He is called dishonest *after* cutting the bills, and is praised for shrewdness, not honesty: he saw judgment coming and prepared. Jesus’ hearers face God’s judgment; are they ready? Use “unrighteous mammon” (worldly money) so that when it fails you are received into eternal dwellings (when the rich man John D. Rockefeller died, he “left it all”).
 5. **Laborers in the vineyard (Matt 20:1–16).** Irenaeus and Origen read the hiring hours as eras of salvation history. But the 3rd, 6th and 9th-hour workers drop out of the story.
 6. **Four sub-rules for finding the main point**
    1. *Who are the two main characters?* Here, the owner and the first-hour workers.

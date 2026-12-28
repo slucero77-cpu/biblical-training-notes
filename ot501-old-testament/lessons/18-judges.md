@@ -32,7 +32,7 @@
    - **Deborah and Barak:** a second-exodus victory (chariots, water, a song); Jael crushes Sisera’s head.
    - **Gideon:** a second Moses; the LORD “clothed himself” with Gideon; 300 men; refuses kingship: “the LORD will rule over you.” The fleece is not a method for finding God’s will.
    - **Jephthah:** a rejected son who delivers Israel; his vow was made under the Spirit. Van Pelt argues his daughter was devoted to lifelong virginity in service, not killed: the text stresses virginity four times and never mentions death.
-   - **Samson:** a birth narrative like John the Baptist’s (both lifelong Nazirites, forerunners of David and Jesus). His Gaza visit was reconnaissance (taking the city gates, Gen 22:17; 24:60), and his greatest victory came in his death. Barry Webb sees in him “the shape of things to come.”
+   - **Samson:** a birth narrative like John the Baptist’s (both were lifelong Nazirites; Samson was a forerunner of David, and John was the forerunner of Jesus). His Gaza visit was reconnaissance (taking the city gates, Gen 22:17; 24:60), and his greatest victory came in his death. Barry Webb sees in him “the shape of things to come.”
    - Seven birth narratives (Isaac, Jacob/Esau, the patriarchs, Samson, Samuel, John, Jesus); only Jesus is both promised seed and savior.
 6. Judges as the gospel promised beforehand
    - The judges are part of the cloud of witnesses pointing to Jesus: Samson wins most in death; Jephthah gives up his only child; Gideon loses all 70 sons.
@@ -102,7 +102,7 @@ The judges remind me that God saves through people who are weak and afraid but w
 12. It is a second exodus: enemy chariots, God’s victory through water, and a victory song, as at the Red Sea.
 13. Like Moses, he was called while in hiding, protested, asked for signs and was promised God’s presence; he was “clothed” by the Spirit, led a small band to victory, and refused kingship: “the LORD will rule over you.”
 14. He made the vow under the Spirit’s influence, so it was not rash. The text stresses his daughter’s virginity four times and never mentions her death, so she was devoted to lifelong virgin service.
-15. John the Baptist. Both births were announced by an angel to a barren mother, both were lifelong Nazirites, and both were forerunners (of David and of Jesus). Samson’s Gaza visit was reconnaissance and his taking of the gates claimed the enemy’s city (Gen 22:17); his greatest victory came in his death.
+15. John the Baptist. Both births were announced by an angel to a barren mother, both were lifelong Nazirites, and both were forerunners (Samson of David, John of Jesus). Samson’s Gaza visit was reconnaissance and his taking of the gates claimed the enemy’s city (Gen 22:17); his greatest victory came in his death.
 16. Seven: Isaac, Jacob and Esau, the patriarchs, Samson, Samuel, John and Jesus. They are births by God’s intervention that bring a promised deliverer; only Jesus is both the promised seed and the Savior.
 17. Samson won his greatest victory in his death; Jephthah gave up his only child; Gideon lost all 70 sons. Each points ahead to Jesus.
 

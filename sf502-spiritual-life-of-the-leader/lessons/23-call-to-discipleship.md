@@ -23,7 +23,7 @@
    - Content plus practice: like teaching a child to ride a bike, you must get people on the bike and stay with them.
 4. Few leaders can articulate the faith
    - Martyn’s surveys found strikingly few leaders who could clearly state core doctrines or who preached and taught from them.
-   - Example: a successful engineer, active for 15 years in an excellent church (Alpha, small groups, Christian practices at work), still could not explain justification, new birth, sanctification, the Trinity or the atonement, or the whole biblical story from Genesis’ wedding to Revelation’s; he should not have needed seminary to learn the basics.
+   - Example: a successful engineer, active for 15 years in an excellent church (Alpha, small groups, Christian practices at work), still could not explain justification, new birth, sanctification, the Trinity or the atonement, or the whole biblical story from Genesis’ wedding to Revelation’s; a believer like that should not need seminary to learn the basics.
    - This is a global problem, even where churches grow rapidly.
    - Leaders’ spiritual lives must rest on classic, consensual orthodox doctrine hammered out by the early councils, and they must equip others in practice.
    - Willard (*The Divine Conspiracy*): non-discipleship is the elephant in the church; moral failures and similarity to non-Christians are only symptoms, and splitting believers into devoted disciples and consumers has been accepted since the church became the state religion.

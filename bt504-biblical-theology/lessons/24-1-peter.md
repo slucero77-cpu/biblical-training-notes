@@ -33,7 +33,7 @@
    - This is not a call to stay in abuse; those who can get out should.
 7. Two difficult passages
    - Spirits in prison (3:18–22): one view (from Augustine) says Christ preached through Noah to Noah’s generation. Schreiner holds that the spirits are the fallen angels of Gen 6. The risen Christ “went” (the same verb as “gone into heaven” in 3:22) and proclaimed his victory over them, not the gospel.
-   - Gospel to the dead (4:6): the gospel was preached to believers who have since died. Unbelievers mocked that faith made no difference, but God will vindicate them. Neither text teaches a second chance after death (4:5).
+   - Gospel to the dead (4:6): the gospel was preached to believers who have since died. Unbelievers mocked that faith made no difference, but God will vindicate those believers. Neither text teaches a second chance after death (4:5).
 8. The land promise
    - The inheritance starts as a spiritual reality and is fulfilled in the new heavens and new earth. The promise escalates from Canaan to the whole world (Rom 4:13).
 

@@ -32,7 +32,7 @@
    - “Who shall bring any charge against God’s elect? It is God who justifies” (Rom 8:33).
    - Righteousness is God’s gift, not our own (Rom 10:3; Phil 3:9).
 6. Clarifications
-   - Rom 6:7 (“justified/freed from sin”) may show justification as the basis of sanctification; one slice doesn’t make a pie.
+   - Rom 6:7 (“justified/freed from sin”) may show justification as the basis of sanctification, but one verse does not settle what the word means everywhere.
    - Rom 5:19 “made righteous” carries the idea of being appointed or constituted righteous in Christ.
    - The forensic and transformative are inseparable but distinct; parallels are not equivalence.
    - Justification and sanctification must not be separated (“how I live doesn’t matter”) or merged. Christ’s righteousness is ours through union with him; Luther likened it to marriage. It is an “alien” righteousness, not our own.

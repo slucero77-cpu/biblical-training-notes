@@ -10,7 +10,7 @@
 
 ## Outline
 
-1. **Why study forms?** They show Jesus’ intellectual brilliance (he is worthy of worship); naming a form helps us notice it (like learning the name “hosta”); hard sayings honor us as thinkers (“eat your own fruit”); and memorable forms aid memory, so memorize Scripture.
+1. **Why study forms?** They show Jesus’ intellectual brilliance (he is worthy of worship); naming a form helps us notice it (as when a friend told the speaker the name of a common plant, the hosta, and he then began to see it everywhere); hard sayings honor us as thinkers (working one out yourself is like eating your own fruit instead of letting someone else eat it for you); and memorable forms aid memory, so memorize Scripture.
 2. **Puns:** gnat and camel in Aramaic (Matt 23:24); Peter and rock (16:18); wind and Spirit, one word (John 3:8); “let the dead bury their dead” (Luke 9:60); “ears to hear” (Mark 4:9); save and lose (Mark 8:35).
 3. **Proverbs** (popular wise sayings): “where your treasure is” (Matt 6:21); “each day has enough trouble” (6:34); “all who take the sword will perish by the sword” (26:52).
 4. **Riddles** (deliberately puzzling): the kingdom “suffers violence” (Matt 11:12); “destroy this temple” (Mark 14:58; John 2:19–22), understood only after the resurrection; “the third day I finish my course” (Luke 13:32–33).
@@ -52,7 +52,7 @@ Matt 23:23–24 · Matt 16:18 · John 3:5–8 · Luke 9:59–60 · Mark 4:9 · M
 
 ## So what for my faith?
 
-Jesus did not just say true things; he said them brilliantly, in ways that stick and make us think. Take his hard sayings as invitations to wrestle and “eat your own fruit,” and store his words in memory so the Spirit can connect them as you read the rest of Scripture.
+Jesus did not just say true things; he said them brilliantly, in ways that stick and make us think. Take his hard sayings as invitations to wrestle and work out the meaning yourself, and store his words in memory so the Spirit can connect them as you read the rest of Scripture.
 
 ## Answer key
 

@@ -21,7 +21,7 @@
    - Typology: the man of war (David) precedes the man of peace (Solomon); in Christ the order is reversed: suffering servant first, conquering King at his return.
 3. The life of David
    - Anointed by Samuel; the Spirit leaves Saul (1 Sam 16). Goliath vs. Saul, Israel’s “giant” who won’t fight; David proves he is the true king (1 Sam 17). Jonathan gives David his royal robes (1 Sam 18).
-   - Hebrew narrative tells the outcome and then backs up to explain (16 and 17).
+   - Hebrew narrative tells the outcome and then backs up to explain, as 1 Samuel 16 and 17 do.
    - Kingship in crisis (Saul pursues David; David won’t touch the LORD’s anointed), established (the Davidic covenant), in crisis again (family turmoil), and established again (his last words; Solomon anointed).
 4. A theology of kingship
    - Promised to the patriarchs: “kings shall come from you” (Gen 17:6, 16; 35:11); the scepter belongs to Judah (Gen 49:10); Balaam’s oracle (Num 24:7).
@@ -32,7 +32,7 @@
    - From David’s worst failures came Solomon (Bathsheba) and the temple site (the census).
 5. The Davidic covenant (2 Sam 7)
    - David wants to build God a house; God promises to build David a “house” (dynasty). Palace and temple are the same Hebrew word.
-   - Historical prologue (from shepherd to king), then a unilateral grant: a great name, a place for Israel, rest, an eternal throne and kingdom, and sonship (“I will be his father”). Discipline for sin, but steadfast love never removed as from Saul.
+   - Historical prologue (from shepherd to king), then a unilateral grant: a great name, a place for Israel, rest, an eternal throne and kingdom, and sonship (“I will be his father”). God will discipline David’s sons for sin, but he will never take his steadfast love from them, as he took it from Saul.
    - The falls of 722 and 586 BC show that the earthly kingdom points beyond itself.
    - Solomon is the first-stage fulfillment: he builds the temple but turns to idolatry through foreign wives (1 Kings 11); one tribe remains “for the sake of David.”
    - Acts 2:29–35 and Acts 13:36–38: David died and saw corruption, but God raised Jesus, who sits at his right hand (Ps 110).

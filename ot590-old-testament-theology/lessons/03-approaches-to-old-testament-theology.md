@@ -14,7 +14,7 @@
    - G. Ernest Wright: The Old Testament Against Its Environment (1950) and God Who Acts (1952): one God, history moving in a line toward a goal, a God who acts for those he loves
    - The movement recaptured the Bible for the church and treated it as speaking to us, but its weaker view of Scripture’s truthfulness was its weak point
 2. What the historical-critical approach led to
-   - Wellhausen saw Jesus as freeing people from Old Testament law itself; when his teaching damaged students’ faith, he stopped training ministers
+   - Wellhausen saw Jesus as freeing people from Old Testament law itself; when Wellhausen’s own teaching damaged his students’ faith, he stopped training ministers
    - Adolf von Harnack (around 1910) said the Old Testament was not Christian Scripture; many churches practically act as if that were true
 3. Traditions and single themes continued
    - Von Rad held on to traditions that are preached again and again, such as the exodus and the one God

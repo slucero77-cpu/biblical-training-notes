@@ -15,7 +15,7 @@
    - Aim for maturity in Christ and participation in God’s mission; low expectations produce low results (“never call an offering small”).
    - Pastors often object that people are too busy; usually the pastor doesn’t want the high bar. Jesus asks for our whole lives.
    - A. B. Bruce (*The Training of the Twelve*, 1871): the mirrors that reflect Christ must be finely polished, and Jesus gave supreme importance to training the Twelve.
-   - Love the whole, disciple the few: Jesus served crowds but trained a small group (a Japanese student spoke of rejoicing over “one fruit” in a lifetime).
+   - Love the whole, disciple the few: Jesus served crowds but trained a small group (a student from Japan told Martyn that seeing “one fruit,” one person come to Christ in a lifetime, is something to rejoice over there).
    - Don’t stop at public proclamation; follow Jesus in the Sermon on the Mount and in the home, on the road and in small conversations.
    - Wesley preached in fields and squares but put converts in societies and small groups; George Whitefield, the greater preacher, lamented that his converts became “a rope of sand.”
    - High-bar standards: intentionality; set, frequent meetings over a long time (we never graduate from discipleship); daily requirements built on the means of grace (prayer, Scripture, weekly Communion, small group, weekly fasting, works of mercy, a minimum of giving); and loving accountability under a covenant built around devotional living, relational strengthening, vocational serving and temple nurturing.

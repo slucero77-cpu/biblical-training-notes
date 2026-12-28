@@ -12,7 +12,7 @@
    - David, unlike Saul, is a man after God’s own heart and God’s chosen king.
    - God swears an everlasting dynasty: David wanted to build God a house, but God will build David a house (2 Sam 7:11–16; Ps 89:35–37).
    - The Genesis 3:15 victory is now tied to the king: God crushes Rahab and the king’s foes (Ps 89:10, 23); enemies “lick the dust” like the serpent (Ps 72:9); enemies become a footstool (Ps 110:1; compare Ps 8:6).
-   - The covenant is unconditional, unlike Saul’s line, yet disobedient sons will be disciplined (2 Sam 7:14–15). Ultimately it is fulfilled only through an obedient king.
+   - The covenant is unconditional (God will not remove David’s line as he removed Saul’s), yet disobedient sons will be disciplined (2 Sam 7:14–15). Ultimately it is fulfilled only through an obedient king.
 2. The coming king
    - Long after David’s death the prophets promise “David” as king: Ezek 37:24–28, with land, an everlasting covenant of peace, and God’s sanctuary among them; Hos 3:5; Jer 23:5–6; Isa 9:6–7.
    - The king will rule from sea to sea and the nations will serve him (Ps 72:8–11; Ps 2:8). The Abrahamic promise of land and blessing now flows through the Davidic king, and the land expands to the whole earth.

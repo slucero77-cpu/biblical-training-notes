@@ -610,7 +610,7 @@ Everything I know about God, I know because he chose to show me. That makes me g
    - Strictly, the text is inspired, not the writers; even Balaam spoke God’s word. In a secondary sense the writers were “carried along by the Holy Spirit” (2 Pet 1:21).
 5. 2 Timothy 3:16–17
    - “All Scripture,” not “every God-breathed Scripture” (NEB), which drops the *kai*: Scripture is both God-breathed and profitable.
-   - Ontology precedes function: what Scripture is (God-breathed) grounds what it does (teaches, reproves, corrects, trains), equipping for every good work. A 1969 Rambler can’t run the Indy 500.
+   - Ontology precedes function: what Scripture is (God-breathed) grounds what it does (teaches, reproves, corrects, trains), equipping for every good work. In the same way, a 1969 Rambler can’t run the Indy 500, because of the kind of car it is.
    - Undermine what Scripture is and you undermine what it can do. Paul Jewett, for example, judged some of Paul’s teaching on women as Paul being out of tune with God, which makes the reader the judge.
    - A love letter: we should treasure God’s words, not dismiss them. Pastors should spend more time in Scripture than in the latest church-growth book.
 
@@ -765,7 +765,7 @@ I can trust every word God has given. When I hit a passage that’s hard to unde
    - Written by a recognized prophet or apostle (Hebrews took longer because its author is unknown).
    - Written by a close associate of an apostle (Luke and Acts).
    - Truthfulness (Deut 18:20–22).
-   - Faithfulness to earlier Scripture (Hebrews shines here; Luther wrongly doubted James, but it is Paul vs. Paul in Rom 2, not Paul vs. James).
+   - Faithfulness to earlier Scripture (Hebrews shines here; Luther wrongly doubted James for seeming to contradict Paul on justification, but Paul himself speaks in a similar way in Romans 2).
    - Confirmation by Christ or an apostle: Jesus affirmed the Law, Prophets and Psalms (Luke 24:25–27, 44); Peter called Paul’s letters Scripture (2 Pet 3:16; 1 Thess 2:13).
    - Church usage and recognition: the “ring of truth” (J. B. Phillips). The 27 New Testament books were formally affirmed at the Synod of Carthage (397); Hebrews, James, 2 Peter, 2–3 John and Jude took longest.
 6. Why the canon is closed
@@ -1312,7 +1312,7 @@ I can never go where God is not, and that is both comfort and warning. He has no
 1. Immutability defined
    - Ontological immutability: God cannot change in his essence or attributes. He is holy and cannot become unholy. This is first-order and absolute.
    - Ethical immutability: once God makes a promise, his character binds him to keep it. This is second-order and contingent, because he freely chose to promise.
-   - Abraham could offer Isaac because God had promised blessing through Isaac and cannot break his word; he reasoned God could raise him from the dead (Gen 22; Heb 11:17–19).
+   - Abraham could offer Isaac because God had promised blessing through Isaac and cannot break his word; Abraham reasoned that God could raise Isaac from the dead (Gen 22; Heb 11:17–19).
    - God’s word is as good as his character; ours should be too (Ps 15:4).
 2. Scriptural support
    - Ps 102:25–27 (quoted of Christ in Heb 1:10–12): even earth and sky wear out like clothing, but “you are the same.” Mainly ontological.
@@ -1330,7 +1330,7 @@ I can never go where God is not, and that is both comfort and warning. He has no
    - The Old Testament says God “relents” (*nacham*) 28 times and denies it 7 times.
    - 1 Samuel 15: God regretted making Saul king (vv. 11, 35), yet “the Glory of Israel will not lie or change his mind, for he is not a man” (v. 29; compare Num 23:19).
    - Against open theism (Boyd, Sanders, Pinnock): “lie” and “change his mind” are parallel, and God never lies; and humans sometimes change their minds, so for God to be unlike man he must never do so.
-   - So verses 11 and 35 are anthropomorphic: God grieves Saul’s rebellion but did not learn something new. He anticipated it and raised up David. Likewise God expected Nineveh’s repentance; Jonah did. There is no Plan B.
+   - So verses 11 and 35 are anthropomorphic: God grieves Saul’s rebellion but did not learn something new. He anticipated it and raised up David. Likewise God expected Nineveh to repent, as even Jonah did (Jonah 4:2). There is no Plan B.
 
 ### Key terms
 
@@ -1779,7 +1779,7 @@ If I always do what I most want, then fighting sin is not just about willpower i
 3. Assyria (Isaiah 10:5–15)
    - Assyria is the “rod of my anger,” sent and commissioned by God to judge Israel, yet it does not intend God’s will; it acts from pride and greed.
    - God judges justly; Assyria sins. Then God punishes Assyria’s arrogant heart.
-   - Arminian answers (God coerces, or God uses foreknowledge plus permission, as in Jack Cottrell’s *God the Ruler*) fall short. Simple foreknowledge gives God no room to act, since his own responses are foreknown too; and permission of uncontrollable libertarian choices can’t guarantee God’s will. Tozer’s ship analogy fails: what if passengers sink the ship?
+   - Arminian answers (God coerces, or God uses foreknowledge plus permission, as in Jack Cottrell’s *God the Ruler*) fall short. Simple foreknowledge gives God no room to act, since his own responses are foreknown too; and permission of uncontrollable libertarian choices can’t guarantee God’s will. A. W. Tozer pictured God’s rule as a ship sure to reach its port while the passengers do as they like on deck. Ware says the picture fails: what if the passengers decide to blow up the ship?
 4. Inspiration and the cross
    - Scripture is fully human and fully divine (2 Tim 3:16; 2 Pet 1:21). Libertarian freedom would make the authors either uncontrollable or puppets; compatibilism lets both be true.
    - Jesus was delivered “by the predetermined plan and foreknowledge of God,” yet nailed to the cross “by the hands of godless men” (Acts 2:23). Herod, Pilate, Gentiles and Israel did “whatever your hand and your purpose predestined to occur” (Acts 4:27–28; Isa 53:10; Matt 26:39).
@@ -1788,7 +1788,7 @@ If I always do what I most want, then fighting sin is not just about willpower i
    - Determinative will (strong causation): God works directly in people to bring about good, such as regeneration and good works (Eph 2:10). He gets all the credit.
    - Permissive will (weak causation): God is equally in control, but brings about evil indirectly by permitting what he could prevent, for good reasons, such as Joseph’s brothers, Assyria and the cross.
    - This asymmetry is essential: good comes by God’s direct work; evil by his permission.
-   - Compatibilist middle knowledge: since choices flow from desires and circumstances, God knows what people would do in any setting (for example, whether the dreams would provoke the brothers) and arranges circumstances so their free, culpable choices fulfill his plan.
+   - Compatibilist middle knowledge: since choices flow from desires and circumstances, God knows what people would do in any setting (for example, whether Joseph’s dreams would provoke his brothers) and arranges circumstances so their free, culpable choices fulfill his plan.
    - God’s foreknowledge is not “simple”: he foreknows what he has decreed.
 
 ### Key terms

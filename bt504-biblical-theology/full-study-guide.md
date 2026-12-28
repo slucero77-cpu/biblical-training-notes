@@ -538,7 +538,7 @@ When I sin, the deeper issue is usually that I am not trusting God to provide, p
    - David, unlike Saul, is a man after God’s own heart and God’s chosen king.
    - God swears an everlasting dynasty: David wanted to build God a house, but God will build David a house (2 Sam 7:11–16; Ps 89:35–37).
    - The Genesis 3:15 victory is now tied to the king: God crushes Rahab and the king’s foes (Ps 89:10, 23); enemies “lick the dust” like the serpent (Ps 72:9); enemies become a footstool (Ps 110:1; compare Ps 8:6).
-   - The covenant is unconditional, unlike Saul’s line, yet disobedient sons will be disciplined (2 Sam 7:14–15). Ultimately it is fulfilled only through an obedient king.
+   - The covenant is unconditional (God will not remove David’s line as he removed Saul’s), yet disobedient sons will be disciplined (2 Sam 7:14–15). Ultimately it is fulfilled only through an obedient king.
 2. The coming king
    - Long after David’s death the prophets promise “David” as king: Ezek 37:24–28, with land, an everlasting covenant of peace, and God’s sanctuary among them; Hos 3:5; Jer 23:5–6; Isa 9:6–7.
    - The king will rule from sea to sea and the nations will serve him (Ps 72:8–11; Ps 2:8). The Abrahamic promise of land and blessing now flows through the Davidic king, and the land expands to the whole earth.
@@ -620,11 +620,11 @@ Israel’s story is my story in miniature: blessing, then drifting, then ruin. E
    - Antiochus IV Epiphanes (Dan 7; 8; 11; 1 Maccabees) seized the temple in 167 BC, banned circumcision, killed circumcised infants, offered a pig on the altar, and dedicated the temple to Zeus.
    - The Maccabean (Hasmonean) revolt rededicated the temple in 164 BC, remembered at Hanukkah (the Feast of Dedication, John 10:22). The Hasmoneans ruled as priest-kings, which Pharisees and Essenes opposed; the Dead Sea Scrolls’ “Wicked Priest” is probably Jonathan.
    - Rome arrived in 63 BC: Pompey entered the Most Holy Place and found it empty. The *Psalms of Solomon* celebrate his later death in Egypt as God’s judgment.
-   - Herod the Great, an Edomite and not a “brother” (Deut 17:15), ruled under Rome until 4 BC.
+   - Herod the Great, an Edomite and so not a fellow Israelite (a “brother,” Deut 17:15), ruled under Rome until 4 BC.
 3. Would-be messiahs and revolts (from Josephus)
    - After Herod’s death: Judas, Simon (a former slave of Herod), and Athronges each claimed royal power and were crushed. Varus crucified 2,000 Jews.
    - Judas the Galilean (AD 6) opposed Rome’s census and taxes because God alone was Israel’s master. This helps explain the tax question put to Jesus.
-   - Theudas (about AD 44–46) promised to part the Jordan, a new-exodus claim, and was beheaded. Judas’s sons James and Simon were crucified.
+   - Theudas (about AD 44–46) promised to part the Jordan, a new-exodus claim, and was beheaded. James and Simon, sons of Judas the Galilean, were crucified.
    - About 20,000 died in a Passover riot provoked by a Roman soldier. An Egyptian prophet led followers to the Mount of Olives promising Jerusalem’s walls would fall (Acts 21:38). The Sicarii stabbed people in crowds.
    - The Jewish War (AD 66–70) ended with the temple destroyed, as Jesus predicted; 4 Ezra and 2 Baruch mourn the loss.
    - Bar Kokhba (“son of the star,” recalling Num 24:17), hailed by Rabbi Akiva, led a final revolt against Hadrian (AD 132–135). Jerusalem became the pagan city Aelia Capitolina, and the Jews had no national state again until 1948.
@@ -1214,7 +1214,7 @@ If I believe, I can’t take credit for it; the Father drew me and the Spirit ga
    - Walking in the light is not perfection: Jesus’ blood keeps cleansing those who walk in it (1:7).
    - Claiming to have no sin (1:8, 10) shows the truth is not in someone. Believers confess (acknowledge) their sins and are forgiven (1:9). This is not a demand to list every sin; it is refusing to deny sin.
    - Jesus is our advocate (parakletos) and the propitiation for our sins (2:1–2).
-   - “No one born of God sins” (3:6, 9) does not refer to elite Christians, and it includes but means more than not committing the sin unto death (apostasy; 5:16–17). It describes the settled pattern and direction of a believer’s life.
+   - “No one born of God sins” (3:6, 9) is not about a few elite Christians. It includes not committing the sin unto death (apostasy; 5:16–17), but it means more than that. It describes the settled pattern and direction of a believer’s life.
 4. Marks of true faith
    - Confessing sin.
    - Keeping his commands: “By this we know that we have come to know him” (2:3–6). Mere profession is not enough evidence.
@@ -1304,7 +1304,7 @@ John 3:3–8 · John 13:34–35 · Rom 14:23 · Eph 2:8 · 1 John 1:1–10 · 1 
 4. Conclusions about the Spirit
    - The Spirit poured on all flesh fulfills the new covenant (Ezek 36:26–27) and signals that the last days have come: new exodus, new David, new creation.
    - The Spirit is the gift of the exalted Jesus and always glorifies him.
-   - The initiation verbs mark key events: Pentecost inaugurates the church (and reverses Babel); Samaria reunites “Israel” (Ezek 37) under the apostles; Cornelius brings in Gentiles without circumcision (10:44–48; 11:15–18; 15:8); the twelve Ephesian disciples of John the Baptist show Jesus’ superiority (19:1–7; John 1:6–8; 3:30).
+   - The initiation verbs mark key events: Pentecost inaugurates the church (and reverses Babel); Samaria reunites “Israel” (Ezek 37) under the apostles; Cornelius brings in Gentiles without circumcision (10:44–48; 11:15–18; 15:8); the twelve Ephesian disciples of John the Baptist show that Jesus is superior to John (19:1–7; John 1:6–8; 3:30).
    - The Samaritans’ delay was a unique event: God withheld the Spirit until Peter and John came so a rival Samaritan church would not form (Michael Green agrees). It does not mean believers today may lack the Spirit.
    - Tongues are not required for Spirit baptism; they testified at these unique turning points.
    - Baptism, receiving, pouring, giving, coming, and falling all happen at conversion; filling is repeated.
@@ -1383,7 +1383,7 @@ Acts is really the acts of the risen Jesus, still going on through his church. T
 4. Indicative and imperative
    - The indicative is who we are in Christ; the imperative is how we must live. Preaching only imperatives buries grace; preaching only indicatives ignores commands.
    - Slogans like “be what you are” each miss something; the tension resists a tidy formula, like sovereignty and responsibility. The indicative is the foundation and guarantee of the imperative without canceling it.
-   - “Work out your salvation … for it is God who works in you, both to will and to work” (Phil 2:12–13): God’s work is no excuse for disobedience (the man waiting for God to make him want to return to his wife). All the wrong we do is our fault; all the good we do, God gets the credit.
+   - “Work out your salvation … for it is God who works in you, both to will and to work” (Phil 2:12–13): God’s work is no excuse for disobedience (for example, a man who says he is waiting for God to make him want to return to his wife). All the wrong we do is our fault; all the good we do, God gets the credit.
    - You died to sin, so don’t let sin reign (Rom 6:11–14); you died and rose with Christ, so put sin to death (Col 2:20–3:5).
 5. Six applications
    - Politics: utopian schemes such as Marxism are over-realized; quietism is under-realized. We can’t build heaven on earth, but we can make real differences.
@@ -1619,7 +1619,7 @@ It’s easy to think legalism was only a problem for first-century Pharisees, bu
 3. Four interpretations
    - Evil works produced by the law (Lloyd Gaston and a few others): unlikely, since no one argued for justification by evil works.
    - Legalism itself (Bultmann, Daniel Fuller): Bultmann even said the very desire to keep the law is sin and perfect law-keeping would still condemn because of boasting. Schreiner: works of the law may involve legalism but should not be defined as legalism.
-   - Boundary markers (Dunn, Wright): circumcision, food laws, Sabbath; Paul attacks nationalism and exclusivism, not merit. Its strength is highlighting Gentile inclusion, a real theme in Paul.
+   - Boundary markers (Dunn, Wright): circumcision, food laws, Sabbath; on this view Paul attacks nationalism and exclusivism, not merit. The view’s strength is highlighting Gentile inclusion, a real theme in Paul.
    - Everything the law commands (Schreiner, Douglas Moo, Stephen Westerholm): the deeds the whole law requires.
 4. Evidence
    - This is the likely meaning at Qumran too (though debated).
@@ -1631,7 +1631,7 @@ It’s easy to think legalism was only a problem for first-century Pharisees, bu
    - Related texts: if righteousness came through the law, Christ died for nothing (Gal 2:21); whoever is circumcised must keep the whole law (5:3); the law is not of faith but “the one who does them shall live by them” (3:12; Lev 18:5); the law was added because of transgressions and increased sin (Gal 3:19; Rom 5:20), contrary to the rabbinic saying “more Torah, more life.”
 5. Paul’s testimony (Phil 3:2–11)
    - He calls his opponents “dogs” and their circumcision “mutilation.”
-   - His confidence in the flesh included boundary markers (circumcised the eighth day, Israelite, Benjamite, Hebrew of Hebrews) but also chosen zeal: Pharisee, persecutor of the church (like Phinehas or Elijah, he thought it pleased God), blameless as to righteousness in the law.
+   - His confidence in the flesh included boundary markers (circumcised the eighth day, Israelite, Benjamite, Hebrew of Hebrews) but also chosen zeal: Pharisee, persecutor of the church (Paul thought his zeal pleased God, like the zeal of Phinehas or Elijah), blameless as to righteousness in the law.
    - He counts that righteousness of his own as loss in order to gain Christ.
 6. Theological summary
    - Works of the law means the whole law; works means everything we do.
@@ -1713,7 +1713,7 @@ I’m wired to justify myself by performance, at work, in church, even in my own
    - “Who shall bring any charge against God’s elect? It is God who justifies” (Rom 8:33).
    - Righteousness is God’s gift, not our own (Rom 10:3; Phil 3:9).
 6. Clarifications
-   - Rom 6:7 (“justified/freed from sin”) may show justification as the basis of sanctification; one slice doesn’t make a pie.
+   - Rom 6:7 (“justified/freed from sin”) may show justification as the basis of sanctification, but one verse does not settle what the word means everywhere.
    - Rom 5:19 “made righteous” carries the idea of being appointed or constituted righteous in Christ.
    - The forensic and transformative are inseparable but distinct; parallels are not equivalence.
    - Justification and sanctification must not be separated (“how I live doesn’t matter”) or merged. Christ’s righteousness is ours through union with him; Luther likened it to marriage. It is an “alien” righteousness, not our own.
@@ -1974,7 +1974,7 @@ James won’t let me settle for a faith that only agrees with the right answers.
    - This is not a call to stay in abuse; those who can get out should.
 7. Two difficult passages
    - Spirits in prison (3:18–22): one view (from Augustine) says Christ preached through Noah to Noah’s generation. Schreiner holds that the spirits are the fallen angels of Gen 6. The risen Christ “went” (the same verb as “gone into heaven” in 3:22) and proclaimed his victory over them, not the gospel.
-   - Gospel to the dead (4:6): the gospel was preached to believers who have since died. Unbelievers mocked that faith made no difference, but God will vindicate them. Neither text teaches a second chance after death (4:5).
+   - Gospel to the dead (4:6): the gospel was preached to believers who have since died. Unbelievers mocked that faith made no difference, but God will vindicate those believers. Neither text teaches a second chance after death (4:5).
 8. The land promise
    - The inheritance starts as a spiritual reality and is fulfilled in the new heavens and new earth. The promise escalates from Canaan to the whole world (Rom 4:13).
 

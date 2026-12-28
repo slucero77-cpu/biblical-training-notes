@@ -15,7 +15,7 @@
 3. Four interpretations
    - Evil works produced by the law (Lloyd Gaston and a few others): unlikely, since no one argued for justification by evil works.
    - Legalism itself (Bultmann, Daniel Fuller): Bultmann even said the very desire to keep the law is sin and perfect law-keeping would still condemn because of boasting. Schreiner: works of the law may involve legalism but should not be defined as legalism.
-   - Boundary markers (Dunn, Wright): circumcision, food laws, Sabbath; Paul attacks nationalism and exclusivism, not merit. Its strength is highlighting Gentile inclusion, a real theme in Paul.
+   - Boundary markers (Dunn, Wright): circumcision, food laws, Sabbath; on this view Paul attacks nationalism and exclusivism, not merit. The view’s strength is highlighting Gentile inclusion, a real theme in Paul.
    - Everything the law commands (Schreiner, Douglas Moo, Stephen Westerholm): the deeds the whole law requires.
 4. Evidence
    - This is the likely meaning at Qumran too (though debated).
@@ -27,7 +27,7 @@
    - Related texts: if righteousness came through the law, Christ died for nothing (Gal 2:21); whoever is circumcised must keep the whole law (5:3); the law is not of faith but “the one who does them shall live by them” (3:12; Lev 18:5); the law was added because of transgressions and increased sin (Gal 3:19; Rom 5:20), contrary to the rabbinic saying “more Torah, more life.”
 5. Paul’s testimony (Phil 3:2–11)
    - He calls his opponents “dogs” and their circumcision “mutilation.”
-   - His confidence in the flesh included boundary markers (circumcised the eighth day, Israelite, Benjamite, Hebrew of Hebrews) but also chosen zeal: Pharisee, persecutor of the church (like Phinehas or Elijah, he thought it pleased God), blameless as to righteousness in the law.
+   - His confidence in the flesh included boundary markers (circumcised the eighth day, Israelite, Benjamite, Hebrew of Hebrews) but also chosen zeal: Pharisee, persecutor of the church (Paul thought his zeal pleased God, like the zeal of Phinehas or Elijah), blameless as to righteousness in the law.
    - He counts that righteousness of his own as loss in order to gain Christ.
 6. Theological summary
    - Works of the law means the whole law; works means everything we do.

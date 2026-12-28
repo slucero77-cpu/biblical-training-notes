@@ -737,7 +737,7 @@ God has done everything for his vineyard, and he looks for fruit: justice and ri
    - Psalm 122 calls it a city “compactly built”; the higher hills all around shrink the horizon, so people felt suspicious of what came over the hill, and the city tended to be conservative compared with the open coastal plain (see Psalm 121:1; 125:2).
 3. Why David chose Jerusalem
    - Joshua killed Jerusalem’s king but did not take the city; the Jebusites held it into David’s day, and Saul never took it.
-   - It sat on the Benjamin–Judah border, which was a gesture to Saul’s tribe after seven tense years, quietly outdid Saul, and was more central for all the tribes.
+   - It sat on the Benjamin–Judah border and was more central for all the tribes. Choosing it was a gesture to Saul’s tribe after seven tense years, and taking a city that Saul never took quietly outdid him.
 4. Stories that follow the map
    - Fleeing Absalom, David went up the Mount of Olives weeping and barefoot, then down through the wilderness to the Transjordan, and later returned the same way rejoicing (2 Samuel 15:30).
    - In Ezekiel, God’s glory leaves the Holy of Holies, goes to the threshold, then the east gate, then the mountain east of the city (Ezekiel 10–11); later it returns by the east gate (Ezekiel 43).
@@ -1364,7 +1364,7 @@ Galilee’s abundance came with constant pressure from outside cultures. My life
    - Deborah and Barak gathered at Tabor against Sisera, commander for Jabin of Hazor with 900 iron chariots. A storm flooded the Kishon, chariots stuck, and Sisera fled on foot to Jael’s tent, where she killed him (Judges 4–5).
 5. The view from Nazareth
    - From Nazareth’s southern edge you see Moreh, Tabor, Gilboa, Megiddo and Carmel. Jesus may have learned Israel’s story looking at the places where it happened, from a small, sheltered village above the busy valley.
-   - At Nain, below Moreh near Shunem, Jesus raised a widow’s only son (Luke 7:11–17), echoing Elisha. Between Samaria and Galilee, in this same corridor, he healed ten lepers, and the one who returned was a Samaritan (Luke 17:11–19), echoing Naaman.
+   - At Nain, below Moreh near Shunem, Jesus raised a widow’s only son (Luke 7:11–17), echoing Elisha. Between Samaria and Galilee, in this same corridor, Jesus healed ten lepers, and the one who returned was a Samaritan (Luke 17:11–19), echoing Naaman.
 6. Omri, Ahab and the geopolitics
    - Ahab married Jezebel of Sidon, a political alliance giving the north a seaport and trade (1 Kings 16:29–33).
    - Moab paid Israel huge tribute in lambs and wool and rebelled when Ahab died (2 Kings 3:4–5); the Mesha Stele tells Moab’s side.
@@ -1418,7 +1418,7 @@ Where Baal, the storm god, should have won, the Lord sent the fire and then the 
 *Answers checked against the lecture. Personal-reflection parts of the questions have no set answer.*
 
 1. Mount Carmel, Mount Gilboa, the Hill of Moreh, Mount Tabor and the Nazareth Ridge (Gilboa and Moreh frame the Harod Valley). It is like a revolving door because it has exits in every direction: to the Acco Plain, past Shimron to the Beth Netofa Valley, around Tabor to the Sea of Galilee, down the Harod Valley, and through the Carmel passes. Whoever controls it controls the great east–west gateway and the international road.
-2. The Canaanites, whose strong cities ringed the valley. His advisors urged the wide Jokneam or Dothan passes, but he took the narrow middle Megiddo pass, where his army had to go single file, the riskiest choice. The Canaanites had guarded the other passes, so he surprised them, though his troops paused to loot and he then besieged Megiddo for weeks. He said the god Ra told him to go that way, and boasted that capturing Megiddo was capturing a thousand towns. (Personal reflection; no set answer.)
+2. The Canaanites, whose strong cities ringed the valley. Thutmose’s advisors urged the wide Jokneam or Dothan passes, but he took the narrow middle Megiddo pass, where his army had to go single file, the riskiest choice. The Canaanites had guarded the other passes, so he surprised them, though his troops paused to loot and he then besieged Megiddo for weeks. He said the god Ra told him to go that way, and boasted that capturing Megiddo was capturing a thousand towns. (Personal reflection; no set answer.)
 3. Its flat floor turned swampy in rain, so travelers kept to a low basalt rise and cities ringed the edges, each farming part of the valley (Gertrude Bell wrote of mules sinking in mud up to their ears). Modern draining has made it farmland.
 4. Canaanites saw lush Carmel as sacred, so it was the right stage for a contest with Baal, the storm god with a lightning bolt; yet the God of Israel sent the fire. Elijah told Ahab to hurry to Jezreel before the rain turned the valley floor to mud. Empowered by God, Elijah outran him, perhaps by keeping to high ground, about 17 miles.
 5. Deborah and Barak. They fought Sisera, commander for Jabin of Hazor, with 900 iron chariots. A storm flooded the Kishon and the chariots stuck in the mud, so the enemy’s strength became a weakness. Sisera fled on foot to Jael’s tent, where she killed him.
@@ -1448,7 +1448,7 @@ Where Baal, the storm god, should have won, the Lord sent the fire and then the 
    - In the first century the shore is crowded: Tiberias, being built by Herod Antipas and named for the emperor; Capernaum; Bethsaida (a fishing village later a Greek city); Hippos (Susita), a Decapolis city on a hill; Magdala; Chorazin; and Kursi, perhaps where the pigs ran into the sea. By then the international road ran around the north shore.
 5. Capernaum
    - Right on the water near the road: fishermen, basalt houses, and large basalt olive crushers and grain mills, probably made for export.
-   - Jesus’s warning about a heavy millstone (literally a donkey-turned millstone) would have pointed at objects they saw daily (Matthew 18:6).
+   - Jesus’s warning about a heavy millstone (literally a donkey-turned millstone) would have pointed at objects his listeners saw daily (Matthew 18:6).
    - The white limestone synagogue (about the 4th century) stands on basalt foundations with first-century coins beneath, likely the synagogue where Jesus taught, which a centurion helped fund (Luke 7:5). A church built on stilts preserves what was likely Peter’s house.
    - Capernaum sat at a border, so tax collectors were there, like Matthew (Matthew 9:9).
 6. Three worlds around one lake
@@ -1691,7 +1691,7 @@ The Spirit came the way God came at Sinai, and the same God who once gave the la
    - “Much grass”: the late rains had made the hills briefly green.
    - Twelve baskets left over recall the twelve tribes fed with manna in the wilderness; the crowd made that connection, leading to Jesus’s teaching “I am the bread of life.”
 2. Feeding the 4,000 (Mark 8:1–10)
-   - After the demoniac and Jesus’s return to the Decapolis (Mark 5; 7:31), Jesus again fed a hungry crowd in a desolate place.
+   - Jesus had healed a demoniac in the Decapolis (Mark 5). When he returned there (7:31), he again fed a hungry crowd in a desolate place.
    - The setting is Gentile, without Israelite stories underneath, so the symbolism differs.
    - Seven loaves and seven baskets: Jews spoke of the nations as “the seven nations,” after Deuteronomy 7:1.
    - Jesus provided for Gentiles with the same abundance he showed in Jewish Galilee.

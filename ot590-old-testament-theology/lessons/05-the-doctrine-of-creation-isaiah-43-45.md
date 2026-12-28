@@ -30,7 +30,7 @@
    - Every knee will bow (45:23); God will make new heavens and earth (65:17)
    - Pastors should lay this foundation in teaching before tragedy strikes
 5. Questions raised by openness theology
-   - Does knowing mean causing? Some Calvinists say yes; Wesleyans say God sees all from eternity without causing it; openness theologians agree with the first view and so deny full foreknowledge
+   - Does knowing mean causing? Some Calvinists say yes; Wesleyans say God sees all from eternity without causing it; openness theologians agree that knowing means causing, and so deny full foreknowledge
    - Does prayer change things? Most biblical prayers are praise and lament, trusting the God who has acted before
    - Passages where God “relents” use the Hebrew nacham, not the usual word for human repentance, and are few against many others
    - Pastoral concern: “God could not do anything” is no more comforting than a glib “It was God’s will”

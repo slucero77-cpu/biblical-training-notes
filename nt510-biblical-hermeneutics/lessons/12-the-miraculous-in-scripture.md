@@ -34,7 +34,7 @@
    - Rightly: interpret by grammar and the meaning of words in their day
    - Decisively: history is a closed continuum, so there are no miracles; the conclusion is fixed before reading
    - He mocks Paul’s use of “do not muzzle the ox” (1 Cor 9:9), missing that it is a valid implication
-   - The Stuhlmacher and Käsemann story: openness to the text versus a closed system
+   - When Peter Stuhlmacher succeeded his teacher Ernst Käsemann, a leading follower of Bultmann, he called in his opening address for openness to what the text says, instead of a closed system that rules out miracles in advance
 
 ## Key terms
 

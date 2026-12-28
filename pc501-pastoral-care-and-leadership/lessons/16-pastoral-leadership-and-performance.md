@@ -17,7 +17,7 @@
    - The results may be uncomfortable to face.
 3. Reasons for metrics
    - The church has a business side: audits, finances and procedures; without standards decline is likely, and decline is not inevitable.
-   - If people pour themselves into “soles” at a shoe company, how much more for “souls”?
+   - If people at a shoe company give their all for the “soles” of shoes, how much more should the church give its all for “souls”?
    - Some things can and must be measured: giving, attendance, baptisms, membership; we measure what we value.
    - Scripture validates it: a book called Numbers, the parable of the talents (Matt 25:14–30), and a coming judgment seat (2 Cor 5:10).
    - Effective ministry needs data: for example, how many visitors return, not just how many come.

@@ -21,8 +21,8 @@
    - Thanksgiving for Philemon’s love that has “refreshed the hearts of the saints” (4–7).
    - Paul could command, but appeals for love’s sake (8–9), building up to the request in verse 17.
    - A pun: Onesimus (“useful”) was once useless but is now truly useful (11).
-   - “I am sending you my very heart”; perhaps he was parted for a while so you might have him back forever, no longer as a slave but as a beloved brother (12–16).
-   - The request: receive him as you would receive me; charge any debt to my account (17–19). Philemon owes Paul his very self.
+   - “I am sending you my very heart”; perhaps Onesimus was parted from Philemon for a while so that Philemon might have him back forever, no longer as a slave but as a beloved brother (12–16).
+   - The request: receive Onesimus as you would receive Paul himself, and charge any debt he owes to Paul’s account (17–19). Philemon owes Paul his very self.
    - “Refresh my heart in Christ”; Paul is confident Philemon will do even more than asked, and asks for a guest room (20–22).
    - Greetings and benediction (23–25).
 4. Why didn’t Paul condemn slavery?

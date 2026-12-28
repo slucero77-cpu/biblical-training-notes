@@ -16,7 +16,7 @@
    - “Not peace but a sword” (Matt 10:34–37): the context shows division within families, not violence
 2. Test 7: it was not literally fulfilled
    - “Not one stone left on another” (Mark 13:2): some Herodian stones still stand at the Western Wall, but in AD 70 no one doubted Jesus’ words; rubble filled a valley
-   - “Ask and it will be given” (Matt 7:7–8): not every prayer is granted (Stein’s joke about a mission to the rich in Monaco); James 4:3 notes wrong motives
+   - “Ask and it will be given” (Matt 7:7–8): not every prayer is granted (Stein jokes about his unanswered prayers for money to be a missionary to the rich in Monaco); James 4:3 notes wrong motives
    - Listing exceptions would shift attention to them; Stein’s promise to his kids that they could order “anything” (at McDonald’s)
 3. Test 8: literal obedience wouldn’t achieve the goal
    - Plucking out the right eye (Matt 5:29–30) wouldn’t stop lust; the point is that no sin is worth hell

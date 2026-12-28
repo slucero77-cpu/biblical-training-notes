@@ -25,7 +25,7 @@
    - First half: he asks for wisdom; judges between two mothers; administers wisely; builds two houses (palace and temple); dedication with prayer and feast (1 Kings 8).
    - Second half: God warns him (1 Kings 9:4–9), anticipating 2 Kings 17; the Queen of Sheba; Solomon as collector of wisdom; then the decline (1 Kings 11).
    - He breaks all three restrictions of Deut 17: horses from Egypt (1 Kings 10:26–29), vast wealth (10:23) and 700 wives and 300 concubines who turned his heart to idols. Knowing the content isn’t the same as being changed by it.
-   - Born of David’s sin with Bathsheba and building on the census site: God turns catastrophe into blessing.
+   - God turns catastrophe into blessing: Solomon is the son of David and Bathsheba, whose marriage began in sin, and he builds the temple on the site David bought after his sinful census.
 6. Jeroboam and the divided kingdom
    - Ahijah tears his new garment into twelve pieces: ten tribes for Jeroboam, one kept “for the sake of David” (1 Kings 11:29–39). Solomon seeks to kill Jeroboam, who flees to Egypt, as David fled from Saul.
    - Offered a sure house like David’s, Jeroboam sets up two golden calves (Bethel and Dan).

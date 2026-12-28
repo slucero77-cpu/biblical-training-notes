@@ -12,7 +12,7 @@
    - Paul and Barnabas split sharply over John Mark; Barnabas and Mark go to Cyprus, Paul and Silas overland.
    - The rift healed later: Mark is with Paul in Rome and “useful” to him (Col 4:10; 2 Tim 4:11).
 2. Timothy circumcised (16:1–3)
-   - Not under pressure (Paul resisted that with Titus), but for the mission: since circumcision is irrelevant to salvation, removing it as a distraction in synagogues kept the focus on the gospel.
+   - Not under pressure (Paul resisted that with Titus), but for the mission: circumcision has nothing to do with salvation, but an uncircumcised coworker would have been a distraction in the synagogues. Circumcising Timothy kept the focus on the gospel.
 3. The call to Macedonia
    - The Spirit blocked Asia and Bithynia; at Troas, a vision of a man of Macedonia. The first “we” section begins (16:10).
 4. Philippi
