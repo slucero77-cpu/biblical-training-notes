@@ -24,7 +24,7 @@
    - Proverbs knows a real conflict with mockers and fools (1:22). Easy talk of coexistence can be naive. Our struggle is ultimately against spiritual forces (Eph 6:11–17); an empty house invites worse spirits (Matt 12:43–45).
    - The wise restrain evil by punishing wrongdoers: “flog a mocker, and the simple will learn prudence” (19:25).
 5. Non-involvement is a vote for the wicked (24:10–12)
-   - “Rescue those being led away to death.” Claiming “we knew nothing” hides personal guilt in group indifference; the God who weighs hearts knows and will repay. Ordinary citizens who claimed ignorance of atrocities under totalitarian regimes illustrate it.
+   - “Rescue those being led away to death.” Claiming “we knew nothing” hides personal guilt in group indifference; the God who weighs hearts knows and will repay. Waltke’s example is the people in Germany who said they knew nothing about what was happening to the Jews.
    - The LORD guards the lives of those who guard others’ lives.
    - “Bad officials are elected by good citizens who do not vote” (George Jean Nathan). Those who refuse to participate end up governed by their inferiors (attributed to Plato).
 6. Future generations, apostolic teaching, rising hostility

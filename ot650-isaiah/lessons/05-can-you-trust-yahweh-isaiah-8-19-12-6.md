@@ -31,7 +31,7 @@
    - Assyria, Israel and Aram are not the issue; coming to terms with God and his moral law is.
 4. Assyria judged (10:5–34)
    - “Woe to Assyria, the rod of my anger.” God sends Assyria to discipline a godless nation, but Assyria intends only to destroy.
-   - The tool is subject to the same law. Assyria, which dominated the region for some three centuries, vanished within about 25 years (by 609 BC). God rules the nations.
+   - The tool is subject to the same law. Assyria, which dominated the region for some three centuries, vanished within about 25 years (by 605 BC). God rules the nations.
    - Assyria boasts that it gathered nations like eggs from a nest; God will fell its proud forest.
 5. The shoot from the stump of Jesse (ch. 11)
    - From the burned stumps of 6:13 comes a tender shoot: God builds his kingdom from weakness.

@@ -25,7 +25,7 @@
    - **Egypt’s conversion (19:18–25):** Five cities will speak “the language of Canaan” and swear allegiance to the Lord; an altar in Egypt; the Lord strikes and heals; a highway joins Egypt and Assyria in worship. “Blessed be Egypt my people, Assyria the work of my hands, and Israel my inheritance.” North Africa became an early center of Christianity; Origen of Alexandria compiled his six-column Bible comparing Hebrew and Greek, an illustration of what this foresees.
    - **A caution:** prophecy is not for building timetables. When Egypt made peace with Israel, some predicted Iran would follow; it did not. We recognize fulfillments when they come and meanwhile walk confidently, knowing God holds the future.
 3. Isaiah stripped and barefoot (ch. 20)
-   - In the year Sargon’s commander captured Ashdod (711 BC), Isaiah went stripped and barefoot (probably in a loincloth) for three years as a sign against Egypt and Cush. God’s servants are not exempt from humiliation for the sake of others, as the cross supremely shows.
+   - In the year Sargon’s commander captured Ashdod, Isaiah went stripped and barefoot (probably in a loincloth) for three years as a sign against Egypt and Cush. God’s servants are not exempt from humiliation for the sake of others, as the cross supremely shows.
    - Egypt was then ruled by a Cushite (Ethiopian) dynasty that had become more Egyptian than the Egyptians. Assyria would lead Egyptians and Cushites away as captives, stripped and shamed.
    - **Shame** in the Old Testament is the result of failed trust: sitting in a chair that collapses. “Do not let me be put to shame” means “Do not let my trust fail.”
    - When Ashdod’s king fled to Egypt, Egypt handed him back to Assyria. “See what has happened to those we relied on… how then can we escape?”
@@ -42,7 +42,7 @@
 - **Language of Canaan:** Hebrew; five Egyptian cities speaking it pictures Egypt’s turning to the Lord (19:18).
 - **Highway (Egypt–Assyria):** Isaiah’s picture of former enemies united in worshiping God (19:23).
 - **Origen’s Hexapla:** A six-column Bible from Alexandria comparing the Hebrew and Greek texts.
-- **Ashdod (711 BC):** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability.
+- **Ashdod:** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability.
 - **Shame:** In the Old Testament, the disgrace of trust that fails.
 
 ## Scripture references
