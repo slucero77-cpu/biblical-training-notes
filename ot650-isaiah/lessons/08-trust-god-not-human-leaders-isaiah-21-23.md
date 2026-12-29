@@ -25,7 +25,7 @@
    - **Eliakim** receives the robe, authority and “the key of the house of David; he shall open and none shall shut” (22:22), echoed in Jesus’ words to Peter (Matthew 16:19) and of himself (Revelation 3:7). He will be a peg in a sure place…
    - …yet the peg will give way (22:25) when the whole family’s weight is hung on it. We expect human leaders to do what only God can do, and they break. Churches that place impossible demands on pastors share responsibility when they fall.
 4. Tyre, the wealth of the nations (ch. 23)
-   - Tyre and Sidon, backed by the Lebanon range, faced west across the Mediterranean, founding colonies such as Carthage. Phoenicians may even have sailed around Africa about 600 BC for Egypt.
+   - Tyre and Sidon, backed by the Lebanon range, faced west across the Mediterranean, and their ships traded as far as Tarshish (Spain). Phoenicians may even have sailed around Africa about 600 BC for Egypt.
    - “Wail, ships of Tarshish” (heavy cargo ships from Spain): returning sailors hear at Cyprus that their home port is gone. Egypt mourns, for Tyre carried its grain (compare Paul’s Alexandrian grain ship, Acts 27:6).
    - Tyre’s island citadel resisted Assyria and Nebuchadnezzar until Alexander built a causeway to it.
    - “Who has planned this?” The Lord of hosts, “to defile the pride of all glory” (23:8–9).

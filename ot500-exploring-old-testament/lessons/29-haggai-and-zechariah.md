@@ -14,7 +14,7 @@
    - Encouragement for two leaders: Zerubbabel the governor (a descendant of David) and Joshua (Jeshua) the high priest.
    - Content: problems will continue until the temple is rebuilt; the new temple’s future glory (fulfilled when Christ came to it, John 1:14); how easily sin defiles while holiness does not spread on its own (2:10–14); God’s power over the nations, with Zerubbabel as his “signet ring” (2:23).
 2. Why so much encouragement?
-   - Zerubbabel and Joshua began rebuilding in 536 BC (Ezra 3), with weeping and shouts of joy, but quit when opposition came (Ezra 4).
+   - Zerubbabel and Joshua began rebuilding in 538 BC (Ezra 3), with weeping and shouts of joy, but quit when opposition came (Ezra 4).
    - Eighteen years later, people were reluctant to follow leaders who had failed, so God publicly endorsed them through his prophets.
    - God sometimes chooses past failures for his work.
 3. Themes in Haggai
@@ -25,7 +25,7 @@
 4. Why 520 BC?
    - After Cyrus’s death and years of turmoil, Darius I (from 522) crushed rebellions and stabilized the empire. Strong central control kept Judah’s neighbors from stopping the work by force, and Darius confirmed the Jews’ right to build (Ezra 5–6).
 5. Orienting data for Zechariah
-   - Haggai’s friend and fellow prophet in Jerusalem (Ezra 5:1), but his ministry runs later (to about 500 BC) and is far more apocalyptic, especially chapters 1–8.
+   - Haggai’s friend and fellow prophet in Jerusalem (Ezra 5:1), but his ministry runs later (to about 500 BC) and is far more apocalyptic, especially the first nine chapters.
    - Emphases: rebuild the temple by 516 BC; support Zerubbabel and Joshua; God’s certain victory; the Messiah’s triumph, including his coming, his piercing and his reign.
 6. Zechariah’s eight night visions (1–6)
    - Horsemen report a world at rest: the time for blessing has come.

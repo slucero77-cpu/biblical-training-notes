@@ -379,7 +379,7 @@ Ahaz covered unbelief with pious words. I can do the same, calling my self-relia
    - Assyria, Israel and Aram are not the issue; coming to terms with God and his moral law is.
 4. Assyria judged (10:5–34)
    - “Woe to Assyria, the rod of my anger.” God sends Assyria to discipline a godless nation, but Assyria intends only to destroy.
-   - The tool is subject to the same law. Assyria, which dominated the region for some three centuries, vanished within about 25 years (by 609 BC). God rules the nations.
+   - The tool is subject to the same law. Assyria, which dominated the region for some three centuries, vanished within about 25 years (by 605 BC). God rules the nations.
    - Assyria boasts that it gathered nations like eggs from a nest; God will fell its proud forest.
 5. The shoot from the stump of Jesse (ch. 11)
    - From the burned stumps of 6:13 comes a tender shoot: God builds his kingdom from weakness.
@@ -541,7 +541,7 @@ The nations of Isaiah’s day looked permanent; their ruins now lie in museums. 
    - **Egypt’s conversion (19:18–25):** Five cities will speak “the language of Canaan” and swear allegiance to the Lord; an altar in Egypt; the Lord strikes and heals; a highway joins Egypt and Assyria in worship. “Blessed be Egypt my people, Assyria the work of my hands, and Israel my inheritance.” North Africa became an early center of Christianity; Origen of Alexandria compiled his six-column Bible comparing Hebrew and Greek, an illustration of what this foresees.
    - **A caution:** prophecy is not for building timetables. When Egypt made peace with Israel, some predicted Iran would follow; it did not. We recognize fulfillments when they come and meanwhile walk confidently, knowing God holds the future.
 3. Isaiah stripped and barefoot (ch. 20)
-   - In the year Sargon’s commander captured Ashdod (711 BC), Isaiah went stripped and barefoot (probably in a loincloth) for three years as a sign against Egypt and Cush. God’s servants are not exempt from humiliation for the sake of others, as the cross supremely shows.
+   - In the year Sargon’s commander captured Ashdod, Isaiah went stripped and barefoot (probably in a loincloth) for three years as a sign against Egypt and Cush. God’s servants are not exempt from humiliation for the sake of others, as the cross supremely shows.
    - Egypt was then ruled by a Cushite (Ethiopian) dynasty that had become more Egyptian than the Egyptians. Assyria would lead Egyptians and Cushites away as captives, stripped and shamed.
    - **Shame** in the Old Testament is the result of failed trust: sitting in a chair that collapses. “Do not let me be put to shame” means “Do not let my trust fail.”
    - When Ashdod’s king fled to Egypt, Egypt handed him back to Assyria. “See what has happened to those we relied on… how then can we escape?”
@@ -558,7 +558,7 @@ The nations of Isaiah’s day looked permanent; their ruins now lie in museums. 
 - **Language of Canaan:** Hebrew; five Egyptian cities speaking it pictures Egypt’s turning to the Lord (19:18).
 - **Highway (Egypt–Assyria):** Isaiah’s picture of former enemies united in worshiping God (19:23).
 - **Origen’s Hexapla:** A six-column Bible from Alexandria comparing the Hebrew and Greek texts.
-- **Ashdod (711 BC):** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability.
+- **Ashdod:** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability.
 - **Shame:** In the Old Testament, the disgrace of trust that fails.
 
 ### Scripture references
@@ -612,7 +612,7 @@ The news can feel like the whole of reality, a stage of raging nations. Isaiah l
    - **Eliakim** receives the robe, authority and “the key of the house of David; he shall open and none shall shut” (22:22), echoed in Jesus’ words to Peter (Matthew 16:19) and of himself (Revelation 3:7). He will be a peg in a sure place…
    - …yet the peg will give way (22:25) when the whole family’s weight is hung on it. We expect human leaders to do what only God can do, and they break. Churches that place impossible demands on pastors share responsibility when they fall.
 4. Tyre, the wealth of the nations (ch. 23)
-   - Tyre and Sidon, backed by the Lebanon range, faced west across the Mediterranean, founding colonies such as Carthage. Phoenicians may even have sailed around Africa about 600 BC for Egypt.
+   - Tyre and Sidon, backed by the Lebanon range, faced west across the Mediterranean, and their ships traded as far as Tarshish (Spain). Phoenicians may even have sailed around Africa about 600 BC for Egypt.
    - “Wail, ships of Tarshish” (heavy cargo ships from Spain): returning sailors hear at Cyprus that their home port is gone. Egypt mourns, for Tyre carried its grain (compare Paul’s Alexandrian grain ship, Acts 27:6).
    - Tyre’s island citadel resisted Assyria and Nebuchadnezzar until Alexander built a causeway to it.
    - “Who has planned this?” The Lord of hosts, “to defile the pride of all glory” (23:8–9).
@@ -1010,7 +1010,7 @@ Hezekiah’s prayer gives me a model: I can spread my troubles before the living
    - **Style** is simpler in 40–55 and some vocabulary differs, perhaps because Isaiah is old and his vision unprecedented; yet much rare vocabulary appears in both halves, and “the Holy One of Israel” is evenly divided.
    - **The trial of the gods** (chs. 41–48): God challenges the idols to predict the future and calls Israel his witnesses. If none of it was written in advance, the argument collapses.
 3. The century of upheaval (about 625–525 BC)
-   - Assyria reached its height (even conquering Egypt), then fell within a generation: Babylon and the Medes destroyed its great cities by 612, and Nebuchadnezzar crushed its last army and its Egyptian allies at Carchemish in 605.
+   - Assyria reached its height (even conquering Egypt), then fell within a generation: Babylon and the Medes destroyed its great cities, and Nebuchadnezzar crushed its last army and its Egyptian allies in 605.
    - Judah: Josiah died at Megiddo opposing Egypt (609); Jehoiakim, a political opportunist, switched from Egypt to Babylon, then rebelled. Babylon used Assyria’s three-step policy: tribute, then surrender with heavier tribute, then destruction.
    - Jerusalem surrendered in 597; 18-year-old Jehoiachin, the last legitimate Davidic king before Jesus, was exiled with Ezekiel and others. Zedekiah, ruling by poll, rebelled, and Jerusalem and the temple fell in 586.
    - Babylon was largely Nebuchadnezzar’s empire; after his death it weakened, and the Persians under Cyrus took Babylon in 539.
@@ -1061,7 +1061,7 @@ When I feel like the exiles, saying “my way is hidden from the Lord,” chapte
 
 1. He had seen the northern exile and the crisis of faith it caused, and he knew by inspiration that Judah would also go into exile. Speaking directly to those future exiles prepared them to survive, and it completed the book’s theology by showing God’s trustworthiness in a new situation.
 2. The superscription presents the whole book as Isaiah’s; chapters 40–66 lack the historical references an exilic author would include; Cyrus’s name is given as deliberate prediction; shared rare vocabulary and the even distribution of “the Holy One of Israel” point to one mind; and the trial of the gods depends on genuine prediction.
-3. Assyria peaked and then fell to Babylon and the Medes (by 612–605). Babylon under Nebuchadnezzar subdued Judah; Jerusalem surrendered in 597 (Jehoiachin exiled) and was destroyed in 586 after Zedekiah’s revolt. After Nebuchadnezzar, Babylon weakened and fell to Cyrus of Persia in 539, who allowed exiles to return.
+3. Assyria peaked and then fell to Babylon and the Medes (by 605). Babylon under Nebuchadnezzar subdued Judah; Jerusalem surrendered in 597 (Jehoiachin exiled) and was destroyed in 586 after Zedekiah’s revolt. After Nebuchadnezzar, Babylon weakened and fell to Cyrus of Persia in 539, who allowed exiles to return.
 4. Does God want to deliver us? Yes: “Comfort my people”; he is coming on a highway like a shepherd (40:1–11). Can he? Yes: he measures the oceans, creates and names the stars, and nothing compares to him (40:12–26). Will he? Yes: he gives strength to those who wait for him (40:27–31).
 5. The nation is a rebellious, blind servant that experiences deliverance and is called to witness; the individual Servant is obedient and suffers to deliver them. The illustration shows that sin’s consequences cannot simply be ignored: when we jump, someone must hit the bottom, and God’s Son took that fall for us.
 6. Those who wait for (trust) the Lord receive renewed strength. Soaring and running come occasionally, but the daily need is to walk faithfully and not faint, which God sustains.
@@ -1642,7 +1642,7 @@ Key terms from all 20 lessons, alphabetical. Numbers in brackets are the lessons
 - **Apocalyptic literature:** Mostly Second Temple writings using codes and secret knowledge, pessimistic about history. \[9\]
 - **Ariel:** A name for Jerusalem playing on “lion/city of God” and “altar hearth.” \[10\]
 - **Arm of the Lord:** God’s saving power, identified with the Servant (51:5, 9; 52:10; 53:1). \[16, 17\]
-- **Ashdod (711 BC):** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability. \[7\]
+- **Ashdod:** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability. \[7\]
 - **Atonement (here):** God’s removal of guilt and wiping out of sin. \[3\]
 - ***‘Awon* (iniquity):** The objective reality and consequence of sin, which must be dealt with. \[2\]
 - **Banner:** A signal flag God raises to summon nations, a recurring image in Isaiah. \[2, 5, 19\]

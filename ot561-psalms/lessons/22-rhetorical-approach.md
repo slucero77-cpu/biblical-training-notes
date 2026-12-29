@@ -32,7 +32,7 @@
    - Concentric (A B C / C’ B’ A’): like the tide coming in and going out.
    - Chiastic (A B C X C’ B’ A’): like ripples from a stone, with the pivot at the center (Ps 92).
    - Elijah at Horeb (1 Kgs 19): wind, earthquake, and fire (God not in them) match the destructive work of Hazael, Jehu, and Elisha; the “sound of silence” matches the quiet seven thousand who never bowed to Baal.
-   - Solomon’s reign (1 Kgs 1–11): prophets frame it; security established vs. threats raised (Hadad, Rezon, Jeroboam); early promise vs. tragic failure (foreign wives); gifts used for people vs. for himself. The pivot (7:1–12): he paused the temple to build his own palace, putting his house before God’s.
+   - Solomon’s reign (1 Kgs 1–11): prophets frame it; security established vs. threats raised (1 Kgs 11:14–25); early promise vs. tragic failure (foreign wives); gifts used for people vs. for himself. The pivot (7:1–12): he paused the temple to build his own palace, putting his house before God’s.
 7. Other techniques
    - Janus: a unit looking both back and ahead (Ps 23:4).
    - Shift in person, generalization (moving to the specific or the comprehensive).

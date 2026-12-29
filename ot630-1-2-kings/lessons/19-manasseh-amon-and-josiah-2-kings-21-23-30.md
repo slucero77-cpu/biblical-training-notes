@@ -9,7 +9,7 @@
 ## Outline
 
 1. Manasseh, the worst of Judah’s kings (2 Kgs 21:1–18)
-   - He reigns about 55 years (697–642), likely starting as coregent; why Hezekiah’s son was so different we are not told.
+   - He reigns from 696 to 642, possibly starting as coregent; why Hezekiah’s son was so different we are not told.
    - He follows the “detestable practices” (abominations, things contrary to God’s design) of the nations: rebuilds the high places, sets up Baal altars and an Asherah pole, worships the starry hosts in the temple courts, burns his son, and uses divination and mediums.
    - We cling to sins that have already proven deadly because surrender and trust feel frightening and control feels safe.
    - He leads Judah to do more evil than the nations God drove out: those who once knew the Lord can fall further than those who never did (compare Heb 6:4–6).

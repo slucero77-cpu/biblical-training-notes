@@ -45,7 +45,7 @@
 
 ## Key terms
 
-- **Second Temple Judaism:** Judaism from the rebuilding of the temple (about 516 BC) to its destruction in AD 70.
+- **Second Temple Judaism:** Judaism from the rebuilding of the temple after the exile to its destruction in AD 70.
 - **Antiochus IV Epiphanes:** Seleucid king who defiled the temple in 167 BC and persecuted faithful Jews.
 - **Maccabees / Hasmoneans:** The family that led the revolt against Antiochus and ruled as priest-kings.
 - **Hanukkah:** The Feast of Dedication celebrating the temple’s rededication in 164 BC (John 10:22).

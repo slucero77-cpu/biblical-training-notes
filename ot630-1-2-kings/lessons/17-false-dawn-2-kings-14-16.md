@@ -19,11 +19,11 @@
    - Kings adds only that the LORD struck him with leprosy and he lived in a separate house while his son Jotham governed. Chronicles explains why: he tried to burn incense in the temple, a priest’s role.
    - The success of Jeroboam II and Uzziah came because Assyria was quiet from about 800 to 745, possibly in part because of Jonah’s ministry to Nineveh. “Only what’s done for God will last.”
 3. Israel comes apart (2 Kgs 15:8–31)
-   - Zechariah, son of Jeroboam II, reigns six months and is killed by Shallum; Shallum lasts one month before Menahem of Tirzah kills him.
+   - Zechariah, son of Jeroboam II, reigns only a few months and is killed by Shallum; Shallum lasts one month before Menahem of Tirzah kills him.
    - Menahem is brutal (he sacked Tiphsah). From about 750 to 722 only one king of Israel succeeds his father; the rest take the throne by murder.
    - Pekah seems to have ruled east of the Jordan as a rival from the start: in effect an ongoing civil war.
 4. Tiglath-pileser III (“Pul”) and Assyria’s three steps
-   - From 745 a line of aggressive Assyrian kings drives toward Egypt (conquered about 670).
+   - From 745 a line of aggressive Assyrian kings drives toward Egypt.
    - Menahem pays 1,000 talents of silver, raised by taxing every wealthy man 50 shekels.
    - Assyria’s pattern: (1) demand alliance and tribute; (2) after a revolt, accept surrender and raise the tribute; (3) after a second revolt, destroy the nation, install a governor and raise tribute again.
    - Pekahiah, Menahem’s son, “did not turn away from the sins of Jeroboam... which he made Israel commit”: leaders answer for where they lead others.

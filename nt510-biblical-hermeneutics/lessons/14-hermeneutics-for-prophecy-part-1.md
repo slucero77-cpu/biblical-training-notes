@@ -16,7 +16,7 @@
 2. The rule stated outright
    - The potter and the clay (Jer 18:5–11): God relents from judgment when a nation turns, and from blessing when it turns to evil
    - Jonah fled because he knew God is gracious and quick to relent (Jonah 4:2), and he wanted brutal Assyria judged
-   - Micah 3:12: Jerusalem’s threatened ruin was delayed when Hezekiah’s people repented (Jer 26:18–19)
+   - Micah 3:12: Jerusalem’s threatened ruin did not come then, because the people repented
    - Ahab humbles himself and the disaster is postponed (1 Kings 21:20–29)
 3. Does God change his mind?
    - God knows all things; “he relented” describes his action from our human point of view

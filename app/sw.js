@@ -1,4 +1,4 @@
-const CACHE='study-notes-v83';
+const CACHE='study-notes-v85';
 // The Bible text never changes between app updates, so it has its own cache that updates leave alone. Raise the number only if bsb/ is rebuilt.
 const BIBLE='bible-bsb-1';
 const ASSETS=['./','index.html','data.js','manifest.webmanifest','icon-v3-192.png','icon-v3-512.png','apple-touch-icon-v3.png'];

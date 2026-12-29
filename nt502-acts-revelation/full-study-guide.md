@@ -1115,7 +1115,7 @@ Paul’s letters were real messages to real churches he loved. When I read them,
 
 - **Parousia:** The coming (return) of Christ.
 - **Dead in Christ:** Believers who have died; they will be raised first at Christ’s return.
-- **Caught up:** Living believers taken up to meet the Lord (Latin rapiemur, source of “rapture”).
+- **Caught up:** Living believers taken up to meet the Lord.
 - **Undesigned coincidence:** An incidental agreement between Acts and Paul’s letters that supports both.
 - **Silvanus:** Latin form of Silas, co-sender of the letter.
 
@@ -3997,7 +3997,7 @@ Key terms from all 59 lessons, alphabetical. Numbers in brackets are the lessons
 - **Canon:** The recognized collection of authoritative books of Scripture. \[58\]
 - **Catholic Epistles:** The “general” letters (James, 1–2 Peter, 1–3 John, Jude) written to the wider church; “catholic” means universal. \[1\]
 - **Catholic (general) letters:** Letters addressed broadly rather than to one church: James, Peter, John, Jude. \[59\]
-- **Caught up:** Living believers taken up to meet the Lord (Latin rapiemur, source of “rapture”). \[18\]
+- **Caught up:** Living believers taken up to meet the Lord. \[18\]
 - **Cenchreae:** Corinth’s eastern port. \[26\]
 - **Centurion:** Roman officer over about 100 soldiers. \[13\]
 - **Cerinthus:** Early heretic who taught that the divine Christ came upon Jesus at baptism and left before the crucifixion. \[51\]

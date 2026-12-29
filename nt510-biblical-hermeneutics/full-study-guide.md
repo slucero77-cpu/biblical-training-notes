@@ -75,7 +75,7 @@ This guide follows Dr. Stein’s 37 lectures on how to interpret the Bible: how 
 6. William Tyndale
    - Produced the first printed English New Testament (1526), printed in Worms, Germany.
    - Its Lutheran sympathies showed: “repentance” (not “do penance”), “congregation” (not “church”), “elder” (not “priest”), and Luther’s order for the last books (Hebrews, James, Jude, Revelation).
-   - Church leaders tried to buy up and burn every copy; of thousands printed, only a few survive.
+   - Church leaders tried to destroy every copy; of about 18,000 printed, only two survive.
    - Kidnapped in Antwerp and executed at Vilvoorde (1536); his last words were a prayer that God would open the king of England’s eyes.
    - A master of Greek and Hebrew and of clear English: about 90% of the King James New Testament is his wording.
 7. Miles Coverdale
@@ -151,7 +151,7 @@ People died so I could read the Bible in my own language, and I often leave it c
    - Modern committees add English stylists, then recheck their changes against the original. In 1611 the scholars were also the literary masters.
    - About 90% of its New Testament is Tyndale. Its main later change (1769) updated spelling.
 7. Catholic English Bibles
-   - Catholics needed an English Bible without anti-papal notes: the Douay-Rheims (New Testament at Rheims, 1582; Old Testament at Douay, 1609–10).
+   - Catholics needed an English Bible without anti-papal notes: the Douay-Rheims (New Testament at Rheims, Old Testament at Douay; published 1609–10).
    - Translated from the Vulgate, because the Council of Trent (1546) made the Vulgate the authoritative text. Revised in 1749–52; modern Catholic translations use Greek and Hebrew.
 8. The family tree and modern versions
    - From Tyndale come Coverdale, Matthew, the Great Bible, Geneva, Bishops’, KJV, the English Revised (1881), American Standard (1901), RSV, NRSV and NASB.
@@ -978,7 +978,7 @@ Proverbs give me wise patterns for life, not formulas that force God’s hand. I
 2. The rule stated outright
    - The potter and the clay (Jer 18:5–11): God relents from judgment when a nation turns, and from blessing when it turns to evil
    - Jonah fled because he knew God is gracious and quick to relent (Jonah 4:2), and he wanted brutal Assyria judged
-   - Micah 3:12: Jerusalem’s threatened ruin was delayed when Hezekiah’s people repented (Jer 26:18–19)
+   - Micah 3:12: Jerusalem’s threatened ruin did not come then, because the people repented
    - Ahab humbles himself and the disaster is postponed (1 Kings 21:20–29)
 3. Does God change his mind?
    - God knows all things; “he relented” describes his action from our human point of view
@@ -2124,7 +2124,7 @@ Suffering for Christ is not just something to endure; it is a gift of grace. And
 2. Romans 4 says Abraham was justified by faith, not works (also 3:28), while James 2:21, 24 says Abraham was justified by works and not by faith alone. But they use the words differently: James’s dead “faith” is mere belief without works, like demons’, and his “works” are acts of love (feeding the needy, Abraham offering Isaac, Rahab); Paul’s “works” are works of the law that earn boasting (circumcision, the law’s demands, religious calendars), and his “faith” is trust that works through love (Gal 5:6). So they agree. (The rest is personal reflection.)
 3. Norms of language are the range of possible meanings a word has; norms of utterance are the specific meaning the author gave it in this text. We move from the range to the author’s own use, especially in letters, where an author like Paul has several writings showing how he uses his terms, and the same word can mean different things in different authors (e.g. “faith” and “works”).
 4. Work from the closest to the farthest context: the same sentence, paragraph, chapter and book; the author’s other writings; other NT writers; the Septuagint; the early church fathers; and last, classical Greek writers. The closer the source, the more certain the meaning.
-5. Look for words that occur frequently (e.g. “reckon/credit” about 11 times in Romans 4), words on which the sentence hinges (e.g. “grace” in Eph 2:8), and words the author defines (e.g. “the gospel” in 1 Cor 15:1–5).
+5. Look for words that occur frequently (e.g. “reckon/credit” in Romans 4), words on which the sentence hinges (e.g. “grace” in Eph 2:8), and words the author defines (e.g. “the gospel” in 1 Cor 15:1–5).
 6. A concordance shows how the author and his contemporaries actually used the word in context at that time (synchronic), the meaning we want. Etymology shows root meanings or history (diachronic), which speakers don’t use and which can mislead (e.g. “nice,” “let”).
 
 ## Lesson 31: Hermeneutics for Epistles, Part 3

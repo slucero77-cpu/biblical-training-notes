@@ -14,7 +14,7 @@ Key terms from all 20 lessons, alphabetical. Numbers in brackets are the lessons
 - **Apocalyptic literature:** Mostly Second Temple writings using codes and secret knowledge, pessimistic about history. \[9\]
 - **Ariel:** A name for Jerusalem playing on “lion/city of God” and “altar hearth.” \[10\]
 - **Arm of the Lord:** God’s saving power, identified with the Servant (51:5, 9; 52:10; 53:1). \[16, 17\]
-- **Ashdod (711 BC):** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability. \[7\]
+- **Ashdod:** Philistine city captured by Sargon’s commander; its king’s betrayal by Egypt showed Egypt’s unreliability. \[7\]
 - **Atonement (here):** God’s removal of guilt and wiping out of sin. \[3\]
 - ***‘Awon* (iniquity):** The objective reality and consequence of sin, which must be dealt with. \[2\]
 - **Banner:** A signal flag God raises to summon nations, a recurring image in Isaiah. \[2, 5, 19\]
