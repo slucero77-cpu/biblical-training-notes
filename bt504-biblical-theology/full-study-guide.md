@@ -308,8 +308,8 @@ Every sin I commit starts with believing the serpent’s lie that God is holding
    - It signals that the promised child comes from God, not human strength, and marks the family as dedicated to him.
 5. Threats to the promise
    - Sarah taken into Pharaoh’s and Abimelech’s households (Gen 12; 20).
-   - Eliezer of Damascus as a possible heir (Gen 15:2–3), and Ishmael (“Oh that Ishmael might live before you,” Gen 17:18).
-   - Sarah’s barrenness and a 25-year wait.
+   - Ishmael, born to Hagar, as a possible heir (“Oh that Ishmael might live before you,” Gen 17:18).
+   - Sarah’s barrenness.
 6. The promise passed to Isaac and Jacob
    - Reaffirmed to Isaac (Gen 26) and Jacob (Gen 28; 35).
    - A godly wife is found for Isaac (Gen 24), but Rebekah is barren too; Isaac repeats his father’s lie about his wife.
@@ -357,7 +357,7 @@ God’s promises often take longer and come by stranger roads than I expect. Abr
 2. Land, offspring, and blessing for all nations. Paul says Abraham would inherit the world (Rom 4:13), so the land points to the whole new creation.
 3. In an ancient covenant ceremony those who walked between the pieces called down death on themselves if they broke it (Jer 34:18). God alone passes through, so the promise’s fulfillment rests on him.
 4. Only those who believe and obey receive the blessings. Abraham’s obedience flows from his faith (Heb 11:8) and is not merit that earns the promise; he still needed God to provide a sacrifice.
-5. Any three: Sarah taken by Pharaoh and Abimelech; Eliezer or Ishmael as heir; Sarah’s and Rebekah’s barrenness; Isaac’s lie about his wife; Esau’s threats; Laban; the Dinah episode.
+5. Any three: Sarah taken by Pharaoh and Abimelech; Ishmael as heir; Sarah’s and Rebekah’s barrenness; Isaac’s lie about his wife; Esau’s threats; Laban; the Dinah episode.
 6. God fulfills his promises slowly and surprisingly. The patriarchs never owned the land, so they looked for a better, heavenly country (Heb 11:13–16).
 
 ## Lesson 5: The Exodus
@@ -649,7 +649,7 @@ Israel’s story is my story in miniature: blessing, then drifting, then ruin. E
 
 ### Key terms
 
-- **Second Temple Judaism:** Judaism from the rebuilding of the temple (about 516 BC) to its destruction in AD 70.
+- **Second Temple Judaism:** Judaism from the rebuilding of the temple after the exile to its destruction in AD 70.
 - **Antiochus IV Epiphanes:** Seleucid king who defiled the temple in 167 BC and persecuted faithful Jews.
 - **Maccabees / Hasmoneans:** The family that led the revolt against Antiochus and ruled as priest-kings.
 - **Hanukkah:** The Feast of Dedication celebrating the temple’s rededication in 164 BC (John 10:22).
@@ -2377,7 +2377,7 @@ Key terms from all 26 lessons, alphabetical. Numbers in brackets are the lessons
 - **Sealing of the Spirit:** God’s mark at conversion authenticating that believers belong to him (Eph 1:13). \[16\]
 - **Secessionists:** The false teachers who left John’s churches and formed a rival group. \[15\]
 - **Second chance theology:** The idea that people can be saved after death; Schreiner finds no support for it in 1 Peter. \[24\]
-- **Second Temple Judaism:** Judaism from the rebuilding of the temple (about 516 BC) to its destruction in AD 70. \[8, 19\]
+- **Second Temple Judaism:** Judaism from the rebuilding of the temple after the exile to its destruction in AD 70. \[8, 19\]
 - **Servant of the Lord:** The figure of Isaiah 42–53 who brings justice and gives his life for many, fulfilled in Jesus. \[9\]
 - **Sevenfold spirit:** A symbolic way of naming the Holy Spirit in his fullness. \[26\]
 - **Sojourner:** A resident alien who lives in a land without owning it; the patriarchs’ status in Canaan. \[4\]

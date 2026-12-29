@@ -533,7 +533,7 @@ I don’t have to fear these hard questions. God is both merciful and just, and 
 3. A designated memorial gift can sidestep the church board’s decisions and priorities (and tie the church to a project it did not choose). Encouraging undesignated gifts to the general fund lets the church use them where most needed. (The rest is personal reflection.)
 4. An open casket can bring closure; a closed casket preserves memories of the person in life. Present the pros and cons and let the family decide.
 5. It treats the child’s life with dignity and cares for the grieving family, including a proper burial. (What you say about the child’s eternal state is your own judgment from Scripture.)
-6. A will directs how a person’s estate is distributed after death; a living trust holds assets during life and passes them without probate. Get legal advice and know local law. (The rest is personal reflection.)
+6. The lecture does not define them. Johnson says which one fits depends on the person’s situation, and he advises seeing an attorney soon to weigh the pros and cons. (The rest is personal reflection.)
 7. (Personal reflection.) From the lecture: Dr. Johnson: suicide is not the unpardonable sin, but it is a deeply self-centered tragedy; never let a service glamorize it.
 8. (Personal reflection.) From the lecture: Avoid clichés like “God needed him in heaven.” The parable of the weeds (Matt 13:24–30) shows that “an enemy has done this,” so evil is not God’s doing, and that a harvest is coming when all will be made right.
 9. (Personal reflection.) From the lecture: Dr. Johnson keeps a file on every funeral, with notes, articles and poems.

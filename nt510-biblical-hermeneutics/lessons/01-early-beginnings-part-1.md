@@ -29,7 +29,7 @@
 6. William Tyndale
    - Produced the first printed English New Testament (1526), printed in Worms, Germany.
    - Its Lutheran sympathies showed: “repentance” (not “do penance”), “congregation” (not “church”), “elder” (not “priest”), and Luther’s order for the last books (Hebrews, James, Jude, Revelation).
-   - Church leaders tried to buy up and burn every copy; of thousands printed, only a few survive.
+   - Church leaders tried to destroy every copy; of about 18,000 printed, only two survive.
    - Kidnapped in Antwerp and executed at Vilvoorde (1536); his last words were a prayer that God would open the king of England’s eyes.
    - A master of Greek and Hebrew and of clear English: about 90% of the King James New Testament is his wording.
 7. Miles Coverdale

@@ -25,8 +25,8 @@
    - It signals that the promised child comes from God, not human strength, and marks the family as dedicated to him.
 5. Threats to the promise
    - Sarah taken into Pharaoh’s and Abimelech’s households (Gen 12; 20).
-   - Eliezer of Damascus as a possible heir (Gen 15:2–3), and Ishmael (“Oh that Ishmael might live before you,” Gen 17:18).
-   - Sarah’s barrenness and a 25-year wait.
+   - Ishmael, born to Hagar, as a possible heir (“Oh that Ishmael might live before you,” Gen 17:18).
+   - Sarah’s barrenness.
 6. The promise passed to Isaac and Jacob
    - Reaffirmed to Isaac (Gen 26) and Jacob (Gen 28; 35).
    - A godly wife is found for Isaac (Gen 24), but Rebekah is barren too; Isaac repeats his father’s lie about his wife.
@@ -74,7 +74,7 @@ God’s promises often take longer and come by stranger roads than I expect. Abr
 2. Land, offspring, and blessing for all nations. Paul says Abraham would inherit the world (Rom 4:13), so the land points to the whole new creation.
 3. In an ancient covenant ceremony those who walked between the pieces called down death on themselves if they broke it (Jer 34:18). God alone passes through, so the promise’s fulfillment rests on him.
 4. Only those who believe and obey receive the blessings. Abraham’s obedience flows from his faith (Heb 11:8) and is not merit that earns the promise; he still needed God to provide a sacrifice.
-5. Any three: Sarah taken by Pharaoh and Abimelech; Eliezer or Ishmael as heir; Sarah’s and Rebekah’s barrenness; Isaac’s lie about his wife; Esau’s threats; Laban; the Dinah episode.
+5. Any three: Sarah taken by Pharaoh and Abimelech; Ishmael as heir; Sarah’s and Rebekah’s barrenness; Isaac’s lie about his wife; Esau’s threats; Laban; the Dinah episode.
 6. God fulfills his promises slowly and surprisingly. The patriarchs never owned the land, so they looked for a better, heavenly country (Heb 11:13–16).
 
 ---

@@ -3210,7 +3210,7 @@ Daniel shows that I can serve faithfully in a culture that doesn’t share my fa
 ### Outline
 
 1. One book, and its place
-   - Always one book in Hebrew manuscripts (one set of scribal notes after Nehemiah); split later in Christian (Origen, Jerome) and finally Jewish Bibles.
+   - Always one book in Hebrew manuscripts (one set of scribal notes after Nehemiah); split later in Christian Bibles (around the time of Jerome) and finally in Jewish Bibles.
    - Nehemiah refers to “the Book of the Chronicles” (Neh 12:23), so Chronicles already existed, yet in the Hebrew order Ezra–Nehemiah comes before it.
    - Why: Ezra opens with Cyrus’s decree (538 BC; Ezra 1:1) and the return. Chronicles then ends with the same decree (2 Chr 36:23), as if to say, “That return wasn’t the real one.” The real return awaits Jesus’ “exodus” (Luke 9:31).
 2. Author and date

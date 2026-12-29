@@ -33,7 +33,7 @@
 
 - **Parousia:** The coming (return) of Christ.
 - **Dead in Christ:** Believers who have died; they will be raised first at Christ’s return.
-- **Caught up:** Living believers taken up to meet the Lord (Latin rapiemur, source of “rapture”).
+- **Caught up:** Living believers taken up to meet the Lord.
 - **Undesigned coincidence:** An incidental agreement between Acts and Paul’s letters that supports both.
 - **Silvanus:** Latin form of Silas, co-sender of the letter.
 

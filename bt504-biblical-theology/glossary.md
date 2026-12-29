@@ -175,7 +175,7 @@ Key terms from all 26 lessons, alphabetical. Numbers in brackets are the lessons
 - **Sealing of the Spirit:** God’s mark at conversion authenticating that believers belong to him (Eph 1:13). \[16\]
 - **Secessionists:** The false teachers who left John’s churches and formed a rival group. \[15\]
 - **Second chance theology:** The idea that people can be saved after death; Schreiner finds no support for it in 1 Peter. \[24\]
-- **Second Temple Judaism:** Judaism from the rebuilding of the temple (about 516 BC) to its destruction in AD 70. \[8, 19\]
+- **Second Temple Judaism:** Judaism from the rebuilding of the temple after the exile to its destruction in AD 70. \[8, 19\]
 - **Servant of the Lord:** The figure of Isaiah 42–53 who brings justice and gives his life for many, fulfilled in Jesus. \[9\]
 - **Sevenfold spirit:** A symbolic way of naming the Holy Spirit in his fullness. \[26\]
 - **Sojourner:** A resident alien who lives in a land without owning it; the patriarchs’ status in Canaan. \[4\]

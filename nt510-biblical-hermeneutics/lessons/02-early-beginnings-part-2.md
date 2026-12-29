@@ -33,7 +33,7 @@
    - Modern committees add English stylists, then recheck their changes against the original. In 1611 the scholars were also the literary masters.
    - About 90% of its New Testament is Tyndale. Its main later change (1769) updated spelling.
 7. Catholic English Bibles
-   - Catholics needed an English Bible without anti-papal notes: the Douay-Rheims (New Testament at Rheims, 1582; Old Testament at Douay, 1609–10).
+   - Catholics needed an English Bible without anti-papal notes: the Douay-Rheims (New Testament at Rheims, Old Testament at Douay; published 1609–10).
    - Translated from the Vulgate, because the Council of Trent (1546) made the Vulgate the authoritative text. Revised in 1749–52; modern Catholic translations use Greek and Hebrew.
 8. The family tree and modern versions
    - From Tyndale come Coverdale, Matthew, the Great Bible, Geneva, Bishops’, KJV, the English Revised (1881), American Standard (1901), RSV, NRSV and NASB.
