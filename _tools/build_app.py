@@ -89,7 +89,7 @@ def parse_lesson(path):
             continue
         m = re.match(r'^# Lesson \d+:\s*(.*)$', ln)
         if m: title = m.group(1).strip(); continue
-        m = re.match(r'^\[Lesson page\]\((.*)\)$', ln.strip())
+        m = re.match(r'^\[Lesson page(?: and transcript)?\]\((.*)\)$', ln.strip())
         if m and not url: url = m.group(1); continue
         m = re.match(r'^\*\*Big idea:\*\*\s*(.*)$', ln)
         if m and not big: big = m.group(1); continue

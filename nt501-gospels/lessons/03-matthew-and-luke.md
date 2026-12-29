@@ -14,7 +14,7 @@
 4. **Why Luke did not copy Matthew (or the reverse)**
    - *Additions never cross over.* Whatever Matthew adds to a Mark story (“something greater than the temple,” Matt 12:5–7; “on this rock,” Matt 16:17–19) never appears in Luke, and Luke’s additions never appear in Matthew.
    - *Placement differs.* Q sayings sit in Matthew’s Sermon on the Mount but are scattered across Luke 6, 11, 12, 13, 14 and 16.
-   - *Matthew’s artful structure would have been broken up.* Matthew arranges five teaching blocks (chapters 5–7, 10, 13, 18, 24–25), each ending “when Jesus had finished….” Luke places Q in two blocks (6:20–8:3 and 9:51–18:14). Why would Luke dismantle such a neat design?
+   - *Matthew’s artful structure would have been broken up.* Matthew arranges five teaching blocks (chapters 5–7, 10, 13, 18, 23–25), each ending “when Jesus had finished….” Luke places Q in two blocks (6:20–8:3 and 9:51–18:14). Why would Luke dismantle such a neat design?
    - *Sometimes one, sometimes the other is more “primitive.”* Primitive means less theologically developed, likely closer to Jesus’ words. Matthew is closer in “debts” (Luke has “sins”) and “good things” (Luke has “the Holy Spirit”). Luke is closer in “Blessed are you poor” and “by the finger of God” (Matthew has “Spirit of God”). If one copied the other, the source would almost always be the more primitive.
 5. **Conclusion.** Matthew and Luke worked independently, each using Mark plus a shared sayings source.
 
