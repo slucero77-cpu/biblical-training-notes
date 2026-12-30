@@ -1191,7 +1191,7 @@ I do grieve when believers die, but not like those without hope. Because Jesus d
 
 *From the official Student Guide (BiblicalTraining.org).*
 
-1. In Paul’s first letter to the Thessalonians, he addresses concerns about the fate of Christians who had died before the Parousia (1 Thessalonians 1:13–18). In his second letter, Paul confronts the false belief that the day of the Lord had already come. What sort of problems did this obsession with the end times create for the Church? What examples do you see today of Christians over emphasizing eschatology? What problems can this create today?
+1. In Paul’s first letter to the Thessalonians, he addresses concerns about the fate of Christians who had died before the Parousia (1 Thessalonians 4:13–18). In his second letter, Paul confronts the false belief that the day of the Lord had already come. What sort of problems did this obsession with the end times create for the Church? What examples do you see today of Christians over emphasizing eschatology? What problems can this create today?
 2. “Second Coming fever” appears to have resulted in some Thessalonians forsaking their obligation to work and the call to walk in obedience. How does Paul’s instruction regarding idleness, traditions, and authoritative writing speak to this issue? How does it speak to the Church today?
 3. How does Paul’s description of the lost suffering the punishment of eternal destruction motivate missions? Does this description bother you? Why or why not?
 
