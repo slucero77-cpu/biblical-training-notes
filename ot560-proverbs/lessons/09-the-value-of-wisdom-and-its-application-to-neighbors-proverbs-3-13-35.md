@@ -38,7 +38,7 @@
    - The LORD detests the devious but confides in the upright; his curse (sterility and death) is on the wicked house, his blessing on the righteous; he mocks mockers but favors the humble.
 7. Lecture 5: the folly of adultery (5:1–23)
    - Structure: introduction (1–6), the folly of adultery (7–14), the wisdom of marriage (15–20), conclusion: the LORD upholds the moral order (21–23).
-   - Lips that guard knowledge (v. 2) resist the adulteress’s honeyed lips (v. 3), which end bitter as wormwood.
+   - Lips that guard knowledge (5:2) resist the adulteress’s honeyed lips (5:3), which end bitter as wormwood.
    - Adultery costs your strength and wealth to strangers and brings public disgrace.
    - The father’s prayer: drink from your own cistern; may you be intoxicated with your wife’s love always.
    - The son is at marriageable age (Josiah fathered a son at 14, Amon at 16), when desire and social responsibility collide.

@@ -1531,7 +1531,7 @@ How I live at home and at work can make the gospel attractive or give people a r
 3. Allonymity means someone else wrote in Paul’s name as an open fiction, with no intent to deceive; Marshall coined it because no clear Christian example of accepted pseudonymity exists.
 4. Public instructions from a superior to a subordinate official, read to all; Titus is a series of commands for various groups, given “by the command of God.”
 5. So that God’s word isn’t maligned and the gospel is attractive; this raises whether egalitarian cultures should apply it in the opposite way, though chapter 3 suggests submission is also good in itself.
-6. Elder and overseer are one office, as in Acts 14:23; 2:13 likely calls Jesus “our great God and Savior”; warn a divisive person twice, then have nothing to do with him.
+6. Elder and overseer are one office, as in Acts 14:23; Titus 2:13 likely calls Jesus “our great God and Savior”; warn a divisive person twice, then have nothing to do with him.
 
 ## Lesson 22: Pastoral Epistles (Part 2)
 

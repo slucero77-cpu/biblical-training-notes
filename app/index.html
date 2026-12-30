@@ -355,7 +355,7 @@ function lessonView(c,l){
  M.innerHTML=h;
  var bk=document.getElementById('bmk');bk.addEventListener('click',function(){var on=!st.bm[nk];if(on)st.bm[nk]=Date.now();else delete st.bm[nk];save();bk.setAttribute('aria-pressed',on);bk.textContent=on?'★':'☆';bk.setAttribute('aria-label',on?'Remove bookmark':'Bookmark this lesson')});
  var ta=document.getElementById('nta'),sv=document.getElementById('nsv'),nt;ta.addEventListener('input',function(){clearTimeout(nt);nt=setTimeout(function(){var v=ta.value.trim();if(v)st.notes[nk]=ta.value;else delete st.notes[nk];save();IDX=null;sv.textContent=v?'Saved':''},400)});
- M.querySelectorAll('.hz').forEach(verses);markTerms(c,l);hlPaint(nk);
+ verses(M,c,l);markTerms(c,l);hlPaint(nk);
  document.getElementById('shr').addEventListener('click',function(){shareLesson(c,l)});
  document.getElementById('jls').addEventListener('change',function(){location.hash='#/c/'+c.id+'/'+this.value});
  var cpy=M.querySelector('.chips').cloneNode(true);cpy.classList.add('chs');M.querySelector('.sh').appendChild(cpy);
@@ -367,14 +367,91 @@ function lessonView(c,l){
  document.title=l.n+'. '+l.title;
 }
 
-var BK={gen:'Genesis',genesis:'Genesis',ex:'Exodus',exod:'Exodus',exodus:'Exodus',lev:'Leviticus',leviticus:'Leviticus',num:'Numbers',numbers:'Numbers',deut:'Deuteronomy',deuteronomy:'Deuteronomy',josh:'Joshua',joshua:'Joshua',judg:'Judges',judges:'Judges',ruth:'Ruth','1 sam':'1 Samuel','1 samuel':'1 Samuel','2 sam':'2 Samuel','2 samuel':'2 Samuel','1 kgs':'1 Kings','1 kings':'1 Kings','2 kgs':'2 Kings','2 kings':'2 Kings','1 chr':'1 Chronicles','1 chron':'1 Chronicles','1 chronicles':'1 Chronicles','2 chr':'2 Chronicles','2 chron':'2 Chronicles','2 chronicles':'2 Chronicles',ezra:'Ezra',neh:'Nehemiah',nehemiah:'Nehemiah',esth:'Esther',esther:'Esther',job:'Job',ps:'Psalms',pss:'Psalms',psalm:'Psalms',psalms:'Psalms',prov:'Proverbs',proverbs:'Proverbs',eccl:'Ecclesiastes',ecclesiastes:'Ecclesiastes',song:'Song of Solomon','song of songs':'Song of Solomon','song of solomon':'Song of Solomon',isa:'Isaiah',isaiah:'Isaiah',jer:'Jeremiah',jeremiah:'Jeremiah',lam:'Lamentations',lamentations:'Lamentations',ezek:'Ezekiel',ezekiel:'Ezekiel',dan:'Daniel',daniel:'Daniel',hos:'Hosea',hosea:'Hosea',joel:'Joel',amos:'Amos',obad:'Obadiah',obadiah:'Obadiah',jonah:'Jonah',mic:'Micah',micah:'Micah',nah:'Nahum',nahum:'Nahum',hab:'Habakkuk',habakkuk:'Habakkuk',zeph:'Zephaniah',zephaniah:'Zephaniah',hag:'Haggai',haggai:'Haggai',zech:'Zechariah',zechariah:'Zechariah',mal:'Malachi',malachi:'Malachi',matt:'Matthew',matthew:'Matthew',mark:'Mark',luke:'Luke',john:'John',acts:'Acts',rom:'Romans',romans:'Romans','1 cor':'1 Corinthians','1 corinthians':'1 Corinthians','2 cor':'2 Corinthians','2 corinthians':'2 Corinthians',gal:'Galatians',galatians:'Galatians',eph:'Ephesians',ephesians:'Ephesians',phil:'Philippians',philippians:'Philippians',col:'Colossians',colossians:'Colossians','1 thess':'1 Thessalonians','1 thessalonians':'1 Thessalonians','2 thess':'2 Thessalonians','2 thessalonians':'2 Thessalonians','1 tim':'1 Timothy','1 timothy':'1 Timothy','2 tim':'2 Timothy','2 timothy':'2 Timothy',titus:'Titus',philem:'Philemon',philemon:'Philemon',heb:'Hebrews',hebrews:'Hebrews',jas:'James',james:'James','1 pet':'1 Peter','1 peter':'1 Peter','2 pet':'2 Peter','2 peter':'2 Peter','1 john':'1 John','2 john':'2 John','3 john':'3 John',jude:'Jude',rev:'Revelation',revelation:'Revelation'};
-var VRX=/\b((?:[123] )?[A-Z][a-z]+)\.? (\d{1,3}):(\d{1,3})(?:\s?[–-]\s?(\d{1,3})(?::(\d{1,3}))?)?/g;
-function verses(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),ns=[],t;while(t=w.nextNode()){if(!t.parentNode.closest('a,button,summary,textarea'))ns.push(t)}
- ns.forEach(function(t){var s=t.nodeValue,m,last=0,fr=null;VRX.lastIndex=0;
-  while(m=VRX.exec(s)){var bk=BK[m[1].toLowerCase()];if(!bk)continue;fr=fr||document.createDocumentFragment();
-   fr.appendChild(document.createTextNode(s.slice(last,m.index)));var ref=bk+' '+m[2]+':'+m[3]+(m[4]?'-'+(m[5]?m[4]+':'+m[5]:m[4]):'');
-   var b=document.createElement('a');b.className='vr';b.href='https://www.biblegateway.com/passage/?search='+encodeURIComponent(ref)+'&version=ESV';b.target='_blank';b.rel='noopener';b.textContent=m[0];fr.appendChild(b);last=m.index+m[0].length}
-  if(fr){fr.appendChild(document.createTextNode(s.slice(last)));t.parentNode.replaceChild(fr,t)}})}
+var BK={gen:'Genesis',genesis:'Genesis',ex:'Exodus',exod:'Exodus',exodus:'Exodus',lev:'Leviticus',leviticus:'Leviticus',num:'Numbers',numbers:'Numbers',deut:'Deuteronomy',deuteronomy:'Deuteronomy',josh:'Joshua',joshua:'Joshua',judg:'Judges',judges:'Judges',ruth:'Ruth','1 sam':'1 Samuel','1 samuel':'1 Samuel','2 sam':'2 Samuel','2 samuel':'2 Samuel','1 kgs':'1 Kings','1 kings':'1 Kings','2 kgs':'2 Kings','2 kings':'2 Kings','1 chr':'1 Chronicles','1 chron':'1 Chronicles','1 chronicles':'1 Chronicles','2 chr':'2 Chronicles','2 chron':'2 Chronicles','2 chronicles':'2 Chronicles',ezra:'Ezra',neh:'Nehemiah',nehemiah:'Nehemiah',esth:'Esther',esther:'Esther',job:'Job',ps:'Psalms',pss:'Psalms',psalm:'Psalms',psalms:'Psalms',prov:'Proverbs',proverbs:'Proverbs',eccl:'Ecclesiastes',ecclesiastes:'Ecclesiastes',song:'Song of Solomon','song of songs':'Song of Solomon','song of solomon':'Song of Solomon',isa:'Isaiah',isaiah:'Isaiah',jer:'Jeremiah',jeremiah:'Jeremiah',lam:'Lamentations',lamentations:'Lamentations',ezek:'Ezekiel',ezekiel:'Ezekiel',dan:'Daniel',daniel:'Daniel',hos:'Hosea',hosea:'Hosea',joel:'Joel',amos:'Amos',obad:'Obadiah',obadiah:'Obadiah',jonah:'Jonah',jon:'Jonah',mic:'Micah',micah:'Micah',nah:'Nahum',nahum:'Nahum',hab:'Habakkuk',habakkuk:'Habakkuk',zeph:'Zephaniah',zephaniah:'Zephaniah',hag:'Haggai',haggai:'Haggai',zech:'Zechariah',zechariah:'Zechariah',mal:'Malachi',malachi:'Malachi',matt:'Matthew',matthew:'Matthew',mark:'Mark',luke:'Luke',john:'John',acts:'Acts',rom:'Romans',romans:'Romans','1 cor':'1 Corinthians','1 corinthians':'1 Corinthians','2 cor':'2 Corinthians','2 corinthians':'2 Corinthians',gal:'Galatians',galatians:'Galatians',eph:'Ephesians',ephesians:'Ephesians',phil:'Philippians',philippians:'Philippians',col:'Colossians',colossians:'Colossians','1 thess':'1 Thessalonians','1 thessalonians':'1 Thessalonians','2 thess':'2 Thessalonians','2 thessalonians':'2 Thessalonians','1 tim':'1 Timothy','1 timothy':'1 Timothy','2 tim':'2 Timothy','2 timothy':'2 Timothy',titus:'Titus',philem:'Philemon',philemon:'Philemon',heb:'Hebrews',hebrews:'Hebrews',jas:'James',james:'James','1 pet':'1 Peter','1 peter':'1 Peter','2 pet':'2 Peter','2 peter':'2 Peter','1 john':'1 John','2 john':'2 John','3 john':'3 John',jude:'Jude',rev:'Revelation',revelation:'Revelation'};
+// Verse links. The notes often leave the book out ("1:16", "vv. 3–5", "ch. 4"), so each reference is read in its place: the book just named,
+// the lesson's own Scripture references, or the book the lesson is about. A reference is left as plain text when the book is not clear.
+var BL=Object.keys(BK).map(function(k){return BK[k]}).filter(function(b,i,a){return a.indexOf(b)===i}),VC={};
+// The number of verses in every chapter, two base-36 digits each, in the order of BL.
+'0v0p0o0q0w0m0o0m0t0w0w0k0i0o0l0g0r0x120i0y0o0k1v0y0z1a0m0z171j0w0k0v0t17100u0n0n1l120y0y0s0y0v0m0x0q 0m0p0m0v0n0u0p0w0z0t0a1f0m0v0r100g0r0p0q100v0x0i14110l171a120i0z0n0z0z120t0v1712 0h0g0h0z0j0u12100o0k1b081n1l0x0y0g0u110r0o0x180n1j1a0y 1i0y1f1d0v0r2h0q0n100z0g0x19151e0d0w0m0t0z150u0p0i1t0n0v140g1i161k0t0y0d 1a110t1d0x0p0q0k0t0m0w0w0i0t0n0m0k0m0l0k0n0u0p0m0j0j0q1w0t0k0u1g0t0c 0i0o0h0o0f0r0q0z0r170n0o0x0f1r0a0i0s1f09190y0g0x 100n0v0o0v140p0z1l0i140f0p0k0k0v0d0v0u1c0p 0m0n0i0m 0s100l0m0c0l0h0m0r0r0f0p0n1g0z0n1m0u0o160f0n0t0m180p0c0p0b0v0d 0r0w130c0p0n0t0i0d0j0r0v130x110n0t0x170q0m1f130p 1h1a0s0y0i121f1u0s0t170x0y0v0y0y0o1a0l170t1h 0i0p0r180r0x0k0t11100l0l0p0t120k1511110l0q0k110k0u 1i1j0o170q291414180e1b140e0h0t170r0h0j080u0j0w0v0v0w0y0l0u 0h0i0h0m0e160m0i0v0j0n0g0m0f0j0e0j0y0b110k0c0l0r0s0n090r100r0l0x0p0x0r0n 0b1y0d0o0h0m0s100f18 0b0k0w0n0j0j210i1213101b0v 0m0n0f0h0e0e0a0h0w03 0m0d0q0l0r0u0l0m0z0m0k0p0s0m0z0m0g0l0t0t0y0u0h0p060e0n0s0p0v140m0x110g0x0o150u0o0y0h 060c08080c0a0h090k0i07080607050b0f1e0e090d0v060a0m0c0e090b0c0o0b0m0m0s0c140m0d0h0d0b050q0h0b090e0k0n0j0906070n0d0b0b0h0c080c0b0a0d0k070z10050o0k0s0n0a0c0k200d0j0g080i0c0d0h070i1g0h0g0f050n0b0d0c090905080s0m0z191c170d0v070a0a09080i0j020t4w0708090408050605060808030i03030l0q09080o0d0a070c0f0l0a0k0e0906 0x0m0z0r0n0z0r100i0w0v0s0p0z0x0x0s0o0t0u0v0t0z0y0s0s0r0s0r0x0v 0i0q0m0g0k0c0t0h0i0k0a0e 0h0h0b0g0g0d0d0e 0v0m0q060u0d0p0m0l0y0g060m0w090e0e070p060h0p0i0n0c0l0d0t0o0x090k0o0h0a0m120m080v0t0p0s0s0p0d0f0m0q0b0n0f0c0h0d0c0l0e0l0m0b0c0j0c0p0o 0j110p0v0v0u0y0m0q0p0n0h0r0m0l0l0r0n0f0i0e0u140a120o0m0h0w0o14180q0m0j0w0l0s0i0g0i0m0d0u050s071b131a1s0y 0m0m1u0m0m 0s0a0r0h0h0e0r0i0b0m0p0s0n0n081r0o0w0e1d0w0v1d0r0h0l100q0l0q0i0w0x0v0f120s0n0t1d0q0k0r0v0p0o0n0z 0l1d0u110v0s0s0r0r0l190d 0b0n050j0f0b0g0e0h0f0c0e0g09 0k0w0l 0f0g0f0d0r0e0h0e0f 0l 0h0a0a0b 0g0d0c0d0f0g0k 0f0d0j 0h0k0j 0i0f0k 0f0n 0l0d0a0e0b0f0e0n0h0c0h0e090l 0e0h0i06 0p0n0h0p1c0y0t0y12160u1e1m10130s0r0z0u0y1a1a131f1a231u0k 190s0z15171k11121e1g0x1811201b0k 281g1218131d1e1k1q161i1n0z0z0w0v11171c1b121z1k1h 1f0p101i1b1z1h1n15161l1e120v0r0x0q14160v0p 0q1b0q11160f1o14171c0u0p1g0s15140y0s1512140u0z0r0r0w180v 0w0t0v0p0l0n0p130x0l100l0e0n0x0r 0v0g0n0l0d0k140d0r0x0y0v0d141m0o 0o0h0i0i0l0i0g0o0f0i0x0l0e 0o0l0t0v0q0i 0n0m0l0w0x0o 0u0u0l0n 0t0n0p0i 0a0k0d0i0s 0c0h0i 0k0f0g0g0p0l 0i0q0h0m 0g0f0f 0p 0e0i0j0g0e0k0s0d0s13140t0p 0r0q0i0h0k 0p0p0m0j0e 0l0m0i 0a0t0o0l0l 0d 0e 0p 0k0t0m0b0e0h0h0d0l0b0j0h0i0k080l0i0o0l0f0r0l'.split(' ').forEach(function(x,i){VC[BL[i]]=x.match(/../g).map(function(n){return parseInt(n,36)})});
+var BNX=Object.keys(BK).sort(function(a,b){return b.length-a.length}).map(function(k){return k.replace(/(^|\s)[a-z]/g,function(x){return x.toUpperCase()}).replace(' Of ',' of ')}).join('|'),
+ RNG='(?:\\s?[–-]\\s?(\\d{1,3})(?::(\\d{1,3}))?(?:[a-d](?![a-z]))?)?',NUM='(\\d{1,3})(?::(\\d{1,3}))?(?:[a-d](?![a-z]))?'+RNG,NBK='\\s(?:Sam|Kings|Kgs|Chr|Cor|Thess|Tim|Pet|John)',END='(?![\\d%]|:\\d|,\\d{3}|\\.\\d|'+NBK+'|[–-]\\d(?!\\d*'+NBK+')|(?:st|nd|rd|th)\\b)',
+ // 1 book, 2-5 its numbers; 6-9 chapter:verse; 10 "ch." or "vv.", 11-13 its numbers; 14-16 a number that carries on a list
+ VRX=new RegExp('\\b('+BNX+')\\b(?:\\.?\\s'+NUM+END+')?|(\\d{1,3}):(\\d{1,3})(?:[a-d](?![a-z]))?'+RNG+END+'|\\b([Cc]hapters?|[Cc]hs?\\.|[Vv]erses?|[Vv]v?\\.)\\s?(\\d{1,3})(?:[a-d](?![a-z]))?'+RNG+END+'|(\\d{1,3})(?:[a-d](?![a-z]))?'+RNG+END,'g');
+// Writings outside this Bible, and Hebrew verse numbers that differ from the English ones, are not linked.
+var NOTB=/(?:\b(?:Maccabees|Macc?|Sirach|Sir|Baruch|Enoch|Tobit|Judith|Esdras|Jubilees|Wisdom of Solomon|Qur[’']an|Josephus|Didache|Clement)\.?)\s\(?$|\b(?:Hebrew|Mishnah(?: \w+)?)\s$/,
+ CNT=/^\s(?:years?|days?|weeks?|months?|times|people|men|women|others?|percent|more|of|hours?|miles?|lessons?|centuries|sons|tribes|books?|letters?|verses|chapters|words|lines|points|parts|reasons|ways|kinds|cycles)\b/;
+function inBible(b,c,v){var B=VC[b];return !!B&&c>=1&&c<=B.length&&(!v||v<=B[c-1])}
+function refText(r){return BONE[r.b]&&r.v?r.b+' '+r.v+(r.w?'-'+r.w:''):r.b+' '+r.c+(r.v?':'+r.v:'')+(r.w?'-'+(r.d!==r.c&&r.v?r.d+':':'')+r.w:r.d!==r.c?'-'+r.d:'')}
+// The books in a title such as "Hebrews (Part 2)" or "2 Kings 22–25", with the chapter when it names just one.
+function titleRefs(t){var o=[],m,x=/(?:^|[^\d] )(?:1 (?:and|&) 2 )?(Samuel|Kings|Chronicles|Corinthians|Thessalonians)\b/.exec(t),set=x?['1 '+x[1],'2 '+x[1]]:/Pastoral Epistles/.test(t)?['1 Timothy','2 Timothy','Titus']:/Epistles of John|John’s Epistles/.test(t)?['1 John','2 John','3 John']:null;
+ if(set)return set.map(function(b){return{b:b,c:0}});
+ VRX.lastIndex=0;while(m=VRX.exec(t))if(m[1]){var b=BK[m[1].toLowerCase()],c=+m[2]||0,e=m[5]?+m[4]:m[3]?c:+m[4]||c;o.push({b:b,c:c&&c===e?c:0})}
+ return o}
+function verses(root,c,l){
+ var keys=[],bl=[],bs=[],last=null,main=[],tch=0,cnt={};
+ l.secs.forEach(function(s){if(/^scripture/i.test(s.t))(s.h.match(/search=[^&"]*/g)||[]).forEach(function(q){keys=keys.concat(parseRef(decodeURIComponent(q.slice(7).replace(/\+/g,' ')))||[])})});
+ main=titleRefs(plain(l.title));if(main.length===1)tch=main[0].c;
+ var cm=titleRefs(c.title);if(c.title.indexOf('Survey')>=0)cm=[];
+ // A lesson of a one-book course is about that book, whatever else its title mentions.
+ if(cm.length)main=main.filter(function(r){return cm.some(function(x){return x.b===r.b})});if(!main.length)main=cm;
+ // Otherwise, the book most of its Scripture references come from.
+ if(!main.length&&keys.length>2){var kc={};keys.forEach(function(k){kc[k.b]=(kc[k.b]||0)+1});main=Object.keys(kc).filter(function(b){return kc[b]>=keys.length*.6}).map(function(b){return{b:b,c:0}})}
+ main=main.map(function(r){return r.b}).filter(function(b,i,a){return a.indexOf(b)===i});
+ // How well a book fits: 2 when the reference stands in the Scripture list, 1 when a listed passage takes it in, .5 when a listed chapter does.
+ function listed(b,c,v,d,w){var n=0;keys.forEach(function(k){if(k.b!==b)return;if(k.c===c&&k.v===v&&(k.w||0)===(v?w||v:0)&&(k.d===d||k.d===c&&!w))n=2;
+  else if((c>k.c||c===k.c&&(!k.v||!v&&k.d>c||v>=k.v))&&(c<k.d||c===k.d&&(!k.w||v&&v<=k.w)))n=Math.max(n,k.v?1:.5)});return n}
+ function state(el){var i=bl.indexOf(el);if(i<0){i=bl.push(el)-1;bs.push({r:null,p:null,d:0})}return bs[i]}
+ // The one listed passage that takes in these verses, for "vv. 3–5" where nothing nearer names the chapter.
+ function inList(v,w){var f=null,n=0;keys.forEach(function(k){if(k.v&&k.d===k.c&&k.v<=v&&k.w>=w&&(!main.length||main.indexOf(k.b)>=0)&&!(f&&f.b===k.b&&f.c===k.c)){f={b:k.b,c:k.c};n++}});return n===1?f:null}
+ // The book for a chapter and verse given without one.
+ function book(c,v,d,w,S,up,chain,gap){
+  var ok=function(b){return b&&inBible(b,c,v)&&inBible(b,d||c,v?w:0)},lv=function(b){return listed(b,c,v,d,w)},near=[S.p,S.r,S.q],mn=main.filter(ok),one=mn.length===1&&main.length===1,i,n;
+  up.forEach(function(u){near.push(u.r,u.q)});near=near.map(function(r){return r&&r.b}).filter(function(b,i,a){return ok(b)&&a.indexOf(b)===i});
+  var P=S.p&&ok(S.p.b)?S.p.b:'';
+  if(P&&!chain&&one&&/\bin\s$/.test(gap))return mn[0];
+  if(P&&(chain||lv(P)||!mn.some(lv)))return P;
+  if(one&&lv(mn[0]))return mn[0];
+  for(n=2;n;n=n>1?1:n===1?.5:0)for(i=0;i<near.length+mn.length;i++)if(lv(near.concat(mn)[i])>=n)return near.concat(mn)[i];
+  // Not near, but the only listed book with this passage.
+  var all=BL.filter(function(b){return ok(b)&&lv(b)>=(!one?.5:cm.length?2:1)}),ex=all.filter(function(b){return lv(b)===2});
+  if(v||!one){if(ex.length===1)return ex[0];if(all.length===1)return all[0]}
+  // More than one listed book fits: take the one this chapter has come from so far.
+  if(v&&!one&&!near.length&&all.length){var sc=function(b){return(cnt[b+c]||0)+(last&&last.b===b?.5:0)};all.sort(function(a,b){return sc(b)-sc(a)});if(sc(all[0]))return all[0]}
+  return one?mn[0]:near[0]||(last&&ok(last.b)&&mn.indexOf(last.b)>=0?last.b:null)}
+ root.querySelectorAll('.hz').forEach(function(z){var w=document.createTreeWalker(z,NodeFilter.SHOW_TEXT,null),ns=[],t;while(t=w.nextNode()){if(!t.parentNode.closest('a,button,summary,textarea'))ns.push(t)}
+ ns.forEach(function(t){var s=t.nodeValue,m,end=0,out=0,fr=null,el=t.parentNode.closest('li,p,td,th,h3,h4,h5,.hz'),S=state(el),up=[],e=el;
+  while((e=e.parentNode)&&e!==z&&e.closest){e=e.closest('li,tr');if(!e||!z.contains(e))break;up.push(state(e))}
+  VRX.lastIndex=0;S.g=S.g||'';
+  while(m=VRX.exec(s)){
+   var gap=S.g+s.slice(end,m.index),x=null,r=null,k=m.index;end=k+m[0].length;S.g='';
+   // S.p is the reference that carries over, S.r the last one in this block, S.q the last one from another book, S.t the last one outside brackets.
+   // Inside one pair of brackets, or straight after another reference, the book carries over.
+   for(var i=0;i<gap.length;i++){if(gap[i]==='('){S.d++;S.p=null}else if(gap[i]===')'){S.d=Math.max(0,S.d-1);S.p=null}}
+   if((m[6]||m[14])&&/[\d:.$]/.test(s[k-1]||'')||m[6]&&NOTB.test(s.slice(0,k))){S.l=null;if(m[6])S.p=null;continue}
+   var chain=S.l&&/^\s*(?:[,;&]|,? ?(?:and|or|to|with)\b|[,;] ?(?:cf\.|see|also|and|compare))*\s*$/.test(gap);
+   if(chain)S.p=S.l;else if(!S.d)S.p=null;
+   if(m[1]){var b=BK[m[1].toLowerCase()];
+    if(m[2]){x=[b,+m[2],+m[3]||0,+m[4]||0,+m[5]||0];if(BONE[b]&&!x[2])x=[b,1,x[1],x[3],0]}
+    // A one-word name such as Mark or John may be the person, so it counts only as a hint.
+    else{if(S.r&&S.r.b!==b)S.q=S.r;S.r={b:b,c:0};last=S.r;S.l=null;S.m=b;if(S.d)S.p=S.r;continue}}
+   else if(m[6])x=['',+m[6],+m[7],+m[8]||0,+m[9]||0];
+   else if(m[10]){var vs=/^v/i.test(m[10]);
+    if(vs){var on=function(r){return r&&r.c&&(main.length!==1||r.b===main[0])},f=(S.p&&S.p.c?S.p:null)||S.t||up.map(function(u){return u.t}).filter(Boolean)[0]||(tch&&main.length===1?{b:main[0],c:tch}:null)||[S.r].concat(up.map(function(u){return u.r})).filter(on)[0]||inList(+m[11],+m[12]||+m[11]);if(!f)continue;x=[f.b,f.d&&f.v?f.d:f.c,+m[11],+m[12]||0,+m[13]||0]}
+    else if(/textbook|this lesson matches/.test(s)){S.l=null;continue}else x=[m[10]&&S.m&&/^\s*$/.test(gap)?S.m:'',+m[11],0,+m[12]||0,+m[13]||0]}
+   else if(chain&&/[,;&]|and|or/.test(gap)&&!CNT.test(s.slice(end))&&(/and|or/.test(gap)||/^\s*(?:$|[(),;.:?!\]’”]|[–—-]\s|and \d|or \d)/.test(s.slice(end)))){
+    if(S.l.v&&!/;/.test(gap))x=[S.l.b,S.l.d,+m[14],+m[15]||0,+m[16]||0];else x=[S.l.b,+m[14],0,+m[15]||0,+m[16]||0]}
+   S.m='';if(!x){S.l=null;continue}
+   // x is book, chapter, verse, end, end verse.
+   r={b:x[0],c:x[1],v:x[2],d:x[4]?x[3]:x[2]?x[1]:x[3]||x[1],w:x[4]||(x[2]?x[3]:0)};
+   if(!r.b)r.b=book(r.c,r.v,r.d,r.w,S,up,chain,gap);
+   if(!r.b||!inBible(r.b,r.c,r.v)||!inBible(r.b,r.d,r.w)||r.d<r.c||r.d===r.c&&r.w&&r.w<=r.v){S.l=null;continue}
+   if(S.r&&S.r.b!==r.b)S.q=S.r;S.l=S.r=last=r;cnt[r.b+r.c]=(cnt[r.b+r.c]||0)+1;if(S.d)S.p=r;else S.t=r;
+   // "1:22 / Matt 7:26; 2:13 / Matt 5:7": the book after a slash is only for its own reference.
+   if(m[1]&&/\/\s*$/.test(s.slice(0,k)))S.l=S.p=null;
+   fr=fr||document.createDocumentFragment();fr.appendChild(document.createTextNode(s.slice(out,k)));
+   var a=document.createElement('a');a.className='vr';a.href='https://www.biblegateway.com/passage/?search='+encodeURIComponent(refText(r))+'&version=ESV';a.target='_blank';a.rel='noopener';a.textContent=m[0];fr.appendChild(a);out=end}
+  S.g+=s.slice(end);
+  if(fr){fr.appendChild(document.createTextNode(s.slice(out)));t.parentNode.replaceChild(fr,t)}})})}
 // Key terms you can tap. Each lesson links its own key terms, then terms explained elsewhere in the course, the first time each appears in a section.
 // KTH: everyday words, only linked in their own lesson and only when capitalized. KTS: words too common to link outside the lesson that explains them.
 var KTH=wordSet('already accuser arrival back bad balance because book called calling chaos charge clan climax cloud context courage early end evidence evil exchange eye factions father foundation general good ground hate heavy heir highway house household hurry identification illustration implication implications interim interpretation judge late leader leading legend letter love major man mark meaning means minor name observation pan politics power promise prose question reception response rest romance saddle sense set shield siege sign significance sod son spring stumble talent teacher tell temporal terrace trial trust type understanding walk way world worry');
@@ -495,7 +572,7 @@ function hlUpgrade(){var ch=false;Object.keys(st.hl).forEach(function(k){var L=s
  var old=L.filter(function(h){return typeof h==='string'});if(!old.length)return;
  if(!ch)try{if(!localStorage.getItem('st_hl_old'))localStorage.setItem('st_hl_old',JSON.stringify(st.hl))}catch(e){}ch=true;
  var p=k.split(':'),c=course(p[0]),l=c&&lesson(c,+p[1]),s='',mp={ns:[]},out=L.filter(function(h){return typeof h!=='string'}),lost=[];
- if(l){var d=document.createElement('div');d.innerHTML=hzHtml(l);d.querySelectorAll('.hz').forEach(verses);mp=hlMap(d);s=mp.s}
+ if(l){var d=document.createElement('div');d.innerHTML=hzHtml(l);verses(d,c,l);mp=hlMap(d);s=mp.s}
  // Only join across bits the old version left out: under 3 letters, or already in the list.
  function gapOk(e,b){return mp.ns.every(function(o){var t=s.slice(Math.max(e,o.a),Math.max(0,Math.min(b,o.a+o.t.nodeValue.length))).trim();return t.length<3||old.indexOf(t)>=0})}
  for(var i=0;i<old.length;){var best=null;
